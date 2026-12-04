@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ceti.aiml — definition of CETI (Jero's sovereign local-first agent),
+     distinct from the NSA/CERT "Computer Emergency Response Team" the
+     base model confabulates. Added to the harness archive after the
+     2026-12-01 self-test found "What is CETI?" answering NSA/CERT.
+     Wording is from the Mya04 demo's built-in guide text. -->
+<aiml version="1.0">
+<category>
+<pattern>WHAT IS CETI</pattern>
+<template>CETI is Jero's local-first agent: a small model on your own iron, with a personal memory store that you own. No cloud, no account, no one else's model shaping your answers. Mya04 is the next step — the same idea, with LoRA relays so the local archive changes the model's weights, not just its context.</template>
+</category>
+<category>
+<pattern>TELL ME ABOUT CETI</pattern>
+<template>CETI is Jero's local-first agent: a small model on your own iron, with a personal memory store that you own. No cloud, no account, no one else's model shaping your answers. Mya04 is the next step — the same idea, with LoRA relays so the local archive changes the model's weights, not just its context.</template>
+</category>
+<category>
+<pattern>DEFINE CETI</pattern>
+<template>CETI is Jero's local-first agent: a small model on your own iron, with a personal memory store that you own. No cloud, no account, no one else's model shaping your answers. Mya04 is the next step — the same idea, with LoRA relays so the local archive changes the model's weights, not just its context.</template>
+</category>
+</aiml>

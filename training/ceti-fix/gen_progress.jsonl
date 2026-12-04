@@ -1,0 +1,904 @@
+{"unit": "1-gb", "question": "How much memory does the two-server mitigation consume next to the Hub in the spec?", "answer": "It costs roughly ~1 GB RAM alongside the Hub."}
+{"unit": "1-gb", "question": "For a 6 GB laptop running the Hub, about how much RAM would the two-llama-server workaround need?", "answer": "The mitigation costs roughly ~1 GB RAM alongside the Hub."}
+{"unit": "1-gb", "pattern": "HOW MUCH RAM DOES THE MITIGATION COST", "answer": ""}
+{"unit": "1-gb", "pattern": "WHAT RAM DOES TWO SERVER MITIGATION REQUIRE", "answer": ""}
+{"unit": "3", "question": "Under section 4.4, what number does the adapter manager use as its cap on resident adapters?", "answer": "The adapter manager caps resident adapters at 3."}
+{"unit": "3", "question": "In the adapter manager design, how many adapters can stay resident at once?", "answer": "It caps resident adapters at 3."}
+{"unit": "3", "pattern": "HOW MANY RESIDENT ADAPTERS ARE CAPPED", "answer": ""}
+{"unit": "3", "pattern": "WHAT IS THE RESIDENT ADAPTER CAP", "answer": ""}
+{"unit": "4-4", "question": "Which section of the document covers the adapter manager limiting resident adapters to three?", "answer": "\u00a74.4 describes the adapter manager capping resident adapters at 3."}
+{"unit": "4-4", "pattern": "WHICH SECTION CAPS RESIDENT ADAPTERS", "answer": ""}
+{"unit": "4-4", "pattern": "WHAT SECTION DESCRIBES THE ADAPTER MANAGER CAP", "answer": ""}
+{"unit": "it-stays-small", "question": "When residents are capped at three and LRU evicts adapters, what happens to the working set?", "answer": "It stays small."}
+{"unit": "it-stays-small", "pattern": "WHAT HAPPENS TO THE WORKING SET", "answer": ""}
+{"unit": "it-stays-small", "pattern": "HOW LARGE DOES THE WORKING SET STAY", "answer": ""}
+{"unit": "least-recently-used", "question": "Which eviction policy keeps the adapter manager's working set small?", "answer": "The adapter manager uses least-recently-used (LRU)."}
+{"unit": "least-recently-used", "question": "What policy does the adapter manager apply when evicting resident adapters?", "answer": "It uses least-recently-used (LRU)."}
+{"unit": "least-recently-used", "pattern": "WHICH EVICTION POLICY IS USED", "answer": ""}
+{"unit": "least-recently-used", "pattern": "WHAT POLICY EVICTS RESIDENT ADAPTERS", "answer": ""}
+{"unit": "the-other-three", "question": "While the fact adapter remains resident, which adapters rotate under LRU?", "answer": "The other three rotate under LRU."}
+{"unit": "the-other-three", "pattern": "WHICH ADAPTERS ROTATE UNDER LRU", "answer": ""}
+{"unit": "the-other-three", "pattern": "WHAT ADAPTERS ROTATE WHILE FACT STAYS", "answer": ""}
+{"unit": "1936-paper", "question": "Which 1936 Turing paper on computable numbers is cited as preceding AI's naming?", "answer": "Turing's paper on computable numbers."}
+{"unit": "1936-paper", "question": "In the AI history series, what 1936 paper topic roots the field before it was named?", "answer": "The 1936 paper on computable numbers."}
+{"unit": "1936-paper", "pattern": "WHICH 1936 PAPER PRECEDES AI NAMING", "answer": ""}
+{"unit": "1936-paper", "pattern": "WHAT PAPER ON COMPUTABLE NUMBERS ROOTS AI", "answer": ""}
+{"unit": "1956", "question": "At which Dartmouth year did AI become a named field?", "answer": "AI was named as a field at Dartmouth in 1956."}
+{"unit": "1956", "question": "What year marks AI beginning as a named field at the Dartmouth gathering?", "answer": "It was 1956."}
+{"unit": "1956", "pattern": "WHAT YEAR WAS AI NAMED AT DARTMOUTH", "answer": ""}
+{"unit": "1956", "pattern": "WHEN DID AI BECOME A NAMED FIELD", "answer": ""}
+{"unit": "mcculloch-pitts-neuron", "question": "Which 1943 neuron model is listed among AI's roots in the history account?", "answer": "The McCulloch-Pitts neuron."}
+{"unit": "mcculloch-pitts-neuron", "question": "What neuron model from 1943 precedes the naming of AI?", "answer": "The McCulloch-Pitts neuron."}
+{"unit": "mcculloch-pitts-neuron", "pattern": "WHAT 1943 NEURON MODEL ROOTS AI", "answer": ""}
+{"unit": "mcculloch-pitts-neuron", "pattern": "WHICH NEURON MODEL PRECEDES AI NAMING", "answer": ""}
+{"unit": "around-700-000-units", "question": "In the Amiga history episode, roughly how many units were estimated sold in North America?", "answer": "Around 700,000 units."}
+{"unit": "around-700-000-units", "pattern": "HOW MANY AMIGA UNITS SOLD IN NORTH AMERICA", "answer": ""}
+{"unit": "around-700-000-units", "pattern": "WHAT WAS THE NORTH AMERICA AMIGA UNIT ESTIMATE", "answer": ""}
+{"unit": "uk-germany", "question": "Which European countries does the archive cite for the Amiga's stronger commercial success?", "answer": "UK, Germany."}
+{"unit": "uk-germany", "pattern": "WHICH EUROPEAN COUNTRIES HAD AMIGA SUCCESS", "answer": ""}
+{"unit": "uk-germany", "pattern": "WHERE IN EUROPE DID THE AMIGA SELL BETTER", "answer": ""}
+{"unit": "101-files", "question": "After the darknet fix, what is the total number of files?", "answer": "101 files."}
+{"unit": "101-files", "pattern": "WHAT IS THE FILE TOTAL AFTER THE FIX", "answer": ""}
+{"unit": "101-files", "pattern": "HOW MANY FILES AFTER DARKNET FIX", "answer": ""}
+{"unit": "478", "question": "In this episode, what number does the darknet pattern count come to after the fix?", "answer": "478."}
+{"unit": "478", "question": "What total count results once the darknet patterns are added in the project's tally?", "answer": "478."}
+{"unit": "478", "pattern": "WHAT IS THE COUNT AFTER THE DARKNET FIX", "answer": ""}
+{"unit": "478", "pattern": "HOW MANY DARKNET PATTERNS AFTER THE FIX", "answer": ""}
+{"unit": "answer-from-my-local-archive", "question": "For the demo, where does Jero get the answers he provides?", "answer": "Answer from my local archive."}
+{"unit": "answer-from-my-local-archive", "pattern": "WHERE DOES JERO GET ANSWERS", "answer": ""}
+{"unit": "answer-from-my-local-archive", "pattern": "WHAT IS JEROS ANSWER SOURCE", "answer": ""}
+{"unit": "on-your-machine", "question": "In the demo notes, where does Jero say all his processing happens, with no cloud?", "answer": "On your machine."}
+{"unit": "on-your-machine", "pattern": "WHERE DOES ALL PROCESSING HAPPEN", "answer": ""}
+{"unit": "on-your-machine", "pattern": "WHERE IS JEROS PROCESSING DONE", "answer": ""}
+{"unit": "services-tab", "question": "Which part of the site is intended to resolve the est 2003 versus 2002 date mismatch?", "answer": "SERVICES tab."}
+{"unit": "services-tab", "pattern": "WHICH TAB FIXES THE DATE INCONSISTENCY", "answer": ""}
+{"unit": "services-tab", "pattern": "WHAT TAB RESOLVES THE DATE MISMATCH", "answer": ""}
+{"unit": "site-and-whois-say-2002", "question": "Which year sources contradict the banner's 'est 2003' claim?", "answer": "Site and whois say 2002."}
+{"unit": "site-and-whois-say-2002", "pattern": "WHAT SOURCES CONFLICT WITH EST 2003", "answer": ""}
+{"unit": "site-and-whois-say-2002", "pattern": "WHICH YEAR SOURCES DISAGREE WITH THE BANNER", "answer": ""}
+{"unit": "archived-message-bases", "question": "Alongside magazines and manuals from the era, which archived sources do historians consult for BBS history?", "answer": "Archived message bases."}
+{"unit": "archived-message-bases", "pattern": "WHAT ARCHIVED SOURCES DO HISTORIANS USE", "answer": ""}
+{"unit": "archived-message-bases", "pattern": "WHICH ARCHIVED SOURCES HELP BBS HISTORY", "answer": ""}
+{"unit": "multitasking", "question": "What capability was frequently needed to operate several BBS nodes on one machine?", "answer": "Multitasking."}
+{"unit": "multitasking", "pattern": "WHAT IS NEEDED TO RUN MULTIPLE NODES", "answer": ""}
+{"unit": "multitasking", "pattern": "WHAT CAPABILITY RUNS SEVERAL BBS NODES", "answer": ""}
+{"unit": "sysop-recollections", "question": "Which people's recollections do historians draw on to rebuild BBS history?", "answer": "Sysop recollections."}
+{"unit": "sysop-recollections", "pattern": "WHOSE RECOLLECTIONS DO HISTORIANS USE", "answer": ""}
+{"unit": "sysop-recollections", "pattern": "WHICH RECOLLECTIONS HELP RECONSTRUCT BBS HISTORY", "answer": ""}
+{"unit": "bbs-collapse", "question": "During which period did internet competition cause the commercial BBS market to collapse?", "answer": "Mid-1990s."}
+{"unit": "bbs-collapse", "pattern": "WHEN DID THE COMMERCIAL BBS MARKET COLLAPSE", "answer": ""}
+{"unit": "bbs-collapse", "pattern": "WHAT PERIOD SAW THE BBS MARKET COLLAPSE", "answer": ""}
+{"unit": "fidonet", "question": "Which network still operates using Telnet-based BBS connections?", "answer": "FidoNet."}
+{"unit": "fidonet", "pattern": "WHICH NETWORK STILL OPERATES WITH TELNET BBS", "answer": ""}
+{"unit": "fidonet", "pattern": "WHAT NETWORK CONTINUES WITH TELNET BBS CONNECTIONS", "answer": ""}
+{"unit": "other-internet-services", "question": "Beyond social networks and the web, which Internet services are BBSes viewed as precursors to?", "answer": "Other Internet services."}
+{"unit": "other-internet-services", "pattern": "WHAT OTHER INTERNET SERVICES ARE BBSES PRECURSORS TO", "answer": ""}
+{"unit": "other-internet-services", "pattern": "BESIDES SOCIAL NETWORKS WHAT ARE BBSES PRECURSORS TO", "answer": ""}
+{"unit": "via-telnet", "question": "By what method can most surviving BBSes still be reached?", "answer": "Via Telnet."}
+{"unit": "via-telnet", "pattern": "HOW ARE SURVIVING BBSES ACCESSED", "answer": ""}
+{"unit": "via-telnet", "pattern": "WHAT METHOD REACHES SURVIVING BBSES", "answer": ""}
+{"unit": "sovereign-ai-infrastructure-consultant-jero", "question": "What agreed 152-character bio label does Jero carry in the project notes?", "answer": "The agreed 152-character bio for Jero is Sovereign AI infrastructure consultant (Jero)."}
+{"unit": "sovereign-ai-infrastructure-consultant-jero", "pattern": "WHAT IS THE 152 CHARACTER BIO FOR JERO", "answer": ""}
+{"unit": "sovereign-ai-infrastructure-consultant-jero", "pattern": "WHAT BIO LABEL DOES JERO HAVE", "answer": ""}
+{"unit": "el-salvador", "question": "Which nation became the first to make Bitcoin legal tender back in 2021?", "answer": "El Salvador made Bitcoin legal tender in 2021, becoming the first country to do so."}
+{"unit": "el-salvador", "pattern": "WHICH COUNTRY MADE BITCOIN LEGAL TENDER IN 2021", "answer": ""}
+{"unit": "el-salvador", "pattern": "WHAT NATION FIRST MADE BITCOIN LEGAL TENDER", "answer": ""}
+{"unit": "january-2024", "question": "In what month and year did the United States give the green light to spot Bitcoin ETFs?", "answer": "The United States approved spot Bitcoin ETFs in January 2024."}
+{"unit": "january-2024", "question": "What new option did January 2024 spot Bitcoin ETF approval open up for ordinary investors?", "answer": "Approving spot Bitcoin ETFs in January 2024 let ordinary investors buy Bitcoin through the stock market."}
+{"unit": "january-2024", "pattern": "WHEN DID THE US APPROVE SPOT BITCOIN ETFS", "answer": ""}
+{"unit": "january-2024", "pattern": "WHAT DID SPOT BITCOIN ETFS LET ORDINARY INVESTORS DO", "answer": ""}
+{"unit": "tell", "question": "Which word was inserted into the STOP set to repair the darknet near-match gate?", "answer": "TELL was added to the STOP set to fix the darknet near-match gate."}
+{"unit": "tell", "question": "Which term did the phrase TELL ME ABOUT BITCOIN share with the darknet query before the fix?", "answer": "Before the fix, TELL ME ABOUT BITCOIN shared the word TELL with the darknet query."}
+{"unit": "tell", "pattern": "WHAT WORD WAS ADDED TO THE STOP SET", "answer": ""}
+{"unit": "tell", "pattern": "WHICH WORD DID THE BITCOIN QUERY SHARE WITH THE DARKNET QUERY", "answer": ""}
+{"unit": "tell-me-about-darknet", "question": "Which darknet query slipped into a Bitcoin match because TELL was not a stopword?", "answer": "The query tell me about darknet leaked into a Bitcoin match due to TELL not being a stopword."}
+{"unit": "tell-me-about-darknet", "pattern": "WHICH QUERY LEAKED INTO A BITCOIN MATCH", "answer": ""}
+{"unit": "tell-me-about-darknet", "pattern": "WHAT DARKNET QUERY MATCHED BITCOIN", "answer": ""}
+{"unit": "after-training", "question": "At what stage can retrieved context let answers include newly added facts?", "answer": "Retrieved context lets answers include facts added after training."}
+{"unit": "after-training", "pattern": "WHEN CAN ANSWERS INCLUDE NEWLY ADDED FACTS", "answer": ""}
+{"unit": "after-training", "pattern": "AT WHAT STAGE DO RETRIEVED FACTS ENTER ANSWERS", "answer": ""}
+{"unit": "now", "question": "Retrieved hits allow answers to reflect the archive as it stands at what moment?", "answer": "Retrieved hits let answers reflect the archive as it is now."}
+{"unit": "now", "pattern": "WHEN DO ANSWERS REFLECT THE ARCHIVE AS IT IS", "answer": ""}
+{"unit": "now", "pattern": "WHAT MOMENT DOES THE ARCHIVE REFLECT IN ANSWERS", "answer": ""}
+{"unit": "tier-1-tier-2-tier-4-hits", "question": "Which tiers of hits does the brain pull and place into the prompt as context?", "answer": "The brain retrieves and puts Tier 1, Tier 2, Tier 4 hits in the prompt as context."}
+{"unit": "tier-1-tier-2-tier-4-hits", "question": "What hit tiers get retrieved and injected into the prompt by the brain?", "answer": "The brain retrieves Tier 1, Tier 2, Tier 4 hits and puts them in the prompt as context."}
+{"unit": "tier-1-tier-2-tier-4-hits", "pattern": "WHAT DOES THE BRAIN RETRIEVE AS CONTEXT", "answer": ""}
+{"unit": "tier-1-tier-2-tier-4-hits", "pattern": "WHICH HIT TIERS GO INTO THE PROMPT", "answer": ""}
+{"unit": "whether-they-help-learning-or-replace-it", "question": "What open question in CAN AI TEACH concerns instant answers?", "answer": "The open question in CAN AI TEACH asks whether they help learning or replace it."}
+{"unit": "whether-they-help-learning-or-replace-it", "pattern": "WHAT DOES THE OPEN QUESTION ABOUT INSTANT ANSWERS ASK", "answer": ""}
+{"unit": "whether-they-help-learning-or-replace-it", "pattern": "WHAT IS THE OPEN QUESTION IN CAN AI TEACH", "answer": ""}
+{"unit": "16-february-1978", "question": "On what date did CBBS, the first Bulletin Board System, go live in Chicago?", "answer": "The first Bulletin Board System, CBBS, went live in Chicago on February 16, 1978."}
+{"unit": "16-february-1978", "question": "When did CBBS first come online in Chicago?", "answer": "CBBS went online in Chicago on February 16, 1978."}
+{"unit": "16-february-1978", "pattern": "WHEN DID CBBS GO LIVE IN CHICAGO", "answer": ""}
+{"unit": "16-february-1978", "pattern": "WHAT DATE DID THE FIRST BBS GO ONLINE", "answer": ""}
+{"unit": "bulletin-board-system-era", "question": "Modern BBSes are a niche legacy of which era, according to the archive?", "answer": "Modern BBSes represent a niche legacy of the bulletin board system era."}
+{"unit": "bulletin-board-system-era", "pattern": "WHAT ERA ARE MODERN BBSES A LEGACY OF", "answer": ""}
+{"unit": "bulletin-board-system-era", "pattern": "MODERN BBSES BELONG TO WHICH ERA", "answer": ""}
+{"unit": "cbbs", "question": "Which first BBS went live in Chicago on February 16, 1978?", "answer": "CBBS was the first BBS and went live in Chicago on February 16, 1978."}
+{"unit": "cbbs", "pattern": "WHAT WAS THE FIRST BBS IN CHICAGO", "answer": ""}
+{"unit": "cbbs", "pattern": "WHICH BBS WENT LIVE ON FEBRUARY 16 1978", "answer": ""}
+{"unit": "computer", "question": "To connect to a Bulletin Board System, what kind of device did users call up through a phone line?", "answer": "It required dialing in with a computer over a phone line."}
+{"unit": "computer", "pattern": "WHAT DEVICE DID A BBS NEED", "answer": ""}
+{"unit": "computer", "pattern": "WHAT MACHINE DIALED INTO A BULLETIN BOARD SYSTEM", "answer": ""}
+{"unit": "read-and-leave-messages-download-files-play-door", "question": "On a BBS reached by modem over a phone line, what activities could users perform?", "answer": "Users could read and leave messages, download files, play door games."}
+{"unit": "read-and-leave-messages-download-files-play-door", "pattern": "WHAT CAN USERS DO ON A BBS OVER A PHONE LINE", "answer": ""}
+{"unit": "read-and-leave-messages-download-files-play-door", "pattern": "WHAT ACTIVITIES DOES A MODEM BBS OFFER", "answer": ""}
+{"unit": "a-renegade-bbs", "question": "When describing the Jero Node peer network, what experience does Jero want it to resemble?", "answer": "Jero wants the Jero Node peer network to feel like a renegade BBS."}
+{"unit": "a-renegade-bbs", "pattern": "WHAT SHOULD THE JERO NODE FEEL LIKE", "answer": ""}
+{"unit": "a-renegade-bbs", "pattern": "WHAT KIND OF BBS DOES JERO WANT THE PEER NETWORK TO RESEMBLE", "answer": ""}
+{"unit": "four", "question": "In the CETI core concept, how many LoRA adapters act as relays?", "answer": "Four LoRA adapters serve as relays in the CETI core idea."}
+{"unit": "four", "pattern": "HOW MANY LORA ADAPTERS ARE RELAYS IN CETI", "answer": ""}
+{"unit": "four", "pattern": "HOW MANY RELAY ADAPTERS DOES CETI USE", "answer": ""}
+{"unit": "mya03", "question": "Which demo already loads the browser model in this precise role?", "answer": "The Mya03 demo already loads the browser model in that role."}
+{"unit": "mya03", "question": "In the existing setup, what already serves a LoRA on the model, showing the serving path stays the same?", "answer": "The Hub already serves a LoRA on the model, so the serving path needs no change."}
+{"unit": "mya03", "pattern": "WHICH DEMO LOADS THE BROWSER MODEL IN THIS ROLE", "answer": ""}
+{"unit": "mya03", "pattern": "WHICH DEMO ALREADY SERVES A LORA ON THE MODEL", "answer": ""}
+{"unit": "qwen3-5-0-8b", "question": "Which compact base model does CETI combine with four LoRA adapters that act as relays?", "answer": "CETI pairs the Qwen3.5-0.8B base model with four LoRA adapters acting as relays."}
+{"unit": "qwen3-5-0-8b", "question": "In the CETI core idea, what small base model is used alongside the four relay LoRA adapters?", "answer": "The base model in that setup is Qwen3.5-0.8B."}
+{"unit": "qwen3-5-0-8b", "pattern": "WHICH SMALL BASE MODEL DOES CETI PAIR WITH FOUR LORA RELAYS", "answer": ""}
+{"unit": "qwen3-5-0-8b", "pattern": "WHAT BASE MODEL DOES CETI USE WITH LORA RELAYS", "answer": ""}
+{"unit": "runs-locally-on-a-gpu", "question": "What local-first approach does CETI apply to its own models?", "answer": "CETI's models run locally on a GPU."}
+{"unit": "runs-locally-on-a-gpu", "pattern": "WHAT LOCAL FIRST IDEA DOES CETI USE", "answer": ""}
+{"unit": "runs-locally-on-a-gpu", "pattern": "WHERE DO CETI MODELS RUN LOCALLY", "answer": ""}
+{"unit": "the-aiml-archive", "question": "Alongside the base model and LoRA relays, which archive gets integrated into a Python brain?", "answer": "The AIML archive is integrated into a Python brain."}
+{"unit": "the-aiml-archive", "pattern": "WHAT ARCHIVE IS INTEGRATED INTO A PYTHON BRAIN", "answer": ""}
+{"unit": "the-aiml-archive", "pattern": "WHICH ARCHIVE JOINS THE BASE MODEL AND LORA RELAYS", "answer": ""}
+{"unit": "alice", "question": "In the history of chatbots, which bot is famous for AIML patterns?", "answer": "ALICE is known for AIML patterns."}
+{"unit": "alice", "question": "Which chatbot from the history is tied to AIML patterns?", "answer": "ALICE is the chatbot linked to AIML patterns."}
+{"unit": "alice", "pattern": "WHICH CHATBOT IS KNOWN FOR AIML PATTERNS", "answer": ""}
+{"unit": "alice", "pattern": "WHICH CHATBOT USES AIML PATTERNS", "answer": ""}
+{"unit": "chatgpt", "question": "Which chatbot is described in the series as being everywhere?", "answer": "ChatGPT is described as everywhere."}
+{"unit": "chatgpt", "pattern": "WHICH CHATBOT IS DESCRIBED AS EVERYWHERE", "answer": ""}
+{"unit": "chatgpt", "pattern": "WHAT CHATBOT IS SAID TO BE EVERYWHERE", "answer": ""}
+{"unit": "eliza", "question": "Which chatbot is known for reflections in the chatbots history?", "answer": "ELIZA is known for reflections."}
+{"unit": "eliza", "question": "In the sixty-year history of chatbots, which bot's reflections are cited?", "answer": "ELIZA's reflections are cited in that history."}
+{"unit": "eliza", "pattern": "WHICH CHATBOT IS KNOWN FOR REFLECTIONS", "answer": ""}
+{"unit": "eliza", "pattern": "WHICH CHATBOTS REFLECTIONS ARE CITED", "answer": ""}
+{"unit": "parry", "question": "Which chatbot is known for paranoia in the chatbots history?", "answer": "PARRY is known for paranoia."}
+{"unit": "parry", "question": "Which bot is associated with paranoia in the history of chatbots?", "answer": "PARRY is associated with paranoia."}
+{"unit": "parry", "pattern": "WHICH CHATBOT IS KNOWN FOR PARANOIA", "answer": ""}
+{"unit": "parry", "pattern": "WHICH CHATBOT IS ASSOCIATED WITH PARANOIA", "answer": ""}
+{"unit": "sixty-years", "question": "Across what length of time does this chatbot history series span?", "answer": "The history covers a span of Sixty years."}
+{"unit": "sixty-years", "pattern": "HOW MANY YEARS OF CHATBOT HISTORY", "answer": ""}
+{"unit": "sixty-years", "pattern": "WHAT TIME SPAN DOES THE CHATBOT HISTORY COVER", "answer": ""}
+{"unit": "chatml-key", "question": "In the required training format, which field name stores each one-line ChatML string?", "answer": "The key is text."}
+{"unit": "chatml-key", "question": "What key labels the ChatML string in each training example?", "answer": "Each ChatML string is held under the key text."}
+{"unit": "chatml-key", "pattern": "WHICH KEY HOLDS THE CHATML STRING", "answer": ""}
+{"unit": "chatml-key", "pattern": "WHAT KEY LABELS THE CHATML STRING IN TRAINING DATA", "answer": ""}
+{"unit": "gen-lora-data-py", "question": "Which script in the project already outputs training data as one ChatML string per line?", "answer": "The script is gen_lora_data.py."}
+{"unit": "gen-lora-data-py", "question": "What program already generates the one-ChatML-string-per-line training format?", "answer": "gen_lora_data.py already produces that format."}
+{"unit": "gen-lora-data-py", "pattern": "WHICH SCRIPT PRODUCES ONE CHATML STRING PER LINE", "answer": ""}
+{"unit": "gen-lora-data-py", "pattern": "WHAT SCRIPT GENERATES THE CHATML TRAINING FORMAT", "answer": ""}
+{"unit": "im-start-system-and-im-start-assistant", "question": "Which ChatML role tags open and close the training strings in this format?", "answer": "The tags are <|im_start|>system and <|im_start|>assistant."}
+{"unit": "im-start-system-and-im-start-assistant", "question": "What ChatML role markers show up in every training example line?", "answer": "<|im_start|>system and <|im_start|>assistant appear in each line."}
+{"unit": "im-start-system-and-im-start-assistant", "pattern": "WHICH CHATML ROLE TAGS APPEAR IN EACH LINE", "answer": ""}
+{"unit": "im-start-system-and-im-start-assistant", "pattern": "WHAT ROLE TAGS OPEN AND CLOSE EACH TRAINING STRING", "answer": ""}
+{"unit": "one-chatml-string-per-line", "question": "What line format does gen_lora_data.py already generate for the training examples?", "answer": "It produces One ChatML string per line."}
+{"unit": "one-chatml-string-per-line", "pattern": "WHAT LINE FORMAT DOES GEN LORA DATA PRODUCE", "answer": ""}
+{"unit": "one-chatml-string-per-line", "pattern": "HOW ARE TRAINING EXAMPLES LAID OUT PER LINE", "answer": ""}
+{"unit": "checkpop", "question": "Which tool is used to check the status of users and connections on BBS networks?", "answer": "CheckPOP."}
+{"unit": "checkpop", "pattern": "WHAT TOOL CHECKS BBS USER AND CONNECTION STATUS", "answer": ""}
+{"unit": "checkpop", "pattern": "WHICH PROGRAM MONITORS BBS USERS AND CONNECTIONS", "answer": ""}
+{"unit": "network-issues", "question": "The TCHKPOP1 utility in CheckPOP helps monitor and troubleshoot what on BBS networks?", "answer": "Network issues."}
+{"unit": "network-issues", "pattern": "WHAT DOES THE TCHKPOP1 UTILITY TROUBLESHOOT", "answer": ""}
+{"unit": "network-issues", "pattern": "WHAT IS TCHKPOP1 USED TO MONITOR AND TROUBLESHOOT", "answer": ""}
+{"unit": "44px", "question": "How many pixels were saved by tightening the Memory flow-line on phone?", "answer": "44px."}
+{"unit": "44px", "pattern": "HOW MANY PIXELS DID TIGHTENING THE MEMORY FLOW LINE SAVE", "answer": ""}
+{"unit": "44px", "pattern": "WHAT PIXEL SAVING CAME FROM THE MEMORY FLOW LINE FIX", "answer": ""}
+{"unit": "all-6", "question": "After the darknet fix, how many chips are fully visible on phone and desktop?", "answer": "All 6."}
+{"unit": "all-6", "pattern": "HOW MANY CHIPS ARE VISIBLE AFTER THE DARKNET FIX", "answer": ""}
+{"unit": "all-6", "pattern": "HOW MANY CHIPS SHOW ON PHONE AND DESKTOP", "answer": ""}
+{"unit": "chars-token", "question": "After shortening the SYSTEM note, which label now displays token-related info?", "answer": "chars/token."}
+{"unit": "chars-token", "pattern": "WHICH LABEL SHOWS TOKEN RELATED INFO", "answer": ""}
+{"unit": "chars-token", "pattern": "WHAT LABEL DISPLAYS TOKEN INFORMATION AFTER THE SYSTEM NOTE CHANGE", "answer": ""}
+{"unit": "flex-wrap-wrap", "question": "Which CSS property value caused all 6 chips to wrap on phone and desktop?", "answer": "flex-wrap:wrap."}
+{"unit": "flex-wrap-wrap", "pattern": "WHICH CSS VALUE MADE THE CHIPS WRAP", "answer": ""}
+{"unit": "flex-wrap-wrap", "pattern": "WHAT CSS PROPERTY VALUE WRAPPED ALL SIX CHIPS", "answer": ""}
+{"unit": "memory-flow-line", "question": "Which feature was tightened to save 44px on phone?", "answer": "Memory flow-line."}
+{"unit": "memory-flow-line", "pattern": "WHAT FEATURE WAS TIGHTENED TO SAVE PIXELS ON PHONE", "answer": ""}
+{"unit": "memory-flow-line", "pattern": "WHICH ELEMENT WAS ADJUSTED TO SAVE 44PX", "answer": ""}
+{"unit": "a-darknet", "question": "What kind of network can only be accessed through specialized software or configuration like Tor?", "answer": "A darknet."}
+{"unit": "a-darknet", "question": "For the project series, which network type requires particular software or setup, such as Tor, to reach?", "answer": "A darknet."}
+{"unit": "a-darknet", "pattern": "WHAT NETWORK NEEDS SPECIAL SOFTWARE LIKE TOR", "answer": ""}
+{"unit": "a-darknet", "pattern": "WHICH NETWORK IS REACHABLE ONLY WITH SPECIFIC CONFIGURATION", "answer": ""}
+{"unit": "an-overlay-network", "question": "In the archive notes, how is a darknet defined when it can only be reached with specific software or configuration?", "answer": "An overlay network."}
+{"unit": "an-overlay-network", "question": "For the training series, what term describes a darknet that requires particular software or configuration to reach?", "answer": "An overlay network."}
+{"unit": "an-overlay-network", "pattern": "HOW IS A DARKNET DEFINED", "answer": ""}
+{"unit": "an-overlay-network", "pattern": "WHAT KIND OF NETWORK IS A DARKNET", "answer": ""}
+{"unit": "deep-web-is-unindexed-content", "question": "In the demo discussion, what distinguishes the deep web from a darknet?", "answer": "Deep web is unindexed content."}
+{"unit": "deep-web-is-unindexed-content", "pattern": "HOW DOES DEEP WEB DIFFER FROM DARKNET", "answer": ""}
+{"unit": "deep-web-is-unindexed-content", "pattern": "WHAT IS THE DEEP WEB VERSUS A DARKNET", "answer": ""}
+{"unit": "i2p", "question": "Besides Tor, which software is named in the project notes as an example for reaching a darknet?", "answer": "I2P."}
+{"unit": "i2p", "pattern": "WHAT SOFTWARE REACHES A DARKNET BESIDES TOR", "answer": ""}
+{"unit": "i2p", "pattern": "NAME A DARKNET SOFTWARE OTHER THAN TOR", "answer": ""}
+{"unit": "network-addresses-and-traffic", "question": "In a darknet, what does ordinary internet routing fail to see?", "answer": "Network addresses and traffic."}
+{"unit": "network-addresses-and-traffic", "pattern": "WHAT IS HIDDEN FROM ORDINARY INTERNET ROUTING", "answer": ""}
+{"unit": "network-addresses-and-traffic", "pattern": "WHAT DOES NORMAL ROUTING NOT SEE IN A DARKNET", "answer": ""}
+{"unit": "privacy-and-anonymity", "question": "According to the project facts, what purposes do darknets serve?", "answer": "Privacy and anonymity."}
+{"unit": "privacy-and-anonymity", "question": "In the episode series, what are darknets used for based on the definition?", "answer": "Privacy and anonymity."}
+{"unit": "privacy-and-anonymity", "pattern": "WHAT ARE DARKNETS USED FOR", "answer": ""}
+{"unit": "privacy-and-anonymity", "pattern": "WHAT PURPOSE DO DARKNETS SERVE", "answer": ""}
+{"unit": "tor", "question": "Which overlay network example in the demo hides addresses and traffic from ordinary internet routing?", "answer": "Tor."}
+{"unit": "tor", "pattern": "WHICH OVERLAY NETWORK HIDES ADDRESSES AND TRAFFIC", "answer": ""}
+{"unit": "tor", "pattern": "WHAT OVERLAY NETWORK EXAMPLE HIDES TRAFFIC", "answer": ""}
+{"unit": "tor-i2p-freenet", "question": "Which three darknet technologies are named in the project notes?", "answer": "Tor, I2P, Freenet."}
+{"unit": "tor-i2p-freenet", "pattern": "WHICH THREE DARKNET TECHNOLOGIES ARE NAMED", "answer": ""}
+{"unit": "tor-i2p-freenet", "pattern": "NAME THREE DARKNET TECHNOLOGIES", "answer": ""}
+{"unit": "web-content-not-indexed-by-search-engines", "question": "In the archive, what is the deep web as opposed to a darknet?", "answer": "Web content not indexed by search engines."}
+{"unit": "web-content-not-indexed-by-search-engines", "pattern": "WHAT IS THE DEEP WEB VERSUS A DARKNET", "answer": ""}
+{"unit": "web-content-not-indexed-by-search-engines", "pattern": "WHAT CONTENT IS THE DEEP WEB", "answer": ""}
+{"unit": "5-patterns", "question": "How many patterns are used by the darknet.aiml cassette in the demo?", "answer": "5 patterns."}
+{"unit": "5-patterns", "pattern": "HOW MANY PATTERNS DOES DARKNET AIML USE", "answer": ""}
+{"unit": "5-patterns", "pattern": "WHAT IS THE PATTERN COUNT IN DARKNET AIML", "answer": ""}
+{"unit": "darknet-aiml", "question": "Which AIML cassette was introduced to handle darknet queries in the project?", "answer": "darknet.aiml."}
+{"unit": "darknet-aiml", "pattern": "WHICH AIML CASSETTE HANDLES DARKNET QUERIES", "answer": ""}
+{"unit": "darknet-aiml", "pattern": "WHAT CASSETTE WAS ADDED FOR DARKNET QUERIES", "answer": ""}
+{"unit": "gate-tight", "question": "In the demo series, is the darknet near-match gate tightened against inputs like TELL and PLEASE?", "answer": "Yes."}
+{"unit": "gate-tight", "pattern": "IS THE DARKNET NEAR MATCH GATE TIGHTENED", "answer": ""}
+{"unit": "gate-tight", "pattern": "IS THE GATE TIGHT AGAINST TELL AND PLEASE", "answer": ""}
+{"unit": "a-hub-restart", "question": "For the demo-net relay to go live while the production ledger remains unmodified, what kind of restart is required?", "answer": "A Hub restart is required."}
+{"unit": "a-hub-restart", "question": "In the CETI demo project, what does bringing the demo-net relay online call for while leaving the real ledger alone?", "answer": "It calls for a Hub restart."}
+{"unit": "a-hub-restart", "pattern": "WHAT RESTART DOES THE DEMONET RELAY NEED", "answer": ""}
+{"unit": "a-hub-restart", "pattern": "WHICH RESTART IS REQUIRED BEFORE DEMONET RELAY GOES LIVE", "answer": ""}
+{"unit": "demonet-restart-yes", "question": "Is a Hub restart needed for the demo-net relay to become live in the demonstration series?", "answer": "Yes."}
+{"unit": "demonet-restart-yes", "pattern": "DOES DEMONET RELAY NEED A HUB RESTART", "answer": ""}
+{"unit": "demonet-restart-yes", "pattern": "IS HUB RESTART REQUIRED FOR DEMONET RELAY", "answer": ""}
+{"unit": "demonet-third", "question": "Alongside image and tts, what is the third demo-net self-test that has been proven in the demo?", "answer": "Text."}
+{"unit": "demonet-third", "pattern": "WHAT IS THE THIRD DEMONET SELF TEST BESIDES IMAGE AND TTS", "answer": ""}
+{"unit": "demonet-third", "pattern": "WHICH THIRD SELF TEST IS PROVEN ON DEMONET", "answer": ""}
+{"unit": "hub-restart", "question": "While the real ledger stays unaffected during demo-net relay testing, what must occur for the relay to go live?", "answer": "Hub restart."}
+{"unit": "hub-restart", "pattern": "WHAT MUST HAPPEN TO GO LIVE DURING DEMONET RELAY TESTING", "answer": ""}
+{"unit": "hub-restart", "pattern": "WHAT DOES THE DEMONET RELAY NEED WHILE REAL LEDGER STAYS UNAFFECTED", "answer": ""}
+{"unit": "real-ledger-untouched", "question": "In the demo-net relay tests for the archive, what remains unaltered in the real environment?", "answer": "Real ledger untouched."}
+{"unit": "real-ledger-untouched", "question": "When the demo-net relay work needs a Hub restart, what stays unmodified?", "answer": "Real ledger untouched."}
+{"unit": "real-ledger-untouched", "pattern": "WHAT STAYS UNTOUCHED IN THE REAL ENVIRONMENT", "answer": ""}
+{"unit": "real-ledger-untouched", "pattern": "IS THE REAL LEDGER MODIFIED DURING DEMONET RELAY WORK", "answer": ""}
+{"unit": "text-image-tts", "question": "Which three self-tests have been proven for the demo-net relay and signed blocks in the training demo?", "answer": "Text, image, tts."}
+{"unit": "text-image-tts", "question": "Besides text and image, which self-test category is proven on the demo-net relay setup?", "answer": "Text, image, tts."}
+{"unit": "text-image-tts", "pattern": "WHICH THREE SELF TESTS ARE PROVEN FOR DEMONET RELAY", "answer": ""}
+{"unit": "text-image-tts", "pattern": "WHAT SELF TEST TYPES ARE PROVEN FOR DEMONET RELAY AND SIGNED BLOCKS", "answer": ""}
+{"unit": "random-noise", "question": "What does Stable Diffusion begin with before it denoises in the demo?", "answer": "Random noise."}
+{"unit": "random-noise", "pattern": "WHAT DOES STABLE DIFFUSION START FROM BEFORE DENOISING", "answer": ""}
+{"unit": "random-noise", "pattern": "WHAT IS STABLE DIFFUSION INITIAL INPUT", "answer": ""}
+{"unit": "your-words", "question": "In the series, what directs the denoising process of Stable Diffusion?", "answer": "Your words."}
+{"unit": "your-words", "pattern": "WHAT GUIDES STABLE DIFFUSION DENOISING", "answer": ""}
+{"unit": "your-words", "pattern": "WHAT DRIVES THE STABLE DIFFUSION DENOISING PROCESS", "answer": ""}
+{"unit": "a-position", "question": "In a high-dimensional space, what do word embeddings give each word?", "answer": "A position."}
+{"unit": "a-position", "pattern": "WHAT DO WORD EMBEDDINGS GIVE EVERY WORD", "answer": ""}
+{"unit": "a-position", "pattern": "WHAT DO WORD EMBEDDINGS ASSIGN IN HIGH DIMENSIONAL SPACE", "answer": ""}
+{"unit": "the-first-step", "question": "What step did word embeddings mark in the move from symbols to vectors?", "answer": "The first step."}
+{"unit": "the-first-step", "pattern": "WHAT STEP DID WORD EMBEDDINGS MARK", "answer": ""}
+{"unit": "the-first-step", "pattern": "WHAT DID WORD EMBEDDINGS REPRESENT FROM SYMBOLS TO VECTORS", "answer": ""}
+{"unit": "157", "question": "In the archive, which Darknet Diaries episode carries the title 'Grifter'?", "answer": "157."}
+{"unit": "157", "pattern": "WHICH DARKNET DIARIES EPISODE IS GRIFTER", "answer": ""}
+{"unit": "157", "pattern": "WHAT EPISODE NUMBER IS GRIFTER", "answer": ""}
+{"unit": "181", "question": "Which Darknet Diaries episode in the series is titled 'Ricky'?", "answer": "181."}
+{"unit": "181", "pattern": "WHICH DARKNET DIARIES EPISODE IS RICKY", "answer": ""}
+{"unit": "181", "pattern": "WHAT EPISODE NUMBER IS RICKY", "answer": ""}
+{"unit": "episode-103", "question": "In the Darknet Diaries series, what episode number goes by the title Cloud Hopper?", "answer": "Cloud Hopper is Episode 103."}
+{"unit": "episode-103", "pattern": "WHICH EPISODE IS CLOUD HOPPER", "answer": ""}
+{"unit": "episode-103", "pattern": "CLOUD HOPPER EPISODE NUMBER", "answer": ""}
+{"unit": "episode-11", "question": "For the Strictly Confidential installment of Darknet Diaries, what is the episode number?", "answer": "Strictly Confidential is Episode 11."}
+{"unit": "episode-11", "pattern": "STRICTLY CONFIDENTIAL EPISODE NUMBER", "answer": ""}
+{"unit": "episode-11", "pattern": "WHAT NUMBER IS STRICTLY CONFIDENTIAL", "answer": ""}
+{"unit": "episode-113", "question": "Which episode number in the Darknet Diaries archive is named Adam?", "answer": "Adam is Episode 113."}
+{"unit": "episode-113", "pattern": "ADAM EPISODE NUMBER", "answer": ""}
+{"unit": "episode-113", "pattern": "WHICH EPISODE IS NAMED ADAM", "answer": ""}
+{"unit": "episode-126", "question": "What Darknet Diaries episode number is the REvil story?", "answer": "REvil is Episode 126."}
+{"unit": "episode-126", "pattern": "REVIL EPISODE NUMBER", "answer": ""}
+{"unit": "episode-126", "pattern": "WHAT NUMBER IS REVIL", "answer": ""}
+{"unit": "episode-13", "question": "In the Darknet Diaries podcast, which episode number is titled Carna Botnet?", "answer": "Carna Botnet is Episode 13."}
+{"unit": "episode-13", "pattern": "CARNA BOTNET EPISODE NUMBER", "answer": ""}
+{"unit": "episode-13", "pattern": "WHICH EPISODE IS CARNA BOTNET", "answer": ""}
+{"unit": "episode-133", "question": "Which episode of Darknet Diaries is the one called I'm the Real Connor?", "answer": "I'm the Real Connor is Episode 133."}
+{"unit": "episode-133", "pattern": "IM THE REAL CONNOR EPISODE NUMBER", "answer": ""}
+{"unit": "episode-133", "pattern": "WHICH EPISODE IS IM THE REAL CONNOR", "answer": ""}
+{"unit": "episode-155", "question": "What episode number in Darknet Diaries is the Kingpin episode?", "answer": "Kingpin is Episode 155."}
+{"unit": "episode-155", "question": "The Kingpin story appears at which episode number in the Darknet Diaries series?", "answer": "The Kingpin story is Episode 155."}
+{"unit": "episode-155", "pattern": "KINGPIN EPISODE NUMBER", "answer": ""}
+{"unit": "episode-155", "pattern": "WHAT NUMBER IS KINGPIN", "answer": ""}
+{"unit": "episode-159", "question": "Which Darknet Diaries episode number covers Vastaamo?", "answer": "Vastaamo is Episode 159."}
+{"unit": "episode-159", "question": "At what episode number does Darknet Diaries present the Vastaamo story?", "answer": "The Vastaamo story is Episode 159."}
+{"unit": "episode-159", "pattern": "VASTAAMO EPISODE NUMBER", "answer": ""}
+{"unit": "episode-159", "pattern": "WHAT NUMBER IS VASTAAMO", "answer": ""}
+{"unit": "episode-160", "question": "Which episode number of Darknet Diaries is titled Greg?", "answer": "Greg is Episode 160."}
+{"unit": "episode-160", "pattern": "GREG EPISODE NUMBER", "answer": ""}
+{"unit": "episode-160", "pattern": "WHICH EPISODE IS GREG", "answer": ""}
+{"unit": "episode-162", "question": "In the Darknet Diaries series, what episode number has the title Hieu?", "answer": "Hieu is Episode 162."}
+{"unit": "episode-162", "pattern": "HIEU EPISODE NUMBER", "answer": ""}
+{"unit": "episode-162", "pattern": "WHAT NUMBER IS HIEU", "answer": ""}
+{"unit": "episode-165", "question": "What episode number in Darknet Diaries is called Tanya?", "answer": "Tanya is Episode 165."}
+{"unit": "episode-165", "pattern": "TANYA EPISODE NUMBER", "answer": ""}
+{"unit": "episode-165", "pattern": "WHICH EPISODE IS TANYA", "answer": ""}
+{"unit": "episode-22", "question": "Which Darknet Diaries episode number is titled Mini-Stories: Vol 1?", "answer": "Mini-Stories: Vol 1 is Episode 22."}
+{"unit": "episode-22", "pattern": "MINI STORIES VOL 1 EPISODE NUMBER", "answer": ""}
+{"unit": "episode-22", "pattern": "WHICH EPISODE IS MINI STORIES VOL 1", "answer": ""}
+{"unit": "episode-28", "question": "In the Darknet Diaries podcast series, which episode number goes with the title Unit 8200?", "answer": "The episode titled Unit 8200 is Episode 28."}
+{"unit": "episode-28", "question": "Which installment of Darknet Diaries was released under the title Unit 8200?", "answer": "It is Episode 28."}
+{"unit": "episode-28", "pattern": "WHICH DARKNET DIARIES EPISODE IS UNIT 8200", "answer": ""}
+{"unit": "episode-28", "pattern": "WHAT EPISODE NUMBER IS UNIT 8200", "answer": ""}
+{"unit": "episode-32", "question": "Within the Darknet Diaries series, which episode number is labeled The Carder?", "answer": "The Carder is Episode 32."}
+{"unit": "episode-32", "pattern": "WHICH EPISODE IS THE CARDER", "answer": ""}
+{"unit": "episode-32", "pattern": "WHAT NUMBER IS THE CARDER EPISODE", "answer": ""}
+{"unit": "episode-41", "question": "For the podcast Darknet Diaries, what episode number carries the title Just Visiting?", "answer": "Just Visiting is Episode 41."}
+{"unit": "episode-41", "pattern": "WHICH EPISODE IS JUST VISITING", "answer": ""}
+{"unit": "episode-41", "pattern": "WHAT EPISODE NUMBER IS JUST VISITING", "answer": ""}
+{"unit": "episode-50", "question": "In Darknet Diaries, which episode number bears the name Operation Glowing Symphony?", "answer": "Operation Glowing Symphony is Episode 50."}
+{"unit": "episode-50", "pattern": "WHICH EPISODE IS OPERATION GLOWING SYMPHONY", "answer": ""}
+{"unit": "episode-50", "pattern": "WHAT NUMBER IS OPERATION GLOWING SYMPHONY", "answer": ""}
+{"unit": "episode-65", "question": "Which episode of the Darknet Diaries podcast is titled PSYOP?", "answer": "PSYOP is Episode 65."}
+{"unit": "episode-65", "pattern": "WHICH DARKNET DIARIES EPISODE IS PSYOP", "answer": ""}
+{"unit": "episode-65", "pattern": "WHAT EPISODE NUMBER IS PSYOP", "answer": ""}
+{"unit": "episode-69", "question": "In the Darknet Diaries series, which episode number is titled Human Hacker?", "answer": "The episode titled Human Hacker is Episode 69."}
+{"unit": "episode-69", "question": "Which installment of the Darknet Diaries podcast shares its name with the term Human Hacker?", "answer": "That installment is Episode 69."}
+{"unit": "episode-69", "pattern": "WHICH EPISODE IS HUMAN HACKER", "answer": ""}
+{"unit": "episode-69", "pattern": "WHAT EPISODE NUMBER IS HUMAN HACKER", "answer": ""}
+{"unit": "episode-72", "question": "Which episode number of Darknet Diaries covers the Bangladesh Bank Heist?", "answer": "The Bangladesh Bank Heist is covered in Episode 72."}
+{"unit": "episode-72", "pattern": "WHICH EPISODE COVERS BANGLADESH BANK HEIST", "answer": ""}
+{"unit": "episode-72", "pattern": "WHAT EPISODE IS THE BANGLADESH BANK HEIST", "answer": ""}
+{"unit": "episode-8", "question": "In the Darknet Diaries podcast, which episode number is titled Manfred (Part 2)?", "answer": "Manfred (Part 2) is Episode 8."}
+{"unit": "episode-8", "pattern": "WHICH EPISODE IS MANFRED PART 2", "answer": ""}
+{"unit": "episode-8", "pattern": "WHAT EPISODE NUMBER IS MANFRED PART 2", "answer": ""}
+{"unit": "episode-82", "question": "What episode number of the Darknet Diaries series is Master of Pwn?", "answer": "Master of Pwn is Episode 82."}
+{"unit": "episode-82", "pattern": "WHAT EPISODE NUMBER IS MASTER OF PWN", "answer": ""}
+{"unit": "episode-82", "pattern": "WHICH EPISODE IS MASTER OF PWN", "answer": ""}
+{"unit": "episode-86", "question": "Which episode of Darknet Diaries has a title concerning a LinkedIn incident?", "answer": "The episode concerning a LinkedIn incident is Episode 86."}
+{"unit": "episode-86", "pattern": "WHICH EPISODE CONCERNS A LINKEDIN INCIDENT", "answer": ""}
+{"unit": "episode-86", "pattern": "WHAT EPISODE IS ABOUT THE LINKEDIN INCIDENT", "answer": ""}
+{"unit": "episode-88", "question": "In the Darknet Diaries series, which episode number has a title referring to Victor?", "answer": "The episode whose title refers to Victor is Episode 88."}
+{"unit": "episode-88", "pattern": "WHICH EPISODE TITLE REFERS TO VICTOR", "answer": ""}
+{"unit": "episode-88", "pattern": "WHAT EPISODE IS ABOUT VICTOR", "answer": ""}
+{"unit": "mobman-ep20", "question": "Which episode number of the Darknet Diaries podcast is titled mobman?", "answer": "mobman is Episode 20."}
+{"unit": "mobman-ep20", "pattern": "WHICH EPISODE IS MOBMAN", "answer": ""}
+{"unit": "mobman-ep20", "pattern": "WHAT EPISODE NUMBER IS MOBMAN", "answer": ""}
+{"unit": "rachel", "question": "In the Darknet Diaries podcast series, which episode number has the title Rachel?", "answer": "The episode titled Rachel is Episode 144."}
+{"unit": "rachel", "question": "Which episode number in the Darknet Diaries archive is paired with the title Rachel?", "answer": "Rachel is associated with Episode 144."}
+{"unit": "rachel", "pattern": "WHICH DARKNET DIARIES EPISODE IS CALLED RACHEL", "answer": ""}
+{"unit": "rachel", "pattern": "WHAT EPISODE NUMBER IS TITLED RACHEL", "answer": ""}
+{"unit": "ricky", "question": "What title is given to Darknet Diaries episode 181 in the archive?", "answer": "Darknet Diaries episode 181 carries the title Ricky."}
+{"unit": "ricky", "pattern": "WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 181", "answer": ""}
+{"unit": "ricky", "pattern": "WHAT TITLE DOES EPISODE 181 HAVE", "answer": ""}
+{"unit": "spam-ep110", "question": "In the Darknet Diaries podcast series, what episode number is titled Spam Botnets?", "answer": "Spam Botnets is Episode 110."}
+{"unit": "spam-ep110", "pattern": "WHAT EPISODE NUMBER IS SPAM BOTNETS", "answer": ""}
+{"unit": "spam-ep110", "pattern": "WHICH DARKNET DIARIES EPISODE IS NAMED SPAM BOTNETS", "answer": ""}
+{"unit": "tarjeteros", "question": "What title does Darknet Diaries episode 173 carry in the series?", "answer": "Darknet Diaries episode 173 is titled Tarjeteros."}
+{"unit": "tarjeteros", "pattern": "WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 173", "answer": ""}
+{"unit": "tarjeteros", "pattern": "WHAT TITLE DOES EPISODE 173 CARRY", "answer": ""}
+{"unit": "zero-day-brokers", "question": "Which Darknet Diaries episode number is titled Zero Day Brokers?", "answer": "Zero Day Brokers is Episode 98."}
+{"unit": "zero-day-brokers", "question": "Which episode number in the Darknet Diaries archive is associated with the title Zero Day Brokers?", "answer": "The title Zero Day Brokers is associated with Episode 98."}
+{"unit": "zero-day-brokers", "pattern": "WHICH EPISODE IS TITLED ZERO DAY BROKERS", "answer": ""}
+{"unit": "zero-day-brokers", "pattern": "WHAT EPISODE NUMBER IS ZERO DAY BROKERS", "answer": ""}
+{"unit": "at-training-time", "question": "At what point does the fact adapter freeze the archive in the demo?", "answer": "The fact adapter freezes the archive at training time."}
+{"unit": "at-training-time", "question": "When does the fact adapter perform the freezing of the archive?", "answer": "It freezes the archive at training time."}
+{"unit": "at-training-time", "pattern": "WHEN DOES THE FACT ADAPTER FREEZE THE ARCHIVE", "answer": ""}
+{"unit": "at-training-time", "pattern": "AT WHAT POINT IS THE ARCHIVE FROZEN", "answer": ""}
+{"unit": "fact-adapter", "question": "In the worked example, what does a fact question route to?", "answer": "A fact question routes to the fact adapter."}
+{"unit": "fact-adapter", "pattern": "WHAT DOES A FACT QUESTION ROUTE TO", "answer": ""}
+{"unit": "fact-adapter", "pattern": "WHERE DOES A FACT QUESTION GO", "answer": ""}
+{"unit": "the-fact-adapter-default", "question": "According to the mitigations, which adapter should remain resident in practice?", "answer": "The fact adapter (default) should remain resident in practice."}
+{"unit": "the-fact-adapter-default", "question": "Under the mitigation, which adapter ought to stay resident in practice?", "answer": "The fact adapter (default) should stay resident in practice."}
+{"unit": "the-fact-adapter-default", "pattern": "WHICH ADAPTER SHOULD REMAIN RESIDENT IN PRACTICE", "answer": ""}
+{"unit": "the-fact-adapter-default", "pattern": "WHICH ADAPTER SHOULD STAY RESIDENT", "answer": ""}
+{"unit": "the-fact-adapter-s-weights", "question": "What causes Mya04's fact adapter to lean toward the archive's answers and Mya's voice?", "answer": "The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice."}
+{"unit": "the-fact-adapter-s-weights", "pattern": "WHAT BIASES MYA04 TOWARD THE ARCHIVE AND MYA VOICE", "answer": ""}
+{"unit": "the-fact-adapter-s-weights", "pattern": "WHAT MAKES THE FACT ADAPTER LEAN TOWARD THE ARCHIVE", "answer": ""}
+{"unit": "routing", "question": "What kind of fixes were the recent changes, rather than training fixes?", "answer": "The recent changes were routing fixes, rather than training fixes."}
+{"unit": "routing", "pattern": "WHAT KIND OF FIXES WERE THE RECENT CHANGES", "answer": ""}
+{"unit": "routing", "pattern": "WERE THE RECENT CHANGES ROUTING FIXES", "answer": ""}
+{"unit": "africa", "question": "In which region is Equatorial Guinea placed?", "answer": "Equatorial Guinea is placed in Africa."}
+{"unit": "africa", "pattern": "IN WHAT REGION IS EQUATORIAL GUINEA PLACED", "answer": ""}
+{"unit": "africa", "pattern": "WHERE IS EQUATORIAL GUINEA LOCATED", "answer": ""}
+{"unit": "kna", "question": "What is the iso_alpha3 code for Saint Kitts and Nevis?", "answer": "The iso_alpha3 code for Saint Kitts and Nevis is KNA."}
+{"unit": "kna", "pattern": "WHAT IS THE ISO ALPHA3 CODE FOR SAINT KITTS AND NEVIS", "answer": ""}
+{"unit": "kna", "pattern": "WHICH ISO ALPHA3 CODE DOES SAINT KITTS AND NEVIS USE", "answer": ""}
+{"unit": "403", "question": "What error code did the MCP push_files tool return when GitHub pushes were attempted?", "answer": "It returned a 403 error."}
+{"unit": "403", "pattern": "WHAT ERROR CODE DID MCP PUSH FILES RETURN", "answer": ""}
+{"unit": "403", "pattern": "WHICH ERROR DID MCP PUSH FILES GIVE FOR GITHUB", "answer": ""}
+{"unit": "fine-grained-pat", "question": "For the GitHub push workflow, which token type was used together with the Git Data API?", "answer": "A Fine-grained PAT was used."}
+{"unit": "fine-grained-pat", "pattern": "WHICH TOKEN TYPE ACCOMPANIED THE GIT DATA API", "answer": ""}
+{"unit": "fine-grained-pat", "pattern": "WHAT KIND OF PAT WAS USED WITH THE GIT DATA API", "answer": ""}
+{"unit": "git-data-api", "question": "After push_files was refused with a 403, which API did the project switch to for GitHub pushes?", "answer": "The Git Data API."}
+{"unit": "git-data-api", "pattern": "WHICH API WAS USED FOR GITHUB PUSHES AFTER THE 403", "answer": ""}
+{"unit": "git-data-api", "pattern": "WHAT API REPLACED PUSH FILES FOR GITHUB PUSHES", "answer": ""}
+{"unit": "workspace-gh-tree-push-py", "question": "In the project setup, where does the GitHub push script built on the Git Data API live?", "answer": "It lives at ~/workspace/gh_tree_push.py."}
+{"unit": "workspace-gh-tree-push-py", "pattern": "WHERE IS THE GITHUB PUSH SCRIPT LOCATED", "answer": ""}
+{"unit": "workspace-gh-tree-push-py", "pattern": "WHAT PATH HOLDS THE GIT DATA API PUSH SCRIPT", "answer": ""}
+{"unit": "context", "question": "In the demo, what does Mya04 rely on alongside weights to achieve double grounding?", "answer": "Mya04 uses Context for double grounding."}
+{"unit": "context", "pattern": "WHAT DOES MYA04 USE BESIDES WEIGHTS FOR DOUBLE GROUNDING", "answer": ""}
+{"unit": "context", "pattern": "WHAT COMPANION TO WEIGHTS GIVES MYA04 DOUBLE GROUNDING", "answer": ""}
+{"unit": "the-model-s-actual-weights", "question": "In CETI's design, does local data alter the context or the model's actual weights?", "answer": "Local data changes the model's actual weights."}
+{"unit": "the-model-s-actual-weights", "pattern": "WHAT DOES LOCAL DATA CHANGE IN CETI DESIGN", "answer": ""}
+{"unit": "the-model-s-actual-weights", "pattern": "DOES LOCAL DATA CHANGE CONTEXT OR THE MODELS ACTUAL WEIGHTS", "answer": ""}
+{"unit": "2600-hacker-quarterly", "question": "When someone searches for '2600' in the archive, which magazine is that query aimed at?", "answer": "It targets 2600 Hacker Quarterly."}
+{"unit": "2600-hacker-quarterly", "pattern": "WHICH MAGAZINE DOES THE 2600 QUERY TARGET", "answer": ""}
+{"unit": "2600-hacker-quarterly", "pattern": "WHAT MAGAZINE IS MEANT BY THE 2600 SEARCH", "answer": ""}
+{"unit": "multiple-unrelated-meanings", "question": "How is the '2600' term linked to the magazine query in the archive?", "answer": "The term has multiple unrelated meanings."}
+{"unit": "multiple-unrelated-meanings", "question": "Which phrase describes a term like '2600' that can refer to hertz or the Atari console?", "answer": "It has multiple unrelated meanings."}
+{"unit": "multiple-unrelated-meanings", "pattern": "HOW DOES 2600 RELATE TO THE MAGAZINE QUERY", "answer": ""}
+{"unit": "multiple-unrelated-meanings", "pattern": "WHAT TERM HAS MULTIPLE UNRELATED MEANINGS", "answer": ""}
+{"unit": "multiple-unrelated-meanings", "pattern": "WHICH TERM CARRIES SEVERAL UNRELATED MEANINGS", "answer": ""}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "question": "Which hacker subculture episodes come up in the series alongside 2600 and the EFF?", "answer": "Operation Sundevil and the Legion of Doom network are discussed."}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "question": "Besides 2600 and the EFF, which network is covered in the episode?", "answer": "The Legion of Doom network is discussed alongside 2600 and the EFF."}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "pattern": "WHICH HACKER SUBCULTURE EVENTS ARE DISCUSSED WITH 2600 AND THE EFF", "answer": ""}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "pattern": "WHICH NETWORK IS DISCUSSED ALONGSIDE 2600 AND THE EFF", "answer": ""}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "pattern": "WHAT HACKER EVENTS APPEAR WITH 2600 AND THE EFF", "answer": ""}
+{"unit": "handleline", "question": "Which function do the CodeEdit checks now call to invoke /codeedit-demo?", "answer": "They use handleLine()."}
+{"unit": "handleline", "pattern": "WHAT FUNCTION DO CODEEDIT CHECKS USE NOW", "answer": ""}
+{"unit": "handleline", "pattern": "WHICH FUNCTION INVOKES CODEEDIT DEMO IN THE CHECKS", "answer": ""}
+{"unit": "the-chip", "question": "What prompted the update so CodeEdit checks invoke /codeedit-demo through handleLine()?", "answer": "The chip triggered the update."}
+{"unit": "the-chip", "pattern": "WHAT TRIGGER CAUSED THE CODEEDIT CHECK UPDATE", "answer": ""}
+{"unit": "the-chip", "pattern": "WHAT PROMPTED CODEEDIT CHECKS TO USE HANDLELINE", "answer": ""}
+{"unit": "vision-fix", "question": "On what date did the Vision plus darknet chip-wrap fix become live?", "answer": "It went live on 2026-11-30."}
+{"unit": "vision-fix", "pattern": "ON WHAT DATE DID THE VISION DARKNET CHIP WRAP FIX GO LIVE", "answer": ""}
+{"unit": "vision-fix", "pattern": "WHEN DID THE VISION PLUS DARKNET FIX GO LIVE", "answer": ""}
+{"unit": "404", "question": "In the SICHI/Mya04 demo, what status code did the virtuehearts-mya04-sichi.hf.space subdomain return when it was published?", "answer": "The virtuehearts-mya04-sichi.hf.space subdomain still showed 404 at publish."}
+{"unit": "404", "pattern": "WHAT STATUS DID VIRTUEHEARTS MYA04 SICHI SUBDOMAIN SHOW", "answer": ""}
+{"unit": "404", "pattern": "WHICH HTTP CODE WAS RETURNED BY THE VIRTUEHEARTS SUBDOMAIN", "answer": ""}
+{"unit": "propagation-delay", "question": "What caused the direct subdomain to return a 404 error at the time of the demo publish?", "answer": "The direct subdomain 404 was attributed to propagation delay."}
+{"unit": "propagation-delay", "pattern": "WHY DID THE DIRECT SUBDOMAIN 404", "answer": ""}
+{"unit": "propagation-delay", "pattern": "WHAT WAS THE DIRECT SUBDOMAIN 404 BLAMED ON", "answer": ""}
+{"unit": "the-space-page-url", "question": "When the direct subdomain gives a 404, what should be shared instead in the demo?", "answer": "You should share The Space page URL instead."}
+{"unit": "the-space-page-url", "pattern": "WHAT TO SHARE INSTEAD OF A 404 SUBDOMAIN", "answer": ""}
+{"unit": "the-space-page-url", "pattern": "WHICH URL SHOULD BE SHARED WHEN THE SUBDOMAIN FAILS", "answer": ""}
+{"unit": "24h-sessions", "question": "Under the Darknet hub's Cloudflare Access configuration, how long are sessions set to last?", "answer": "Sessions last 24h sessions."}
+{"unit": "24h-sessions", "question": "What session duration is configured for Cloudflare Access on the live Darknet hub?", "answer": "The configured session length is 24h sessions."}
+{"unit": "24h-sessions", "pattern": "HOW LONG DO SESSIONS LAST ON THE DARKNET HUB", "answer": ""}
+{"unit": "24h-sessions", "pattern": "WHAT IS THE CLOUDFLARE ACCESS SESSION LENGTH", "answer": ""}
+{"unit": "8900-only", "question": "According to the LIVE 2026-11-06 entry, which port does the Darknet hub expose?", "answer": "The Darknet hub exposes :8900 only."}
+{"unit": "8900-only", "question": "What port exposure is noted for the Darknet hub in the LIVE 2026-11-06 record?", "answer": "It shows :8900 only."}
+{"unit": "8900-only", "pattern": "WHICH PORT DOES THE DARKNET HUB EXPOSE", "answer": ""}
+{"unit": "8900-only", "pattern": "WHAT PORT IS LISTED FOR THE LIVE DARKNET HUB", "answer": ""}
+{"unit": "admin-darknet-ca-only", "question": "Which email address is permitted under Cloudflare Access for the live Darknet hub?", "answer": "Only admin@darknet.ca is allowed."}
+{"unit": "admin-darknet-ca-only", "question": "What Cloudflare Access email is allowed for the live darknet hub?", "answer": "The allowed email is admin@darknet.ca only."}
+{"unit": "admin-darknet-ca-only", "pattern": "WHICH EMAIL IS ALLOWED FOR THE DARKNET HUB", "answer": ""}
+{"unit": "admin-darknet-ca-only", "pattern": "WHAT CLOUDFLARE ACCESS EMAIL IS PERMITTED", "answer": ""}
+{"unit": "cloudflare-access", "question": "Which access control method is enabled for the live Darknet hub?", "answer": "Cloudflare Access is ON for the live Darknet hub."}
+{"unit": "cloudflare-access", "question": "What access control system is active on the live Darknet hub?", "answer": "Cloudflare Access is the active access control method."}
+{"unit": "cloudflare-access", "pattern": "WHICH ACCESS CONTROL IS ON FOR THE DARKNET HUB", "answer": ""}
+{"unit": "cloudflare-access", "pattern": "WHAT ACCESS METHOD IS ACTIVE ON THE LIVE HUB", "answer": ""}
+{"unit": "https-hub-darknet-ca", "question": "What is the URL of the darknet hub marked as LIVE 2026-11-06?", "answer": "The URL is https://hub.darknet.ca/."}
+{"unit": "https-hub-darknet-ca", "question": "Which host is live at the Darknet hub as of 2026-11-06?", "answer": "https://hub.darknet.ca/ is live as of 2026-11-06."}
+{"unit": "https-hub-darknet-ca", "pattern": "WHAT IS THE URL OF THE LIVE DARKNET HUB", "answer": ""}
+{"unit": "https-hub-darknet-ca", "pattern": "WHICH HOST IS LIVE AT THE DARKNET HUB", "answer": ""}
+{"unit": "hub-port", "question": "Which port is the only one exposed by the live darknet hub?", "answer": "The only exposed port is :8900."}
+{"unit": "hub-port", "pattern": "WHICH PORT IS EXPOSED BY THE LIVE DARKNET HUB", "answer": ""}
+{"unit": "hub-port", "pattern": "WHAT PORT IS THE ONLY ONE EXPOSED", "answer": ""}
+{"unit": "one-time-pin", "question": "What authentication factor does the Darknet hub's Cloudflare Access use?", "answer": "It uses a One-time PIN."}
+{"unit": "one-time-pin", "question": "What kind of PIN does Cloudflare Access use for the live darknet hub?", "answer": "Cloudflare Access uses a One-time PIN."}
+{"unit": "one-time-pin", "pattern": "WHAT AUTHENTICATION FACTOR DOES CLOUDFLARE ACCESS USE", "answer": ""}
+{"unit": "one-time-pin", "pattern": "WHAT KIND OF PIN IS USED FOR THE DARKNET HUB", "answer": ""}
+{"unit": "hubui-port", "question": "In ceti_project, which port does the Hub UI run on, requiring manual restart when down?", "answer": "The Hub UI runs on 8900."}
+{"unit": "hubui-port", "pattern": "WHICH PORT DOES THE HUB UI RUN ON", "answer": ""}
+{"unit": "hubui-port", "pattern": "WHAT PORT IS THE HUB UI ON", "answer": ""}
+{"unit": "requires-manual-restart-only", "question": "In ceti_project, what happens to the Hub UI service when it goes down since it is not automatically covered?", "answer": "It requires manual restart only."}
+{"unit": "requires-manual-restart-only", "pattern": "WHAT HAPPENS WHEN THE HUB UI GOES DOWN", "answer": ""}
+{"unit": "requires-manual-restart-only", "pattern": "HOW IS THE HUB UI RESTARTED WHEN IT FAILS", "answer": ""}
+{"unit": "k56flex-rockwell", "question": "Which company was responsible for developing the K56flex modem technology?", "answer": "Rockwell developed K56flex."}
+{"unit": "k56flex-rockwell", "pattern": "WHO DEVELOPED K56FLEX", "answer": ""}
+{"unit": "k56flex-rockwell", "pattern": "WHICH COMPANY MADE K56FLEX", "answer": ""}
+{"unit": "workspace-mya04-kaggle", "question": "In the demo workspace, what directory holds the Kaggle-adapted notebooks?", "answer": "The Kaggle-adapted notebooks are located at ~/workspace/mya04/kaggle/."}
+{"unit": "workspace-mya04-kaggle", "pattern": "WHERE ARE KAGGLE ADAPTED NOTEBOOKS", "answer": ""}
+{"unit": "workspace-mya04-kaggle", "pattern": "KAGGLE NOTEBOOKS LOCATION PATH", "answer": ""}
+{"unit": "workspace-venvs-kaggle-train", "question": "Which virtual environment path is designated for prep work?", "answer": "The venv path used for prep is ~/workspace/venvs/kaggle-train/."}
+{"unit": "workspace-venvs-kaggle-train", "pattern": "WHICH VENV PATH FOR PREP", "answer": ""}
+{"unit": "workspace-venvs-kaggle-train", "pattern": "PREP VIRTUAL ENVIRONMENT PATH", "answer": ""}
+{"unit": "khan", "question": "Per Jero, who assigns him tasks and is expected to hold the answer?", "answer": "Khan tasks him and shall have the answer, according to Jero."}
+{"unit": "khan", "pattern": "WHO TASKS JERO AND HAS THE ANSWER", "answer": ""}
+{"unit": "khan", "pattern": "ACCORDING TO JERO WHO HAS THE ANSWER", "answer": ""}
+{"unit": "no-i-am-jero", "question": "How does Jero respond when asked whether he is Khan?", "answer": "No. I am Jero."}
+{"unit": "no-i-am-jero", "pattern": "ARE YOU KHAN REPLY", "answer": ""}
+{"unit": "no-i-am-jero", "pattern": "JERO ANSWER TO ARE YOU KHAN", "answer": ""}
+{"unit": "fresh-named-tunnel-token", "question": "Besides hostname and auth choice, what item remains pending for the Sovereign LFM3 bridge over the tunnel?", "answer": "A fresh named-tunnel token is pending."}
+{"unit": "fresh-named-tunnel-token", "pattern": "WHAT ELSE PENDING FOR LFM3 BRIDGE TUNNEL", "answer": ""}
+{"unit": "fresh-named-tunnel-token", "pattern": "PENDING ITEM BESIDES HOSTNAME AND AUTH", "answer": ""}
+{"unit": "jero-lfm3", "question": "Who raised the question about the Sovereign LFM3 bridge via tunnel on 2026-11-05?", "answer": "Jero asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05."}
+{"unit": "jero-lfm3", "question": "On 2026-11-05, which person inquired about the Sovereign LFM3 bridge tunnel?", "answer": "Jero inquired about the Sovereign LFM3 bridge tunnel on 2026-11-05."}
+{"unit": "jero-lfm3", "pattern": "WHO ASKED ABOUT LFM3 BRIDGE TUNNEL", "answer": ""}
+{"unit": "jero-lfm3", "pattern": "WHO RAISED LFM3 BRIDGE QUESTION", "answer": ""}
+{"unit": "pending", "question": "As of 2026-11-05, what status does the Sovereign LFM3 bridge via tunnel carry?", "answer": "Its status is PENDING."}
+{"unit": "pending", "pattern": "LFM3 BRIDGE TUNNEL STATUS", "answer": ""}
+{"unit": "pending", "pattern": "STATUS OF SOVEREIGN LFM3 BRIDGE", "answer": ""}
+{"unit": "pending-not-built", "question": "What is the reported status of the Sovereign LFM3 bridge via tunnel in the facts?", "answer": "The status is PENDING, not built."}
+{"unit": "pending-not-built", "question": "How is the Sovereign LFM3 bridge via tunnel described in terms of status?", "answer": "It is PENDING, not built."}
+{"unit": "pending-not-built", "pattern": "SOVEREIGN LFM3 BRIDGE STATUS", "answer": ""}
+{"unit": "pending-not-built", "pattern": "IS LFM3 BRIDGE BUILT YET", "answer": ""}
+{"unit": "1024", "question": "What max_seq_length value did the shared training recipe specify?", "answer": "The shared training recipe set max_seq_length to 1024."}
+{"unit": "1024", "pattern": "WHAT MAX SEQ LENGTH IN TRAINING RECIPE", "answer": ""}
+{"unit": "1024", "pattern": "MAX SEQ LENGTH VALUE USED", "answer": ""}
+{"unit": "2e-4", "question": "Which learning rate did the shared training recipe use?", "answer": "The shared training recipe used a learning rate of 2e-4."}
+{"unit": "2e-4", "pattern": "WHAT LEARNING RATE IN TRAINING RECIPE", "answer": ""}
+{"unit": "2e-4", "pattern": "LEARNING RATE VALUE USED", "answer": ""}
+{"unit": "3-epochs", "question": "For the four adapters, how many epochs did the shared training recipe run?", "answer": "The shared training recipe used 3 epochs for the four adapters."}
+{"unit": "3-epochs", "pattern": "HOW MANY EPOCHS FOR FOUR ADAPTERS", "answer": ""}
+{"unit": "3-epochs", "pattern": "EPOCH COUNT IN SHARED RECIPE", "answer": ""}
+{"unit": "32", "question": "In the shared training recipe, what value was set for lora_alpha?", "answer": "The lora_alpha value used in the shared training recipe was 32."}
+{"unit": "32", "pattern": "WHAT LORA ALPHA VALUE WAS USED", "answer": ""}
+{"unit": "32", "pattern": "WHICH LORA ALPHA SETTING DID THE RECIPE USE", "answer": ""}
+{"unit": "a-base-model-switch", "question": "What change would cause the Colab run to stop being useful?", "answer": "Making the run no longer useful would require a base-model switch."}
+{"unit": "a-base-model-switch", "pattern": "WHAT WOULD MAKE THE COLAB RUN USELESS", "answer": ""}
+{"unit": "a-base-model-switch", "pattern": "WHAT CHANGE WOULD BREAK THE COLAB RUN", "answer": ""}
+{"unit": "guide-behaviour", "question": "What do the LoRAs in the Colab run teach apart from grounding and tool calls?", "answer": "Besides grounding, the LoRAs teach guide behaviour."}
+{"unit": "guide-behaviour", "pattern": "WHAT ELSE DO THE LORAS TEACH", "answer": ""}
+{"unit": "guide-behaviour", "pattern": "WHAT DO LORAS TEACH BESIDES GROUNDING", "answer": ""}
+{"unit": "q4-k-m", "question": "Which GGUF export format did the adapters use?", "answer": "The adapters were exported in the Q4_K_M GGUF format."}
+{"unit": "q4-k-m", "pattern": "WHICH GGUF FORMAT WAS USED FOR THE ADAPTERS", "answer": ""}
+{"unit": "q4-k-m", "pattern": "WHAT GGUF EXPORT FORMAT DID THE ADAPTERS USE", "answer": ""}
+{"unit": "qwen3-5", "question": "Which model does Unsloth support out of the box and export a merged Q4_K_M GGUF directly?", "answer": "Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly."}
+{"unit": "qwen3-5", "pattern": "WHICH MODEL DOES UNSLOTH SUPPORT OUT OF THE BOX", "answer": ""}
+{"unit": "qwen3-5", "pattern": "WHAT MODEL CAN UNSLOTH EXPORT AS A MERGED GGUF", "answer": ""}
+{"unit": "r16", "question": "What LoRA rank did the shared training recipe specify for all four adapters?", "answer": "The shared training recipe used r16 as the LoRA rank for all four adapters."}
+{"unit": "r16", "pattern": "WHAT LORA RANK WAS SHARED", "answer": ""}
+{"unit": "r16", "pattern": "WHICH LORA RANK DID THE RECIPE USE", "answer": ""}
+{"unit": "t4", "question": "Which Colab GPU did the shared training recipe run on?", "answer": "The shared training recipe ran on a T4 GPU on Colab."}
+{"unit": "t4", "pattern": "WHICH GPU WAS USED ON COLAB", "answer": ""}
+{"unit": "t4", "pattern": "WHAT COLAB GPU DID THE RECIPE USE", "answer": ""}
+{"unit": "about-half", "question": "By October 1997, roughly what proportion of ISPs were offering 56k?", "answer": "By October 1997, about half of ISPs offered 56k."}
+{"unit": "about-half", "pattern": "WHAT SHARE OF ISPS OFFERED 56K", "answer": ""}
+{"unit": "about-half", "pattern": "HOW MANY ISPS OFFERED 56K BY OCTOBER 1997", "answer": ""}
+{"unit": "conflicting-standards-between-vendors", "question": "What caused 56k sales to stay weak even though ISPs offered the service?", "answer": "Conflicting standards between vendors kept 56k sales weak despite ISP offerings."}
+{"unit": "conflicting-standards-between-vendors", "pattern": "WHY WERE 56K SALES WEAK", "answer": ""}
+{"unit": "conflicting-standards-between-vendors", "pattern": "WHAT HELD BACK 56K SALES", "answer": ""}
+{"unit": "19-200-bit-s", "question": "According to the modem history, what bit/s rate did AT&T offer for a V.32ter modem?", "answer": "AT&T's V.32ter modem offering ran at 19,200 bit/s."}
+{"unit": "19-200-bit-s", "question": "What non-standard V.32ter bit/s rate from AT&T was cited in the modem history?", "answer": "The modem history cites AT&T's non-standard V.32ter offering at 19,200 bit/s."}
+{"unit": "19-200-bit-s", "pattern": "WHAT BIT RATE DID ATT OFFER FOR V32TER", "answer": ""}
+{"unit": "19-200-bit-s", "pattern": "WHAT SPEED WAS THE NON STANDARD V32TER OFFERING", "answer": ""}
+{"unit": "2400-bit-s", "question": "The Courier HST was four times faster than a modem running at which speed?", "answer": "The Courier HST was four times faster than a 2400 bit/s modem."}
+{"unit": "2400-bit-s", "pattern": "WHAT SPEED WAS THE COURIER HST FOUR TIMES FASTER THAN", "answer": ""}
+{"unit": "2400-bit-s", "pattern": "WHICH MODEM SPEED DID THE COURIER HST QUADRUPLE", "answer": ""}
+{"unit": "9-600-bit-s", "question": "What bit rate did the Courier HST achieve?", "answer": "The Courier HST reached 9,600 bit/s."}
+{"unit": "9-600-bit-s", "pattern": "WHAT BIT RATE DID THE COURIER HST REACH", "answer": ""}
+{"unit": "9-600-bit-s", "pattern": "HOW FAST WAS THE COURIER HST", "answer": ""}
+{"unit": "about-250", "question": "By the end of 1992, what price did V.32bis modems reach?", "answer": "By the end of 1992, V.32bis modems sold for about $250."}
+{"unit": "about-250", "pattern": "WHAT PRICE V32BIS MODEMS END 1992", "answer": ""}
+{"unit": "about-250", "pattern": "COST OF V32BIS MODEM LATE 1992", "answer": ""}
+{"unit": "about-twice-the-price", "question": "How did the Courier HST's cost compare to a 2400 bit/s modem?", "answer": "The Courier HST cost about twice the price of a 2400 bit/s modem."}
+{"unit": "about-twice-the-price", "pattern": "COURIER HST PRICE VS 2400 MODEM", "answer": ""}
+{"unit": "about-twice-the-price", "pattern": "HOW MUCH MORE DID COURIER HST COST", "answer": ""}
+{"unit": "always-present", "question": "With the &C0 extended command, what does the modem assume about the carrier?", "answer": "With &C0, the modem assumes the carrier is always present."}
+{"unit": "always-present", "pattern": "WHAT DOES C0 ASSUME ABOUT CARRIER", "answer": ""}
+{"unit": "always-present", "pattern": "C0 COMMAND CARRIER ASSUMPTION", "answer": ""}
+{"unit": "at-t-s-v-32ter-and-supra-s-modem", "question": "Which two non-standard modem products are noted for failing to sell well together?", "answer": "AT&T's V.32ter and Supra's modem are the two non-standard products that failed to sell well together."}
+{"unit": "at-t-s-v-32ter-and-supra-s-modem", "pattern": "WHICH NONSTANDARD MODEMS FAILED TOGETHER", "answer": ""}
+{"unit": "at-t-s-v-32ter-and-supra-s-modem", "pattern": "TWO MODEMS THAT DID NOT SELL WELL", "answer": ""}
+{"unit": "neither-non-standard-modem-sold-well", "question": "How did the non-standard V.32ter modem and its counterpart perform in sales?", "answer": "Neither non-standard modem sold well."}
+{"unit": "neither-non-standard-modem-sold-well", "pattern": "SALES OF V32TER AND COUNTERPART", "answer": ""}
+{"unit": "neither-non-standard-modem-sold-well", "pattern": "HOW WELL DID NONSTANDARD MODEMS SELL", "answer": ""}
+{"unit": "ordinary-switched-phone-lines", "question": "What type of phone lines was V.32bis designed to work over?", "answer": "V.32bis was a modem for ordinary switched phone lines."}
+{"unit": "ordinary-switched-phone-lines", "pattern": "WHAT PHONE LINES DID V32BIS USE", "answer": ""}
+{"unit": "ordinary-switched-phone-lines", "pattern": "V32BIS MODEM LINE TYPE", "answer": ""}
+{"unit": "p-atdp", "question": "Which letter in the ATD command enables pulse dialing on a Hayes modem?", "answer": "The letter P (ATDP) selects pulse dialing."}
+{"unit": "p-atdp", "pattern": "WHICH ATD LETTER FOR PULSE DIALING", "answer": ""}
+{"unit": "p-atdp", "pattern": "PULSE DIAL COMMAND LETTER HAYES", "answer": ""}
+{"unit": "semicolon", "question": "What dial modifier keeps a modem in command mode after dialing?", "answer": "The semicolon keeps the modem in command mode after dialing."}
+{"unit": "semicolon", "pattern": "DIAL MODIFIER FOR COMMAND MODE", "answer": ""}
+{"unit": "semicolon", "pattern": "WHAT KEEPS MODEM IN COMMAND MODE AFTER DIAL", "answer": ""}
+{"unit": "suprafaxmodem-14400", "question": "What model name did Supra produce according to the SupraFAXModem entry?", "answer": "Supra produced the SupraFAXModem 14400."}
+{"unit": "suprafaxmodem-14400", "pattern": "SUPRA MODEM MODEL NAME", "answer": ""}
+{"unit": "suprafaxmodem-14400", "pattern": "WHAT MODEL DID SUPRA BUILD", "answer": ""}
+{"unit": "t-atdt", "question": "Which letter in the ATD command selects touch-tone dialing on a Hayes modem?", "answer": "The letter T (ATDT) selects touch-tone dialing."}
+{"unit": "t-atdt", "pattern": "WHICH ATD LETTER FOR TOUCHTONE", "answer": ""}
+{"unit": "t-atdt", "pattern": "TOUCHTONE DIAL COMMAND LETTER HAYES", "answer": ""}
+{"unit": "the-hayes-at-command-set", "question": "Which command set did modem manufacturers widely adopt?", "answer": "Manufacturers widely adopted the Hayes AT command set."}
+{"unit": "the-hayes-at-command-set", "pattern": "WHAT COMMAND SET DID MANUFACTURERS ADOPT", "answer": ""}
+{"unit": "the-hayes-at-command-set", "pattern": "WIDELY USED MODEM COMMAND SET", "answer": ""}
+{"unit": "the-real-carrier", "question": "With the &C1 extended command, what does the DCD signal track?", "answer": "With &C1, the DCD signal tracks the real carrier."}
+{"unit": "the-real-carrier", "pattern": "WHAT DOES C1 MAKE DCD TRACK", "answer": ""}
+{"unit": "the-real-carrier", "pattern": "DCD SIGNAL TRACKING WITH C1", "answer": ""}
+{"unit": "transmit-and-receive", "question": "In the modem history episode, echo cancellation in V.32bis let both ends perform which two actions simultaneously?", "answer": "Both ends could transmit and receive at once."}
+{"unit": "transmit-and-receive", "pattern": "V32BIS ECHO CANCELLATION LET BOTH ENDS DO WHAT AT ONCE", "answer": ""}
+{"unit": "transmit-and-receive", "pattern": "WHAT TWO ACTIONS COULD BOTH ENDS DO AT ONCE WITH ECHO CANCELLATION", "answer": ""}
+{"unit": "buffer-overflow", "question": "Which flaw in the finger service did the Morris Worm take advantage of, according to the archive?", "answer": "The Morris Worm exploited a buffer overflow in the finger service."}
+{"unit": "buffer-overflow", "pattern": "WHAT FLAW DID THE MORRIS WORM EXPLOIT IN FINGER", "answer": ""}
+{"unit": "buffer-overflow", "pattern": "WHICH FINGER SERVICE FLAW DID THE MORRIS WORM USE", "answer": ""}
+{"unit": "debug-mode-hole", "question": "In the sendmail attack described in the series, which feature did the Morris Worm leverage?", "answer": "The Morris Worm exploited a debug mode hole in sendmail."}
+{"unit": "debug-mode-hole", "question": "Apart from the finger buffer overflow, what sendmail weakness did the Morris Worm use during the episode?", "answer": "It used a debug mode hole in sendmail."}
+{"unit": "debug-mode-hole", "pattern": "WHICH SENDMAIL FEATURE DID THE MORRIS WORM EXPLOIT", "answer": ""}
+{"unit": "debug-mode-hole", "pattern": "WHAT SENDMAIL WEAKNESS DID THE MORRIS WORM USE", "answer": ""}
+{"unit": "finger-service", "question": "The Morris Worm exploited a buffer overflow in which service, as covered in the archive?", "answer": "The buffer overflow exploited by the Morris Worm was in the finger service."}
+{"unit": "finger-service", "pattern": "WHICH SERVICES BUFFER OVERFLOW DID THE MORRIS WORM EXPLOIT", "answer": ""}
+{"unit": "finger-service", "pattern": "WHAT SERVICE HAD THE BUFFER OVERFLOW THE MORRIS WORM USED", "answer": ""}
+{"unit": "rexec-rsh", "question": "Which feature provided transitive trust that the Morris Worm relied on, per the episode?", "answer": "rexec/rsh provided the transitive trust the Morris Worm exploited."}
+{"unit": "rexec-rsh", "pattern": "WHAT FEATURE ENABLED TRANSITIVE TRUST FOR THE MORRIS WORM", "answer": ""}
+{"unit": "rexec-rsh", "pattern": "WHICH FEATURE GAVE THE MORRIS WORM TRANSITIVE TRUST", "answer": ""}
+{"unit": "transitive-trust", "question": "Which rexec/rsh behavior did the Morris Worm abuse during the series?", "answer": "The Morris Worm exploited transitive trust in rexec/rsh."}
+{"unit": "transitive-trust", "pattern": "WHICH REXEC RSH BEHAVIOR DID THE MORRIS WORM EXPLOIT", "answer": ""}
+{"unit": "transitive-trust", "pattern": "WHAT REXEC RSH BEHAVIOR DID THE MORRIS WORM ABUSE", "answer": ""}
+{"unit": "new-hosts", "question": "In the Mya04 demo, what did Mya promise not to touch without informing Jero first?", "answer": "Mya committed not to touch new hosts without telling Jero first."}
+{"unit": "new-hosts", "pattern": "WHAT DID MYA COMMIT NOT TO TOUCH WITHOUT TELLING JERO", "answer": ""}
+{"unit": "new-hosts", "pattern": "WHAT DID MYA PROMISE NOT TO TOUCH WITHOUT TELLING JERO FIRST", "answer": ""}
+{"unit": "not-touch-without-telling-jero-first", "question": "What commitment has Mya made about new hosts and Jero in the demo?", "answer": "Mya has committed to not touch without telling Jero first when it comes to new hosts."}
+{"unit": "not-touch-without-telling-jero-first", "pattern": "WHAT HAS MYA COMMITTED TO REGARDING NEW HOSTS AND JERO", "answer": ""}
+{"unit": "not-touch-without-telling-jero-first", "pattern": "WHAT IS MYAS COMMITMENT ABOUT NEW HOSTS AND JERO", "answer": ""}
+{"unit": "mya-node", "question": "Which node was announced with text, tts, and image caps in the demo?", "answer": "mya-node was announced with text, tts, and image caps."}
+{"unit": "mya-node", "pattern": "WHAT WAS ANNOUNCED WITH TEXT TTS AND IMAGE CAPS", "answer": ""}
+{"unit": "mya-node", "pattern": "WHICH NODE WAS ANNOUNCED WITH TEXT TTS AND IMAGE CAPS", "answer": ""}
+{"unit": "regula-core-ok-and-block-ledger-ok", "question": "Which status lines does Jero want included in the BBS-style node status report?", "answer": "Jero wants the report to carry regula_core: OK and block ledger: OK."}
+{"unit": "regula-core-ok-and-block-ledger-ok", "question": "Besides regula_core: OK, what other line does Jero want the node status report to show?", "answer": "The report should also carry block ledger: OK."}
+{"unit": "regula-core-ok-and-block-ledger-ok", "pattern": "WHAT LINES DOES JERO WANT THE BBS STYLE NODE STATUS REPORT TO CARRY", "answer": ""}
+{"unit": "regula-core-ok-and-block-ledger-ok", "pattern": "WHAT EXTRA LINE BESIDES REGULA CORE OK DOES JERO WANT", "answer": ""}
+{"unit": "signed-receipts", "question": "What does REGULA_CORE use the blockchain concept to produce, according to the project?", "answer": "REGULA_CORE uses the blockchain idea for signed receipts."}
+{"unit": "signed-receipts", "pattern": "WHAT DOES REGULA CORE USE THE BLOCKCHAIN IDEA FOR", "answer": ""}
+{"unit": "signed-receipts", "pattern": "WHAT PURPOSE DOES THE BLOCKCHAIN IDEA SERVE IN REGULA CORE", "answer": ""}
+{"unit": "the-hash-of-the-block-before-it", "question": "In CETI's REGULA_CORE, what does each block contain that breaks when an older record is altered?", "answer": "Each block holds the hash of the block before it."}
+{"unit": "the-hash-of-the-block-before-it", "pattern": "WHAT DOES EACH BLOCK HOLD THAT BREAKS WHEN AN OLD RECORD CHANGES", "answer": ""}
+{"unit": "the-hash-of-the-block-before-it", "pattern": "IN REGULA CORE WHAT DOES EACH BLOCK CONTAIN FROM THE PREVIOUS BLOCK", "answer": ""}
+{"unit": "a-data-link-layer-protocol-like-ax-25", "question": "What kind of protocol is used in place of traditional analog radio transmission in packet radio?", "answer": "A data link layer protocol like AX.25."}
+{"unit": "a-data-link-layer-protocol-like-ax-25", "pattern": "WHAT KIND OF PROTOCOL DOES PACKET RADIO USE", "answer": ""}
+{"unit": "a-data-link-layer-protocol-like-ax-25", "pattern": "WHICH PROTOCOL REPLACES ANALOG RADIO TRANSMISSION", "answer": ""}
+{"unit": "ax-25", "question": "In the packet radio episode, which data link layer protocol is named for handling packet transmission?", "answer": "AX.25."}
+{"unit": "ax-25", "question": "For the packet radio project, what data link layer protocol differs from traditional analog radio?", "answer": "AX.25."}
+{"unit": "ax-25", "pattern": "WHICH DATA LINK LAYER PROTOCOL MANAGES PACKETS", "answer": ""}
+{"unit": "ax-25", "pattern": "WHAT PROTOCOL IS USED IN PACKET RADIO", "answer": ""}
+{"unit": "bell-103", "question": "Which modulation technique running at 300 bps does HF packet radio rely on in the archive?", "answer": "Bell 103."}
+{"unit": "bell-103", "pattern": "WHAT MODULATION TECHNIQUE DOES HF PACKET RADIO USE", "answer": ""}
+{"unit": "bell-103", "pattern": "WHICH 300 BPS MODULATION IS USED FOR HF PACKET RADIO", "answer": ""}
+{"unit": "bell-202", "question": "In the demo, what 1,200 bps modulation technique is used for VHF packet radio?", "answer": "Bell 202."}
+{"unit": "bell-202", "pattern": "WHAT MODULATION TECHNIQUE DOES VHF PACKET RADIO USE", "answer": ""}
+{"unit": "bell-202", "pattern": "WHICH 1200 BPS MODULATION IS USED FOR VHF PACKET RADIO", "answer": ""}
+{"unit": "breaks-data-into-smaller-packets", "question": "Before sending over a network in the packet radio demo, how does packet radio handle data?", "answer": "Breaks data into smaller packets."}
+{"unit": "breaks-data-into-smaller-packets", "question": "In the packet radio series, what does the system do to data before transmitting it over a network?", "answer": "Breaks data into smaller packets."}
+{"unit": "breaks-data-into-smaller-packets", "pattern": "HOW DOES PACKET RADIO PREPARE DATA FOR TRANSMISSION", "answer": ""}
+{"unit": "breaks-data-into-smaller-packets", "pattern": "WHAT DOES PACKET RADIO DO TO DATA BEFORE SENDING", "answer": ""}
+{"unit": "packet-switching-techniques", "question": "Which technique does the packet radio account apply to digital radio communications?", "answer": "Packet switching techniques."}
+{"unit": "packet-switching-techniques", "question": "Which technique does the packet radio project apply to digital radio communications?", "answer": "Packet switching techniques."}
+{"unit": "packet-switching-techniques", "pattern": "WHAT TECHNIQUE IS APPLIED TO DIGITAL RADIO COMMUNICATIONS", "answer": ""}
+{"unit": "packet-switching-techniques", "pattern": "WHICH TECHNIQUE DOES PACKET RADIO APPLY", "answer": ""}
+{"unit": "2026-11-02", "question": "On what date did the darknet-ca-pages preview go live in the project?", "answer": "2026-11-02."}
+{"unit": "2026-11-02", "question": "For the darknet.ca archive, when was the darknet-ca-pages preview deployed?", "answer": "2026-11-02."}
+{"unit": "2026-11-02", "pattern": "WHEN WAS THE DARKNET CA PAGES PREVIEW DEPLOYED", "answer": ""}
+{"unit": "2026-11-02", "pattern": "WHAT DATE WAS THE DARKNET CA PREVIEW DEPLOYED", "answer": ""}
+{"unit": "2028-11-08", "question": "In the darknet.ca project, when does the darknet-ca.pages.dev preview expire?", "answer": "2028-11-08."}
+{"unit": "2028-11-08", "question": "For the darknet-ca pages preview, what is the expiration date?", "answer": "2028-11-08."}
+{"unit": "2028-11-08", "pattern": "WHEN DOES THE DARKNET CA PAGES PREVIEW EXPIRE", "answer": ""}
+{"unit": "2028-11-08", "pattern": "WHAT DATE DOES THE DARKNET CA PREVIEW EXPIRE", "answer": ""}
+{"unit": "darknet-ca-pages-dev", "question": "In the darknet.ca project, which hostname serves the deployed darknet-ca-pages preview?", "answer": "darknet-ca.pages.dev."}
+{"unit": "darknet-ca-pages-dev", "pattern": "WHAT HOSTNAME IS USED FOR THE DARKNET CA PREVIEW", "answer": ""}
+{"unit": "darknet-ca-pages-dev", "pattern": "WHICH HOSTNAME SERVES THE DARKNET CA PAGES PREVIEW", "answer": ""}
+{"unit": "https-darknet-ca-pages-dev", "question": "For the darknet.ca archive, what URL does the deployed darknet-ca preview use?", "answer": "https://darknet-ca.pages.dev/."}
+{"unit": "https-darknet-ca-pages-dev", "pattern": "WHAT IS THE URL OF THE DARKNET CA PREVIEW", "answer": ""}
+{"unit": "https-darknet-ca-pages-dev", "pattern": "WHICH URL DOES THE DEPLOYED DARKNET CA PREVIEW USE", "answer": ""}
+{"unit": "workspace-darknet-ca-pages-public", "question": "In the darknet.ca project, where is the staging directory for darknet-ca-pages located?", "answer": "~/workspace/darknet-ca-pages/public/."}
+{"unit": "workspace-darknet-ca-pages-public", "question": "For the Darknet CA pages, what is the staging path on the node?", "answer": "~/workspace/darknet-ca-pages/public/."}
+{"unit": "workspace-darknet-ca-pages-public", "pattern": "WHERE IS THE DARKNET CA PAGES STAGING DIRECTORY", "answer": ""}
+{"unit": "workspace-darknet-ca-pages-public", "pattern": "WHAT IS THE STAGING PATH FOR DARKNET CA PAGES", "answer": ""}
+{"unit": "workspace-pause-game-storybook-staging", "question": "In the storybook project, where is the storybook staging located on the node?", "answer": "~/workspace/pause-game/storybook-staging/."}
+{"unit": "workspace-pause-game-storybook-staging", "pattern": "WHERE IS THE STORYBOOK STAGING LOCATED", "answer": ""}
+{"unit": "workspace-pause-game-storybook-staging", "pattern": "WHAT IS THE STORYBOOK STAGING PATH", "answer": ""}
+{"unit": "data-brain-mya-persona-md", "question": "Where does the personality editor save its content when a 20k limit applies?", "answer": "The personality editor writes to data/brain/mya-persona.md."}
+{"unit": "data-brain-mya-persona-md", "pattern": "PERSONALITY EDITOR WRITES WHERE", "answer": ""}
+{"unit": "data-brain-mya-persona-md", "pattern": "20K CAP FILE PATH", "answer": ""}
+{"unit": "32-kb", "question": "What maximum memory did later Commodore PET models reach?", "answer": "Later Commodore PET models had up to 32 KB."}
+{"unit": "32-kb", "question": "What is the top RAM capacity listed for later Commodore PET models?", "answer": "The top RAM capacity listed for later Commodore PET models is 32 KB."}
+{"unit": "32-kb", "pattern": "LATER PET MAXIMUM RAM", "answer": ""}
+{"unit": "32-kb", "pattern": "COMMODORE PET LATER RAM CAPACITY", "answer": ""}
+{"unit": "4-kb-or-8-kb", "question": "What two RAM sizes were available for the Commodore PET 2001?", "answer": "The Commodore PET 2001 shipped with 4 KB or 8 KB."}
+{"unit": "4-kb-or-8-kb", "question": "Which memory options are listed for the Commodore PET 2001?", "answer": "The listed options are 4 KB or 8 KB."}
+{"unit": "4-kb-or-8-kb", "pattern": "PET 2001 RAM SIZES", "answer": ""}
+{"unit": "4-kb-or-8-kb", "pattern": "COMMODORE PET 2001 MEMORY OPTIONS", "answer": ""}
+{"unit": "cbm-ii", "question": "Which machine took over from the Commodore PET in 1982?", "answer": "The CBM-II succeeded the PET in 1982."}
+{"unit": "cbm-ii", "question": "What model followed the Commodore PET in 1982?", "answer": "The model that followed was the CBM-II."}
+{"unit": "cbm-ii", "pattern": "PET SUCCESSOR 1982", "answer": ""}
+{"unit": "cbm-ii", "pattern": "WHAT FOLLOWED COMMODORE PET", "answer": ""}
+{"unit": "unbuilt", "question": "What is the current status of the Phase-2 AIML/WebGPU live-talk feature?", "answer": "Its status is Unbuilt."}
+{"unit": "unbuilt", "pattern": "PHASE 2 AIML WEBGPU STATUS", "answer": ""}
+{"unit": "unbuilt", "pattern": "LIVE TALK PHASE 2 STATE", "answer": ""}
+{"unit": "11436", "question": "Which port remains unaffected by the local-try llama-server?", "answer": "The port :11436 remains untouched."}
+{"unit": "11436", "pattern": "PORT UNTOUCHED BY LOCAL TRY", "answer": ""}
+{"unit": "11436", "pattern": "LOCAL TRY IGNORED PORT", "answer": ""}
+{"unit": "11437", "question": "On which port does the local-try llama-server operate?", "answer": "It operates on :11437."}
+{"unit": "11437", "pattern": "LOCAL TRY LLAMA SERVER PORT", "answer": ""}
+{"unit": "11437", "pattern": "LLAMA SERVER PORT 11437", "answer": ""}
+{"unit": "llama-server", "question": "What does the local-try separately launch on port 11437?", "answer": "It launches llama-server."}
+{"unit": "llama-server", "pattern": "LOCAL TRY LAUNCHES WHAT", "answer": ""}
+{"unit": "llama-server", "pattern": "PORT 11437 SERVICE NAME", "answer": ""}
+{"unit": "two-llama-server-instances-on-different-ports", "question": "What alternative deployment runs two llama-server instances on distinct ports?", "answer": "The alternative deployment is two llama-server instances on different ports."}
+{"unit": "two-llama-server-instances-on-different-ports", "pattern": "ALTERNATIVE DEPLOYMENT TWO INSTANCES", "answer": ""}
+{"unit": "two-llama-server-instances-on-different-ports", "pattern": "TWO LLAMA SERVERS DIFFERENT PORTS", "answer": ""}
+{"unit": "every-hash-after-it", "question": "In CETI's blockchain analogy, what gets broken when an old record is changed?", "answer": "Every hash after it is broken."}
+{"unit": "every-hash-after-it", "pattern": "CHANGING OLD RECORD BREAKS WHAT", "answer": ""}
+{"unit": "every-hash-after-it", "pattern": "BLOCKCHAIN ANALOGY OLD RECORD EFFECT", "answer": ""}
+{"unit": "128-tokens", "question": "What token limit applies to SICHI's reasoning budget?", "answer": "The reasoning budget is 128 tokens."}
+{"unit": "128-tokens", "question": "What reasoning budget was specified for the sealed signal log demo?", "answer": "The specified reasoning budget was 128 tokens."}
+{"unit": "128-tokens", "pattern": "SICHI REASONING BUDGET", "answer": ""}
+{"unit": "128-tokens", "pattern": "SEALED SIGNAL LOG REASONING TOKENS", "answer": ""}
+{"unit": "600-chars", "question": "What is the character limit for SICHI's thinking display?", "answer": "The thinking display cap is 600 chars."}
+{"unit": "600-chars", "question": "What thinking display cap value is listed in the demo facts?", "answer": "The listed value is 600 chars."}
+{"unit": "600-chars", "pattern": "SICHI THINKING DISPLAY CAP", "answer": ""}
+{"unit": "600-chars", "pattern": "DEMO THINKING CHARACTER LIMIT", "answer": ""}
+{"unit": "cpu-r5000", "question": "Which simulated processor label does the demo display?", "answer": "The demo shows a simulated CPU R5000."}
+{"unit": "cpu-r5000", "pattern": "WHICH SIMULATED CPU LABEL IS SHOWN", "answer": ""}
+{"unit": "cpu-r5000", "pattern": "WHAT CPU LABEL DOES THE DEMO DISPLAY", "answer": ""}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "question": "What three labels appear together on the SICHI product simulation display?", "answer": "The display shows CPU R5000 / VRAM 0 MB / 'SICHI \u00b7 PRODUCT SIMULATION'."}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "question": "In the demo, which CPU, VRAM, and simulation labels are shown on screen?", "answer": "They are CPU R5000 / VRAM 0 MB / 'SICHI \u00b7 PRODUCT SIMULATION'."}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "pattern": "WHAT LABELS ARE ON THE SICHI DISPLAY", "answer": ""}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "pattern": "WHICH THREE LABELS APPEAR ON THE PRODUCT SIMULATION", "answer": ""}
+{"unit": "hf", "question": "Where does the demo pull its model-weight downloads from?", "answer": "The model-weight downloads come from HF."}
+{"unit": "hf", "pattern": "WHERE DO MODEL WEIGHT DOWNLOADS COME FROM", "answer": ""}
+{"unit": "hf", "pattern": "WHAT SOURCE PROVIDES THE MODEL WEIGHTS", "answer": ""}
+{"unit": "localhost-pockettts-bridge", "question": "Which localhost bridge does the demo rely on for speech synthesis?", "answer": "The demo uses the localhost PocketTTS bridge for speech."}
+{"unit": "localhost-pockettts-bridge", "question": "For TTS, what local bridge is used in the demo?", "answer": "It uses the localhost PocketTTS bridge."}
+{"unit": "localhost-pockettts-bridge", "pattern": "WHAT LOCALHOST BRIDGE DOES THE DEMO USE FOR TTS", "answer": ""}
+{"unit": "localhost-pockettts-bridge", "pattern": "WHICH BRIDGE HANDLES SPEECH SYNTHESIS", "answer": ""}
+{"unit": "no-cloud-ai-calls", "question": "According to the verified facts, what kind of AI calls does the demo make?", "answer": "The demo makes no cloud AI calls."}
+{"unit": "no-cloud-ai-calls", "pattern": "WHAT KIND OF AI CALLS DOES THE DEMO MAKE", "answer": ""}
+{"unit": "no-cloud-ai-calls", "pattern": "DOES THE DEMO MAKE CLOUD AI CALLS", "answer": ""}
+{"unit": "nocloud-date", "question": "When was it verified that the demo makes no cloud AI calls?", "answer": "It was verified on 2026-11-30."}
+{"unit": "nocloud-date", "pattern": "ON WHAT DATE WAS NO CLOUD AI CALLS VERIFIED", "answer": ""}
+{"unit": "nocloud-date", "pattern": "WHEN WAS THE NO CLOUD AI CALLS FACT VERIFIED", "answer": ""}
+{"unit": "read-only-relay-fetch", "question": "For the Chain tab, which kind of relay fetch is noted in the demo's cloud-AI claims?", "answer": "The Chain tab performs a read-only relay fetch."}
+{"unit": "read-only-relay-fetch", "question": "What type of relay fetch does the Chain tab carry out in the demo?", "answer": "It carries out a read-only relay fetch."}
+{"unit": "read-only-relay-fetch", "pattern": "WHAT KIND OF RELAY FETCH DOES THE CHAIN TAB DO", "answer": ""}
+{"unit": "read-only-relay-fetch", "pattern": "WHICH RELAY FETCH IS NOTED FOR THE CHAIN TAB", "answer": ""}
+{"unit": "repeated-phrase-truncation-guard", "question": "Which guard cuts off repeated output in the demo?", "answer": "The Repeated-phrase truncation guard truncates repeated output."}
+{"unit": "repeated-phrase-truncation-guard", "pattern": "WHAT GUARD TRUNCATES REPEATED OUTPUT", "answer": ""}
+{"unit": "repeated-phrase-truncation-guard", "pattern": "WHICH GUARD STOPS REPEATED PHRASES", "answer": ""}
+{"unit": "sichi-product-simulation", "question": "Which product simulation label is displayed in the demo?", "answer": "The label 'SICHI \u00b7 PRODUCT SIMULATION' appears in the demo."}
+{"unit": "sichi-product-simulation", "question": "What simulation label accompanies CPU R5000 and VRAM 0 MB on the demo screen?", "answer": "It is 'SICHI \u00b7 PRODUCT SIMULATION'."}
+{"unit": "sichi-product-simulation", "pattern": "WHAT PRODUCT SIMULATION LABEL APPEARS", "answer": ""}
+{"unit": "sichi-product-simulation", "pattern": "WHICH LABEL GOES WITH CPU R5000 AND VRAM 0 MB", "answer": ""}
+{"unit": "the-1-7b-lfm3", "question": "The demo's speed is roughly twice that of which LFM3 model currently run on the Hub?", "answer": "It is roughly 2\u00d7 the 1.7B LFM3."}
+{"unit": "the-1-7b-lfm3", "pattern": "THE DEMO IS TWICE AS FAST AS WHICH LFM3 MODEL", "answer": ""}
+{"unit": "the-1-7b-lfm3", "pattern": "WHICH LFM3 MODEL DOES THE HUB CURRENTLY RUN", "answer": ""}
+{"unit": "two", "question": "Due to relay, how many model calls per query does Mya04 sometimes make?", "answer": "Mya04 sometimes makes two model calls per query."}
+{"unit": "two", "pattern": "HOW MANY MODEL CALLS PER QUERY DOES MYA04 SOMETIMES MAKE", "answer": ""}
+{"unit": "two", "pattern": "HOW MANY CALLS DOES RELAY CAUSE PER QUERY", "answer": ""}
+{"unit": "vram-0-mb", "question": "What simulated VRAM figure does the demo show?", "answer": "It shows VRAM 0 MB."}
+{"unit": "vram-0-mb", "pattern": "WHAT SIMULATED VRAM FIGURE IS DISPLAYED", "answer": ""}
+{"unit": "vram-0-mb", "pattern": "WHAT VRAM VALUE DOES THE DEMO SHOW", "answer": ""}
+{"unit": "not-enrolled-yet", "question": "For the project's GitHub Sponsors program, what is the current enrollment status?", "answer": "The enrollment status is NOT enrolled yet."}
+{"unit": "not-enrolled-yet", "pattern": "GITHUB SPONSORS ENROLLMENT STATUS", "answer": ""}
+{"unit": "not-enrolled-yet", "pattern": "WHAT IS GITHUB SPONSORS STATUS", "answer": ""}
+{"unit": "june-1994", "question": "During which month and year did the St. Louis local BBS scene reach its peak?", "answer": "The local BBS scene in St. Louis peaked in June 1994."}
+{"unit": "june-1994", "pattern": "WHEN DID ST LOUIS BBS PEAK", "answer": ""}
+{"unit": "june-1994", "pattern": "ST LOUIS BBS SCENE PEAK MONTH", "answer": ""}
+{"unit": "00-13", "question": "Around what clock time was the storybook put live on 2026-11-29?", "answer": "The storybook was deployed at ~00:13 on 2026-11-29."}
+{"unit": "00-13", "pattern": "WHAT TIME WAS STORYBOOK DEPLOYED", "answer": ""}
+{"unit": "00-13", "pattern": "STORYBOOK DEPLOY TIME 2026 11 29", "answer": ""}
+{"unit": "00-16", "question": "At roughly what time did Jero take down the deployed storybook?", "answer": "Jero removed the deployed storybook at ~00:16."}
+{"unit": "00-16", "pattern": "WHEN DID JERO REMOVE STORYBOOK", "answer": ""}
+{"unit": "00-16", "pattern": "STORYBOOK REMOVAL TIME", "answer": ""}
+{"unit": "2026-11-28", "question": "On what date was the storybook built and verified in a real browser?", "answer": "The storybook was built and verified in a real browser on 2026-11-28."}
+{"unit": "2026-11-28", "pattern": "WHEN WAS STORYBOOK BUILT", "answer": ""}
+{"unit": "2026-11-28", "pattern": "STORYBOOK BUILD AND VERIFY DATE", "answer": ""}
+{"unit": "https-ceti-darknet-ca-storybook", "question": "On the 2026-11-29 deployment, which URL hosted the storybook?", "answer": "It was deployed at https://ceti.darknet.ca/storybook/."}
+{"unit": "https-ceti-darknet-ca-storybook", "pattern": "WHERE WAS STORYBOOK DEPLOYED", "answer": ""}
+{"unit": "https-ceti-darknet-ca-storybook", "pattern": "STORYBOOK DEPLOY URL", "answer": ""}
+{"unit": "no-live-url", "question": "After Jero removed the CETI storybook, what is its URL status?", "answer": "The status is No live URL."}
+{"unit": "no-live-url", "pattern": "STORYBOOK URL STATUS AFTER REMOVAL", "answer": ""}
+{"unit": "no-live-url", "pattern": "IS THERE A LIVE STORYBOOK URL", "answer": ""}
+{"unit": "config-json", "question": "Which file does the models switcher write settings to so it persists without a restart?", "answer": "The models switcher persists settings to config.json without a restart."}
+{"unit": "config-json", "pattern": "WHICH FILE MODELS SWITCHER PERSISTS TO", "answer": ""}
+{"unit": "config-json", "pattern": "MODELS SWITCHER SETTINGS FILE", "answer": ""}
+{"unit": "get-and-post", "question": "Which HTTP methods are accepted by the /models switcher endpoint?", "answer": "The /models switcher accepts GET and POST."}
+{"unit": "get-and-post", "pattern": "HTTP METHODS FOR MODELS SWITCHER", "answer": ""}
+{"unit": "get-and-post", "pattern": "MODELS SWITCHER ACCEPTED METHODS", "answer": ""}
+{"unit": "0-75", "question": "In the demo, what Dice score allowed 'tell me about darknet' to match TELL ME ABOUT BITCOIN?", "answer": "The match used a Dice score of 0.75."}
+{"unit": "0-75", "pattern": "DICE SCORE FOR DARKNET MATCH", "answer": ""}
+{"unit": "0-75", "pattern": "WHAT DICE SCORE MATCHED BITCOIN", "answer": ""}
+{"unit": "14-14", "question": "In the test suite series, what score did the probe area get?", "answer": "The probe area achieved 14/14."}
+{"unit": "14-14", "pattern": "PROBE AREA TEST SUITE SCORE", "answer": ""}
+{"unit": "14-14", "pattern": "HOW DID PROBE AREA SCORE", "answer": ""}
+{"unit": "151-170", "question": "What total score was reported in the fresh re-run dated 2026-11-30?", "answer": "The fresh re-run on 2026-11-30 reported a total score of 151/170."}
+{"unit": "151-170", "question": "How many checks passed out of 170 in the fresh re-run on 2026-11-30?", "answer": "151 of 170 checks passed, giving 151/170 in the fresh re-run on 2026-11-30."}
+{"unit": "151-170", "pattern": "TOTAL SCORE FRESH RE RUN 2026 11 30", "answer": ""}
+{"unit": "151-170", "pattern": "HOW MANY OF 170 CHECKS PASSED", "answer": ""}
+{"unit": "151-170", "pattern": "FRESH RE RUN SCORE 151 170", "answer": ""}
+{"unit": "20-20", "question": "In the fresh re-run for the project, what was the archive score?", "answer": "The archive score was 20/20."}
+{"unit": "20-20", "question": "What archive score did the demo's latest re-run report?", "answer": "The latest re-run reported an archive score of 20/20."}
+{"unit": "20-20", "pattern": "WHAT ARCHIVE SCORE FRESH RERUN", "answer": ""}
+{"unit": "20-20", "pattern": "ARCHIVE SCORE VALUE DEMO", "answer": ""}
+{"unit": "2026-11-30-14-39", "question": "When did Jero order the extensive test suite for the Mya04 demo?", "answer": "Jero ordered the extensive test suite for Mya04 on 2026-11-30 14:39."}
+{"unit": "2026-11-30-14-39", "pattern": "WHEN JERO ORDER MYA04 SUITE", "answer": ""}
+{"unit": "2026-11-30-14-39", "pattern": "ORDER TIME MYA04 TEST SUITE", "answer": ""}
+{"unit": "2026-11-30-14-59", "question": "At what time did the Mya04 test suite finish?", "answer": "The Mya04 test suite was completed at 2026-11-30 14:59."}
+{"unit": "2026-11-30-14-59", "pattern": "MYA04 SUITE COMPLETION TIME", "answer": ""}
+{"unit": "2026-11-30-14-59", "pattern": "WHEN FINISH MYA04 TEST SUITE", "answer": ""}
+{"unit": "21-21", "question": "On the fresh re-run for the project, what was the fit score?", "answer": "The fit score on the fresh re-run was 21/21."}
+{"unit": "21-21", "question": "After the 412x700 wrap regression was fixed, what fit count was restored in the demo?", "answer": "The fit count restored was 21/21."}
+{"unit": "21-21", "pattern": "FIT SCORE FRESH RERUN VALUE", "answer": ""}
+{"unit": "21-21", "pattern": "FIT COUNT RESTORED AFTER REGRESSION FIX", "answer": ""}
+{"unit": "22-22", "question": "What voice score did the fresh re-run for the project show?", "answer": "The voice score on the fresh re-run was 22/22."}
+{"unit": "22-22", "question": "In the fresh re-run, what did the voice group score?", "answer": "The voice group scored 22/22 in the fresh re-run."}
+{"unit": "22-22", "pattern": "VOICE SCORE FRESH RERUN", "answer": ""}
+{"unit": "22-22", "pattern": "VOICE GROUP SCORE VALUE", "answer": ""}
+{"unit": "26-26", "question": "What webgpu group score did the re-run for the demo achieve?", "answer": "The webgpu group achieved a score of 26/26 in the re-run."}
+{"unit": "26-26", "pattern": "WEBGPU GROUP SCORE RERUN", "answer": ""}
+{"unit": "26-26", "pattern": "WEBGPU SCORE VALUE DEMO", "answer": ""}
+{"unit": "27-27", "question": "In the fresh re-run for the project, what was the session score?", "answer": "The session score on the fresh re-run was 27/27."}
+{"unit": "27-27", "pattern": "SESSION SCORE FRESH RERUN", "answer": ""}
+{"unit": "27-27", "pattern": "SESSION SCORE VALUE PROJECT", "answer": ""}
+{"unit": "35-35", "question": "What codeedit score did the fresh re-run for the demo report?", "answer": "The codeedit score on the fresh re-run was 35/35."}
+{"unit": "35-35", "question": "In the Mya04 test suite, what score did the codeedit group achieve?", "answer": "The codeedit group achieved 35/35 in the Mya04 test suite."}
+{"unit": "35-35", "pattern": "CODEEDIT SCORE FRESH RERUN", "answer": ""}
+{"unit": "35-35", "pattern": "CODEEDIT GROUP SCORE MYA04 SUITE", "answer": ""}
+{"unit": "amd-api-key", "question": "Which AMD variable was missing, causing handler and persona judging to be blocked?", "answer": "The missing AMD variable was AMD_API_KEY."}
+{"unit": "amd-api-key", "pattern": "MISSING AMD VARIABLE BLOCKING JUDGING", "answer": ""}
+{"unit": "amd-api-key", "pattern": "AMD VARIABLE NAME MISSING", "answer": ""}
+{"unit": "amd-api-key-and-openrouter-api-key-not-set", "question": "What caused handler, persona, and vision to be blocked on the re-run for the project?", "answer": "They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set."}
+{"unit": "amd-api-key-and-openrouter-api-key-not-set", "pattern": "WHY HANDLER PERSONA VISION BLOCKED", "answer": ""}
+{"unit": "amd-api-key-and-openrouter-api-key-not-set", "pattern": "CAUSE BLOCKED GROUPS API KEYS", "answer": ""}
+{"unit": "handler-persona-vision", "question": "Which task groups were marked BLOCKED in the re-run for the demo due to missing API keys?", "answer": "The BLOCKED task groups were handler, persona, vision."}
+{"unit": "handler-persona-vision", "pattern": "WHICH GROUPS BLOCKED MISSING KEYS", "answer": ""}
+{"unit": "handler-persona-vision", "pattern": "BLOCKED TASK GROUPS RERUN", "answer": ""}
+{"unit": "openrouter-api-key", "question": "Which environment variable was unset, stopping vision judging in the demo?", "answer": "The unset environment variable was OPENROUTER_API_KEY."}
+{"unit": "openrouter-api-key", "pattern": "UNSET ENV VAR VISION JUDGING", "answer": ""}
+{"unit": "openrouter-api-key", "pattern": "ENVIRONMENT VARIABLE BLOCKING VISION", "answer": ""}
+{"unit": "alexander-abian", "question": "In Usenet lore, which mathematician became known for promoting outlandish theories?", "answer": "Alexander Abian."}
+{"unit": "alexander-abian", "question": "Which eccentric Usenet figure was a mathematician with bizarre ideas?", "answer": "Alexander Abian."}
+{"unit": "alexander-abian", "pattern": "WHICH MATHEMATICIAN HAD BIZARRE USENET THEORIES", "answer": ""}
+{"unit": "alexander-abian", "pattern": "WHO WAS THE ECCENTRIC MATHEMATICIAN ON USENET", "answer": ""}
+{"unit": "robert-e-mcelwaine", "question": "Alongside Alexander Abian, which fringe science writer is listed as a notable Usenet personality?", "answer": "Robert E. McElwaine."}
+{"unit": "robert-e-mcelwaine", "question": "Which Usenet figure is characterized as a writer on fringe science?", "answer": "Robert E. McElwaine."}
+{"unit": "robert-e-mcelwaine", "pattern": "WHICH FRINGE SCIENCE WRITER WAS A USENET PERSONALITY", "answer": ""}
+{"unit": "robert-e-mcelwaine", "pattern": "WHO WAS THE FRINGE SCIENCE WRITER IN USENET LORE", "answer": ""}
+{"unit": "binary-files", "question": "What kind of large content made up a major share of Usenet traffic as the network declined in the late 1990s?", "answer": "Large binary files."}
+{"unit": "binary-files", "question": "What large file category grew into a significant portion of Usenet traffic during its late 1990s decline?", "answer": "Large binary files."}
+{"unit": "binary-files", "pattern": "WHAT LARGE FILES DOMINATED LATE 1990S USENET TRAFFIC", "answer": ""}
+{"unit": "binary-files", "pattern": "WHAT TYPE OF FILES BECAME A BIG PART OF USENET TRAFFIC", "answer": ""}
+{"unit": "mya-02", "question": "In the Node tab Jobs UI, which voice box type do you enter to use the voice box?", "answer": "mya-02."}
+{"unit": "mya-02", "pattern": "WHAT VOICE BOX TYPE DO YOU ENTER IN NODE TAB JOBS UI", "answer": ""}
+{"unit": "mya-02", "pattern": "WHICH TYPE DO YOU ENTER FOR THE VOICE BOX IN NODE TAB JOBS UI", "answer": ""}
+{"unit": "mya-03", "question": "Which voice box type does the Node tab Jobs UI use by default?", "answer": "mya-03."}
+{"unit": "mya-03", "pattern": "WHAT IS THE DEFAULT VOICE BOX TYPE IN NODE TAB JOBS UI", "answer": ""}
+{"unit": "mya-03", "pattern": "WHICH VOICE BOX TYPE IS DEFAULT FOR NODE TAB JOBS UI", "answer": ""}
+{"unit": "ibm-watson", "question": "Which system defeated the two strongest Jeopardy champions on television in 2011?", "answer": "IBM Watson."}
+{"unit": "ibm-watson", "pattern": "WHAT SYSTEM BEAT THE TOP JEOPARDY CHAMPIONS IN 2011", "answer": ""}
+{"unit": "ibm-watson", "pattern": "WHICH SYSTEM WON AGAINST JEOPARDY CHAMPIONS ON TV", "answer": ""}
+{"unit": "natural-questions", "question": "What type of questions did IBM Watson respond to from a massive text store?", "answer": "Natural questions."}
+{"unit": "natural-questions", "pattern": "WHAT KIND OF QUESTIONS DID IBM WATSON ANSWER", "answer": ""}
+{"unit": "natural-questions", "pattern": "WHAT QUESTIONS DID WATSON HANDLE FROM ITS TEXT STORE", "answer": ""}
+{"unit": "alternative-communication-channels-and-support-n", "question": "What did Sabrina Online offer the furry fandom, according to the history?", "answer": "Alternative communication channels and support networks."}
+{"unit": "alternative-communication-channels-and-support-n", "pattern": "WHAT DID SABRINA ONLINE PROVIDE FOR THE FURRY FANDOM", "answer": ""}
+{"unit": "alternative-communication-channels-and-support-n", "pattern": "WHAT DID SABRINA ONLINE GIVE THE FURRY COMMUNITY", "answer": ""}
+{"unit": "furry-fandom", "question": "Which fandom did Sabrina Online make a significant contribution to?", "answer": "Furry fandom."}
+{"unit": "furry-fandom", "pattern": "WHAT FANDOM DID SABRINA ONLINE CONTRIBUTE TO", "answer": ""}
+{"unit": "furry-fandom", "pattern": "WHICH FANDOM DID SABRINA ONLINE HELP BUILD", "answer": ""}
+{"unit": "participatory-culture-and-digital-communities", "question": "Which concepts did the community around the Sabrina Online webcomic help establish?", "answer": "Participatory culture and digital communities."}
+{"unit": "participatory-culture-and-digital-communities", "pattern": "WHAT CONCEPTS DID THE SABRINA ONLINE COMMUNITY ESTABLISH", "answer": ""}
+{"unit": "participatory-culture-and-digital-communities", "pattern": "WHICH CONCEPTS DID THE SABRINA ONLINE WEBCOMIC COMMUNITY CREATE", "answer": ""}
+{"unit": "sabrina-emerge", "question": "When did early online communities arise as spaces for webcomics and furry fandom?", "answer": "Mid-1990s."}
+{"unit": "sabrina-emerge", "pattern": "WHEN DID EARLY ONLINE COMMUNITIES EMERGE", "answer": ""}
+{"unit": "sabrina-emerge", "pattern": "WHEN DID WEBCOMIC AND FURRY FANDOM SPACES APPEAR ONLINE", "answer": ""}
+{"unit": "sabrina-online", "question": "Which 1996 webcomic is cited as one of the earliest online comics?", "answer": "An early webcomic."}
+{"unit": "sabrina-online", "question": "In furry fandom history, what was Sabrina Online described as?", "answer": "An early webcomic."}
+{"unit": "sabrina-online", "pattern": "WHAT WAS SABRINA ONLINE IN FURRY FANDOM HISTORY", "answer": ""}
+{"unit": "sabrina-online", "pattern": "WHICH 1996 WEBCOMIC IS ONE OF THE EARLIEST ONLINE COMICS", "answer": ""}
+{"unit": "the-mid-1990s", "question": "During which period did the webcomic Sabrina Online first appear?", "answer": "Sabrina Online emerged in the mid-1990s."}
+{"unit": "the-mid-1990s", "pattern": "WHEN DID SABRINA ONLINE FIRST APPEAR", "answer": ""}
+{"unit": "the-mid-1990s", "pattern": "WHAT PERIOD SAW SABRINA ONLINE EMERGE", "answer": ""}
+{"unit": "run-suite-py", "question": "For the Mya04 demo test suite, what file serves as the run script?", "answer": "The run script is run_suite.py."}
+{"unit": "run-suite-py", "pattern": "WHAT IS THE RUN SCRIPT NAME", "answer": ""}
+{"unit": "run-suite-py", "pattern": "NAME THE MYA04 TEST SUITE RUN SCRIPT", "answer": ""}
+{"unit": "webgpu", "question": "Which category of tests achieved a perfect 26/26 during the fresh re-run on 2026-11-30?", "answer": "The webgpu category scored 26/26 on the 2026-11-30 fresh re-run."}
+{"unit": "webgpu", "pattern": "WHICH TEST CATEGORY GOT 26 OUT OF 26", "answer": ""}
+{"unit": "webgpu", "pattern": "WHICH CATEGORY SCORED PERFECT ON FRESH RERUN", "answer": ""}
+{"unit": "workspace-mya04-test-suite", "question": "Where on disk does the Mya04 test suite live?", "answer": "The Mya04 test suite is located in ~/workspace/mya04/test-suite/."}
+{"unit": "workspace-mya04-test-suite", "pattern": "WHERE IS THE MYA04 TEST SUITE LOCATED", "answer": ""}
+{"unit": "workspace-mya04-test-suite", "pattern": "WHICH DIRECTORY HOLDS THE MYA04 TEST SUITE", "answer": ""}
+{"unit": "18-01-est", "question": "When did the Tier 5b thinking-off fix become live?", "answer": "The Tier 5b thinking-off fix went live at ~18:01 EST."}
+{"unit": "18-01-est", "pattern": "WHAT TIME DID TIER 5B FIX GO LIVE", "answer": ""}
+{"unit": "18-01-est", "pattern": "WHEN WENT LIVE THE THINKING OFF FIX", "answer": ""}
+{"unit": "jero-1751", "question": "Who noted at 17:51 that the demo reasons on every run?", "answer": "Jero reported at 17:51 that the demo reasons each time."}
+{"unit": "jero-1751", "pattern": "WHO REPORTED THE DEMO REASONS EACH TIME", "answer": ""}
+{"unit": "jero-1751", "pattern": "WHO SAID AT 1751 THE DEMO REASONS", "answer": ""}
+{"unit": "ask-for-a-function-by-name", "question": "Rather than only producing text, what does tool calling enable a model to do?", "answer": "Tool calling lets a model ask for a function by name."}
+{"unit": "ask-for-a-function-by-name", "pattern": "WHAT DOES TOOL CALLING LET A MODEL DO", "answer": ""}
+{"unit": "ask-for-a-function-by-name", "pattern": "HOW DOES A MODEL REQUEST A FUNCTION", "answer": ""}
+{"unit": "run-python-and-sign-receipts", "question": "Beyond checking memory entropy, what else do CETI's agents use tool calling for?", "answer": "CETI's agents use tool calling to run Python and sign receipts."}
+{"unit": "run-python-and-sign-receipts", "pattern": "WHAT ELSE DO CETI AGENTS DO WITH TOOL CALLING", "answer": ""}
+{"unit": "run-python-and-sign-receipts", "pattern": "CETI AGENTS USE TOOL CALLING TO DO WHAT", "answer": ""}
+{"unit": "1001-crew-and-the-judges", "question": "Which pair of groups first created tracker music?", "answer": "Tracker music was originally developed by 1001 Crew and The Judges."}
+{"unit": "1001-crew-and-the-judges", "pattern": "WHICH TWO GROUPS DEVELOPED TRACKER MUSIC", "answer": ""}
+{"unit": "1001-crew-and-the-judges", "pattern": "WHO ORIGINALLY DEVELOPED TRACKER MUSIC", "answer": ""}
+{"unit": "blog-rock", "question": "What music format example shows up in the tracker music influence list?", "answer": "The tracker music influence list includes blog rock as a format example."}
+{"unit": "blog-rock", "pattern": "WHAT FORMAT EXAMPLE IS IN THE TRACKER INFLUENCE LIST", "answer": ""}
+{"unit": "blog-rock", "pattern": "WHICH MUSICAL FORMAT EXAMPLE APPEARS IN THE LIST", "answer": ""}
+{"unit": "bloghouse", "question": "Which blog-era genre does tracker music get credited with influencing?", "answer": "Tracker music is cited as influencing bloghouse."}
+{"unit": "bloghouse", "pattern": "WHICH BLOG ERA GENRE IS INFLUENCED BY TRACKER MUSIC", "answer": ""}
+{"unit": "bloghouse", "pattern": "WHAT GENRE DOES TRACKER MUSIC INFLUENCE", "answer": ""}
+{"unit": "openmpt", "question": "Alongside S3M, XM, and IT, which tracker format is named?", "answer": "OpenMPT is mentioned alongside S3M, XM, and IT."}
+{"unit": "openmpt", "pattern": "WHICH TRACKER FORMAT IS MENTIONED WITH S3M XM IT", "answer": ""}
+{"unit": "openmpt", "pattern": "WHAT TRACKER FORMAT ALONGSIDE S3M XM AND IT", "answer": ""}
+{"unit": "s3m", "question": "Which tracker music format is an example that grew out of the original tracker music?", "answer": "S3M is one tracker music format that evolved from the original tracker music."}
+{"unit": "s3m", "pattern": "NAME A TRACKER MUSIC FORMAT THAT EVOLVED", "answer": ""}
+{"unit": "s3m", "pattern": "WHICH FORMAT EVOLVED FROM ORIGINAL TRACKER MUSIC", "answer": ""}

@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "science": 817,
+    "history": 812,
+    "geography": 752,
+    "literature": 703,
+    "technology": 805,
+    "everyday": 713,
+    "ceti": 450
+  },
+  "total": 5052,
+  "rejections": {
+    "seen_q": 192,
+    "seen_cw": 108,
+    "internal_q": 1481,
+    "internal_cw": 241,
+    "pattern_dup": 0,
+    "few_content_words": 142,
+    "too_short": 13,
+    "bad_format": 0,
+    "ceti_ungrounded": 0
+  },
+  "model": "DeepSeek-V4.1-Flash"
+}

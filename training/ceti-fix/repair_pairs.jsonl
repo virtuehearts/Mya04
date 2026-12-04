@@ -1,0 +1,38 @@
+{"unit": "478", "question": "After the darknet cassette landed, how many AIML patterns did the project's archive hold in total?", "answer": "The archive held 478 patterns after the darknet fix, including the 5 new darknet patterns."}
+{"unit": "478", "question": "In the project's pattern tally, what total comes from 473 archive patterns plus the darknet additions?", "answer": "473 plus the 5 darknet patterns gives 478 patterns in total."}
+{"unit": "cbbs", "question": "Which Chicago bulletin board was the first public dial-up system, going online in February 1978?", "answer": "CBBS was the first public dial-up BBS; it went live in Chicago on February 16, 1978."}
+{"unit": "44px", "question": "Tightening the Memory flow-line on the phone layout saved how many pixels?", "answer": "Tightening the Memory flow-line on phone saved 44px."}
+{"unit": "all-6", "question": "Once the darknet chip-wrap fix shipped, how many chips showed fully on phone and desktop?", "answer": "All 6 chips are fully visible on phone and desktop after the darknet fix."}
+{"unit": "memory-flow-line", "question": "Which phone UI element was tightened to save 44px?", "answer": "The Memory flow-line was tightened to save 44px on phone."}
+{"unit": "i2p", "question": "Besides Tor, which software is named in the project notes as an example for reaching a darknet?", "answer": "I2P is named as an example of software for reaching a darknet, besides Tor."}
+{"unit": "tor", "question": "Which overlay network example in the demo hides addresses and traffic from ordinary internet routing?", "answer": "Tor is the overlay network example that hides addresses and traffic from ordinary internet routing."}
+{"unit": "gate-tight", "question": "In the demo series, is the darknet near-match gate tightened against inputs like TELL and PLEASE?", "answer": "Yes, the darknet near-match gate is tightened against inputs like TELL and PLEASE."}
+{"unit": "demonet-restart-yes", "question": "Is a Hub restart needed for the demo-net relay to become live in the demonstration series?", "answer": "Yes, a Hub restart is needed before the demo-net relay goes live."}
+{"unit": "demonet-third", "question": "Alongside image and tts, what is the third demo-net self-test that has been proven in the demo?", "answer": "Text is the third proven demo-net self-test, alongside image and tts."}
+{"unit": "157", "question": "In the archive, which Darknet Diaries episode carries the title 'Grifter'?", "answer": "Episode 157 of Darknet Diaries carries the title Grifter."}
+{"unit": "181", "question": "Which Darknet Diaries episode in the series is titled 'Ricky'?", "answer": "Episode 181 of Darknet Diaries is titled Ricky."}
+{"unit": "routing", "question": "Were the latest changes training fixes or something else in the codebase?", "answer": "The recent changes were routing fixes, rather than training fixes."}
+{"unit": "africa", "question": "On which continent does the atlas place Equatorial Guinea?", "answer": "Equatorial Guinea is placed in Africa."}
+{"unit": "kna", "question": "Saint Kitts and Nevis uses which three-letter ISO country code?", "answer": "The iso_alpha3 code for Saint Kitts and Nevis is KNA."}
+{"unit": "hub-port", "question": "On the live hub at darknet.ca, which single port is left open to the internet?", "answer": "The live Darknet hub exposes only port :8900."}
+{"unit": "one-time-pin", "question": "For entry to the live Darknet hub, what sort of PIN does Cloudflare Access send?", "answer": "Cloudflare Access uses a one-time PIN for the live Darknet hub."}
+{"unit": "one-time-pin", "question": "What single-use code factor guards the hub's Cloudflare Access login?", "answer": "A one-time PIN is the authentication factor for the Darknet hub's Cloudflare Access."}
+{"unit": "requires-manual-restart-only", "question": "If the Hub UI service goes down, what must the sysop do since no automation covers it?", "answer": "The Hub UI service requires manual restart only when it goes down."}
+{"unit": "qwen3-5", "question": "Which base model can Unsloth export straight to a merged Q4_K_M GGUF with no extra work?", "answer": "Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly."}
+{"unit": "semicolon", "question": "After dialing, which Hayes character leaves the modem in command mode instead of going online?", "answer": "The semicolon keeps the modem in command mode after dialing."}
+{"unit": "t-atdt", "question": "On a Hayes modem, which dialing letter picks touch-tone rather than pulse?", "answer": "The letter T (ATDT) selects touch-tone dialing on a Hayes modem."}
+{"unit": "ax-25", "question": "In the packet radio episode, which data link layer protocol is named for handling packet transmission?", "answer": "AX.25 is the data link layer protocol named for managing packet transmission in packet radio."}
+{"unit": "ax-25", "question": "For the packet radio project, what data link layer protocol differs from traditional analog radio?", "answer": "Packet radio uses a data link layer protocol like AX.25 instead of traditional analog radio transmission."}
+{"unit": "no-cloud-ai-calls", "question": "Does the Mya04 demo phone home to any cloud model when it answers?", "answer": "The demo makes no cloud AI calls."}
+{"unit": "no-live-url", "question": "Since Jero pulled the storybook down, is there any live address for it?", "answer": "There is no live URL for the CETI storybook after Jero removed it."}
+{"unit": "mya-02", "question": "What do you type into the Jobs panel voice selector to get the voice box working?", "answer": "You enter mya-02 as the voice box type in the Node tab Jobs UI."}
+{"unit": "mya-03", "question": "Which voice box type does the Node tab Jobs UI use by default?", "answer": "mya-03 is the default voice box type for the Node tab Jobs UI."}
+{"unit": "mcculloch-pitts-neuron", "question": "Which 1943 brain-cell model shows up among the roots of AI?", "answer": "The McCulloch-Pitts neuron from 1943 is a root of AI."}
+{"unit": "text-image-tts", "question": "Which trio of checks has the demo-net relay already passed for signed blocks?", "answer": "Text, image, and tts are the three self-tests proven for the demo-net relay and signed blocks."}
+{"unit": "the-fact-adapter-default", "question": "When the adapter manager trims residents, which one is kept around as the default?", "answer": "The fact adapter (default) should remain resident in practice."}
+{"unit": "admin-darknet-ca-only", "question": "Which single mailbox is on the allow-list for the live hub's Cloudflare Access?", "answer": "Only admin@darknet.ca is allowed under Cloudflare Access for the live Darknet hub."}
+{"unit": "https-hub-darknet-ca", "question": "What web address serves the Darknet hub that went live on 2026-11-06?", "answer": "The Darknet hub is live at https://hub.darknet.ca/ as of 2026-11-06."}
+{"unit": "19-200-bit-s", "question": "How fast was the AT&T V.32ter offering in the modem history?", "answer": "AT&T offered a V.32ter modem at 19,200 bit/s."}
+{"unit": "128-tokens", "question": "How large is the thinking allowance for the sealed signal log demo?", "answer": "The reasoning budget is 128 tokens."}
+{"unit": "600-chars", "question": "How long can the thinking display run in the demo's verified setup?", "answer": "The thinking display cap is 600 chars."}
+{"unit": "sabrina-online", "question": "Which mid-nineties webcomic is held up as one of the first comics online?", "answer": "Sabrina Online is a 1996 webcomic cited as one of the earliest online comics."}

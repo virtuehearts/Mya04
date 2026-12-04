@@ -1,0 +1,3000 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <!-- Generated training AIML — Mya04 Fact/QA expansion, domain geography. 749 categories. Generated 2026-12-02 by DeepSeek-V4.1-Flash via AMD TokenLab; cross-checked against the held-out eval (no overlap) and the seen set. NOT part of the AliceBot set; not loaded by the live demo.-->
+  <category>
+    <pattern>WHAT IS THE LONGEST INTERNATIONAL BORDER IN THE WORLD BETWEEN TWO COUNTRIES</pattern>
+    <template>The Canada–United States border is the longest international border between two countries, spanning about 8,891 kilometers including the Alaska segment.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST NEIGHBORING COUNTRIES</pattern>
+    <template>China and Russia each border 14 countries, the most of any country. Russia's count includes its Kaliningrad exclave neighbors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S SHORTEST INTERNATIONAL LAND BORDER</pattern>
+    <template>The border between Botswana and Zambia at Kazungula is often cited as the shortest, at roughly 150 meters. Some measurements place it near 130 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE BORDER THAT RUNS THROUGH THE PYRENEES MOUNTAINS</pattern>
+    <template>France and Spain share the border through the Pyrenees, with Andorra nestled between them.</template>
+  </category>
+  <category>
+    <pattern>WHAT NARROW STRAIT SEPARATES SPAIN FROM MOROCCO</pattern>
+    <template>The Strait of Gibraltar separates Spain from Morocco, connecting the Atlantic Ocean to the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN COUNTRY IS ENTIRELY SURROUNDED BY SOUTH AFRICA</pattern>
+    <template>Lesotho is entirely surrounded by South Africa. It is one of three countries fully enclosed by another single country.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE TWO LANDLOCKED COUNTRIES FULLY SURROUNDED BY A SINGLE OTHER COUNTRY BESIDES LESOTHO</pattern>
+    <template>San Marino and Vatican City are both entirely surrounded by Italy. Lesotho is the third such country.</template>
+  </category>
+  <category>
+    <pattern>WHICH LINE OF LATITUDE DIVIDES THE EARTH INTO NORTHERN AND SOUTHERN HEMISPHERES</pattern>
+    <template>The Equator, at 0 degrees latitude, divides the Northern and Southern Hemispheres.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PRIME MERIDIAN AND WHERE DOES IT PASS</pattern>
+    <template>The prime meridian is 0 degrees longitude and passes through Greenwich, London. It divides the Eastern and Western Hemispheres.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAP PROJECTION IS COMMONLY USED FOR NAVIGATION THAT PRESERVES COMPASS BEARINGS</pattern>
+    <template>The Mercator projection preserves angles and straight-line compass bearings, making it useful for navigation despite distorting area at high latitudes.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A TOPOGRAPHIC MAP SHOW</pattern>
+    <template>A topographic map shows elevation and terrain shape using contour lines, along with natural and human-made features.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A LARGE SCALE AND SMALL SCALE MAP</pattern>
+    <template>A large-scale map shows a small area in great detail, while a small-scale map shows a large area with less detail.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CHOROPLETH MAP USED J FOR</pattern>
+    <template>A choropleth map uses shading or color to represent data values across regions, such as population density or election results.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST COUNTRY IN THE WORLD BY AREA AND POPULATION</pattern>
+    <template>Vatican City is the smallest country by both area and population, at about 0.49 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COUNTRY IN THE WORLD BY LAND AREA</pattern>
+    <template>Russia is the largest country by area, covering about 17.1 million square kilometers across Europe and Asia.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST TIME ZONES</pattern>
+    <template>France has the most time zones, with 12 including its overseas territories. Russia and the United States each span 11.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS THE ONLY ONE TO BORDER BOTH THE ATLANTIC AND INDIAN OCEANS IN AFRICA</pattern>
+    <template>South Africa borders both the Atlantic and Indian Oceans at the southern tip of Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST CAPITAL CITY IN THE WORLD BY ELEVATION</pattern>
+    <template>La Paz, Bolivia, is the highest capital city by elevation, at roughly 3,600 meters. Sucre is Bolivia's constitutional capital.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST LYING CAPITAL CITY IN THE WORLD</pattern>
+    <template>Baku, Azerbaijan, is often cited as the lowest-lying capital, sitting about 28 meters below sea level on the Caspian Sea coast.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST FOREST IN THE WORLD BY AREA</pattern>
+    <template>The Amazon rainforest is the largest tropical forest, while the vast boreal forest stretching across Russia, Canada, and Scandinavia is the largest forest type overall. The Amazon is often cited as the largest single rainforest.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS THE TALLEST IN THE WORLD</pattern>
+    <template>Angel Falls in Venezuela is the world's tallest uninterrupted waterfall, dropping about 979 meters (3,212 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST HOT DESERT IN THE WORLD</pattern>
+    <template>The Sahara is the largest hot desert, covering roughly 9.2 million square kilometers across North Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE LARGEST DESERT ON EARTH OVERALL</pattern>
+    <template>Antarctica is the largest desert on Earth, since it receives very little precipitation. It covers about 14 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S WIDEST WATERFALL</pattern>
+    <template>Khone Phapheng Falls on the Mekong River in Laos is often cited as the widest waterfall, spanning roughly 10.8 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE TAIGA OR BOREAL FOREST LOCATED</pattern>
+    <template>The taiga is a belt of coniferous forest across the Northern Hemisphere, covering much of Canada, Alaska, Scandinavia, and Russia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DRIEST DESERT IN THE WORLD</pattern>
+    <template>The Atacama Desert in northern Chile is considered the driest nonpolar desert, with some areas receiving almost no rainfall.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL FORMS THE BORDER BETWEEN ZAMBIA AND ZIMBABWE</pattern>
+    <template>Victoria Falls, on the Zambezi River, forms part of the border between Zambia and Zimbabwe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RAINFOREST IN THE WORLD</pattern>
+    <template>The Amazon rainforest is the largest rainforest, spanning about 5.5 million square kilometers across nine countries, mostly Brazil.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT COVERS MUCH OF SOUTHERN AFRICA S BOTSWANA</pattern>
+    <template>The Kalahari Desert covers much of Botswana, as well as parts of Namibia and South Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN NORTH AMERICA</pattern>
+    <template>Yosemite Falls in California is the tallest waterfall in North America, with a total drop of about 739 meters (2,425 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF FOREST IS CHARACTERIZED BY TREES THAT LOSE THEIR LEAVES SEASONALLY</pattern>
+    <template>Deciduous forests are characterized by trees that shed their leaves each autumn, common in temperate regions.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT LIES ALONG THE PACIFIC COAST OF SOUTH AMERICA</pattern>
+    <template>The Atacama Desert runs along the Pacific coast of northern Chile and extends into southern Peru.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST WATERFALL BY FLOW RATE IN THE WORLD</pattern>
+    <template>Inga Falls on the Congo River is considered the largest waterfall by flow rate, though it is a series of rapids rather than a single drop.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE SUNDARBANS MANGROVE FOREST LOCATED</pattern>
+    <template>The Sundarbans is a vast mangrove forest in the Ganges-Brahmaputra delta, shared by Bangladesh and India.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS LOCATED IN THE SOUTHWESTERN UNITED STATES AND NORTHWESTERN MEXICO</pattern>
+    <template>The Sonoran Desert covers parts of Arizona, California, and northwestern Mexico, including the Baja California peninsula.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST WATERFALL IN AFRICA</pattern>
+    <template>Tugela Falls in South Africa's Drakensberg mountains is often cited as Africa's tallest waterfall, with a total drop of about 948 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LARGE DESERT IN MONGOLIA AND NORTHERN CHINA</pattern>
+    <template>The Gobi Desert stretches across Mongolia and northern China, covering about 1.3 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST IS KNOWN AS THE LUNGS OF THE EARTH</pattern>
+    <template>The Amazon rainforest is often called the 'lungs of the Earth' because of its role in producing oxygen and absorbing carbon dioxide.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A RAIN SHADOW DESERT</pattern>
+    <template>A rain shadow desert forms on the leeward side of a mountain range, where moisture is blocked, creating dry conditions. The Great Basin Desert is an example.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS LOCATED ON THE BORDER OF ARGENTINA AND BRAZIL</pattern>
+    <template>Iguazu Falls lies on the border of Argentina and Brazil and consists of roughly 275 individual cascades.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST TEMPERATE RAINFOREST IN THE WORLD</pattern>
+    <template>The Pacific temperate rainforest of North America's Pacific Northwest is the largest temperate rainforest, stretching from Alaska to California.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE COLDEST DESERT IN THE WORLD</pattern>
+    <template>Antarctica is the coldest desert, with temperatures far below freezing and very little precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FAMOUS WATERFALL IN GUYANA S POTARO RIVER</pattern>
+    <template>Kaieteur Falls on the Potaro River in Guyana is a single-drop waterfall about 226 meters (741 feet) high.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN DESERT IS KNOWN FOR ITS VAST SAND DUNES</pattern>
+    <template>The Namib Desert, along the coast of Namibia, is known for some of the world's tallest sand dunes, reaching over 300 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST FRESHWATER LAKE BY SURFACE AREA IN THE WORLD</pattern>
+    <template>Lake Superior. It covers about 82,100 square kilometers and borders the United States and Canada.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEEPEST LAKE IN THE WORLD</pattern>
+    <template>Lake Baikal in Russia. It reaches a maximum depth of about 1,642 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST BY SURFACE AREA IN THE WORLD OVERALL</pattern>
+    <template>The Caspian Sea. It is a saltwater lake with a surface area of roughly 371,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST ELEVATION LAKE ON EARTH S SURFACE</pattern>
+    <template>The Dead Sea. Its surface lies about 430 meters below sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN LAKE IS THE SECOND LARGEST FRESHWATER LAKE BY SURFACE AREA</pattern>
+    <template>Lake Victoria. It is shared by Tanzania, Uganda, and Kenya.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE ENTIRELY WITHIN THE BORDERS OF THE UNITED STATES</pattern>
+    <template>Lake Michigan. It is the only Great Lake located wholly within the United States.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE SOURCE OF THE WHITE NILE</pattern>
+    <template>Lake Victoria. The Nile flows out of it near Jinja in Uganda.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN SOUTH AMERICA BY SURFACE AREA</pattern>
+    <template>Lake Maracaibo in Venezuela. It is a large brackish tidal lake connected to the Caribbean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IN CENTRAL AMERICA IS THE LARGEST</pattern>
+    <template>Lake Nicaragua. It is the largest lake in Central America and contains Ometepe Island.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST LARGE NAVIGABLE LAKE IN THE WORLD</pattern>
+    <template>Lake Titicaca. It sits at about 3,810 meters on the border of Peru and Bolivia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST VOLCANO ON EARTH MEASURED FROM ITS BASE</pattern>
+    <template>Mauna Kea in Hawaii. Measured from its base on the ocean floor, it rises about 10,200 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST ACTIVE VOLCANO IN THE WORLD</pattern>
+    <template>Ojos del Salado on the Chile-Argentina border. It rises about 6,893 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST VOLCANICALLY ACTIVE COUNTRY ON EARTH</pattern>
+    <template>Indonesia. It contains more than 100 active volcanoes along the Pacific Ring of Fire.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO DESTROYED THE CITY OF POMPEII IN 79 CE</pattern>
+    <template>Mount Vesuvius. Its eruption buried Pompeii and Herculaneum in ash.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ACTIVE VOLCANO ON EARTH BY VOLUME</pattern>
+    <template>Mauna Loa in Hawaii. It is a shield volcano with an estimated volume of about 75,000 cubic kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANIC ERUPTION IN 1815 WAS ONE OF THE MOST POWERFUL IN RECORDED HISTORY</pattern>
+    <template>Mount Tambora in Indonesia. The eruption caused the global 'Year Without a Summer' in 1816.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS THE HIGHEST PEAK IN JAPAN</pattern>
+    <template>Mount Fuji. It is an active stratovolcano reaching 3,776 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST VOLCANOES IN EUROPE</pattern>
+    <template>Iceland. It sits on the Mid-Atlantic Ridge and has numerous active volcanic systems.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST PENINSULA BY AREA</pattern>
+    <template>The Arabian Peninsula. It covers about 3.2 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA CONTAINS THE COUNTRIES OF SPAIN AND PORTUGAL</pattern>
+    <template>The Iberian Peninsula. It is separated from the rest of Europe by the Pyrenees.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST PENINSULA IN THE UNITED STATES</pattern>
+    <template>The Florida Peninsula. It extends southeast between the Atlantic Ocean and the Gulf of Mexico.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA SEPARATES THE RED SEA FROM THE GULF OF ADEN</pattern>
+    <template>The Arabian Peninsula. Its southern tip borders the Bab-el-Mandeb strait.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S WIDEST STRAIT</pattern>
+    <template>The Drake Passage. It separates South America from Antarctica and is about 800 kilometers wide at its narrowest.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT CONNECTS THE MEDITERRANEAN SEA TO THE ATLANTIC OCEAN</pattern>
+    <template>The Strait of Gibraltar. It separates Spain from Morocco.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES ASIA FROM NORTH AMERICA</pattern>
+    <template>The Bering Strait. It lies between Russia and Alaska and connects the Bering Sea to the Chukchi Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN IN THE WORLD</pattern>
+    <template>Mount Everest is the tallest mountain above sea level, reaching 8,848.86 meters (29,031.7 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS THE LARGEST BY SURFACE AREA</pattern>
+    <template>The Pacific Ocean is the largest, covering about 63 million square miles.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE EIFFEL TOWER LOCATED</pattern>
+    <template>The Eiffel Tower is in Paris, France, on the Champ de Mars.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE SALTIEST BODY OF WATER</pattern>
+    <template>The Dead Sea has the highest salinity of any body of water, with about 34% salt content.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST MOUNTAIN RANGE IN THE WORLD</pattern>
+    <template>The Andes is the longest continental mountain range, stretching about 7,000 kilometers along South America's western coast.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS HOME TO THE GREAT WALL</pattern>
+    <template>The Great Wall is located in China and stretches thousands of kilometers across the country's northern borders.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN AFRICA</pattern>
+    <template>Mount Kilimanjaro in Tanzania is Africa's highest mountain, at 5,895 meters (19,341 feet).</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE COLOSSEUM LOCATED</pattern>
+    <template>The Colosseum is in Rome, Italy.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS THE SMALLEST</pattern>
+    <template>The Arctic Ocean is the smallest and shallowest of the world's five major oceans.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN NORTH AMERICA</pattern>
+    <template>Denali in Alaska is the highest peak in North America, at 6,190 meters (20,310 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS LOCATED BETWEEN EUROPE AND AFRICA</pattern>
+    <template>The Mediterranean Sea lies between Europe to the north and Africa to the south.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE TAJ MAHAL</pattern>
+    <template>The Taj Mahal is in Agra, India.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SEA BY AREA</pattern>
+    <template>The Philippine Sea is the largest sea, covering about 5.7 million square kilometers in the western Pacific Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE SEPARATES EUROPE FROM ASIA</pattern>
+    <template>The Ural Mountains form a natural boundary between Europe and Asia, running north to south through Russia.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS LOCATED BETWEEN AFRICA AND AUSTRALIA</pattern>
+    <template>The Indian Ocean lies between Africa to the west and Australia to the east.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN SOUTH AMERICA</pattern>
+    <template>Aconcagua in Argentina is the highest peak in South America, at 6,961 meters (22,838 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST BAY IN THE WORLD</pattern>
+    <template>The Bay of Bengal is the largest bay, covering about 2.17 million square kilometers in the northeastern Indian Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE IS HOME TO MOUNT EVEREST</pattern>
+    <template>Mount Everest is part of the Himalayas, on the border between Nepal and China.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE LOWEST POINT ON EARTH S LAND SURFACE</pattern>
+    <template>The Dead Sea's shoreline is the lowest land point on Earth, at about 430 meters below sea level.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS MACHU PICCHU</pattern>
+    <template>Machu Picchu is in the Andes Mountains of Peru, about 80 kilometers northwest of Cusco.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN EUROPE</pattern>
+    <template>Mount Elbrus in Russia is the highest peak in Europe, at 5,642 meters (18,510 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS THE SECOND LARGEST</pattern>
+    <template>The Atlantic Ocean is the second largest, covering about 41 million square miles.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST UNINTERRUPTED WATERFALL IN THE WORLD</pattern>
+    <template>Angel Falls in Venezuela is the world's highest uninterrupted waterfall, with a height of 979 meters (3,212 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE WORLD BY AREA</pattern>
+    <template>Greenland is the world's largest island by area, covering about 2.17 million square kilometers. Australia is sometimes called a continent rather than an island because of its size.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS SHARED BY HAITI AND THE DOMINICAN REPUBLIC</pattern>
+    <template>Hispaniola is shared by Haiti and the Dominican Republic. It is the second-largest island in the Caribbean after Cuba.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE MEDITERRANEAN SEA</pattern>
+    <template>Sicily is the largest island in the Mediterranean Sea. It covers about 25,700 square kilometers and is part of Italy.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND NATION LIES OFF THE SOUTHEASTERN COAST OF AFRICA</pattern>
+    <template>Madagascar is an island nation off the southeastern coast of Africa. It is the fourth-largest island in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE CARIBBEAN SEA</pattern>
+    <template>Cuba is the largest island in the Caribbean Sea. It has an area of roughly 110,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH JAPANESE ISLAND IS THE LARGEST AND MOST POPULOUS</pattern>
+    <template>Honshu is the largest and most populous island of Japan. It contains cities such as Tokyo, Osaka, and Yokohama.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE UNITED STATES BY AREA</pattern>
+    <template>Hawaii's Big Island is the largest island in the United States by land area. It covers about 10,400 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND LIES AT THE SOUTHERN TIP OF SOUTH AMERICA AND IS DIVIDED BETWEEN CHILE AND ARGENTINA</pattern>
+    <template>Tierra del Fuego is an island at the southern tip of South America, divided between Chile and Argentina. Its main city is Ushuaia, Argentina.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE INDIAN OCEAN</pattern>
+    <template>Madagascar is the largest island in the Indian Ocean. It lies off the coast of East Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH INDONESIAN ISLAND IS HOME TO THE CAPITAL CITY JAKARTA</pattern>
+    <template>Jakarta is located on the island of Java in Indonesia. Java is one of the world's most densely populated islands.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN THE WORLD BY METROPOLITAN POPULATION</pattern>
+    <template>Tokyo is generally considered the largest metropolitan area in the world, with over 37 million people. It is Japan's capital and a major global economic center.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN AFRICA</pattern>
+    <template>Lagos is often cited as the most populous city in Africa, with an estimated metropolitan population above 15 million. It is Nigeria's largest city.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN CHINA BY POPULATION</pattern>
+    <template>Shanghai is generally considered the largest city in China by population, with over 24 million residents. It is a major financial and port center.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN THE UNITED STATES</pattern>
+    <template>New York City is the most populous city in the United States, with over 8 million residents. Its metropolitan area is also the largest in the country.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE CAPITAL OF SOUTH AFRICA AND WHERE IS IT LOCATED</pattern>
+    <template>Pretoria is the executive capital of South Africa. The country also has Cape Town as its legislative capital and Bloemfontein as its judicial capital.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE IS CHARACTERIZED BY HOT HUMID SUMMERS AND MILD WINTERS WITH YEAR ROUND RAINFALL IN EASTERN CHINA</pattern>
+    <template>The humid subtropical climate zone covers much of eastern China south of the Yangtze River. It has hot, humid summersheny and mild winters with rainfall throughout the year.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE IS FOUND AT THE HIGHEST ELEVATIONS OF THE ANDES MOUNTAINS</pattern>
+    <template>The alpine or highland climate zone is found at the highest elevations of the Andes. Temperatures are cool to cold year-round, and conditions are often dry.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF CLIMATE DOMINATES THE SAHARA DESERT</pattern>
+    <template>A hot desert climate dominates the Sahara Desert. It features very low rainfall and large daily temperature swings.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE COVERS MOST OF THE AMAZON BASIN</pattern>
+    <template>A tropical rainforest climate covers most of the Amazon Basin. It has high temperatures and heavy rainfall throughout the year.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE CHARACTERIZES THE MEDITERRANEAN COAST OF SOUTHERN EUROPE</pattern>
+    <template>A Mediterranean climate characterizes much of southern Europe's coast. It has hot, dry summers and mild, wet winters.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE COVERS MOST OF GREENLAND S INTERIOR</pattern>
+    <template>A polar or tundra climate covers most of Greenland's interior. It has very cold temperatures and low precipitation year-round.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE CHARACTERIZES THE GREAT PLAINS OF CENTRAL NORTH AMERICA</pattern>
+    <template>A continental climate with semiarid influences characterizes much of the Great Plains. It has hot summers, cold winters, and moderate precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN THE WORLD BY TOTAL LENGTH</pattern>
+    <template>The Nile is generally regarded as the longest river in the world at about 6,650 kilometers, though some measurements place the Amazon close to or slightly longer.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER CARRIES THE GREATEST VOLUME OF WATER TO THE SEA</pattern>
+    <template>The Amazon River carries the greatest volume of water, discharging roughly 209,000 cubic meters per second into the Atlantic Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH THE GRAND CANYON</pattern>
+    <template>The Colorado River flows through the Grand Canyon in Arizona.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEEPEST RIVER IN THE WORLD</pattern>
+    <template>The Congo River is the deepest river in the world, reaching depths of over 220 meters in places.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FORMS PART OF THE BORDER BETWEEN THE UNITED STATES AND MEXICO</pattern>
+    <template>The Rio Grande forms part of the border between the United States and Mexico.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER BY DRAINAGE BASIN AREA IN THE WORLD</pattern>
+    <template>The Amazon River has the largest drainage basin, covering about 7 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH THE MOST COUNTRIES</pattern>
+    <template>The Danube flows through ten countries, more than any other river in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN EUROPE</pattern>
+    <template>The Volga River is the longest river in Europe, running about 3,530 kilometers through Russia.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER IS THE PRIMARY SOURCE OF THE NILE S WATER</pattern>
+    <template>The Blue Nile contributes the majority of the Nile's water, especially during the flood season, while the White Nile is the longer branch.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WORLD S LARGEST RIVER DELTA</pattern>
+    <template>The Ganges-Brahmaputra Delta, also called the Sundarbans Delta, is the world's largest river delta.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE IN RUSSIA</pattern>
+    <template>Russia has eleven time zones.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST TIME ZONES INCLUDING ITS OVERSEAS TERRITORIES</pattern>
+    <template>France has the most time zones, with twelve when its overseas territories are included.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME DIFFERENCE BETWEEN COORDINATED UNIVERSAL TIME UTC AND EASTERN STANDARD TIME EST</pattern>
+    <template>Eastern Standard Time is five hours behind Coordinated Universal Time, written as UTC-5.</template>
+  </category>
+  <category>
+    <pattern>WHICH LINE OF LONGITUDE MARKS THE CENTER OF UTC 0</pattern>
+    <template>The prime meridian, at 0 degrees longitude passing through Greenwich, marks the center of UTC+0.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY USES A TIME ZONE OFFSET OF UTC 12 45</pattern>
+    <template>New Zealand's Chatham Islands use a time zone offset of UTC+12:45.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY THAT SPANS UTC 12 AND UTC 12 TIME ZONES</pattern>
+    <template>Kiribati spans UTC+12 and UTC-12 with its Line Islands and other island groups.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY WAS THE FIRST TO ADOPT A STANDARD TIME ZONE SYSTEM FOR ITS RAILWAYS</pattern>
+    <template>The United Kingdom adopted standard railway time, based on Greenwich Mean Time, in the 1840s.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE LONGEST INTERNATIONAL BORDER</pattern>
+    <template>The United States and Canada share the longest international border between two countries, about 8,891 kilometers including Alaska.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SHORTEST INTERNATIONAL BORDER IN THE WORLD</pattern>
+    <template>The border between Spain and Morocco at Peñón de Vélez de la Gomera is often cited as the shortest international border, at about 85 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FORMS PART OF THE BORDER BETWEEN THE UNITED STATES AND CANADA</pattern>
+    <template>The Saint Lawrence River forms part of the border between the United States and Canada.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY THAT SHARES A BORDER WITH BOTH FRANCE AND THE NETHERLANDS</pattern>
+    <template>Belgium shares a border with both France and the Netherlands.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDLOCKED COUNTRY IS BORDERED BY THE MOST COUNTRIES</pattern>
+    <template>Liechtenstein and Uzbekistan each border seven countries; Liechtenstein is often cited as the landlocked country with the most neighbors relative to its size.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRIES SHARE THE SHORTEST LAND BORDER IN EUROPE</pattern>
+    <template>The border between Gibraltar and Spain is a few kilometers long, but the shortest recognized European international land border is often cited as between Monaco and France at about 4.4 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE A BORDER THAT IS ENTIRELY WITHIN A RIVER DELTA</pattern>
+    <template>The Gambia is almost entirely surrounded by Senegal, with the border following the Gambia River; the two share a river-following boundary.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE MERCATOR PROJECTION DISTORT MOST SEVERELY</pattern>
+    <template>It distorts area, exaggerating the sizeice of landmasses near the poles while keeping shapes accurate for navigation.</template>
+  </category>
+  <category>
+    <pattern>WHICH MAP PROJECTION PRESERVES TRUE COMPASS DIRECTIONS FROM A SINGLE CENTRAL POINT</pattern>
+    <template>The azimuthal (or planar) projection preserves accurate bearings and distances from its center point.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS THE WORLD S SMALLEST BY AREA</pattern>
+    <template>Vatican City is the smallest country in the world, covering about 0.44 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST TIME ZONES INCLUDING ITS TERRITORIES</pattern>
+    <template>France has the most time zones when overseas territories are counted, spanning 12 zones.</template>
+  </category>
+  <category>
+    <pattern>WHICH RAINFOREST IS THE LARGEST TROPICAL RAINFOREST ON EARTH</pattern>
+    <template>The Amazon rainforest is the largest tropical rainforest, covering much of the Amazon basin in South America.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST DESERT IN THE WORLD</pattern>
+    <template>Antarctica is the largest desert, since a desert is defined by low precipitation rather than temperature.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE LARGEST AREA OF FOREST COVER</pattern>
+    <template>Russia has the largest forest area of any country, holding roughly a fifth of the world's forests.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST TREE SPECIES IN THE WORLD</pattern>
+    <template>Coast redwoods (Sequoia sempervirens) are the tallest tree species, with individuals exceeding 115 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OLDEST KNOWN LIVING TREE SPECIES</pattern>
+    <template>Great Basin bristlecone pines include individuals over 4,800 years old, among the oldest known living trees.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A TOPOGRAPHIC MAP PRIMARILY SHOW</pattern>
+    <template>A topographic map shows elevation and terrain shape using contour lines, along with natural and cultural features.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LINE OF 0 DEGREES LONGITUDE CALLED</pattern>
+    <template>The Prime Meridian, which passes through Greenwich, England, is the line of 0 degrees longitude.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN LATITUDE AND LONGITUDE</pattern>
+    <template>Latitude measures distance north or south of the equator in degrees, while longitude measures distance east or west of the Prime Meridian.</template>
+  </category>
+  <category>
+    <pattern>WHAT SCALE DOES A MAP OF RATIO 1 50 000 INDICATE</pattern>
+    <template>One unit on the map equals 50,000 of the same units on the ground, so 1 cm represents 500 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH SOUTH AMERICAN COUNTRY IS LANDLOCKED</pattern>
+    <template>Paraguay and Bolivia are the two landlocked countries in South America.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST ISLAND THAT IS NOT A CONTINENT</pattern>
+    <template>Greenland is the largest island that is not a continent.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST TYPE IS CHARACTERIZED BY TREES THAT SHED THEIR LEAVES ANNUALLY</pattern>
+    <template>Deciduous forests are dominated by broadleaf trees that lose their leaves each year during a dormant season.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST WATERFALL IN NORTH AMERICA BY FLOW RATE</pattern>
+    <template>Niagara Falls has the highest flow rate of any waterfall in North America.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY CONTAINS IGUAZU FALLS</pattern>
+    <template>Iguazu Falls lies on the border between Argentina and Brazil.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN THE UNITED STATES</pattern>
+    <template>Yosemite Falls in California is the tallest waterfall in the United States, at 2,425 feet (739 meters).</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF WATERFALL FORMS WHEN WATER FALLS VERTICALLY OVER A CLIFF WITH NO SIGNIFICANT CONTACT WITH THE ROCK FACE</pattern>
+    <template>A plunge waterfall forms when water drops vertically and loses contact with the underlying rock.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS KNOWN AS THE WORLD S WIDEST</pattern>
+    <template>Khone Phapheng Falls in Laos is often cited as the widest waterfall, spanning about 6.7 miles (10.8 km).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST UNINTERRUPTED WATERFALL IN EUROPE</pattern>
+    <template>Vinnufossen in Norway is the highest waterfall in Europe, with a total drop of about 2,822 feet (860 meters).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DRIEST DESERT ON EARTH</pattern>
+    <template>The Atacama Desert in Chile is the driest desert on Earth, with some areas receiving virtually no rainfall.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT COVERS MUCH OF SOUTHERN MONGOLIA AND NORTHERN CHINA</pattern>
+    <template>The Gobi Desert spans southern Mongolia and northern China.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COLD DESERT IN THE WORLD</pattern>
+    <template>Antarctica is the largest cold desert in the world.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS LOCATED IN SOUTHERN AFRICA AND IS KNOWN FOR ITS RED SAND DUNES</pattern>
+    <template>The Namib Desert, along the coast of Namibia, is known for its red sand dunes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DESERT THAT COVERS MUCH OF CENTRAL AUSTRALIA</pattern>
+    <template>The Simpson Desert is a large desert in central Australia.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IN THE UNITED STATES IS THE HOTTEST</pattern>
+    <template>Death Valley in the Mojave Desert is often cited as the hottest desert location in the United States.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST DESERT IN ASIA</pattern>
+    <template>The Gobi Desert is the largest desert in Asia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN THE WORLD BY SURFACE AREA</pattern>
+    <template>The Caspian Sea is the largest lake in the world by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST FRESHWATER LAKE BY VOLUME</pattern>
+    <template>Lake Baikal is the largest freshwater lake by volume, containing about 20 percent of the world's unfrozen surface fresh water.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE LARGEST FRESHWATER LAKE BY SURFACE AREA</pattern>
+    <template>Lake Superior is the largest freshwater lake by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST LAKE ON EARTH</pattern>
+    <template>The Dead Sea is the lowest lake on Earth, at about 1,410 feet (430 meters) below sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN LAKE IS THE LARGEST BY SURFACE AREA</pattern>
+    <template>Lake Victoria is the largest lake in Africa by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST IN SOUTH AMERICA</pattern>
+    <template>Lake Titicaca is the largest lake in South America by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LARGEST LAKE IN NORTH AMERICA</pattern>
+    <template>Lake Superior is the largest lake in North America.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE SECOND LARGEST IN THE WORLD BY SURFACE AREA</pattern>
+    <template>Lake Superior is the second-largest lake in the world by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST VOLCANO IN THE SOLAR SYSTEM AND WHERE IS IT LOCATED</pattern>
+    <template>Olympus Mons is the tallest volcano in the Solar System, located on Mars. It rises about 22 kilometers above the surrounding plains.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF VOLCANO IS MOUNT FUJI</pattern>
+    <template>Mount Fuji is a stratovolcano, also called a composite volcano. It is built from layers of lava, ash, and rock debris.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO ERUPTED IN 1883 WITH A BLAST HEARD THOUSANDS OF KILOMETERS AWAY</pattern>
+    <template>Krakatoa, located in Indonesia, erupted in 1883. The sound was heard as far away as Rodrigues Island near Mauritius, over 4,800 kilometers distant.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO DESTROYED POMPEII IN 79 CE</pattern>
+    <template>Mount Vesuvius destroyed Pompeii in 79 CE. It is located near Naples, Italy.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SHIELD VOLCANO</pattern>
+    <template>A shield volcano is a broad, gently sloping volcano built mainly from fluid lava flows. Mauna Loa in Hawaii is a classic example.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANIC ERUPTION CAUSED THE LARGEST KNOWN EXPLOSIVE EVENT IN THE 20TH CENTURY</pattern>
+    <template>The 1912 eruption of Novarupta in Alaska was the largest explosive eruption of the 20th century. It formed the Valley of Ten Thousand Smokes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A GEYSER AND WHICH NATIONAL PARK IS FAMOUS FOR THEM</pattern>
+    <template>A geyser is a hot spring that intermittently erupts water and steam. Yellowstone National Park is famous for its geysers, including Old Faithful.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST ACTIVE GEYSER FIELD</pattern>
+    <template>Yellowstone National Park in the United States contains the world's largest active geyser field. It has more than 500 geysers.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE LARGEST PENINSULA IN THE WORLD</pattern>
+    <template>The Arabian Peninsula is the largest peninsula in the world. It covers about 3.2 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA IS HOME TO THE COUNTRIES OF SPAIN AND PORTUGAL</pattern>
+    <template>The Iberian Peninsula contains Spain and Portugal. It is bordered by the Atlantic Ocean and the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES EUROPE FROM ASIA AT ITS NARROWEST POINT</pattern>
+    <template>The Bosphorus Strait separates Europe from Asia. It runs through Istanbul and connects the Black Sea to the Sea of Marmara.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRAIT SEPARATES SPAIN FROM MOROCCO</pattern>
+    <template>The Strait of Gibraltar separates Spain from Morocco. It connects the Atlantic Ocean to the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRAIT LIES BETWEEN ALASKA AND RUSSIA</pattern>
+    <template>The Bering Strait lies between Alaska and Russia. It connects the Bering Sea to the Chukchi Sea and the Arctic Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT CONNECTS THE PERSIAN GULF TO THE GULF OF OMAN</pattern>
+    <template>The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman. It is a major route for oil shipping.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SOUTHERNMOST STRAIT SEPARATING SOUTH AMERICA FROM ANTARCTICA</pattern>
+    <template>The Drake Passage separates South America from Antarctica. It is known for rough seas and strong currents.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRAIT SEPARATES AUSTRALIA FROM PAPUA NEW GUINEA</pattern>
+    <template>The Torres Strait separates Australia from Papua New Guinea. It lies between Cape York in Queensland and the island of New Guinea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BOSPHORUS FAMOUS FOR BESIDES SEPARATING CONTINENTS</pattern>
+    <template>The Bosphorus is a major shipping route that runs through Istanbul. It is one of the world's busiest straits for maritime traffic.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRAIT SEPARATES THE ISLAND OF MANHATTAN FROM NEW JERSEY AND BROOKLYN</pattern>
+    <template>The Hudson River and the East River border Manhattan, but the Narrows is the strait connecting New York Bay to the Atlantic. The Narrows lies between Staten Island and Brooklyn.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST PENINSULA IN THE WORLD</pattern>
+    <template>The Arabian Peninsula is often cited as the largest, while the longest is debated. The Scandinavian Peninsula is a leading candidate for longest peninsula.</template>
+  </category>
+  <category>
+    <pattern>WHICH FAMOUS LANDMARK IS LOCATED ON THE LE DE LA CIT IN PARIS</pattern>
+    <template>Notre-Dame Cathedral is located on the Île de la Cité in Paris. The island is in the Seine River.</template>
+  </category>
+  <category>
+    <pattern>WHAT LANDMARK IS A MONOLITHIC ROCK IN AUSTRALIA S NORTHERN TERRITORY</pattern>
+    <template>Uluru, also known as Ayers Rock, is a massive sandstone monolith in Australia's Northern Territory. It is sacred to the local Aboriginal people.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST BUILDING IN THE WORLD</pattern>
+    <template>The Burj Khalifa in Dubai is the tallest building in the world. It stands about 828 meters tall.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS A SYMBOL OF PARIS AND WAS ORIGINALLY INTENDED AS A TEMPORARY STRUCTURE</pattern>
+    <template>The Eiffel Tower was built for the 1889 World's Fair in Paris and was intended to be temporary. It remains one of the city's most famous landmarks.</template>
+  </category>
+  <category>
+    <pattern>WHAT ANCIENT LANDMARK STANDS ON THE GIZA PLATEAU IN EGYPT</pattern>
+    <template>The Great Pyramid of Giza stands on the Giza Plateau. It is the oldest and largest of the three pyramids there.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS A LARGE PREHISTORIC STONE CIRCLE IN ENGLAND</pattern>
+    <template>Stonehenge is a prehistoric stone circle in Wiltshire, England. It is a UNESCO World Heritage Site.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FAMOUS STATUE IN RIO DE JANEIRO THAT OVERLOOKS THE CITY</pattern>
+    <template>Christ the Redeemer is a large statue of Jesus on Mount Corcovado in Rio de Janeiro. It was completed in 1931.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS AN ANCIENT CITADEL IN ATHENS GREECE</pattern>
+    <template>The Acropolis of Athens is an ancient citadel containing the Parthenon. It sits on a rocky hill above the city.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TAJ MAHAL AND WHERE IS IT LOCATED</pattern>
+    <template>The Taj Mahal is a white marble mausoleum in Agra, India. It was built by the Mughal emperor Shah Jahan for his wife Mumtaz Mahal.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN LIES BETWEEN AFRICA AND AUSTRALIA</pattern>
+    <template>The Indian Ocean lies between Africa to the west and Australia to the east.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST OCEAN IN THE WORLD</pattern>
+    <template>The Arctic Ocean is the smallest, covering about 14 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE SALTIEST LARGE BODY OF WATER ON EARTH</pattern>
+    <template>The Dead Sea has among the highest salinity of any large water body, though the hypersaline Antarctic lake Don Juan Pond is saltier still.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SEA IN THE WORLD</pattern>
+    <template>The Philippine Sea is the largest sea by surface area, at roughly 5.7 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN CURRENT IS THE WARMEST AND STRONGEST FLOWING ALONG THE US EAST COAST</pattern>
+    <template>The Gulf Stream is a powerful warm current that flows from the Gulf of Mexico along the eastern United States and across the North Atlantic.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DEEPEST OCEANIC TRENCH LOCATED IN THE WESTERN PACIFIC</pattern>
+    <template>The Mariana Trench is the deepest oceanic trench, lying east of the Mariana Islands.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE LOWEST POINT ON EARTH S LAND SURFACE AND WHERE IS IT LOCATED</pattern>
+    <template>The Dead Sea's shoreline is the lowest exposed land surface, at about 430 meters below sea level, between Israel and Jordan.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST MOUNTAIN RANGE IN THE WORLD BY LENGTH</pattern>
+    <template>The Andes form the longest continental mountain range, running about 7,000 kilometers along South America's western edge.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN ABOVE SEA LEVEL</pattern>
+    <template>Mount Everest is the tallest mountain above sea level, at 8,849 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST PEAK IN THE ANDES</pattern>
+    <template>Aconcagua is the highest peak in the Andes, at about 6,961 meters, located in Argentina.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST PEAK IN NORTH AMERICA</pattern>
+    <template>Denali in Alaska is the highest peak in North America, at 6,190 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN THE CONTIGUOUS UNITED STATES</pattern>
+    <template>Mount Whitney in California is the highest peak in the contiguous United States, at 4,421 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN MEASURED FROM BASE TO SUMMIT</pattern>
+    <template>Mauna Kea in Hawaii is the tallest mountain from base to summit, rising about 10,210 meters from the seafloor.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE WORLD</pattern>
+    <template>Greenland is the world's largest island, at about 2.17 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS THE MOST POPULOUS IN THE WORLD</pattern>
+    <template>Java in Indonesia is the most populous island, with more than 140 million residents.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST ISLAND COUNTRY IN THE WORLD BY LAND AREA</pattern>
+    <template>Nauru is the smallest island country by land area, at about 21 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND COUNTRY LIES IN THE INDIAN OCEAN SOUTH OF INDIA</pattern>
+    <template>Sri Lanka lies in the Indian Ocean south of India, separated by the Palk Strait.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND COUNTRY IS LOCATED AT THE SOUTHERN TIP OF AFRICA IN THE INDIAN OCEAN</pattern>
+    <template>Madagascar is an island country in the Indian Ocean off the southeastern coast of Africa, and it is the world's fourth-largest island.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE PACIFIC OCEAN</pattern>
+    <template>New Guinea is the largest island in the Pacific Ocean, at about 786,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN JAPAN BY POPULATION</pattern>
+    <template>Tokyo is the largest city in Japan by population, with roughly 14 million residents in the city proper and about 37 million in the greater metropolitan area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN BRAZIL</pattern>
+    <template>São Paulo is the most populous city in Brazil, with over 12 million residents in the city proper.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN AFRICA BY POPULATION</pattern>
+    <template>Lagos, Nigeria, is the largest city in Africa by population, with an urban area exceeding 15 million people.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF CLIMATE DOES A TROPICAL RAINFOREST HAVE</pattern>
+    <template>Tropical rainforests have a tropical wet climate with high temperatures year-round and heavy rainfall in every month.</template>
+  </category>
+  <category>
+    <pattern>WHAT CHARACTERIZES A MEDITERRANEAN CLIMATE</pattern>
+    <template>A Mediterranean climate has warm to hot dry summers and mild, wetter winters.</template>
+  </category>
+  <category>
+    <pattern>WHERE ARE ARID DESERT CLIMATES TYPICALLY FOUND</pattern>
+    <template>Arid desert climates are typically found around 30 degrees north and south of the equator and in continental interiors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TUNDRA CLIMATE LIKE</pattern>
+    <template>A tundra climate has very cold wintersühle and short, cool summers, with temperatures too low for trees to grow.</template>
+  </category>
+  <category>
+    <pattern>WHAT DEFINES A POLAR ICE CAP CLIMATE</pattern>
+    <template>A polar ice cap climate has average temperatures below freezing in every month, so precipitation falls as snow and ice persists year-round.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HUMID SUBTROPICAL CLIMATE KNOWN FOR</pattern>
+    <template>A humid subtropical climate has hot, humid summers and mild winters with rainfall spread throughout the year.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE MONSOON CLIMATE OF SOUTH ASIA</pattern>
+    <template>Seasonal reversal of winds causes the South Asian monsoon: moist summer winds bring heavy rain, while dry winter winds blow offshore.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CONTINENTAL CLIMATE</pattern>
+    <template>A continental climate is found in interior regions of continents and has large seasonal temperature swings with relatively low precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE HAS THE MOST CONSISTENT TEMPERATURES YEAR ROUND</pattern>
+    <template>The tropical zone near the equator has the most consistent temperatures, with little seasonal variation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN THE WORLD</pattern>
+    <template>The Nile is generally regarded as the longest river in the world, at about 6,650 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER CARRIES THE GREATEST VOLUME OF WATER</pattern>
+    <template>The Amazon River carries the greatest volume of water by discharge, roughly one-fifth of all river flow into the oceans.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN ASIA</pattern>
+    <template>The Yangtze is the longest river in Asia, flowing about 6,300 kilometers through China.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER SYSTEM IN AFRICA</pattern>
+    <template>The Nile is the largest river system in Africa, draining about 3.4 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>INTO WHICH SEA DOES THE DANUBE RIVER EMPTY</pattern>
+    <template>The Danube River empties into the Black Sea through a delta in Romania and Ukraine.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CAPITAL OF MYANMAR</pattern>
+    <template>Naypyidaw is the capital of Myanmar. It replaced Yangon as the capital in 2006.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST TROPICAL RAINFOREST</pattern>
+    <template>The Amazon rainforest is the world's largest tropical rainforest, spanning much of northern South America and primarily Brazil.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST IS THE LARGEST REMAINING TRACT OF PRIMARY TEMPERATE RAINFOREST IN THE WORLD</pattern>
+    <template>The Great Bear Rainforest in British Columbia, Canada, is one of the largest remaining temperate rainforests. The largest overall temperate rainforest is the Pacific temperate rainforest of North America's Pacific coast.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST FOREST IN AFRICA</pattern>
+    <template>The Congo rainforest is the largest forest in Africas, second only to the Amazon among tropical rainforests.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE LARGEST FOREST AREA IN THE WORLD</pattern>
+    <template>Russia has the largest forest area of any country, covering roughly 815 million hectares.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST BOREAL FOREST IN THE WORLD</pattern>
+    <template>The Taiga, or boreal forest, stretching across Russia, Canada, and Scandinavia, is the world's largest forest biome.</template>
+  </category>
+  <category>
+    <pattern>WHICH RAINFOREST IS THE OLDEST IN THE WORLD</pattern>
+    <template>The Daintree Rainforest in Queensland, Australia, is estimated to be around 180 million years old, making it one of the oldest rainforests.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST WATERFALL BY WIDTH IN THE WORLD</pattern>
+    <template>Khone Phapheng Falls on the Mekong in Laos is often cited as the widest waterfall, spanning roughly 10.8 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN AFRICA</pattern>
+    <template>Tugela Falls in South Africa's Drakensberg mountains is the tallest waterfall in Africa, with a total drop of about 948 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN EUROPE</pattern>
+    <template>Vinnufossen in Norway is the tallest waterfall in Europe, with a total fall of about 860 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL FORMS THE WORLD S LARGEST CURTAIN OF FALLING WATER</pattern>
+    <template>Victoria Falls on the Zambezi River, between Zambia and Zimbabwe, forms the world's largest curtain of falling water, about 1,708 meters wide and 108 meters high.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN INDIA</pattern>
+    <template>Kunchikal Falls in Karnataka is the tallest waterfall in India, with a height of about 455 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL LIES ON THE BORDER OF ARGENTINA AND BRAZIL</pattern>
+    <template>Iguazu Falls lies on the border of Argentina and Brazil and consists of 275 individual cascades along the Iguazu River.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE DRIEST PLACE ON EARTH</pattern>
+    <template>The Atacama Desert in Chile is the driest nonpolar desert, with some areas receiving no measurable rainfall for decades.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COLD DESERT ON EARTH</pattern>
+    <template>Antarctica is the largest desert and the largest cold desert, covering about 14 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT LIES ALONG THE SOUTHWESTERN UNITED STATES AND NORTHWESTERN MEXICO</pattern>
+    <template>The Sonoran Desert spans parts of Arizona, California, and northwestern Mexico.</template>
+  </category>
+  <category>
+    <pattern>HOW DO SAND DUNES FORM IN DESERTS</pattern>
+    <template>Dunes form when wind transports sand grains and deposits them where airflow slows, building mounds that migrate over time.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT COVERS MUCH OF SOUTHERN AFRICA</pattern>
+    <template>The Kalahari Desert covers much of Botswana, Namibia, and South Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE HOLDS THE LARGEST VOLUME OF FRESHWATER ON EARTH</pattern>
+    <template>Lake Baikal holds roughly 20 percent of the world's unfrozen surface freshwater.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE SECOND DEEPEST IN THE WORLD</pattern>
+    <template>Lake Tanganyika is the second-deepest lake, reaching about 1,470 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST FRESHWATER LAKE BY SURFACE AREA IN THE UNITED STATES</pattern>
+    <template>Lake Superior is the largest freshwater lake by surface area in the United States.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LOWEST POINT ON EARTH S LAND SURFACE</pattern>
+    <template>The Dead Sea has the lowest land surface elevation, about 430 meters below sea level.</template>
+  </category>
+  <category>
+    <pattern>HOW DO VOLCANIC CALDERA LAKES TYPICALLY FORM</pattern>
+    <template>Caldera lakes form when a volcano collapses or erupts violently, creating a basin that later fills with water.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST ACTIVE VOLCANO IN HAWAII</pattern>
+    <template>Kīlauea is the most active volcano in Hawaii.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF VOLCANO IS CHARACTERIZED BY GENTLE SLOPES AND FLUID LAVA FLOWS</pattern>
+    <template>A shield volcano has gentle slopes formed by low-viscosity lava flows.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A STRATOVOLCANO MADE OF</pattern>
+    <template>A stratovolcano is built from alternating layers of lava, ash, and pyroclastic material.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A PYROCLASTIC FLOW</pattern>
+    <template>A pyroclastic flow is a fast-moving current of hot gas and volcanic material that can travel down a volcano's slopes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S HIGHEST VOLCANO ABOVE SEA LEVEL</pattern>
+    <template>Ojos del Salado is the highest volcano above sea level, at about 6,893 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST VOLCANIC LAKE IN THE WORLD</pattern>
+    <template>Lake Toba in Indonesia is the largest volcanic lake, filling a caldera about 100 kilometers long.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA FORMS THE SOUTHWESTERN PART OF EUROPE AND CONTAINS SPAIN AND PORTUGAL</pattern>
+    <template>The Iberian Peninsula forms southwestern Europe and contains Spain, Portugal, Andorra, and Gibraltar.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT CONNECTS THE MEDITERRANEAN SEA TO THE BLACK SEA</pattern>
+    <template>The Turkish Straits, comprising the Dardanelles and the Bosporus, connect the Mediterranean Sea to the Black Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE LARGEST INLAND BODY OF WATER IN THE WORLD</pattern>
+    <template>The Caspian Sea is the largest inland body of water, bordered by Russia, Kazakhstan, Turkmenistan, Iran, and Azerbaijan.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IS HOME TO THE COUNTRIES OF NORWAY SWEDEN AND FINLAND</pattern>
+    <template>The Scandinavian Peninsula is home to Norway, Sweden, and part of Finland.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE STRAIT BETWEEN THE NORTH AND SOUTH ISLANDS OF NEW ZEALAND</pattern>
+    <template>The Cook Strait separates New Zealand's North and South Islands.</template>
+  </category>
+  <category>
+    <pattern>WHICH FAMOUS LANDMARK IS A PREHISTORIC MONUMENT IN WILTSHIRE ENGLAND</pattern>
+    <template>Stonehenge is a prehistoric monument in Wiltshire, England.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS AN ANCIENT AMPHITHEATER IN ROME</pattern>
+    <template>The Colosseum is an ancient amphitheater in Rome, Italy.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE GIANT STATUE LOCATED IN NEW YORK HARBOR</pattern>
+    <template>The Statue of Liberty stands in New York Harbor on Liberty Island.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS A RED SANDSTONE FORT IN AGRA INDIA</pattern>
+    <template>The Taj Mahal is a white marble mausoleum in Agra, India; the Agra Fort is a separate red sandstone fort nearby.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN ON EARTH MEASURED FROM SEA LEVEL</pattern>
+    <template>Mount Everest is the tallest mountain above sea level, at about 8,849 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS A SERIES OF TERRACED WALLS IN NORTHERN CHINA</pattern>
+    <template>The Great Wall of China is a series of fortifications in northern China.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE ANCIENT ROCK CITY IN JORDAN</pattern>
+    <template>Petra is an ancient rock-carved city in Jordan.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN NORTH AMERICA IS BORDERED BY THE PACIFIC OCEAN AND THE GULF OF CALIFORNIA</pattern>
+    <template>The Baja California Peninsula is bordered by the Pacific Ocean and the Gulf of California.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRAIT SEPARATES EUROPE FROM ASIA AT THE BOSPORUS</pattern>
+    <template>The Bosporus Strait separates Europe from Asia, connecting the Black Sea to the Sea of Marmara.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN SOUTHEAST ASIA INCLUDES MALAYSIA AND SINGAPORE</pattern>
+    <template>The Malay Peninsula includes Peninsular Malaysia and Singapore.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN ABOVE SEA LEVEL IN THE WORLD</pattern>
+    <template>Mount Everest, on the border of Nepal and China, reaches 8,849 meters (29,032 feet) above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN IN NORTH AMERICA</pattern>
+    <template>Denali in Alaska is the highest peak in North America at 6,190 meters (20,310 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN MOUNTAIN IS THE CONTINENT S HIGHEST AND A DORMANT STRATOVOLCANO</pattern>
+    <template>Mount Kilimanjaro in Tanzania is Africa's highest peak at 5,895 meters and is a dormant stratovolcano.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEEPEST OCEANIC TRENCH ON EARTH</pattern>
+    <template>The Mariana Trench in the western Pacific reaches a depth of about 10,935 meters at its lowest point, the Challenger Deep.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE CONTAINS THE HIGHEST PEAK IN SOUTH AMERICA</pattern>
+    <template>The Andes contain Aconcagua, which at 6,961 meters is the highest mountain in South America.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY OCCUPIES THE ISLAND OF MADAGASCAR</pattern>
+    <template>Madagascar is an independent island nation occupying the island of the same name off southeastern Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LARGEST ISLAND IN THE WORLD THAT IS SHARED BY TWO COUNTRIES</pattern>
+    <template>New Guinea is shared by Indonesia and Papua New Guinea and is the second-largest island in the world.</template>
+  </category>
+  <category>
+    <pattern>WHICH HAWAIIAN ISLAND IS THE LARGEST AND OFTEN CALLED THE BIG ISLAND</pattern>
+    <template>The island of Hawaii, commonly called the Big Island, is the largest island in the Hawaiian archipelago.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST REMOTE INHABITED ISLAND GROUP IN THE WORLD</pattern>
+    <template>Tristan da Cunha, part of a British overseas territory in the South Atlantic, is often cited as the most remote inhabited island group.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN BRAZIL BY POPULATION</pattern>
+    <template>São Paulo is the largest city in Brazil, with a metropolitan population exceeding 20 million.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN THE WORLD BY METROPOLITAN AREA</pattern>
+    <template>Tokyo, Japan, has the largest metropolitan population, with roughly 37 million residents.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY SITS AT THE HIGHEST ELEVATION OF ANY NATIONAL CAPITAL</pattern>
+    <template>La Paz, Bolivia, is the highest administrative capital, at roughly 3,600 meters above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CAPITAL OF SOUTH AFRICA WHICH HAS THREE CAPITALS</pattern>
+    <template>South Africa has three capitals: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial).</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE OLDEST CONTINUOUSLY INHABITED CAPITAL IN THE WORLD</pattern>
+    <template>Damascus, Syria, is often cited as the oldest continuously inhabited capital city.</template>
+  </category>
+  <category>
+    <pattern>WHICH MAJOR CITY IS LOCATED ON THE ISLAND OF MANHATTAN</pattern>
+    <template>New York City includes Manhattan, one of its five boroughs, and is a major global city.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE IS CHARACTERIZED BY VERY LITTLE PRECIPITATION AND EXTREME TEMPERATURE SWINGS BETWEEN DAY AND NIGHT</pattern>
+    <template>The desert (arid) climate zone. It typically receives under 250 mm of precipitation per year.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE CLASSIFICATION SYSTEM DIVIDES WORLD CLIMATES INTO FIVE MAIN GROUPS LABELED A B C D AND E</pattern>
+    <template>The Köppen climate classification system. It was developed by Wladimir Köppen in the early 20th century.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE HAS YEAR ROUND HIGH TEMPERATURES AND HEAVY RAINFALL TYPICALLY FOUND NEAR THE EQUATOR</pattern>
+    <template>The tropical rainforest climate (tropical wet climate). It typically has every month averaging above 18°C and no dry season.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE IS FOUND AT THE HIGHEST ELEVATIONS AND IS TOO COLD TO SUPPORT TREES</pattern>
+    <template>The tundra or alpine climate zone. Its warmest month stays below 10°C, preventing tree growth.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE TYPE HAS HOT DRY SUMMERS AND MILD WET WINTERS AND IS COMMON AROUND THE MEDITERRANEAN SEA</pattern>
+    <template>The Mediterranean climate (dry-summer subtropical). It is found on western coasts between roughly 30° and 45° latitude.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE HAS A SHORT GROWING SEASON COLD WINTERS AND VAST CONIFEROUS FORESTS</pattern>
+    <template>The subarctic (boreal) climate zone. It covers much of Canada, Scandinavia, and Siberia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A TROPICAL MONSOON CLIMATE AND A TROPICAL SAVANNA CLIMATE</pattern>
+    <template>A monsoon climate has an extremely wet season with very heavy rainfall, while a savanna climate has a distinct dry season and lower overall rainfall. Both are tropical, with every month above 18°C.</template>
+  </category>
+  <category>
+    <pattern>WHAT TERM DESCRIBES THE RAIN SHADOW EFFECT THAT CREATES DRY CONDITIONS ON THE LEEWARD SIDE OF MOUNTAINS</pattern>
+    <template>The rain shadow effect. Moist air rises on the windward side, drops precipitation, and descends dry on the leeward side.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE COVERS MOST OF THE CENTRAL UNITED STATES AND HAS HOT SUMMERS COLD WINTERS AND MODERATE RAINFALL</pattern>
+    <template>The humid continental climate zone. It is characterized by large seasonal temperature differences.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE TYPE IS FOUND ALONG THE EQUATOR AND CHARACTERIZED BY A SHORT DRY SEASON AND A LONG WET SEASON</pattern>
+    <template>The tropical monsoon climate (Am). It typically has one very wet season and a brief dry season.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN THE WORLD BY LENGTH</pattern>
+    <template>The Nile River, generally measured at about 6,650 km. Some measurements place the Amazon close to or slightly exceeding it.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER CARRIES THE GREATEST VOLUME OF WATER OF ANY RIVER IN THE WORLD</pattern>
+    <template>The Amazon River. Its average discharge is far larger than any other river.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH EGYPT AND EMPTIES INTO THE MEDITERRANEAN SEA</pattern>
+    <template>The Nile River. It flows northward through northeastern Africa into the Mediterranean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER BY VOLUME IN EUROPE</pattern>
+    <template>The Volga River. It flows about 3,530 km through Russia into the Caspian Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN RIVER CROSSES THE EQUATOR TWICE AND IS THE SECOND LONGEST IN AFRICA</pattern>
+    <template>The Congo River. Its drainage basin is the second largest in the world by volume.</template>
+  </category>
+  <category>
+    <pattern>INTO WHICH BODY OF WATER DOES THE DANUBE RIVER EMPTY</pattern>
+    <template>The Black Sea. The Danube flows through ten countries in central and eastern Europe.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER IS THE PRINCIPAL RIVER OF AUSTRALIA AND FLOWS THROUGH THE MURRAY DARLING BASIN</pattern>
+    <template>The Murray River. It is Australia's longest river, about 2,508 km.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY STANDARD TIME ZONES ARE THERE AND HOW MANY DEGREES OF LONGITUDE DOES EACH SPAN</pattern>
+    <template>There are 24 standard time zones, each spanning 15 degrees of longitude. This corresponds to one hour of Earth's rotation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LINE OF LONGITUDE AT 0 DEGREES THAT SERVES AS THE REFERENCE FOR TIME ZONES</pattern>
+    <template>The Prime Meridian. It passes through the Royal Observatory in Greenwich, London.</template>
+  </category>
+  <category>
+    <pattern>WHICH TIME ZONE LIES DIRECTLY OPPOSITE GREENWICH MEAN TIME UTC AND IS 12 HOURS BEHIND OR AHEAD</pattern>
+    <template>UTC−12 and UTC+12. The International Date Line roughly follows the 180-degree meridian in this zone.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LINE WHERE THE DATE CHANGES BY ONE DAY WHEN CROSSED</pattern>
+    <template>The International Date Line. It roughly follows the 180-degree meridian but deviates around some island groups.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS KNOWN FOR USING A SINGLE TIME ZONE DESPITE SPANNING ABOUT FIVE GEOGRAPHICAL TIME ZONES</pattern>
+    <template>China. It uses Beijing Time (UTC+8) nationwide.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE WORLD S LONGEST CONTINUOUS LAND BORDER</pattern>
+    <template>Russia and Kazakhstan share the longest continuous land border, at roughly 7,512 kilometers (4,668 miles).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY THAT BORDERS BOTH THE ATLANTIC AND INDIAN OCEANS</pattern>
+    <template>South Africa borders both the Atlantic and Indian Oceans at the southern tip of the continent.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS ENTIRELY SURROUNDED BY SOUTH AFRICA</pattern>
+    <template>Lesotho is completely surrounded by South Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES ARE DOUBLE LANDLOCKED MEANING THEIR NEIGHBORS ARE ALL LANDLOCKED AS WELL</pattern>
+    <template>Uzbekistan and Liechtenstein are the only doubly landlocked countries.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE PRIME MERIDIAN REPRESENT ON A MAP</pattern>
+    <template>The Prime Meridian is the 0-degree longitude line passing through Greenwich, England, from which longitude is measured east and west.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAP PROJECTION IS COMMONLY USED FOR NAVIGATION AND SHOWS RHUMB LINES AS STRAIGHT LINES</pattern>
+    <template>The Mercator projection shows rhumb lines as straight lines, which made it widely used for navigation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A PHYSICAL MAP AND A POLITICAL MAP</pattern>
+    <template>A physical map shows natural features such as mountains, rivers, and elevation, while a political map shows boundaries of countries, states, and cities.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF CONTOUR LINES ON A TOPOGRAPHIC MAP</pattern>
+    <template>Contour lines connect points of equal elevation, showing the shape and steepness of terrain.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A MAP SCALE USED FOR</pattern>
+    <template>A map scale shows the ratio between distance on the map and distance on the ground.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN COUNTRY HAS THE LONGEST COASTLINE</pattern>
+    <template>Somalia has the longest coastline in mainland Africa, at roughly 3,300 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST NEIGHBORING COUNTRIES BORDERING 14 OTHERS</pattern>
+    <template>China and Russia each border 14 other countries, the most of any nation.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES EUROPE FROM AFRICA</pattern>
+    <template>The Strait of Gibraltar separates Spain in Europe from Morocco in Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH SOUTH AMERICAN COUNTRIES ARE LANDLOCKED</pattern>
+    <template>Bolivia and Paraguay are the only landlocked countries in South America.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL HAS THE GREATEST FLOW RATE IN THE WORLD</pattern>
+    <template>Inga Falls on the Congo River has the largest flow rate of any waterfall, estimated at over 25,000 cubic meters per second. It is a series of rapids rather than a single vertical drop.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT COVERS THE LARGEST AREA IN ASIA</pattern>
+    <template>The Arabian Desert is the largest desert in Asia, covering about 2.3 million square kilometers. The Gobi is the largest desert entirely within Asia, but the Arabian extends into Africa via the Sinai.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WORLD S LARGEST INLAND DESERT</pattern>
+    <template>The Taklamakan in western China is one of the largest inland deserts, covering about 337,000 square kilometers. It lies in the Tarim Basin and is largely sand-covered.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN WATERFALL IS THE LARGEST BY VOLUME</pattern>
+    <template>Victoria Falls on the Zambezi River is the largest waterfall in Africa by volume, with peak flow around 12,800 cubic meters per second. It is about 1,708 meters wide and 108 meters tall.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY CONTAINS THE MOST FOREST AREA IN THE WORLD</pattern>
+    <template>Russia contains the largest forest area of any country, about 815 million hectares. Its forests are mostly boreal taiga in Siberia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST BOREAL FOREST CALLED</pattern>
+    <template>The taiga, or boreal forest, forms a continuous belt across Russia, Canada, and Scandinavia. It is the world's largest land biome, covering roughly 11 percent of Earth's land surface.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS HOME TO THE TALLEST SAND DUNES IN THE WORLD</pattern>
+    <template>The Sahara contains some of the tallest dunes, with the Isaouane-n-Tifernine in Algeria reaching about 465 meters. Namibia's Sossusvlei dunes are also among the tallest, exceeding 300 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME BEFORES THE WORLD S LARGEST WATERFALL BY TOTAL DROP IN ONE CASCADE</pattern>
+    <template>Tugela Falls in South Africa's Drakensberg is often listed as the second tallest waterfall, with a total drop of about 948 meters in five tiers. Some measurements place it close to Angel Falls.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT LIES ALONG THE SOUTHWESTERN COAST OF AFRICA</pattern>
+    <template>The Namib Desert runs along the Atlantic coast of Namibia and is considered the world's oldest desert. Its dunes at Sossusvlei are among the tallest on Earth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST NATIONAL FOREST IN THE UNITED STATES</pattern>
+    <template>Tongass National Forest in Alaska is the largest U.S. national forest, covering about 6.9 million hectares. It is a temperate rainforest of mostly old-growth conifers.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FORMS THE LARGEST WATERFALL BY WIDTH IN AFRICA</pattern>
+    <template>The Zambezi River forms Victoria Falls, often called Mosi-oa-Tunya, on the border of Zambia and Zimbabwe. It is one of the Seven Natural Wonders of the World.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE LARGEST IN AUSTRALIA</pattern>
+    <template>The Great Victoria Desert is the largest desert in Australia, covering about 348,750 square kilometers. It spans Western Australia and South Australia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST WATERFALL IN THE UNITED STATES</pattern>
+    <template>Yosemite Falls in California is the tallest waterfall in the U.S., with a total drop of 739 meters. It consists of three sections, the tallest being the upper fall.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST BIOME IS KNOWN FOR SEASONAL LEAF LOSS</pattern>
+    <template>Temperate deciduous forests lose their leaves each autumn. They occur in eastern North America, Europe, and parts of East Asia.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS LOCATED IN SOUTHERN ISRAEL AND EXTENDS INTO JORDAN</pattern>
+    <template>The Negev Desert covers about 13,000 square kilometers in southern Israel. It continues into Jordan's Wadi Rum region.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST WATERFALL BY FLOW ON THE BORDER OF ARGENTINA AND BRAZIL</pattern>
+    <template>Iguazu Falls consists of 275 individual falls along the Iguazu River on the Argentina-Brazil border. Its average flow is about 1,750 cubic meters per second.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE COLDEST DESERT IN ASIA</pattern>
+    <template>The Gobi Desert experiences extreme winter cold, with temperatures dropping below -40°C. It spans northern China and southern Mongolia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST MANGROVE FOREST</pattern>
+    <template>The Sundarbans, shared by Bangladesh and India, is the largest mangrove forest, covering about 10,000 square kilometers. It is a UNESCO World Heritage Site and Bengal tiger habitat.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS LOCATED ON THE BORDER OF ZAMBIA AND ZIMBABWE</pattern>
+    <template>Victoria Falls lies on the Zambezi River at the border of Zambia and Zimbabwe. It is known locally as Mosi-oa-Tunya, meaning 'the smoke that thunders.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S HIGHEST NAVIGABLE LAKE</pattern>
+    <template>Lake Titicaca, on the border of Peru and Bolivia, is the highest navigable lake at about 3,812 meters above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE SITS AT THE LOWEST ELEVATION ON EARTH S SURFACE</pattern>
+    <template>The Dead Sea has the lowest shoreline of any lake, at about 430 meters below sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE HAS THE LARGEST NUMBER OF ISLANDS WITHIN IT</pattern>
+    <template>Lake of the Woods, on the Canada-United States border, contains over 14,000 islands.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE LOCATED ENTIRELY WITHIN ONE COUNTRY</pattern>
+    <template>Lake Michigan is the largest lake entirely within one country, the United States.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IN NORTH AMERICA IS THE LARGEST BY VOLUME</pattern>
+    <template>The Great Bear Lake in Canada is the largest lake in North America by volume.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT LIES BETWEEN AUSTRALIA AND PAPUA NEW GUINEA</pattern>
+    <template>The Torres Strait separates Australia from Papua New Guinea.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IS HOME TO THE COUNTRIES OF NORWAY AND SWEDEN</pattern>
+    <template>The Scandinavian Peninsula is home to Norway and Sweden.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA EXTENDS SOUTH FROM MAINLAND ASIA BETWEEN THE BAY OF BENGAL AND THE ARABIAN SEA</pattern>
+    <template>The Indian Peninsula, also called the Deccan Peninsula, extends south between the Bay of Bengal and the Arabian Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH US STATE IS A PENINSULA BETWEEN LAKE MICHIGAN AND LAKE HURON</pattern>
+    <template>Michigan's Lower Peninsula lies between Lake Michigan and Lake Huron.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY OCCUPIES MOST OF THE IBERIAN PENINSULA</pattern>
+    <template>Spain occupies most of the Iberian Peninsula, which it shares with Portugal.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO DESTROYED POMPEII IN 79 AD</pattern>
+    <template>Mount Vesuvius erupted in 79 AD wiping out Pompeii.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS THE TALLEST ABOVE SEA LEVEL ON EARTH</pattern>
+    <template>Mauna Kea in Hawaii is the tallest volcano measured from its base on the seafloor, rising about 10,200 meters.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS THE EIFFEL TOWER LOCATED</pattern>
+    <template>The Eiffel Tower is located in Paris, France.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST MOUNTAIN RANGE ON LAND</pattern>
+    <template>The Andes is the longest continental mountain range, stretching about 7,000 kilometers along western South America.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE GREAT WALL OF CHINA LOCATED</pattern>
+    <template>The Great Wall of China runs across northern China, extending thousands of kilometers from the east coast toward the Gobi Desert.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS HOME TO MACHU PICCHU</pattern>
+    <template>Machu Picchu is located in Peru, in the Andes Mountains northwest of Cusco.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH CITY IS THE TAJ MAHAL LOCATED</pattern>
+    <template>The Taj Mahal is located in Agra, India.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE GREAT BARRIER REEF</pattern>
+    <template>The Great Barrier Reef lies off the northeastern coast of Queensland, Australia, in the Coral Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS BORDERED BY ITALY CROATIA AND GREECE</pattern>
+    <template>The Adriatic Sea is bordered by Italy, Croatia, and several other Balkan countries; Greece borders the Ionian and Aegean seas.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS LOCATED IN SYDNEY AUSTRALIA</pattern>
+    <template>The Sydney Opera House, with its distinctive sail-shaped roofs, sits on Sydney Harbour.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE RUNS ALONG THE WESTERN SIDE OF NORTH AMERICA</pattern>
+    <template>The Rocky Mountains run from northern British Columbia south through the western United States to New Mexico.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS SHARED BY INDONESIA MALAYSIA AND BRUNEI</pattern>
+    <template>Borneo is shared by those three countries. Indonesia occupies the southern portion (Kalimantan), Malaysia the northern states of Sabah and Sarawak, and Brunei a small enclave on the north coast.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE IS CHARACTERIZED BY VERY LITTLE PRECIPITATION AND LARGE TEMPERATURE SWINGS BETWEEN DAY AND NIGHT</pattern>
+    <template>The desert climate (arid climate, often classified as BWh or BWk) has very low precipitation and large diurnal temperature ranges. Hot deserts experience extreme daytime heat and cool nights.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE HAS WARM WET CONDITIONS YEAR ROUND AND SUPPORTS TROPICAL RAINFORESTS</pattern>
+    <template>The tropical rainforest climate (Af) has high temperatures and abundant rainfall every month. It typically occurs near the equator.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND NATION LIES OFF THE SOUTHEASTERN COAST OF AFRICA AND IS KNOWN FOR ITS UNIQUE LEMUR POPULATION</pattern>
+    <template>Madagascar is the island nation off southeastern Africa known for lemurs. Most of its wildlife evolved in isolation and is found nowhere else.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN JAPAN</pattern>
+    <template>Tokyo is the most populous city in Japan. Its metropolitan area is one of the largest in the world by population.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE TYPE IS FOUND IN THE MEDITERRANEAN REGION WITH DRY SUMMERS AND MILD WET WINTERS</pattern>
+    <template>The Mediterranean climate (Csa/Csb) has hot, dry summers and mild, wet winters. It occurs on western coasts of continents between about 30 and 45 degrees latitude.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE LARGEST ISLAND IN THE CARIBBEAN SEA BY AREA</pattern>
+    <template>Cuba is the largest island in the Caribbean Sea by area. It covers roughly 110,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE IS CHARACTERIZED BY PERMANENTLY FROZEN SUBSOIL AND VERY COLD TEMPERATURES FOUND IN HIGH NORTHERN LATITUDES</pattern>
+    <template>The tundra climate (ET) has very cold temperatures and a short growing season, with permafrost beneath the surface. It lies mostly in the high latitudes of the Northern Hemisphere.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS THE LARGEST IN THE JAPANESE ARCHIPELAGO</pattern>
+    <template>Honshu is the largest island of Japan. It contains major cities including Tokyo, Osaka, and Kyoto.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE HAS COLD WINTERS AND WARM SUMMERS WITH MODERATE PRECIPITATION TYPICAL OF THE EASTERN UNITED STATES</pattern>
+    <template>The humid continental climate (Dfa or similar) has cold winters and warm summers with moderate precipitation. It is common in the eastern United States and parts of Northeast Asia and Eastern Europe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CAPITAL OF SOUTH AFRICA WHICH HAS THREE CAPITAL CITIES</pattern>
+    <template>South Africa has three capitals: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial). Pretoria is often cited as the administrative capital.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IN THE INDIAN OCEAN IS THE SMALLEST OF THE WORLD S CONTINENTS</pattern>
+    <template>Australia is often considered the smallest continent315, and it lies in the Indian and Pacific oceans. It is not usually classified as an island, though it is a large landmass.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CLIMATE ZONE OF THE SAHARA DESERT</pattern>
+    <template>The Sahara is mostly a hot desert climate (BWh). It has extremely high daytime temperatures and very low annual precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS THE LARGEST IN INDONESIA</pattern>
+    <template>Borneo is the largest island in Indonesia, though the island is shared with Malaysia and Brunei. The Indonesian portion is called Kalimantan.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE PHILIPPINES</pattern>
+    <template>Luzon is the largest island in the Philippines. It contains the capital, Manila, and the largest population.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER DELTA IN THE WORLD</pattern>
+    <template>The Ganges-Brahmaputra Delta in Bangladesh and India is the largest river delta in the world, covering about 105,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SOURCE OF THE AMAZON RIVER</pattern>
+    <template>The Amazon River originates in the Andes Mountains of Peru, primarily from the Apacheta cliff near Nevado Mismi.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A RIVER S DRAINAGE BASIN</pattern>
+    <template>A drainage basin is the area of land where all precipitation drains into a single river system and its tributaries.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES DOES RUSSIA HAVE</pattern>
+    <template>Russia has eleven time zones, spanning from Kaliningrad Time (UTC+2) to Kamchatka Time (UTC+12).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY TO SPAN BOTH TIME ZONES UTC 12 AND UTC 12</pattern>
+    <template>Kiribati spans both UTC+12 and UTC-12, with its Line Islands near UTC+14 and its Phoenix Islands at UTC+13.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES DOES CHINA OFFICIALLY USE</pattern>
+    <template>China officially uses a single time zone, China Standard Time (UTC+8), despite its vast east-west extent.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY WAS THE FIRST TO ADOPT STANDARD TIME ZONES</pattern>
+    <template>The United Kingdom was the first to adopt standard time zones nationally, following the 1847 Railway Clearing House standard and the 188人中0 Greenwich Meridian adoption.</template>
+  </category>
+  <category>
+    <pattern>WHICH TIME ZONE IS USED IN THE MIDDLE OF THE ATLANTIC OCEAN</pattern>
+    <template>Coordinated Universal Time (UTC) is the reference time zone used in the middle of the Atlantic, with UTC+0 running through Iceland, Ireland, and Portugal.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME DIFFERENCE BETWEEN NEW YORK AND LOS ANGELES</pattern>
+    <template>New York (Eastern Time) is three hours ahead of Los Angeles (Pacific Time) under standard time.</template>
+  </category>
+  <category>
+    <pattern>WHAT TIME ZONE DOES INDIA USE</pattern>
+    <template>India uses Indian Standard Time (IST), UTC+5:30, a half-hour offset zone spanning the entire country.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY SHARES THE LONGEST INTERNATIONAL LAND BORDER WITH ANOTHER COUNTRY</pattern>
+    <template>Canada and the United States share the longest international land border, extending about 8,891 kilometers (5,525 miles).</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE TWO COUNTRIES THAT SHARE THE LONGEST BORDER IN SOUTH AMERICA</pattern>
+    <template>Argentina and Chile share the longest border in South America, running about 5,300 kilometers along the Andes.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST INTERNATIONAL LAND BORDERS</pattern>
+    <template>China shares land borders with fourteen countries, the most of any nation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY THAT BORDERS BOTH FRANCE AND SPAIN</pattern>
+    <template>Andorra is the only country that borders both France and Spain.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN COUNTRY BORDERS THE MOST COUNTRIES</pattern>
+    <template>The Democratic Republic of the Congo borders nine countries, the most in Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TRIPLE BORDER POINT</pattern>
+    <template>A triple border point is a location where the borders of three countries or territories meet.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE BORDER BETWEEN NORTH AND SOUTH AMERICA S ONLY LAND CONNECTION</pattern>
+    <template>Panama and Colombia share the land border on the Isthmus of Panama, connecting North and South America.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A MAP S SCALE INDICATE</pattern>
+    <template>A map's scale indicates the ratio between distances measured on the map and the corresponding distances on the ground. For example, a scale of 1:50,000 means one unit on the map equals 50,000 of the same units in reality.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO CONTOUR LINES ON A TOPOGRAPHIC MAP REPRESENT</pattern>
+    <template>Contour lines connect points of equal elevation on a topographic map. Closely spaced lines indicate steep terrain, while widely spaced lines show gentle slopes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN THE MERCATOR PROJECTION AND A MAP THAT PRESERVES TRUE AREA</pattern>
+    <template>The Mercator projection preserves angles哪一个?</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL FORMS THE LARGEST SHEET OF FALLING WATER BY VOLUME</pattern>
+    <template>Victoria Falls on the Zambezi River between Zambia and Zimbabwe forms the world's largest sheet of falling water.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS LOCATED ON THE BORDER BETWEEN CANADA AND THE UNITED STATES</pattern>
+    <template>Niagara Falls sits on the border between Ontario, Canada, and New York, United States.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST WATERFALL IN ICELAND</pattern>
+    <template>Morsárfoss is the tallest waterfall in Iceland, measuring about 240 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS KNOWN AS THE HIGHEST IN INDIA</pattern>
+    <template>Kunchikal Falls in Karnataka is the highest waterfall in India, dropping about 455 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE HIGHEST IN ELEVATION</pattern>
+    <template>The Antarctic Desert is the highest-elevation desert, sitting on the Antarctic Plateau.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST DESERT IN NORTH AMERICA</pattern>
+    <template>The Great Basin Desert is the largest desert in North America, covering parts of Nevada, Utah, and surrounding states.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT LIES IN THE SOUTHWESTERN UNITED STATES AND NORTHWESTERN MEXICO</pattern>
+    <template>The Sonoran Desert covers parts of Arizona, California, and northwestern Mexico.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS KNOWN FOR THE NAMIB SAND DUNES</pattern>
+    <template>The Namib Desert in Namibia and Angola contains some of the tallest sand dunes in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN AFRICA</pattern>
+    <template>Lake Victoria is the largest lake in Africa by surface area, at about 68,800 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE BY VOLUME IN THE WORLD</pattern>
+    <template>The Caspian Sea is the largest lake by volume, containing roughly 78,200 cubic kilometers of water.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN CANADA</pattern>
+    <template>Great Bear Lake is the largest lake entirely within Canada.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST FRESHWATER LAKE BY VOLUME IN THE WORLD</pattern>
+    <template>Lake Baikal holds the largest volume of freshwater of any lake, about 23,600 cubic kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ACTIVE VOLCANO IN THE WORLD BY VOLUME</pattern>
+    <template>Mauna Loa in Hawaii is the largest active volcano by volume, occupying about 19,000 cubic miles. Its summit rises roughly 13,680 feet above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO S 1883 ERUPTION PRODUCED THE LOUDEST SOUND IN RECORDED HISTORY</pattern>
+    <template>Krakatoa's eruption in 1883 produced a sound heard as far as 3,000 miles away. It is considered the loudest sound in recorded history.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF VOLCANO IS CHARACTERIZED BY BROAD GENTLY SLOPING SIDES FORMED BY FLUID LAVA FLOWS</pattern>
+    <template>A shield volcano has broad, gently sloping sides formed by fluid lava flows. Mauna Loa is a classic example.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANIC ERUPTION DESTROYED THE CITY OF POMPEII</pattern>
+    <template>Mount Vesuvius erupted in 79 AD and buried Pompeii in ash and pumice. The city was preserved under the volcanic debris.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS THE TALLEST MOUNTAIN IN JAPAN</pattern>
+    <template>Mount Fuji is the tallest mountain in Japan, rising about 12,389 feet. It is an active stratovolcano.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS HOME TO THE WORLD S LARGEST VOLCANO BY AREA THE TAMU MASSIF</pattern>
+    <template>The Tamu Massif lies underwater in the Pacific Ocean east of Japan. It is a large shield volcano, not within any country.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSED THE ERUPTION OF MOUNT ST HELENS IN 1980</pattern>
+    <template>A magnitude 5.1 earthquake triggered a massive landslide on the north flank, releasing volcanic pressure. The lateral blast devastated over 200 square miles.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN VOLCANO IS THE HIGHEST PEAK ON THE CONTINENT</pattern>
+    <template>Mount Kilimanjaro in Tanzania is the highest peak in Africa at 19,341 feet. It is a dormant stratovolcano.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO DESTROYED THE CITY OF ARMERO IN COLOMBIA IN 1985</pattern>
+    <template>Nevado del Ruiz erupted in 1985, melting ice and sending a lahar that buried Armero. About 23,000 people died.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA SEPARATES THE PERSIAN GULF FROM THE GULF OF OMAN</pattern>
+    <template>The Musandam Peninsula, an exclave of Oman, juts into the Strait of Hormuz. It separates the Persian Gulf from the Gulf of Oman.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ITALIAN PENINSULA SHAPED LIKE</pattern>
+    <template>The Italian peninsula is shaped like a boot. Its toe is in Calabria and its heel is in Puglia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STRAIT OF MALACCA IMPORTANT FOR</pattern>
+    <template>The Strait of Malacca is one of the busiest shipping lanes in the world, connecting the Indian and Pacific Oceans. It carries a large share of global trade.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES EUROPE FROM AFRICA AT ITS NARROWEST POINT</pattern>
+    <template>The Strait of Gibraltar separates Europe and Africa. It is about 8 miles wide at its narrowest.</template>
+  </category>
+  <category>
+    <pattern>WHAT FAMOUS LANDMARK STANDS ON THE BORDER OF ARIZONA AND UTAH</pattern>
+    <template>Monument Valley, known for its sandstone buttes, straddles the Arizona-Utah border. It is on the Navajo Nation and appears in many Western films.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK WAS BUILT AS A TOMB FOR AN EMPEROR IN INDIA</pattern>
+    <template>The Taj Mahal in Agra was built by Mughal emperor Shah Jahan as a tomb for his wife Mumtaz Mahal. It was completed around 1653.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE EIFFEL TOWER S HEIGHT</pattern>
+    <template>The Eiffel Tower in Paris is about 1,083 feet tall, including antennas. It was completed in 1889 for the World's Fair.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE SALTIEST BODY OF WATER ON EARTH</pattern>
+    <template>The Dead Sea has the highest salinity, with a salt concentration of about 34%, though it is technically a hypersaline lake.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE DEEPEST OCEAN TRENCH</pattern>
+    <template>The Mariana Trench in the western Pacific is the deepest, with its Challenger Deep reaching nearly 11 kilometers (about 6.8 miles) down.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST ISLAND COUNTRY IN THE WORLD</pattern>
+    <template>Nauru is the smallest island country by land area, at about 21 square kilometers (8 square miles).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN ON EARTH</pattern>
+    <template>Mount Everest is the highest mountain above sea level, at 8,849 meters (29,032 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN MEASURED FROM BASE TO PEAK</pattern>
+    <template>Mauna Kea in Hawaii is the tallest when measured from its base on the ocean floor, rising about 10,210 meters (33,500 feet).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST MOUNTAIN RANGE UNDERWATER</pattern>
+    <template>The Mid-Ocean Ridge system is the longest mountain range, extending about 65,000 kilometers (40,000 miles) around the globe.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN CONTAINS THE GREAT BARRIER REEF</pattern>
+    <template>The Great Barrier Reef lies in the Coral Sea, off the coast of Queensland, Australia, in the Pacific Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SEA ON EARTH S CONTINENTAL SHELF</pattern>
+    <template>The Bering Sea is the largest sea on a continental shelf, covering about 2.3 million square kilometers (890,000 square miles).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST ISLAND IN A LAKE</pattern>
+    <template>Manitoulin Island in Lake Huron, Canada, is the largest island in a freshwater lake, at about 2,766 square kilometers (1,068 square miles).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE WORLD BY POPULATION AFTER JAVA</pattern>
+    <template>Honshu in Japan is the second most populous island, with over 100 million residents.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN THE ANDES</pattern>
+    <template>Aconcagua is the highest peak in the Andes and the Americas, at 6,961 meters (22,838 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA HAS NO COASTLINE AND IS DEFINED BY OCEAN CURRENTS</pattern>
+    <template>The Sargasso Sea is defined by ocean currents rather than land boundaries and has no coastline.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE CAPITAL OF SOUTH AFRICA S EXECUTIVE BRANCH</pattern>
+    <template>Pretoria is the seat of South Africa's executive government. The country has three capitals: Pretoria, Cape Town, and Bloemfontein.</template>
+  </category>
+  <category>
+    <pattern>WHICH MEXICAN CITY IS THE COUNTRY S CAPITAL</pattern>
+    <template>Mexico City is the capital of Mexico. It is one of the largest metropolitan areas in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE IS CHARACTERIZED BY YEAR ROUND HIGH TEMPERATURES AND HEAVY RAINFALL</pattern>
+    <template>The tropical rainforest climate is characterized by year-round high temperatures and heavy rainfall. It typically occurs near the equator.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE CLASSIFICATION SYSTEM DIVIDES CLIMATES INTO FIVE MAIN GROUPS LABELED A B C D AND E</pattern>
+    <template>The Köppen climate classification system divides climates into five main groups labeled A, B, C, D, and E. It is widely used in geography and climatology.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF CLIMATE DOMINATES THE MEDITERRANEAN REGION</pattern>
+    <template>The Mediterranean region has a Mediterranean climate with hot, dry summers and mild, wet winters. This type is classified as Csa in the Köppen system.</template>
+  </category>
+  <category>
+    <pattern>WHERE DO DESERT CLIMATES TYPICALLY HAVE THEIR LARGEST TEMPERATURE SWINGS BETWEEN DAY AND NIGHT</pattern>
+    <template>Desert climates often have large day-to-night temperature swings, particularly in continental deserts. Clear skies and dry air allow rapid heating by day and rapid cooling at night.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE HAS SHORT COOL SUMMERS AND LONG VERY COLD WINTERS AND IS TYPICALLY FOUND IN HIGH LATITUDE REGIONS</pattern>
+    <template>The subarctic climate has short, cool summers and long, very cold winters. It is typically found at high latitudes in the Northern Hemisphere.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE TYPE FEATURES AT LEAST ONE MONTH WITH AVERAGE TEMPERATURES BELOW FREEZING AND IS FOUND IN POLAR REGIONS</pattern>
+    <template>The tundra climate features at least one month with average temperatures below freezing and is found in polar regions. It is classified as ET in the Köppen system.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HOTTEST CLIMATE ZONE ON EARTH BY ANNUAL AVERAGE TEMPERATURE</pattern>
+    <template>The tropical climate zone is generally the hottest by annual average temperature. It lies near the equator and experiences high temperatures year-round.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE IS CHARACTERIZED BY A STRONG MONSOONAL PATTERN WITH A DISTINCT WET AND DRY SEASON</pattern>
+    <template>The tropical monsoon climate is characterized by a strong monsoonal pattern with a distinct wet and dry season. It typically occurs in South and Southeast Asia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN SOUTH AMERICA</pattern>
+    <template>The Amazon River is the longest river in South America. Its flow is the largest of any river in the world by volume.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH THE CITY OF CAIRO</pattern>
+    <template>The Nile River flows through Cairo. It is one of the longest rivers in the world.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER IS THE LONGEST IN CHINA</pattern>
+    <template>The Yangtze River is the longest river in China. It is also the longest river entirely within a single country.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER IS THE LONGEST IN AUSTRALIA</pattern>
+    <template>The Murray River is the longest river in Australia. It flows through southeastern Australia for about 2,500 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST RIVER IN AFRICA</pattern>
+    <template>The Nile is the longest river in Africa72. It flows north through northeastern Africa and empties into the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE IN THE WORLD AND HOW ARE THEY DEFINED</pattern>
+    <template>There are 24 standard time zones, each generally 15 degrees of longitude wide, based on the prime meridian at Greenwich. Each zone is one hour apart from the next, though political boundaries often deviate from the ideal meridians.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST TIME ZONES BY COUNT INCLUDING ITS TERRITORIES</pattern>
+    <template>France has the most time zones when overseas territories are counted: 12, or 13 with its claim in Antarctica. Russia has the most contiguous time zones within one country, with 11.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE INTERNATIONAL DATE LINE AND WHERE DOES IT RUN</pattern>
+    <template>The International Date Line is an imaginary line on Earth's surface roughly along the 180th meridian where the calendar date changes by one day. It zigzags around landmasses and island groups to keep them in the same date as their neighbors.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRIES USE TIME ZONES OFFSET BY 30 OR 45 MINUTES RATHER THAN A FULL HOUR</pattern>
+    <template>India uses UTC+5:30, Nepal uses UTC+5:45, and Iran uses UTC+3:30, among others. Many countries, including parts of Australia and Canada, use half-hour offsets for specific regions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS COORDINATED UNIVERSAL TIME UTC AND HOW DOES IT RELATE TO GMT</pattern>
+    <template>UTC is the modern international time standard based on atomic clocks, with leap seconds added to stay close to Earth's rotation. GMT is a time zone based on mean solar time at Greenwich; UTC is the successor reference standard, and the two are often used interchangeably in everyday contexts.</template>
+  </category>
+  <category>
+    <pattern>WHY DO SOME COUNTRIES OBSERVE DAYLIGHT SAVING TIME WHILE OTHERS DO NOT</pattern>
+    <template>Daylight saving time shifts clocks forward in summer to make better use of evening daylight, an idea promoted for energy savings and recreation. Countries near the equator or with strong regional preferences often skip it because seasonal daylight changes are small.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COUNTRY THAT USES A SINGLE TIME ZONE</pattern>
+    <template>China spans about five geographic time zones but officially uses one, Beijing Time (UTC+8), making it the largest country by area with a single time zone.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE LONGEST AND SHORTEST INTERNATIONAL LAND BORDERS IN THE WORLD</pattern>
+    <template>The Canada–United States border is the longest international land border between two countries, at roughly 8,890 km (5,525 mi) including the Alaska segment. The shortest is generally cited as the 85-meter border between Vatican City and Italy.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE MOST INTERNATIONAL BORDERS WITH OTHER COUNTRIES</pattern>
+    <template>China and Russia each border 14 other countries. Russia's count depends on whether disputed regions such as Abkhazia and South Ossetia are included.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TRIPOINT AND WHAT IS A NOTABLE EXAMPLE</pattern>
+    <template>A tripoint is a geographic point where the borders of three countries or territories meet. The tripoint of Belgium, Germany, and the Netherlands, marked by a monument near Vaals, is a well-known example.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS THE ONLY ONE BORDERED ENTIRELY BY A SINGLE OTHER COUNTRY</pattern>
+    <template>Lesotho is entirely surrounded by South Africa, and San Marino by Italy. Vatican City is also completely enclosed by Italy, and it is a country.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A POLITICAL BORDER AND A NATURAL BORDER</pattern>
+    <template>A political border is defined by agreement, treaty, or administrative decision and often marked by lines or monuments. A natural border follows physical features such as rivers, mountain ridges, or coastlines.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN ENCLAVE AND WHAT IS A WELL KNOWN EXAMPLE</pattern>
+    <template>An enclave is a territory entirely surrounded by another country's territory. Lesotho is an enclave within South Africa, and Vatican City and San Marino are enclaves within Italy.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A MAP PROJECTION AND WHY IS IT NECESSARY</pattern>
+    <template>A map projection is a mathematical method for representing the curved surface of the Earth on a flat map. It is necessary because a sphere cannot be flattened without some distortion of area, shape, distance, or direction.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE MERCATOR PROJECTION PRESERVE REV DISTORT</pattern>
+    <template>The Mercator projection preserves compass bearings and angles, making it useful for navigation. It greatly distorts area, especially near the poles, making Greenland appear comparable in size to Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A MAP SCALE AND WHAT ARE ITS COMMON FORMS</pattern>
+    <template>Map scale is the ratio between distance on a map and distance on the ground. It is commonly expressed as a representative fraction (1:50,000), a verbal scale (one inch to one mile), or a graphic bar scale.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TOPOGRAPHIC MAP AND WHAT DOES IT TYPICALLY SHOW</pattern>
+    <template>A topographic map represents terrain features in detail using contour lines, symbols, and labels. It typically shows elevation, relief, water bodies, roads, and land use.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CONTOUR LINE ON A MAP AND WHAT DOES THE SPACING BETWEEN CONTOURS INDICATE</pattern>
+    <template>A contour line connects points of equal elevation on a map. Closely spaced contours indicate steep terrain, while widely spaced contours indicate gentle slopes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN TRUE NORTH MAGNETIC NORTH AND GRID NORTH ON A MAP</pattern>
+    <template>True north is the direction toward the geographic North Pole along a meridian. Magnetic north is the direction a compass needle points, and grid north is the direction of vertical grid lines on a map projection.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A GREAT CIRCLE AND WHY IS IT SIGNIFICANT IN NAVIGATION AND MAPS</pattern>
+    <template>A great circle is any circle on a sphere whose plane passes through the sphere's center, such as the equator. The shortest path between two points on a sphere is a great circle arc, which is important for navigation and route planning.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FIRST MODERN ATLAS AND WHAT WAS IT CALLED</pattern>
+    <template>Abraham Ortelius created the first modern atlas, the Theatrum Orbis Terrarum, published in 1570. It was a bound collection of uniform maps with a systematic organization.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH BIOME ARE CONIFEROUS FORESTS SUCH AS PINE AND SPRUCE DOMINANT</pattern>
+    <template>The taiga, or boreal forest biome, is dominated by coniferous trees such as pine Removed spruce and fir. It spans northern latitudes of North America, Europe, and Asia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE AMAZON RAINFOREST KNOWN FOR IN TERMS OF BIODIVERSITY</pattern>
+    <template>The Amazon rainforest hosts roughly one in ten known species on Earth, making it the most biodiverse forest on the planet.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS NIAGARA FALLS LOCATED</pattern>
+    <template>Niagara Falls straddles the border between Canada and the United States, on the Niagara River between Ontario and New York.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS KNOWN AS THE WORLD S LARGEST BY COMBINED HEIGHT NEWLY WIDTH AND FLOW</pattern>
+    <template>The Boyoma Falls, also called Stanley Falls, on the Congo River are sometimes cited by volume, while Victoria Falls is famed for its immense sheet of water.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WATERFALL ON THE BORDER OF ZAMBIA AND ZIMBABWE</pattern>
+    <template>Victoria Falls lies on the Zambezi River at the border of Zambia and Zimbabwe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS EUROPE S LARGEST WATERFALL BY VOLUME</pattern>
+    <template>The Rhine Falls in Switzerland is Europe's largest waterfall by volume, located near the town of Schaffhausen.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SOURCE OF THE NILE RIVER S MOST REMOTE HEADWATER</pattern>
+    <template>The Nile's remote headwater is in the highlands of Rwanda and Burundi, feeding into Lake Victoria.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE LARGEST FOREST OF THE REPUBLIC OF THE CONGO</pattern>
+    <template>The Congo rainforest is the largest forest in the Republic of the Congo, covering much of the country's north.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST DESERT IN THE WORLD OVERALL</pattern>
+    <template>Antarctica is the largest desert, covering about 14 million square kilometers, because it receives very little precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE NAMIB DESERT LOCATED</pattern>
+    <template>The Namib Desert runs along the Atlantic coast of Namibia, Angola, and South Africa in southwestern Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS OFTEN CALLED THE DRIEST IN NORTH AMERICA</pattern>
+    <template>The Mojave Desert is sometimes called the driest in North America, though the Great Basin and Sonoran also contain extremely arid areas.</template>
+  </category>
+  <category>
+    <pattern>HOW ARE RAIN SHADOW DESERTS FORMED</pattern>
+    <template>Rain shadow deserts form on the leeward side of mountain ranges, where moist air has already lost most of its precipitation while rising over the peaks.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE HOLDS THE LARGEST VOLUME OF FRESHWATER</pattern>
+    <template>Lake Baikal holds the largest volume of freshwater of any lake, roughly 20 percent of the world's unfrozen surface fresh water.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN AFRICA BY SURFACE AREA</pattern>
+    <template>Lake Victoria is the largest lake in Africa by surface area, at about 68,800 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN LAKE IS THE DEEPEST</pattern>
+    <template>Lake Tanganyika is the deepest lake in Africa, with a maximum depth of about 1,470 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HYPERSALINE LAKE</pattern>
+    <template>A hypersaline lake has a salt concentration higher than that of seawater, often forming salt deposits along its shores.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A CRATER LAKE AND A CALDERA LAKE</pattern>
+    <template>A crater lake forms in a volcanic crater, while a caldera lake forms in a much larger depression created when a volcano collapses after an eruption.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE THREE MAIN TYPES OF VOLCANOES</pattern>
+    <template>The three main types are shield volcanoes, stratovolcanoes (composite volcanoes), and cinder cones.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A VOLCANIC NECK</pattern>
+    <template>A volcanic neck is the solidified magma inside a volcano's conduit that remains exposed after the surrounding softer rock erodes away.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA IS BOUNDED BY THE GULF OF MEXICO THE CARIBBEAN SEA AND THE ATLANTIC OCEAN</pattern>
+    <template>The Yucatán Peninsula is bordered by the Gulf of Mexico to the west and north and the Caribbean Sea to the east; it is part of Mexico. Alternatively, Florida is a peninsula bounded by the Gulf of Mexico, the Atlantic Ocean, and the Straits of Florida.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT LIES BETWEEN THE ISLAND OF SUMATRA AND THE MALAY PENINSULA</pattern>
+    <template>The Strait of Malacca separates Sumatra from the Malay Peninsula and links the Andaman Sea to the South China Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT OCEAN CURRENT FLOWS ALONG THE EAST COAST OF NORTH AMERICA</pattern>
+    <template>The Gulf Stream is a warm ocean current that flows along the east coast of North America from the Gulf of Mexico toward the North Atlantic.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE LARGEST ENCLOSED BODY OF WATER IN THE WORLD</pattern>
+    <template>The Caspian Sea is the largest enclosed inland body of water in the world, bordered by Kazakhstan, Russia, Turkmenistan, Iran, and Azerbaijan.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES THE ISLANDS OF TASMANIA AND MAINLAND AUSTRALIA</pattern>
+    <template>The Bass Strait separates Tasmania from mainland Australia.</template>
+  </category>
+  <category>
+    <pattern>WHICH BAY IS KNOWN FOR THE WORLD S HIGHEST TIDAL RANGE</pattern>
+    <template>The Bay of Fundy, between New Brunswick and Nova Scotia in Canada, has the highest tidal range in the world, exceeding 16 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN SOUTHEAST ASIA INCLUDES MALAYSIA THAILAND AND THE SOUTHERN TIP OF MYANMAR</pattern>
+    <template>The Malay Peninsula includes Peninsular Malaysia, southern Thailand, and a portion of Myanmar.</template>
+  </category>
+  <category>
+    <pattern>WHAT LANDMARK IN PARIS IS AN IRON LATTICE TOWER COMPLETED IN 1889</pattern>
+    <template>The Eiffel Tower is an iron lattice tower in Paris completed in 1889 for the World's Fair.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANCIENT WONDER WAS A LIGHTHOUSE IN ALEXANDRIA EGYPT</pattern>
+    <template>The Lighthouse of Alexandria, known as the Pharos, was an ancient lighthouse in Alexandria, Egypt, built around the 3rd century BCE.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SEA BETWEEN ITALY AND THE BALKAN PENINSULA</pattern>
+    <template>The Adriatic Sea lies between Italy and the Balkan Peninsula.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES EUROPE AND ASIA AT THE BOSPHORUS</pattern>
+    <template>The Bosphorus Strait separates Europe from Asia and connects the Black Sea to the Sea of Marmara.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS THE SMALLEST AND SHALLOWEST OF THE WORLD S FIVE OCEANS</pattern>
+    <template>The Arctic Ocean is the smallest and shallowest of the world's major oceans.</template>
+  </category>
+  <category>
+    <pattern>WHAT FAMOUS LANDMARK IS LOCATED IN THE AGRA DISTRICT OF INDIA AND IS A MAUSOLEUM</pattern>
+    <template>The Taj Mahal in Agra, India, is a marble mausoleum built by Mughal emperor Shah Jahan in the 17th century.</template>
+  </category>
+  <category>
+    <pattern>WHAT SEA LIES BETWEEN ITALY AND CROATIA</pattern>
+    <template>The Adriatic Sea lies between Italy and Croatia.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS THE ANCIENT STONE CIRCLE IN WILTSHIRE ENGLAND</pattern>
+    <template>Stonehenge is a prehistoric stone circle in Wiltshire, England.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS BORDERED BY EGYPT SUDAN ERITREA AND SAUDI ARABIA</pattern>
+    <template>The Red Sea is bordered by Egypt, Sudan, Eritrea, and Saudi Arabia, among other countries.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA EXTENDS BETWEEN THE PERSIAN GULF AND THE RED SEA</pattern>
+    <template>The Arabian Peninsula lies between the Persian Gulf and the Red Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH FAMOUS LANDMARK IS AN ANCIENT AMPHITHEATER IN ROME</pattern>
+    <template>The Colosseum is an ancient Roman amphitheater in the center of Rome, completed in 80 CE.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST PEAK IN THE ANDES</pattern>
+    <template>Aconcagua, in Argentina, is the highest peak in the Andes at about 6,961 meters (22,838 feet).</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN MOUNTAIN IS THE CONTINENT S HIGHEST AND IS A DORMANT VOLCANO</pattern>
+    <template>Mount Kilimanjaro in Tanzania is Africa's highest mountain at 5,895 meters and is a dormant stratovolcano.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN JAPAN AND A WELL KNOWN VOLCANIC PEAK</pattern>
+    <template>Mount Fuji is Japan's highest mountain at 3,776 meters and is an active stratovolcano.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN THE ALPS</pattern>
+    <template>Mont Blanc is the highest peak in the Alps, reaching about 4,808 meters on the border of France and Italy.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE RUNS ALONG THE WESTERN EDGE OF SOUTH AMERICA</pattern>
+    <template>The Andes run along the western edge of South America, stretching about 7,000 kilometers through seven countries.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN AUSTRALIA</pattern>
+    <template>Mount Kosciuszko is the highest mountain on mainland Australia at 2,228 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH INDONESIAN ISLAND IS THE MOST POPULOUS</pattern>
+    <template>Java is the most populous island in Indonesia and one of the most densely populated places in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN JAPAN</pattern>
+    <template>Honshu is Japan's largest island and home to major cities such as Tokyo, Osaka, and Kyoto.</template>
+  </category>
+  <category>
+    <pattern>WHICH HAWAIIAN ISLAND IS THE LARGEST BY LAND AREA</pattern>
+    <template>The island of Hawaii, often called the Big Island, is the largest Hawaiian island.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IN NEW YORK CITY CONTAINS THE STATUE OF LIBERTY</pattern>
+    <template>Liberty Island in New York Harbor is the site of the Statue of Liberty.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE CANADIAN ARCTIC ARCHIPELAGO</pattern>
+    <template>Baffin Island is the largest island in the Canadian Arctic Archipelago and in Canada.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN THE WORLD</pattern>
+    <template>Tokyo, Japan, is the most populous metropolitan area in the world, with more than 37 million residents.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE CAPITAL OF SOUTH AFRICA AND SITS AT THE FOOT OF TABLE MOUNTAIN</pattern>
+    <template>Cape Town is South Africa's legislative capital and lies beneath Table Mountain.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST CONTINUOUS INTERNATIONAL BORDER IN THE WORLD</pattern>
+    <template>The Canada–United States border is the longest continuous international border, spanning about 8,891 kilometers including the Alaska segment.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE SHORTEST INTERNATIONAL LAND BORDER</pattern>
+    <template>Botswana and Zambia share the shortest international land border, about 150 meters long near Kazungula.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS BORDERED BY THE MOST OTHER COUNTRIES</pattern>
+    <template>China and Russia each border 14 other countries, the most of any nation.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS THE ONLY ONE TO SPAN ALL FOUR HEMISPHERES</pattern>
+    <template>Kiribati is the only country that lies in all four hemispheres: Northern, Southern, Eastern, and Western.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES ARE DOUBLE LANDLOCKED MEANING THEIR NEIGHBORS ARE ALSO LANDLOCKED</pattern>
+    <template>Uzbekistan and Liechtenstein are the only double landlocked countries.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST WIDELY USED MAP PROJECTION FOR WORLD MAPS</pattern>
+    <template>The Mercator projection is the most widely used for world maps, especially in navigation.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FIRST KNOWN MAP OF THE WORLD</pattern>
+    <template>Anaximander of Miletus is credited with creating the first known map of the world in the 6th century BCE.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE ACRONYM GIS STAND FOR IN CARTOGRAPHY</pattern>
+    <template>GIS stands for Geographic Information System.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LINE OF LATITUDE AT 0 DEGREES CALLED</pattern>
+    <template>The line of latitude at 0 degrees is the Equator.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE IMAGINARY LINE DIVIDING THE EARTH INTO NORTHERN AND SOUTHERN HEMISPHERES</pattern>
+    <template>The Equator divides the Earth into the Northern and Southern Hemispheres.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE IMAGINARY LINE DIVIDING THE EARTH INTO EASTERN AND WESTERN HEMISPHERES</pattern>
+    <template>The Prime Meridian divides the Earth into the Eastern and Western Hemispheres.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST COUNTRY IN THE WORLD BY POPULATION</pattern>
+    <template>Vatican City is the smallest country by population, with about 800 residents.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST NEIGHBORS</pattern>
+    <template>China and Russia each have 14 neighboring countries, the most of any nation.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST BORDERS WITH OTHER COUNTRIES</pattern>
+    <template>China and Russia each border 14 other countries, the most of any nation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OLDEST KNOWN RAINFOREST ON EARTH</pattern>
+    <template>The Daintree Rainforest in Queensland, Australia, estimated to be around 180 million years old.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST HOLDS THE RECORD FOR THE TALLEST TREES</pattern>
+    <template>The redwood forests of northern California, where coast redwoods can exceed 115 meters in height.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN RAINFOREST IS THE SECOND LARGEST TROPICAL RAINFOREST ON EARTH</pattern>
+    <template>The Congo rainforest, centered in the Congo River Basin of Central Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CLOUD FOREST</pattern>
+    <template>A montane forest characterized by persistent low-level cloud cover and high humidity, typically found in tropical or subtropical highlands.</template>
+  </category>
+  <category>
+    <pattern>WHICH FOREST IS FAMOUS FOR THE MIGRATION OF MONARCH BUTTERFLIES</pattern>
+    <template>The oyamel fir forests of central Mexico, near Michoacán and Mexico State, where monarchs overwinter.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS THE BIA OWIE A FOREST ONE OF EUROPE S LAST PRIMEVAL FORESTS</pattern>
+    <template>Poland and Belarus; it straddles the border of both countries.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST UNINTERRUPTED WATERFALL IN THE WORLD</pattern>
+    <template>Angel Falls (Kerepakupai Merú) in Venezuela, with a drop of about 979 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS THE WIDEST BY MEASUREMENT OF ITS CURTAIN</pattern>
+    <template>Khone Phapheng Falls in Laos on the Mekong River, often cited as the widest waterfall by volume and width of its span.</template>
+  </category>
+  <category>
+    <pattern>ON WHICH RIVER IS NIAGARA FALLS LOCATED</pattern>
+    <template>The Niagara River, which forms the border between Ontario, Canada, and New York, United States.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL FORMS THE LARGEST SHEET OF FALLING WATER BY WIDTH</pattern>
+    <template>Victoria Falls on the Zambezi River, about 1,708 meters wide, between Zambia and Zimbabwe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S HIGHEST WATERFALL IN TERMS OF TOTAL UNINTERRUPTED DROP AND WHERE IS IT</pattern>
+    <template>Angel Falls in Venezuela's Canaima National Park, with a total drop of roughly 979 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS KNOWN AS THE NIAGARA OF INDIA</pattern>
+    <template>Jog Falls in Karnataka, India, on the Sharavathi River.</template>
+  </category>
+  <category>
+    <pattern>WHICH ICELANDIC WATERFALL IS FAMOUS FOR ITS RESEMBLANCE TO A WATER FALL FROM A GEOLOGIC FAULT</pattern>
+    <template>Gullfoss, on the Hvítá River, known for its two-tiered drop into a canyon.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE TALLEST WATERFALL IN AFRICA</pattern>
+    <template>Tugela Falls in South Africa's Drakensberg, with a total drop of about 948 meters.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE GOBI DESERT LOCATED</pattern>
+    <template>Across northern China and southern Mongolia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST DESERT IN THE UNITED STATES</pattern>
+    <template>The Great Basin Desert, spanning parts of Nevada, Utah, California, Idaho, and Wyoming.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT CONTAINS THE HIGHEST SAND DUNES IN THE WORLD</pattern>
+    <template>The Sahara, specifically the dunes of the Issaouane Erg in Algeria, which can exceed 400 meters in height.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DESERT IN SOUTHERN AFRICA KNOWN FOR ITS RED SAND DUNES</pattern>
+    <template>The Namib Desert, along the coast of Namibia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST LAKE BY VOLUME OF WATER</pattern>
+    <template>The Caspian Sea holds the most water of any lake, with a volume of roughly 78,200 cubic kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE ENTIRELY WITHIN ONE COUNTRY</pattern>
+    <template>Lake Michigan is the largest lake entirely within one country, lying wholly within the United States.</template>
+  </category>
+  <category>
+    <pattern>HOW WERE THE GREAT LAKES OF NORTH AMERICA FORMED</pattern>
+    <template>The Great Lakes were formed by glacial scouring and meltwater during the last ice age, primarily in basins carved by continental ice sheets.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S HIGHEST VOLCANO</pattern>
+    <template>Ojos del Salado, on the Chile-Argentina border, is the world's highest volcano at about 6,893 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS THE MOST ACTIVE IN THE WORLD BY ERUPTION FREQUENCY AND WHERE IS IT LOCATED</pattern>
+    <template>Kīlauea, on the island of Hawaiʻi, is among the most active volcanoes in the world and has erupted frequently in recent decades.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO CAUSED THE 1883 ERUPTION THAT PRODUCED ONE OF THE LOUDEST SOUNDS IN RECORDED HISTORY</pattern>
+    <template>Krakatoa (Krakatau) in Indonesia erupted in 1883, producing one of the loudest sounds ever recorded.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA SEPARATES THE RED SEA FROM THE PERSIAN GULF</pattern>
+    <template>The Arabian Peninsula lies between the Red Sea and the Persian Gulf.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN EUROPE CONTAINS NORWAY AND SWEDEN</pattern>
+    <template>The Scandinavian Peninsula contains Norway and Sweden.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ISTHMUS OF PANAMA AND WHAT DOES IT CONNECT</pattern>
+    <template>The Isthmus of Panama connects North America and South America and separates the Caribbean Sea from the Pacific Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT CONNECTS THE RED SEA TO THE GULF OF ADEN</pattern>
+    <template>The Bab-el-Mandeb strait connects the Red Sea to the Gulf of Aden.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE STATUE OF LIBERTY LOCATED</pattern>
+    <template>The Statue of Liberty stands on Liberty Island in New York Harbor, United States.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE CONTAINS MOUNT EVEREST</pattern>
+    <template>Mount Everest is part of the Himalayan mountain range on the border between Nepal and China.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST OCEAN BY VOLUME</pattern>
+    <template>The Pacific Ocean holds the largest volume of water of any ocean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FAMOUS LANDMARK IN PARIS THAT IS AN IRON LATTICE TOWER</pattern>
+    <template>The Eiffel Tower is the iron lattice tower landmark in Paris, France.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE GREAT BARRIER REEF LOCATED</pattern>
+    <template>The Great Barrier Reef is off the northeastern coast of Australia in the Coral Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FAMOUS LANDMARK IN INDIA BUILT OF WHITE MARBLE AS A MAUSOLEUM</pattern>
+    <template>The Taj Mahal in Agra, India, is a white marble mausoleum built by Shah Jahan.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANCIENT LANDMARK IS LOCATED IN GIZA EGYPT</pattern>
+    <template>The Great Pyramids and the Great Sphinx are located on the Giza Plateau in Egypt.</template>
+  </category>
+  <category>
+    <pattern>WHICH LANDMARK IS A GIANT STONE STRUCTURE ON EASTER ISLAND</pattern>
+    <template>The Moai are giant stone statues on Easter Island, Chile.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SEA BY VOLUME</pattern>
+    <template>The Philippine Sea is also the largest sea by volume.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST MOUNTAIN IN SOUTH AMERICA</pattern>
+    <template>Aconcagua in Argentina is the tallest mountain in South America, at about 6,961 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN IS THE SMALLEST AND SHALLOWEST</pattern>
+    <template>The Arctic Ocean is the smallest and shallowest ocean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ISLAND IN THE WORLD BY LAND AREA</pattern>
+    <template>Greenland is the largest island in the world by land area. It covers about 2.16 million square kilometers and is not counted as a continent.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST ISLAND NATION IN THE WORLD BY LAND AREA</pattern>
+    <template>Nauru is the smallest island nation by land area. It covers roughly 21 square kilometers in the Pacific Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST ELEVATION MAJOR CITY IN THE WORLD</pattern>
+    <template>La Paz, Bolivia, is the highest-elevation major city in the world. Its urban area sits at roughly 3,600 to 4,100 meters above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH MAJOR AFRICAN CITY IS LOCATED ON THE NILE RIVER DELTA NEAR THE MEDITERRANEAN SEA</pattern>
+    <template>Cairo is located near the Nile River delta close to the Mediterranean Sea. It is the capital of Egypt and one of Africa's largest cities.</template>
+  </category>
+  <category>
+    <pattern>WHICH MAJOR CITY SITS AT THE MOUTH OF THE AMAZON RIVER</pattern>
+    <template>Belém sits near the mouth of the Amazon River in Brazil. It is the capital of Pará state.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TROPICAL RAINFOREST CLIMATE CLASSIFIED AS IN THE K PPEN SYSTEM</pattern>
+    <template>A tropical rainforest climate is classified as Af in the Köppen system. It has high temperatures and precipitation every month of the year.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE IS CHARACTERIZED BY HOT DRY SUMMERS AND MILD WET WINTERS</pattern>
+    <template>The Mediterranean climate is characterized by hot, dry summers and mild, wet winters. It is classified as Csa or Csb in the Köppen system.</template>
+  </category>
+  <category>
+    <pattern>WHERE DO TUNDRA CLIMATES TYPICALLY OCCUR</pattern>
+    <template>Tundra climates typically occur in high-latitude polar regions and at high elevations. They have very cold winters_tags and short, cool summers with low precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHAT DEFINES A DESERT CLIMATE</pattern>
+    <template>A desert climate is defined by very low precipitation throughout the year. It is classified as BWh (hot desert) or BWk (cold desert) in Köppen.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CLIMATE OF THE AMAZON BASIN</pattern>
+    <template>The Amazon Basin has a tropical rainforest climate. Temperatures are consistently warm and rainfall is abundant year-round.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLANDS MAKE UP THE COUNTRY OF JAPAN</pattern>
+    <template>Japan's main islands are Honshu, Hokkaido, Kyushu, and Shikoku. Thousands of smaller islands are also part of the country.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE TWO MAIN ISLANDS OF NEW ZEALAND</pattern>
+    <template>The two main islands of New Zealand are the North Island and the South Island. A smaller island, Stewart Island, lies to the south.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE COLDEST CLIMATE ZONE ON EARTH</pattern>
+    <template>The polar climate zone is the coldest on Earth. It includes ice-cap and tundra climates with year-round low temperatures.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLIMATE ZONE HAS DISTINCT WET AND DRY SEASONS AND IS FOUND NEAR THE EQUATOR</pattern>
+    <template>The tropical climate zone has distinct wet and dry seasons and lies near the equator. It includes tropical rainforest, monsoon, and savanna subtypes.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER CARRIES THE GREATEST VOLUME OF WATER BY DISCHARGE</pattern>
+    <template>The Amazon carries the greatest volume, discharging roughly 209,000 cubic meters per second into the Atlantic Ocean.</template>
+  </category>
+  <category>
+    <pattern>INTO WHICH BODY OF WATER DOES THE NILE RIVER EMPTY</pattern>
+    <template>The Nile empties into the Mediterranean Sea through its delta in Egypt.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO MAJOR RIVERS FLOW THROUGH IRAQ</pattern>
+    <template>The Tigris and Euphrates rivers flow through Iraq.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER IS THE CHIEF RIVER OF LONDON</pattern>
+    <template>The River Thames is the chief river of London.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER BY DISCHARGE IN EUROPE</pattern>
+    <template>The Volga is the largest river in Europe by discharge.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST TIME ZONES COUNTING ITS TERRITORIES</pattern>
+    <template>France has the most time zones when its overseas territories are counted, with 12.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE TIME ZONE USED IN THE EASTERN UNITED STATES</pattern>
+    <template>The eastern United States uses Eastern Time, which is UTC−5 in standard time and UTC−4 during daylight saving.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE MOST TIME ZONES BETWEEN THEM</pattern>
+    <template>France and Russia each span 12 time zones when overseas territories are included.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME ZONE OFFSET OF JAPAN</pattern>
+    <template>Japan uses Japan Standard Time, which is UTC+9, year-round.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS LAND BORDERS WITH THE MOST OTHER COUNTRIES</pattern>
+    <template>China and Russia each border 14 countries, the most of any country.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN ENCLAVE COUNTRY</pattern>
+    <template>An enclave country is entirely surrounded by the territory of another country; Lesotho, San Marino, and Vatican City are examples.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE FORMS THE TRADITIONAL BORDER BETWEEN EUROPE AND ASIA</pattern>
+    <template>The Ural Mountains form the traditional boundary between Europe and Asia.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAP PROJECTION IS COMMONLY USED FOR WORLD MAPS AND DISTORTS LAND AREA NEAR THE POLES</pattern>
+    <template>The Mercator projection is commonly used for world maps and greatly distorts land area near the poles.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE IMAGINARY LINE THAT CIRCLES EARTH AT 0 DEGREES LATITUDE CALLED</pattern>
+    <template>The equator is the imaginary line at 0 degrees latitude that circles Earth.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST LAND AREA IN THE WORLD</pattern>
+    <template>Russia has the most land area of any country in the world.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY SPANS THE MOST TIME ZONES</pattern>
+    <template>France spans the most time zones, largely due to its overseas territories.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COUNTRY IN SOUTH AMERICA BY AREA</pattern>
+    <template>Brazil is the largest country in South America by area.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE THREE MAIN TYPES OF FORESTS</pattern>
+    <template>The three main types of forests are tropical, temperate, and boreal (taiga).</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS THE LARGEST BY FLOW VOLUME IN THE WORLD</pattern>
+    <template>Inga Falls on the Congo River is considered the largest by flow volume, though it is a series of rapids rather than a single drop.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST DESERT IN THE WORLD</pattern>
+    <template>The Antarctic Plateau is the highest desert on Earth, with elevations averaging around 9,800 feet (3,000 meters).</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT COVERS PARTS OF SOUTHERN CALIFORNIA AND NEVADA</pattern>
+    <template>The Mojave Desert covers parts of southern California, Nevada, Arizona, and Utah.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS KNOWN FOR THE HIGHEST SAND DUNES IN THE WORLD</pattern>
+    <template>The Sahara contains some of the world's highest dunes, and the Atacama and Namib also have notably tall dunes, with the Namib's Dune 7 among the tallest.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE HOLDS THE LARGEST VOLUME OF FRESHWATER IN THE WORLD</pattern>
+    <template>Lake Baikal holds the largest volume of freshwater of any lake, containing roughly 20 percent of the world's unfrozen surface freshwater.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LAKE IN NORTH AMERICA</pattern>
+    <template>Lake Superior is the largest lake in North America by surface area.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE SALTIEST LARGE LAKE IN THE WORLD</pattern>
+    <template>The Dead Sea is among the saltiest large water bodies, and Lake Assal in Djibouti is also extremely saline; among lakes, the Dead Sea has one of the highest salinity levels.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST IN EUROPE</pattern>
+    <template>Lake Ladoga in Russia is the largest lake in Europe, covering about 6,700 square miles (17,700 square kilometers).</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST IN ASIA</pattern>
+    <template>The Caspian Sea is the largest lake in Asia, though it is often classified as a sea due to its size and salinity.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE LARGEST IN AUSTRALIA</pattern>
+    <template>Lake Eyre is the largest lake in Australia by area when filled, covering about 3,700 square miles (9,500 square kilometers).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST ACTIVE VOLCANO IN EUROPE</pattern>
+    <template>Mount Etna, on the Italian island of Sicily, is the highest active volcano in Europe at about 3,357 meters (11,014 feet). Its height changes with eruptions.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO CAUSED THE 1815 ERUPTION KNOWN AS THE YEAR WITHOUT A SUMMER</pattern>
+    <template>Mount Tambora in Indonesia erupted in 1815. It is the largest recorded volcanic eruption in history and caused global climate cooling in 1816.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST VOLCANO BY VOLUME</pattern>
+    <template>Mauna Loa on Hawaii's Big Island is the largest volcano by volume, at roughly 75,000 cubic kilometers. It is a shield volcano.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANIC ERUPTION DESTROYED THE ROMAN CITY OF POMPEII</pattern>
+    <template>Mount Vesuvius erupted in AD 79 and buried Pompeii and Herculaneum in ash and pyroclastic flows.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE VOLCANO THAT FORMS THE ISLAND OF HAWAII S SOUTHERNMOST ACTIVE VOLCANO AND WHERE IS ITS MAIN CALDERA</pattern>
+    <template>Kilauea is the southernmost active volcano on Hawaii's Big Island. Its summit caldera is located within Hawaii Volcanoes National Park.</template>
+  </category>
+  <category>
+    <pattern>WHICH ICELANDIC VOLCANO ERUPTED IN 2010 AND DISRUPTED EUROPEAN AIR TRAVEL</pattern>
+    <template>Eyjafjallajokull erupted in 2010, sending an ash cloud that grounded flights across Europe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST VOLCANO IN THE WORLD MEASURED FROM BASE TO SUMMIT</pattern>
+    <template>Mauna Kea in Hawaii is the tallest volcano from base to summit, reaching about 10,205 meters (33,500 feet) from the ocean floor. Its summit is 4,207 meters above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS RESPONSIBLE FOR THE 1883 ERUPTION THAT PRODUCED ONE OF THE LOUDEST SOUNDS IN RECORDED HISTORY</pattern>
+    <template>Krakatoa (Krakatau) in Indonesia erupted in 1883. The blast was heard thousands of kilometers away.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF VOLCANO IS CHARACTERIZED BY STEEP SIDES AND EXPLOSIVE ERUPTIONS OF VISCOUS LAVA</pattern>
+    <template>A stratovolcano, or composite volcano, has steep sides built from layers of lava, ash, and rock. It typically produces explosive eruptions.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST VOLCANOES</pattern>
+    <template>Indonesia has the most volcanoes of any country, with over 100 active ones. It sits along the Pacific Ring of Fire.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA DO SPAIN AND PORTUGAL SHARE</pattern>
+    <template>Spain and Portugal share the Iberian Peninsula. It is bordered by the Atlantic Ocean and the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE PENINSULA IN NORTHWESTERN NORTH AMERICA THAT INCLUDES THE STATE OF ALASKA</pattern>
+    <template>The Alaska Peninsula is in northwestern North America. It extends southwest from mainland Alaska toward the Aleutian Islands.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA IN EUROPE IS HOME TO NORWAY AND SWEDEN</pattern>
+    <template>The Scandinavian Peninsula is home to Norway and Sweden. It is bordered by the Norwegian Sea, the North Sea, and the Baltic Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT LIES BETWEEN THE ISLAND OF SICILY AND MAINLAND ITALY</pattern>
+    <template>The Strait of Messina lies between Sicily and mainland Italy's Calabria region. It is about 3 kilometers (2 miles) wide at its narrowest.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN ASIA IS BORDERED BY THE YELLOW SEA AND THE SEA OF JAPAN</pattern>
+    <template>The Korean Peninsula is bordered by the Yellow Sea to the west and the Sea of Japan to the east. It is home to North and South Korea.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES ENGLAND FROM FRANCE</pattern>
+    <template>The Strait of Dover separates England from France at the narrowest point of the English Channel. It is about 33 kilometers (21 miles) wide.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST FREESTANDING STRUCTURE IN THE WORLD</pattern>
+    <template>The Burj Khalifa in Dubai is the tallest freestanding structure in the world, standing about 828 meters (2,717 feet) tall. It was completed in 2010.</template>
+  </category>
+  <category>
+    <pattern>WHERE IS THE ANCIENT LANDMARK STONEHENGE LOCATED</pattern>
+    <template>Stonehenge is located in Wiltshire, England, on the Salisbury Plain. It is a prehistoric monument of large standing stones.</template>
+  </category>
+  <category>
+    <pattern>WHAT LANDMARK IN PARIS WAS ORIGINALLY INTENDED AS A TEMPORARY ENTRANCE ARCH FOR THE 1889 WORLD S FAIR</pattern>
+    <template>The Eiffel Tower was built as the entrance arch for the 1889 Exposition Universelle in Paris. It was meant to be temporary but was kept.</template>
+  </category>
+  <category>
+    <pattern>WHICH FAMOUS LANDMARK IN INDIA IS A LARGE WHITE MARBLE MAUSOLEUM BUILT BY AN EMPEROR FOR HIS WIFE</pattern>
+    <template>The Taj Mahal in Agra, India, is a white marble mausoleum built by Mughal emperor Shah Jahan for his wife Mumtaz Mahal. Construction was completed in 1653.</template>
+  </category>
+  <category>
+    <pattern>WHAT LANDMARK IN NEW YORK HARBOR WAS A GIFT FROM FRANCE AND DEDICATED IN 1886</pattern>
+    <template>The Statue of Liberty was a gift from France to the United States. It was dedicated in 1886 in New York Harbor.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA HAS THE HIGHEST SALT CONCENTRATION</pattern>
+    <template>The Dead Sea is a lake, but among true seas the Red Sea is often cited; the Dead Sea's salinity exceeds 30 percent.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN ABOVE SEA LEVEL</pattern>
+    <template>Mount Everest in the Himalayas rises to 8,849 meters above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST ISLAND COUNTRY BY LAND AREA</pattern>
+    <template>Nauru is the smallest island country, covering about 21 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN CONTAINS THE MID ATLANTIC RIDGE</pattern>
+    <template>The Atlantic Ocean contains the Mid-Atlantic Ridge, a divergent plate boundary running north to south.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA IS THE SALTIEST BODY OF WATER CONNECTED TO AN OCEAN</pattern>
+    <template>The Red Sea has some of the highest salinity among ocean-connected seas, around 40 parts per thousand.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY OCEANS ARE TRADITIONALLY RECOGNIZED</pattern>
+    <template>Five oceans are traditionally recognized: Pacific, Atlantic, Indian, Southern, and Arctic.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE WORLD S LARGEST ARCHIPELAGO BY NUMBER OF ISLANDS</pattern>
+    <template>Indonesia is the world's largest archipelago, with over 17,000 islands.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN CURRENT IS THE WARMEST AND STRONGEST</pattern>
+    <template>The Gulf Stream is among the strongest warm currents, carrying warm water from the Gulf of Mexico toward Europe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST LAND ELEVATION ON EARTH</pattern>
+    <template>The shore of the Dead Sea is the lowest land point, about 430 meters below sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN RANGE CONTAINS THE HIGHEST PEAK IN THE WORLD</pattern>
+    <template>The Himalayas contain Mount Everest, the highest peak.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CORAL REEF SYSTEM</pattern>
+    <template>The Great Barrier Reef off Australia is the largest coral reef system, spanning over 2,300 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND NATION LIES FARTHEST FROM ANY CONTINENT</pattern>
+    <template>New Zealand is often cited as among the most remote, but Hawaii is the most isolated major island chain, about 3,200 kilometers from the nearest continent.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE LARGEST IN THE WORLD BY POPULATION WITHIN ITS MUNICIPAL BOUNDARIES</pattern>
+    <template>Chongqing, China, is often cited as the largest city by municipal population, with more than 30 million residents in its administrative area.</template>
+  </category>
+  <category>
+    <pattern>WHICH CITY IS THE LARGEST IN INDIA BY POPULATION</pattern>
+    <template>Mumbai is the largest city in India by population, with more than 12 million residents in the city proper.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF CLIMATE DOES A TROPICAL RAINFOREST ZONE HAVE</pattern>
+    <template>Tropical rainforest climates have high temperatures year-round, abundant rainfall every month, and high humidity, typically with annual precipitation exceeding 200 centimeters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TUNDRA CLIMATE</pattern>
+    <template>A tundra climate is a cold climate where the warmest month stays below 10 degrees Celsius, so trees cannot grow and the ground is often frozen beneath the surface.</template>
+  </category>
+  <category>
+    <pattern>WHERE DO ARID DESERT CLIMATES TYPICALLY OCCUR</pattern>
+    <template>Arid desert climates typically occur around 30 degrees latitude in the subtropical high-pressure belts, as well as in continental interiors and rain-shadow regions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAIN CHARACTERISTIC OF A HUMID SUBTROPICAL CLIMATE</pattern>
+    <template>A humid subtropical climate has hot, humid summers sell and mild winters with year-round precipitation, typically found on the eastern sides of continents between 25 and 40 degrees latitude.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE K PPEN CLIMATE ZONES</pattern>
+    <template>The Köppen climate classification groups climates into five main types: tropical, dry, temperate, continental, and polar, each identified by a letter.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE IS FOUND IN THE AMAZON BASIN</pattern>
+    <template>The Amazon Basin has a tropical rainforest climate, with consistently high temperatures and heavy rainfall throughout the year.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH CAIRO AND IS THE PRIMARY WATER SOURCE FOR EGYPT</pattern>
+    <template>The Nile River flows through Cairo and is the primary water source for Egypt, supporting most of the country's population and agriculture.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH BAGHDAD</pattern>
+    <template>The Tigris River flows through Baghdad, the capital of Iraq.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES DOES RUSSIA SPAN</pattern>
+    <template>Russia spans 11 time zones, from UTC+2 to UTC+12. This makes it the country with the most time zones.</template>
+  </category>
+  <category>
+    <pattern>WHICH IMAGINARY LINE DIVIDES THE EARTH INTO EASTERN AND WESTERN HEMISPHERES</pattern>
+    <template>The Prime Meridian divides the Eastern and Western Hemispheres. It runs through Greenwich, England, at 0 degrees longitude.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY COUNTRY THAT BORDERS BOTH FRANCE AND BRAZIL</pattern>
+    <template>Brazil borders France via French Guiana. French Guiana is an overseas department of France, so France and Brazil share a border.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST COUNTRY IN THE WORLD BY LAND AREA</pattern>
+    <template>Vatican City is the smallest country by land area. It covers about 0.49 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LONGEST INTERNATIONAL BORDER IN THE WORLD</pattern>
+    <template>The longest international border is between the United States and Canada. It stretches about 8,891 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH TWO COUNTRIES SHARE THE LONGEST BORDER</pattern>
+    <template>The United States and Canada share the longest border. It is about 8,891 kilometers long.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST COUNTRY IN SOUTH AMERICA</pattern>
+    <template>Brazil is the largest country in South America. It covers about 47.3% of the continent.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMALLEST COUNTRY IN SOUTH AMERICA</pattern>
+    <template>Suriname is the smallest country in South America. It covers about 163,820 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS THE MOST COASTLINE</pattern>
+    <template>Canada has the longest coastline in the world. It stretches over 202,080 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN THE WORLD BY POPULATION</pattern>
+    <template>Tokyo is the largest city by population. It has about 37 million people in its metropolitan area.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY IS THE LARGEST IN THE WORLD BY POPULATION</pattern>
+    <template>India is the largest country by population. It surpassed China in 2023.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS THE DAINTREE RAINFOREST LOCATED</pattern>
+    <template>The Daintree Rainforest is located in Australia, in Queensland.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LARGEST TEMPERATE RAINFOREST IN NORTH AMERICA</pattern>
+    <template>The Pacific temperate rainforest, stretching along the coast from Alaska to California, is the largest temperate rainforest in North America.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS THE BIA OWIE A FOREST ONE OF THE LAST PRIMAEVAL FORESTS IN EUROPE</pattern>
+    <template>The Białowieża Forest straddles the border of Poland and Belarus.</template>
+  </category>
+  <category>
+    <pattern>WHICH CONTINENT CONTAINS THE CONGO BASIN RAINFOREST</pattern>
+    <template>The Congo Basin rainforest is located in Africa.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST WATERFALL BY WIDTH</pattern>
+    <template>Khone Phapheng Falls in Laos is often cited as the widest waterfall, though the classification depends on flow and definition.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS IGUAZU FALLS LOCATED</pattern>
+    <template>Iguazu Falls is located on the border of Argentina and Brazil.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COUNTRY IS VICTORIA FALLS LOCATED</pattern>
+    <template>Victoria Falls is located on the Zambezi River on the border of Zambia and Zimbabwe.</template>
+  </category>
+  <category>
+    <pattern>WHICH WATERFALL IS THE MOST POWERFUL BY FLOW RATE IN THE WORLD</pattern>
+    <template>Inga Falls on the Congo River has the highest flow rate of any waterfall, though it is a series of rapids rather than a single drop.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WATERFALL ON THE BORDER BETWEEN ARGENTINA AND BRAZIL</pattern>
+    <template>Iguazu Falls sits on the border between Argentina and Brazil.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT IS THE LARGEST COLD DESERT</pattern>
+    <template>Antarctica is the largest cold desert, as most of the continent receives very little precipitation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST RECORDED TEMPERATURE IN THE SAHARA DESERT</pattern>
+    <template>The Sahara's highest reliably recorded temperature is 58°C (136°F), reported at Al-Aziziyah, Libya in 1922.</template>
+  </category>
+  <category>
+    <pattern>WHICH DESERT LIES IN THE RAIN SHADOW OF THE HIMALAYAS</pattern>
+    <template>The Gobi Desert lies in the rain shadow of the Himalayas and other Central Asian ranges.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SAND SEA IN THE WORLD</pattern>
+    <template>The Rub' al Khali in the Arabian Peninsula is the largest continuous sand sea, covering over 600,000 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH AFRICAN DESERT IS HOME TO THE NAMIB S ANCIENT SAND DUNES</pattern>
+    <template>The Namib Desert in Namibia and Angola contains some of the world's oldest dunes, with sand dated to over a million years.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE FORMATION OF RAIN SHADOW DESERTS</pattern>
+    <template>Rain-shadow deserts form on the leeward side of mountain ranges when moist air rises, cools, and loses precipitation before descending dry.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAKE IS THE WORLD S LARGEST BY AREA IN CENTRAL AMERICA</pattern>
+    <template>Lake Nicaragua is the largest lake in Central America, covering about 8,264 square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A VOLCANIC CALDERA LAKE</pattern>
+    <template>A caldera lake forms in a large basin created when a volcano collapses after an eruption, as with Crater Lake in Oregon.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST VOLCANO ON EARTH BY VOLUME</pattern>
+    <template>Mauna Loa in Hawaii is the largest volcano by volume, exceeding 75,000 cubic kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TALLEST VOLCANO ON EARTH</pattern>
+    <template>Ojos del Salado on the Chile-Argentina border is the tallest volcano, rising about 6,893 meters.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO PRODUCED THE LARGEST KNOWN ERUPTION OF THE 20TH CENTURY</pattern>
+    <template>Novarupta in Alaska produced the largest 20th-century eruption in 1912, with a Volcanic Explosivity Index of 6.</template>
+  </category>
+  <category>
+    <pattern>WHICH VOLCANO IS THE MOST ACTIVE IN EUROPE</pattern>
+    <template>Mount Etna on Sicily is Europe's most active volcano, erupting frequently.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA EXTENDS SOUTH FROM MAINLAND MEXICO AND CONTAINS THE STATES OF YUCAT N CAMPECHE AND QUINTANA ROO</pattern>
+    <template>The Yucatán Peninsula. It separates the Gulf of Mexico from the Caribbean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH LARGE PENINSULA IN NORTHERN EUROPE IS SHARED BY NORWAY AND SWEDEN</pattern>
+    <template>The Scandinavian Peninsula. Its western coast borders the Norwegian Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NARROWEST STRAIT CONNECTING THE ATLANTIC OCEAN AND THE MEDITERRANEAN SEA</pattern>
+    <template>The Strait of Gibraltar. It lies between Spain and Morocco and is about 13 kilometers wide at its narrowest point.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES ASIA FROM NORTH AMERICA AND LINKS THE ARCTIC OCEAN TO THE BERING SEA</pattern>
+    <template>The Bering Strait. It lies between Russia and Alaska.</template>
+  </category>
+  <category>
+    <pattern>WHICH PENINSULA IN NORTHEAST ASIA IS BORDERED BY THE YELLOW SEA AND THE SEA OF JAPAN</pattern>
+    <template>The Korean Peninsula. It is divided between North Korea and South Korea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGE PENINSULA IN SOUTHWESTERN ASIA BETWEEN THE RED SEA AND THE PERSIAN GULF CALLED</pattern>
+    <template>The Arabian Peninsula. It includes countries such as Saudi Arabia, Yemen, and Oman.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT LIES BETWEEN THE ISLAND OF SRI LANKA AND MAINLAND INDIA</pattern>
+    <template>The Palk Strait. It connects the Bay of Bengal with the Gulf of Mannar.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA IN SOUTHEASTERN EUROPE LIES BETWEEN THE BLACK SEA HORROR AND THE AEGEAN SEA</pattern>
+    <template>The Balkan Peninsula. It is bordered by the Adriatic, Ionian, Aegean, and Black Seas.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES THE NORTH ISLAND AND SOUTH ISLAND OF NEW ZEALAND</pattern>
+    <template>Cook Strait. It connects the Tasman Sea and the Pacific Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT LIES BETWEEN SPAIN AND MOROCCO AND CONNECTS THE ATLANTIC OCEAN TO THE MEDITERRANEAN SEA</pattern>
+    <template>The Strait of Gibraltar. It is the only natural waterway between the two seas.</template>
+  </category>
+  <category>
+    <pattern>WHAT PENINSULA IN EASTERN CANADA LIES BETWEEN THE GULF OF ST LAWRENCE AND THE ATLANTIC OCEAN</pattern>
+    <template>The Nova Scotia peninsula. It is part of the province of Nova Scotia.</template>
+  </category>
+  <category>
+    <pattern>WHICH STRAIT SEPARATES THE ISLANDS OF SUMATRA AND JAVA IN INDONESIA</pattern>
+    <template>The Sunda Strait. It connects the Java Sea to the Indian Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEEPEST OCEAN IN THE WORLD</pattern>
+    <template>The Pacific Ocean. Its deepest point is the Challenger Deep in the Mariana Trench.</template>
+  </category>
+  <category>
+    <pattern>WHICH OCEAN LIES BETWEEN AFRICA ASIA AND AUSTRALIA</pattern>
+    <template>The Indian Ocean. It is the third largest ocean by area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SEA IN THE WORLD BY AREA</pattern>
+    <template>The Philippine Sea. It covers about 5.7 million square kilometers in the western Pacific.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SEA LOCATED BETWEEN EUROPE AND AFRICA</pattern>
+    <template>The Mediterranean Sea. It is connected to the Atlantic Ocean by the Strait of Gibraltar.</template>
+  </category>
+  <category>
+    <pattern>WHICH SEA LIES BETWEEN ITALY AND THE BALKAN PENINSULA</pattern>
+    <template>The Adriatic Sea. It is part of the Mediterranean Sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN THE ANDES AND IN THE WESTERN HEMISPHERE</pattern>
+    <template>Aconcagua, in Argentina's Mendoza Province, rises to about 6,961 meters (22,837 feet). It is the highest peak outside Asia.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST MOUNTAIN IN EUROPE BY THE COMMONLY USED CONTINENTAL DEFINITION</pattern>
+    <template>Mount Elbrus in Russia's Caucasus range is the highest peak in Europe at about 5,642 meters (18,510 feet). It is a dormant volcano with two summits.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN ANTARCTICA</pattern>
+    <template>Mount Vinson in the Sentinel Range of the Ellsworth Mountains is Antarctica's highest peak at about 4,892 meters (16,050 feet). It is one of the Seven Summits.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN THE WORLD WHEN MEASURED FROM BASE TO SUMMIT</pattern>
+    <template>Mauna Kea in Hawaii rises about 10,210 meters (33,500 feet) from its base on the ocean floor. Only about 4,207 meters (13,803 feet) of it stands above sea level.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE HIGHEST MOUNTAIN IN THE ROCKY MOUNTAINS</pattern>
+    <template>Mount Elbert in Colorado is the highest peak in the Rocky Mountains at 4,401 meters (14,440 feet). It is also the highest point in the state of Colorado.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOUNTAIN IS THE HIGHEST IN NEW ZEALAND</pattern>
+    <template>Aoraki / Mount Cook is New Zealand's highest peak at 3,724 meters (12,218 feet). It is in the Southern Alps on the South Island.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST POINT ON THE ISLAND OF HAWAII</pattern>
+    <template>Mauna Kea is the highest point in Hawaii at 4,207 meters (13,803 feet). It is a dormant shield volcano.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST PEAK IN THE CAUCASUS MOUNTAINS</pattern>
+    <template>Mount Elbrus is the highest peak in the Caucasus at about 5,642 meters (18,510 feet). Its two summits are both volcanic cones.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS THE LARGEST IN THE UNITED STATES EXCLUDING THE CONTIGUOUS MAINLAND</pattern>
+    <template>The island of Hawaii (the Big Island) is the largest island in the United States, at about 10,433 square kilometers. It is larger than any island in the contiguous states.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST POINT ON THE ISLAND OF SUMATRA</pattern>
+    <template>Mount Kerinci is the highest peak in Sumatra at about 3,805 meters (12,484 feet). It is an active volcano in the Bukit Barisan range.</template>
+  </category>
+  <category>
+    <pattern>WHICH ISLAND IS HOME TO THE WORLD S HIGHEST MOUNTAIN</pattern>
+    <template>New Guinea is the island containing Puncak Jaya, the highest mountain on any island. Puncak Jaya rises about 4,884 meters (16,024 feet) in Indonesia's Papua province.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST CITY IN THE WORLD BY POPULATION WITHIN CITY LIMITS</pattern>
+    <template>Tokyo is often cited as the largest city proper, with roughly 37 million residents in its prefecture. Shanghai and Delhi are also among the largest urban areas.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN SOUTH AMERICA</pattern>
+    <template>São Paulo, Brazil, is the most populous city in South America, with a metropolitan population exceeding 22 million. It is also one of the largest cities in the world.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST POPULOUS CITY IN NORTH AMERICA</pattern>
+    <template>Mexico City is the most populous city in North America, with a metropolitan population of over 21 million. It is also the largest metropolitan area in the Western Hemisphere.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST RIVER IN THE WORLD BY DISCHARGE VOLUME</pattern>
+    <template>The Amazon River has the largest discharge volume of any river, carrying roughly 209,000 cubic meters per second into the Atlantic Ocean.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER DRAINS THE LARGEST WATERSHED IN THE WORLD</pattern>
+    <template>The Amazon River drains the largest watershed, covering about 7 million square kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHICH RIVER FLOWS THROUGH MORE COUNTRIES THAN ANY OTHER</pattern>
+    <template>The Danube flows through ten countries—more than any other river—before emptying into the Black Sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TROPICAL RAINFOREST CLIMATE CALLED IN THE K PPEN CLASSIFICATION</pattern>
+    <template>A tropical rainforest climate is classified as Af in the Köppen system, with all months averaging above 18°C and high rainfall year-round.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE TYPE IS CHARACTERIZED BY HOT DRY SUMMERS AND MILD WET WINTERS</pattern>
+    <template>The Mediterranean climate (Csa/Csb) has hot, dry summers and mild, wet winters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE COLDEST CLIMATE ZONE ON EARTH CALLED</pattern>
+    <template>The polar climate (Köppen group E) includes tundra and ice cap climates and experiences average temperatures below 10°C in all months.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A RAIN SHADOW</pattern>
+    <template>A rain shadow is a dry region on the leeward side of a mountain range where descending air loses moisture, producing arid conditions.</template>
+  </category>
+  <category>
+    <pattern>WHAT CLIMATE ZONE LIES BETWEEN THE TROPICS AND THE POLAR REGIONS</pattern>
+    <template>The temperate zone lies between the tropics and polar regions, characterized by moderate seasonal temperature variation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE K PPEN CLIMATE CLASSIFICATION FOR A HOT DESERT</pattern>
+    <template>A hot desert climate is classified as BWh in the Köppen system.</template>
+  </category>
+  <category>
+    <pattern>HOW WIDE IS A TYPICAL TIME ZONE</pattern>
+    <template>A typical time zone spans 15 degrees of longitude, corresponding to one hour of Earth's 360-degree rotation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME DIFFERENCE BETWEEN UTC AND UTC 5 30</pattern>
+    <template>UTC+5:30 is five hours and thirty minutes ahead of UTC.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY SPANS THE MOST TIME ZONES BY COUNT</pattern>
+    <template>France spans the most time zones—12 or 13 depending on how territories are counted—because of its overseas territories.</template>
+  </category>
+  <category>
+    <pattern>WHY DO SOME COUNTRIES USE HALF HOUR TIME ZONES</pattern>
+    <template>Some countries use half-hour offsets for local geographic or political alignment, such as India (UTC+5:30) and Iran (UTC+3:30).</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE ONLY U S STATE WITH ITS OWN TIME ZONE SEPARATE FROM THE MAINLAND</pattern>
+    <template>Alaska has its own time zone (Alaska Time) distinct from the other mainland states, though Hawaii-Aleutian Time also covers Hawaii.</template>
+  </category>
+</aiml>

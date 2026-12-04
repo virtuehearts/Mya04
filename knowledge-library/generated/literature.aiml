@@ -1,0 +1,2808 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <!-- Generated training AIML — Mya04 Fact/QA expansion, domain literature. 701 categories. Generated 2026-12-02 by DeepSeek-V4.1-Flash via AMD TokenLab; cross-checked against the held-out eval (no overlap) and the seen set. NOT part of the AliceBot set; not loaded by the live demo.-->
+  <category>
+    <pattern>WHO WROTE THE NOVEL PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote Pride and Prejudice, first published in 1813.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS CHARLES DICKENS S NOVEL GREAT EXPECTATIONS FIRST PUBLISHED</pattern>
+    <template>Great Expectations was first published serially in 1860–1861 and as a complete novel in 1861.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WHALE THAT CAPTAIN AHAB HUNTS IN HERMAN MELVILLE S MOBY DICK</pattern>
+    <template>The whale is named Moby Dick, a white sperm whale.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE NARRATOR OF CHARLOTTE BRONT S NOVEL JANE EYRE</pattern>
+    <template>Jane Eyre herself narrates the novel in the first person.</template>
+  </category>
+  <category>
+    <pattern>WHICH RUSSIAN NOVEL BY LEO TOLSTOY OPENS WITH THE LINE ABOUT HAPPY AND UNHAPPY FAMILIES</pattern>
+    <template>Anna Karenina opens with 'Happy families are all alike; every unhappy family is unhappy in its own way.'</template>
+  </category>
+  <category>
+    <pattern>IN GEORGE ORWELL S NOVEL NINETEEN EIGHTY FOUR WHAT IS THE NAME OF THE RULING PARTY</pattern>
+    <template>The ruling party is called the Party, led by the figure Big Brother.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL THE GREAT GATSBY</pattern>
+    <template>F. Scott Fitzgerald wrote The Great Gatsby, published in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING SENTENCE OF CHARLES DICKENS S A TALE OF TWO CITIES</pattern>
+    <template>'It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM THE AENEID</pattern>
+    <template>The Roman poet Virgil wrote the Aeneid in the first century BCE.</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE WORDS SING O GODDESS THE ANGER OF ACHILLES</pattern>
+    <template>Homer's Iliad begins by invoking the muse to sing of Achilles' anger.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE HERO OF HOMER S ODYSSEY</pattern>
+    <template>The hero is Odysseus, king of Ithaca.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM PARADISE LOST</pattern>
+    <template>John Milton wrote Paradise Lost, first published in 1667.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT LANGUAGE WAS DANTE S DIVINE COMEDY ORIGINALLY WRITTEN</pattern>
+    <template>Dante wrote the Divine Comedy in Italian, specifically the Tuscan vernacular.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE THREE SECTIONS OF DANTE S DIVINE COMEDY</pattern>
+    <template>The three sections are Inferno, Purgatorio, and Paradiso, meaning Hell, Purgatory, and Paradise.</template>
+  </category>
+  <category>
+    <pattern>WHICH OLD ENGLISH EPIC POEM TELLS THE STORY OF A HERO WHO FIGHTS THE MONSTER GRENDEL</pattern>
+    <template>Beowulf tells the story of the Geatish hero Beowulf battling Grendel, Grendel's mother, and a dragon.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM THE FAERIE QUEENE</pattern>
+    <template>Edmund Spenser wrote The Faerie Queene, published in the 1590s.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE ESSAY COLLECTION KNOWN AS ESSAYS FIRST PUBLISHED IN 1580</pattern>
+    <template>Michel de Montaigne published his Essays in 1580, establishing the modern essay form.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK WALDEN ABOUT LIVING SIMPLY IN NATURE</pattern>
+    <template>Henry David Thoreau wrote Walden, published in 1854, describing his time at Walden Pond.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE SILENT SPRING THE 1962 BOOK ABOUT PESTICIDES</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962, warning about the effects of pesticides.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF FREDERICK DOUGLASS S 1845 AUTOBIOGRAPHY</pattern>
+    <template>It is titled Narrative of the Life of Frederick Douglass, an American Slave.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY SELF RELIANCE</pattern>
+    <template>Ralph Waldo Emerson wrote 'Self-Reliance,' published in 1841.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE A ROOM OF ONE S OWN AN ESSAY ON WOMEN AND WRITING</pattern>
+    <template>Virginia Woolf wrote A Room of One's Own, published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK THE SOULS OF BLACK FOLK</pattern>
+    <template>W. E. B. Du Bois wrote The Souls of Black Folk, published in 1903.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE ESSAY SHOOTING AN ELEPHANT</pattern>
+    <template>George Orwell wrote 'Shooting an Elephant,' published in 1936.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE MEMOIR THE DIARY OF A YOUNG GIRL</pattern>
+    <template>Anne Frank wrote The Diary of a Young Girl while hiding in Amsterdam during World War II.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POEM THE RAVEN</pattern>
+    <template>Edgar Allan Poe wrote 'The Raven,' published in 1845.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HAIKU S TRADITIONAL SYLLABLE STRUCTURE</pattern>
+    <template>A traditional haiku has three lines of five, seven, and five syllables.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM THE ODYSSEY</pattern>
+    <template>The 'Odyssey' is attributed to the ancient Greek poet Homer.</template>
+  </category>
+  <category>
+    <pattern>WHAT POETIC DEVICE REPEATS INITIAL CONSONANT SOUNDS IN NEARBY WORDS</pattern>
+    <template>Alliteration is the repetition of initial consonant sounds in nearby words.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE LEAVES OF GRASS</pattern>
+    <template>Walt Whitman wrote 'Leaves of Grass,' first published in 1855.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET S STANDARD LINE COUNT</pattern>
+    <template>A sonnet has 14 lines.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POEM THE WASTE LAND</pattern>
+    <template>T.S. Eliot wrote 'The Waste Land,' published in 1922.</template>
+  </category>
+  <category>
+    <pattern>WHICH ENGLISH POET WROTE PARADISE LOST</pattern>
+    <template>John Milton wrote 'Paradise Lost,' published in 1667.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE I KNOW WHY THE CAGED BIRD SINGS</pattern>
+    <template>Maya Angelou wrote 'I Know Why the Caged Bird Sings,' a 1969 memoir.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF MOBY DICK</pattern>
+    <template>Herman Melville wrote 'Moby-Dick,' published in 1851.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE TO KILL A MOCKINGBIRD</pattern>
+    <template>Harper Lee wrote 'To Kill a Mockingbird,' published in 1960.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE 1984</pattern>
+    <template>George Orwell wrote '1984,' published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE GREAT GATSBY</pattern>
+    <template>F. Scott Fitzgerald wrote 'The Great Gatsby,' published in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THINGS FALL APART</pattern>
+    <template>Chinua Achebe wrote 'Things Fall Apart,' published in 1958.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE OLD MAN AND THE SEA</pattern>
+    <template>Ernest Hemingway wrote 'The Old Man and the Sea,' published in 1952.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE CHARLIE AND THE CHOCOLATE FACTORY</pattern>
+    <template>Roald Dahl wrote 'Charlie and the Chocolate Factory,' published in 1964.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CAT IN THE HAT</pattern>
+    <template>Dr. Seuss (Theodor Geisel) wrote 'The Cat in the Hat,' published in 1957.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE CHARLOTTE S WEB</pattern>
+    <template>E.B. White wrote 'Charlotte's Web,' published in 1952.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE HARRY POTTER SERIES</pattern>
+    <template>J.K. Rowling wrote the 'Harry Potter' series, beginning with 'Harry Potter and the Philosopher's Stone' in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE ALICE S ADVENTURES IN WONDERLAND</pattern>
+    <template>Lewis Carroll wrote 'Alice's Adventures in Wonderland,' published in 1865.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE LITTLE PRINCE</pattern>
+    <template>Antoine de Saint-Exupéry wrote 'The Little Prince,' published in 1943.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE WHERE THE WILD THINGS ARE</pattern>
+    <template>Maurice Sendak wrote and illustrated 'Where the Wild Things Are,' published in 1963.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SONNETS DID WILLIAM SHAKESPEARE WRITE</pattern>
+    <template>Shakespeare wrote 154 sonnets, published in 1609.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH THEATER DID MANY OF SHAKESPEARE S PLAYS PREMIERE IN LONDON</pattern>
+    <template>The Globe Theatre, built in 1599, hosted many of Shakespeare's plays.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DANISH PRINCE AT THE CENTER OF HAMLET</pattern>
+    <template>The prince is Hamlet, whose father's ghost sets the tragedy in motion.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTERS ROSENCRANTZ AND GUILDENSTERN</pattern>
+    <template>They appear in Hamlet as courtiers and former friends of the prince.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE LAST WORDS SPOKEN BY JULIUS CAESAR IN SHAKESPEARE S PLAY</pattern>
+    <template>Caesar says 'Et tu, Brute? Then fall, Caesar.' in Act 3.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE COMEDY INCLUDES THE CHARACTER PUCK</pattern>
+    <template>Puck, a mischievous fairy, appears in A Midsummer Night's Dream.</template>
+  </category>
+  <category>
+    <pattern>IN MACBETH HOW MANY WITCHES APPEAR ON THE HEATH</pattern>
+    <template>Three witches, often called the Weird Sisters, open the play.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY BEGINS WITH THE LINE TWO HOUSEHOLDS BOTH ALIKE IN DIGNITY</pattern>
+    <template>Romeo and Juliet opens with that line in its prologue.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN AUTHOR WROTE THE ADVENTURES OF HUCKLEBERRY FINN</pattern>
+    <template>Mark Twain published The Adventures of Huckleberry Finn in 1884.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE REAL NAME OF THE AUTHOR KNOWN AS GEORGE ORWELL</pattern>
+    <template>George Orwell was the pen name of Eric Arthur Blair.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY MARY SHELLEY WAS FIRST PUBLISHED ANONYMOUSLY IN 1818</pattern>
+    <template>Frankenstein was published anonymously in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHICH RUSSIAN AUTHOR WROTE WAR AND PEACE</pattern>
+    <template>Leo Tolstoy wrote War and Peace, published between 1865 and 1869.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FANTASY REALM OF MIDDLE EARTH</pattern>
+    <template>J. R. R. Tolkien created Middle-earth in works including The Hobbit and The Lord of the Rings.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WIZARD WHO GUIDES FRODO IN THE LORD OF THE RINGS</pattern>
+    <template>Gandalf the Grey, later Gandalf the White, guides Frodo.</template>
+  </category>
+  <category>
+    <pattern>IN C S LEWIS S NARNIA SERIES WHICH BOOK WAS PUBLISHED FIRST</pattern>
+    <template>The Lion, the Witch and the Wardrobe was published first, in 1950.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EARTHSEA FANTASY SERIES</pattern>
+    <template>Ursula K. Le Guin wrote the Earthsea books, beginning with A Wizard of Earthsea in 1968.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY SERIES FEATURES THE CHARACTER KVOTHE</pattern>
+    <template>Kvothe is the protagonist of Patrick Rothfuss's The Kingkiller Chronicle.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL CONTINENT WHERE GAME OF THRONES TAKES PLACE</pattern>
+    <template>Most of the action occurs on the continent of Westeros.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ONCE AND FUTURE KING</pattern>
+    <template>T. H. White wrote The Once and Future King, a retelling of the King Arthur legend.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE DISCWORLD SERIES</pattern>
+    <template>Terry Pratchett created Discworld, beginning with The Colour of Magic in 1983.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SWORD CARRIED BY BILBO AND LATER FRODO IN THE LORD OF THE RINGS</pattern>
+    <template>The sword is Sting, an Elvish blade that glows near orcs.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CHRONICLES OF AMBER SERIES</pattern>
+    <template>Roger Zelazny wrote The Chronicles of Amber, beginning with Nine Princes in Amber in 1970.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE FANTASY NOVEL THE LAST UNICORN</pattern>
+    <template>Peter S. Beagle wrote The Last Unicorn, published in 1968.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE LOTTERY</pattern>
+    <template>Shirley Jackson wrote 'The Lottery,' published in The New Yorker in 1948.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PLOT TWIST AT THE END OF THE LOTTERY</pattern>
+    <template>The townspeople stone to death the woman who wins the annual lottery, revealing a ritual human sacrifice.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE GIFT OF THE MAGI</pattern>
+    <template>O. Henry (William Sydney Porter) wrote 'The Gift of the Magi,' published in 1905.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CENTRAL IRONY OF THE GIFT OF THE MAGI</pattern>
+    <template>Each spouse sells their most treasured possession to buy a gift for the other, rendering both gifts useless.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE YELLOW WALLPAPER</pattern>
+    <template>Charlotte Perkins Gilman wrote 'The Yellow Wallpaper,' published in 1892.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE DEAD THE FINAL STORY IN DUBLINERS</pattern>
+    <template>James Joyce wrote 'The Dead,' the concluding story of Dubliners (1914).</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE METAMORPHOSIS</pattern>
+    <template>Franz Kafka wrote 'The Metamorphosis' (Die Verwandlung), published in 1915.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE TELL TALE HEART</pattern>
+    <template>Edgar Allan Poe wrote 'The Tell-Tale Heart,' first published in 1843.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHO WAS THE TITAN PUNISHED TO HOLD UP THE SKY</pattern>
+    <template>Atlas was the titan condemned to hold up the sky (or heavens) for eternity.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHAT WAS PANDORA S BOX</pattern>
+    <template>A jar given to Pandora that, when opened, released all evils and sickness into the world, leaving only hope inside.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE NORSE TRICKSTER GOD</pattern>
+    <template>Loki was the Norse god known as a trickster and shape-shifter.</template>
+  </category>
+  <category>
+    <pattern>IN NORSE MYTHOLOGY WHAT IS RAGNAROK</pattern>
+    <template>Ragnarok is the prophesied series of events including a great battle that leads to the death of many gods and the destruction and rebirth of the world.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHO FLEW TOO CLOSE TO THE SUN ON WINGS OF FEATHERS AND WAX</pattern>
+    <template>Icarus, son of Daedalus, flew too near the sun, melting his wings and falling into the sea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RIVER STYX IN GREEK MYTHOLOGY</pattern>
+    <template>The Styx is a river of the underworld over which souls were ferried; oaths sworn by it were binding on the gods.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT IS ASSOCIATED WITH WRITERS SUCH AS WILLIAM WORDSWORTH AND SAMUEL TAYLOR COLERIDGE</pattern>
+    <template>Romanticism, which emphasized emotion, nature, and individualism and flourished in the late 18th and early 19th centuries.</template>
+  </category>
+  <category>
+    <pattern>WHAT YEAR IS COMMONLY CITED AS THE START OF THE ROMANTIC MOVEMENT IN ENGLISH LITERATURE</pattern>
+    <template>1798, the year Wordsworth and Coleridge published Lyrical Ballads.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEFINING FEATURE OF LITERARY REALISM</pattern>
+    <template>Realism seeks to depict everyday life and ordinary people accurately, without idealization or romantic embellishment.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS ASSOCIATED WITH ANDR BRETON AND THE EXPLORATION OF THE UNCONSCIOUS</pattern>
+    <template>Surrealism, launched with Breton's 1924 Surrealist Manifesto, drew on dreams and the unconscious.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CENTRAL AESTHETIC PRINCIPLE OF THE AESTHETIC MOVEMENT</pattern>
+    <template>Art for art's sake—the idea that art should be valued for beauty alone, not for moral or utilitarian purposes.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN LITERARY MOVEMENT OF THE 1950S INCLUDED WRITERS SUCH AS JACK KEROUAC AND ALLEN GINSBERG</pattern>
+    <template>The Beat movement (Beat Generation), known for spontaneous prose and countercultural themes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS STREAM OF CONSCIOUSNESS AS A LITERARY TECHNIQUE</pattern>
+    <template>A narrative technique that presents a character's continuous flow of thoughts and impressions, often without logical transitions.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT EMPHASIZED FRAGMENTED FORM AND REJECTED TRADITIONAL NARRATIVE CONVENTIONS IN THE EARLY 20TH CENTURY</pattern>
+    <template>Modernism, exemplified by works such as T.S. Eliot's The Waste Land and James Joyce's Ulysses.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS MAGICAL REALISM AS A LITERARY MODE</pattern>
+    <template>A mode in which supernatural or fantastical events are presented as ordinary within an otherwise realistic setting, associated with Latin American writers such as Gabriel García Márquez.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST NOBEL LAUREATE IN LITERATURE</pattern>
+    <template>Sully Prudhomme received the 1901 Nobel Prize in Literature, the award's first year. He was a French poet and essayist.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote the novel, published in 1967. He received the Nobel Prize in Literature in 1982.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY NOBEL PRIZES IN LITERATURE WERE AWARDED TO AUTHORS WHO DECLINED THE PRIZE</pattern>
+    <template>Two laureates declined the Nobel Prize in Literature: Boris Pasternak in 1958 and Jean-Paul Sartre in 1964. Sartre had consistently refused all official honors.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS ALSO A PRIME MINISTER OF THE UNITED KINGDOM</pattern>
+    <template>Winston Churchill received the 1953 Nobel Prize in Literature. He was awarded it for his historical and biographical writings and his oratory.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR DID TONI MORRISON WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Toni Morrison won the Nobel Prize in Literature in 1993. She was the first Black American woman to receive it.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE OLD MAN AND THE SEA</pattern>
+    <template>Ernest Hemingway wrote the novella, published in 1952. He received the Nobel Prize in Literature in 1954.</template>
+  </category>
+  <category>
+    <pattern>WHICH COUNTRY HAS PRODUCED THE MOST NOBEL LAUREATES IN LITERATURE</pattern>
+    <template>France has produced the most Nobel laureates in Literature, with roughly 15 or more laureates depending on how nationality is counted. This count includes authors born in France and those often identified as French.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE DEATH OF A SALESMAN</pattern>
+    <template>Arthur Miller wrote the play, which premiered in 1949. He received the Nobel Prize in Literature in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHICH POET RECEIVED THE NOBEL PRIZE IN LITERATURE IN 2011</pattern>
+    <template>Tomas Tranströmer, a Swedish poet, received the 2011 Nobel Prize in Literature. He was honored for his condensed, translucent imagery.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS AWARDED THE PRIZE WHILE IMPRISONED</pattern>
+    <template>Nobel laureate Liu Xiaobo was awarded the 2010 Nobel Prize in Literature while imprisoned in China. He was a writer and human rights activist.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY DEATH OF A SALESMAN</pattern>
+    <template>Arthur Miller wrote 'Death of a Salesman,' which premiered in 1949. It won the Pulitzer Prize for Drama in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY A STREETCAR NAMED DESIRE</pattern>
+    <template>Tennessee Williams wrote 'A Streetcar Named Desire,' which premiered in 1947 on Broadway. It won the Pulitzer Prize for Drama in 1948.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY WAITING FOR GODOT</pattern>
+    <template>Samuel Beckett wrote 'Waiting for Godot.' It premiered in Paris in 1953 as 'En attendant Godot.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY THE CHERRY ORCHARD</pattern>
+    <template>Anton Chekhov wrote 'The Cherry Orchard.' It premiered in 1904 at the Moscow Art Theatre.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY A RAISIN IN THE SUN</pattern>
+    <template>Lorraine Hansberry wrote 'A Raisin in the Sun.' It opened on Broadway in 1959 and won the New York Drama Critics' Circle Award.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY THE CRUCIBLE</pattern>
+    <template>Arthur Miller wrote 'The Crucible,' which premiered on Broadway in 1953. It is a dramatization of the Salem witch trials.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY PYGMALION</pattern>
+    <template>George Bernard Shaw wrote 'Pygmalion,' which premiered in 1913. Shaw received the Nobel Prize in Literature in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY WHO S AFRAID OF VIRGINIA WOOLF</pattern>
+    <template>Edward Albee wrote 'Who's Afraid of Virginia Woolf?' It premiered on Broadway in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS CONSIDERED THE FIRST SCIENCE FICTION NOVEL</pattern>
+    <template>Mary Shelley's 'Frankenstein,' published in 1818, is often considered the first science fiction novel. It combines scientific themes with speculative fiction.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL THE TIME MACHINE</pattern>
+    <template>H. G. Wells wrote 'The Time Machine,' published in 1895. It helped popularize the idea of time travel in fiction.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR CREATED THE FOUNDATION SERIES</pattern>
+    <template>Isaac Asimov created the Foundation series, which began with stories in the 1940s and the novel 'Foundation' in 1951. The series is set in a declining Galactic Empire.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR COINED THE TERM ROBOT</pattern>
+    <template>The term 'robot' was coined by Czech writer Karel Čapek in his 1920 play 'R.U.R.' It entered science fiction usage from there.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL FEATURES THE SUPERCOMPUTER HAL 9000</pattern>
+    <template>Arthur C. Clarke's '2001: A Space Odyssey' features the supercomputer HAL 9000. The novel was published in 1968.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL DUNE</pattern>
+    <template>Frank Herbert wrote 'Dune,' published in 1965. It won the inaugural Nebula Award for Best Novel.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL NEUROMANCER</pattern>
+    <template>William Gibson wrote 'Neuromancer,' published in 1984. It helped define the cyberpunk genre and won the Hugo, Nebula, and Philip K. Dick awards.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS CHARLES DICKENS S NOVEL A TALE OF TWO CITIES FIRST PUBLISHED</pattern>
+    <template>A Tale of Two Cities was first published in 1859.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST NOVEL IN HERMAN MELVILLE S MOBY DICK NARRATED BY</pattern>
+    <template>Moby-Dick is narrated by Ishmael, who opens the book with the line 'Call me Ishmael.'</template>
+  </category>
+  <category>
+    <pattern>WHICH BRONT SISTER WROTE WUTHERING HEIGHTS</pattern>
+    <template>Emily Brontë wrote Wuthering Heights, published in 1847 under the pen name Ellis Bell.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FAMILY AT THE CENTER OF JOHN STEINBECK S THE GRAPES OF WRATH</pattern>
+    <template>The Joad family is central to The Grapes of Wrath, published in 1939.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL THINGS FALL APART</pattern>
+    <template>Chinua Achebe wrote Things Fall Apart, published in 1958.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING SENTENCE OF LEO TOLSTOY S ANNA KARENINA</pattern>
+    <template>It begins: 'Happy families are all alike; every unhappy family is unhappy in its own way.'</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY GEORGE ORWELL INTRODUCED THE CONCEPT OF BIG BROTHER</pattern>
+    <template>Nineteen Eighty-Four, published in 1949, features the leader figure Big Brother.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM THE ILIAD</pattern>
+    <template>The Iliad is attributed to the ancient Greek poet Homer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST WORD OF HOMER S ODYSSEY IN THE ORIGINAL GREEK</pattern>
+    <template>The Odyssey opens with the word 'andra,' meaning 'man,' as in 'Tell me, O Muse, of the man...'</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE AENEID</pattern>
+    <template>Virgil, the Roman poet, wrote the Aeneid in the first century BCE.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING LINE OF VIRGIL S AENEID IN LATIN</pattern>
+    <template>It begins 'Arma virumque cano,' meaning 'I sing of arms and the man.'</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE INVOCATION OF MAN S FIRST DISOBEDIENCE</pattern>
+    <template>John Milton's Paradise Lost opens with 'Of Man's first disobedience.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM THE DIVINE COMEDY</pattern>
+    <template>Dante Alighieri wrote The Divine Comedy in the early 14th century.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION KNOWN AS ESSAYS FIRST PUBLISHED IN 1580</pattern>
+    <template>Michel de Montaigne published his Essays in 1580, establishing the essay form.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF HENRY DAVID THOREAU S BOOK ABOUT LIVING SIMPLY AT WALDEN POND</pattern>
+    <template>Thoreau's book is Walden, published in 1854.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK SILENT SPRING WHICH WARNED ABOUT PESTICIDE USE</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHO AUTHORED THE FEMININE MYSTIQUE</pattern>
+    <template>Betty Friedan wrote The Feminine Mystique, published in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHAT ESSAY BY GEORGE ORWELL DESCRIBES HIS EXPERIENCES SHOOTING AN ELEPHANT IN BURMA</pattern>
+    <template>'Shooting an Elephant' is Orwell's essay about his time as a colonial police officer in Burma.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK A ROOM OF ONE S OWN</pattern>
+    <template>Virginia Woolf wrote A Room of One's Own, published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHICH NONFICTION BOOK BY ANNE FRANK IS A DIARY WRITTEN DURING WORLD WAR II</pattern>
+    <template>The Diary of a Young Girl, also known as The Diary of Anne Frank, was written while she hid in Amsterdam.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POETRY COLLECTION LEAVES OF GRASS</pattern>
+    <template>Walt Whitman wrote 'Leaves of Grass.' He continued revising and expanding it throughout his life.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF HOMER S ILIAD IN ENGLISH TRANSLATION COMMONLY RENDERED AS</pattern>
+    <template>It is commonly rendered as 'Sing, goddess, of the wrath of Achilles.' The poem opens by invoking a muse to tell of Achilles' anger.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE WASTE LAND</pattern>
+    <template>T. S. Eliot wrote 'The Waste Land.' It was published in 1922.</template>
+  </category>
+  <category>
+    <pattern>WHAT POETIC FORM IS A SONNET</pattern>
+    <template>A sonnet is a 14-line poem, usually written in iambic pentameter. Common types include the Petrarchan and Shakespearean sonnet.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote 'One Hundred Years of Solitude.' It was published in Spanish in 1967.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF FRANKENSTEIN</pattern>
+    <template>Mary Shelley wrote 'Frankenstein.' It was first published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE HANDMAID S TALE</pattern>
+    <template>Margaret Atwood wrote 'The Handmaid's Tale.' It was published in 1985.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF WHERE THE WILD THINGS ARE</pattern>
+    <template>Maurice Sendak wrote and illustrated 'Where the Wild Things Are.' It was published in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE VERY HUNGRY CATERPILLAR</pattern>
+    <template>Eric Carle wrote and illustrated 'The Very Hungry Caterpillar.' It was published in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE MATILDA</pattern>
+    <template>Roald Dahl wrote 'Matilda.' It was published in 1988.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE LION THE WITCH AND THE WARDROBE</pattern>
+    <template>C. S. Lewis wrote 'The Lion, the Witch and the Wardrobe.' It was published in 1950.</template>
+  </category>
+  <category>
+    <pattern>WHAT AWARD IS GIVEN FOR THE BEST AMERICAN CHILDREN S PICTURE BOOK</pattern>
+    <template>The Caldecott Medal is awarded annually to the illustrator of the most distinguished American picture book for children. It is named after illustrator Randolph Caldecott.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE TALE OF PETER RABBIT</pattern>
+    <template>Beatrix Potter wrote and illustrated 'The Tale of Peter Rabbit.' It was first published privately in 1901.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE HARRY POTTER BOOK SERIES</pattern>
+    <template>J. K. Rowling wrote the 'Harry Potter' series. The first book, 'Harry Potter and the Philosopher's Stone,' was published in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ROAD NOT TAKEN</pattern>
+    <template>Robert Frost wrote 'The Road Not Taken.' It was published in 1916 in the collection 'Mountain Interval.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN EPIC POEM</pattern>
+    <template>An epic is a long narrative poem that recounts the deeds of a heroic figure. Examples include Homer's 'Odyssey' and Virgil's 'Aeneid.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING LINE OF HERMAN MELVILLE S MOBY DICK</pattern>
+    <template>It is 'Call me Ishmael.'</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY MARY SHELLEY FEATURES A SCIENTIST NAMED VICTOR FRANKENSTEIN</pattern>
+    <template>Frankenstein; or, The Modern Prometheus, published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAMEZE OF THE PROTAGONIST IN CHARLOTTE BRONT S JANE EYRE</pattern>
+    <template>The protagonist is Jane Eyre herself, a governess who marries Edward Rochester.</template>
+  </category>
+  <category>
+    <pattern>IN LEO TOLSTOY S WAR AND PEACE WHAT HISTORICAL EVENT FORMS THE NOVEL S BACKDROP</pattern>
+    <template>The Napoleonic Wars and Russia's invasion by France in 1812 form the backdrop.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF JANE AUSTEN S PRIDE AND PREJUDICE</pattern>
+    <template>It is 'It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING INVOCATION OF HOMER S ILIAD ABOUT</pattern>
+    <template>It asks the muse to sing of the wrath of Achilles.</template>
+  </category>
+  <category>
+    <pattern>IN JOHN MILTON S PARADISE LOST WHAT IS THE POEM S STATED PURPOSE</pattern>
+    <template>It aims to 'justify the ways of God to men' and narrates the fall of Adam and Eve.</template>
+  </category>
+  <category>
+    <pattern>WHO COMPOSED THE EPIC POEM THE DIVINE COMEDY</pattern>
+    <template>Dante Alighieri composed The Divine Comedy in the early 14th century.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE HERO IN THE ANGLO SAXON EPIC BEOWULF</pattern>
+    <template>The hero is Beowulf, a Geatish warrior who defeats the monster Grendel.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ANCIENT INDIAN EPIC THE MAHABHARATA</pattern>
+    <template>Tradition attributes the Mahabharata to the sage Vyasa.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION KNOWN AS ESSAYS 1580</pattern>
+    <template>Michel de Montaigne wrote the Essays, pioneering the essay form.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF HENRY DAVID THOREAU S BOOK ABOUT HIS TIME LIVING AT WALDEN POND</pattern>
+    <template>The book is Walden; or, Life in the Woods, published in 1854.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK SILENT SPRING</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHO AUTHORED THE PRINCE A POLITICAL TREATISE PUBLISHED IN 1532</pattern>
+    <template>Niccolò Machiavelli authored The Prince.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SUBJECT OF VIRGINIA WOOLF S ESSAY A ROOM OF ONE S OWN</pattern>
+    <template>It explores women and fiction, arguing that women need money and a room of their own to write.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY CIVIL DISOBEDIENCE</pattern>
+    <template>Henry David Thoreau wrote 'Civil Disobedience,' published in 1849.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY A MODEST PROPOSAL</pattern>
+    <template>Jonathan Swift wrote 'A Modest Proposal' in 1729.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF SIMONE DE BEAUVOIR S 1949 FEMINIST TREATISE</pattern>
+    <template>It is The Second Sex (Le Deuxième Sexe).</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POEM THE ROAD NOT TAKEN</pattern>
+    <template>Robert Frost wrote 'The Road Not Taken,' published in 1916 in his collection Mountain Interval.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HAIKU AND HOW MANY SYLLABLES DOES IT TRADITIONALLY HAVE</pattern>
+    <template>A haiku is a Japanese poetic form of three lines with a 5-7-5 syllable pattern, totaling seventeen syllables.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF HOMER S ILIAD IN THE STANDARD ENGLISH TRANSLATION BY ROBERT FAGLES</pattern>
+    <template>Fagles renders the opening as 'Rage—Goddess, sing the rage of Peleus' son Achilles.'</template>
+  </category>
+  <category>
+    <pattern>WHICH POET WROTE THE RAVEN</pattern>
+    <template>Edgar Allan Poe wrote 'The Raven,' published in 1845.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET AND HOW MANY LINES DOES IT HAVE</pattern>
+    <template>A sonnet is a fixed-form poem of fourteen lines, typically written in iambic pentameter.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POEM HOWL</pattern>
+    <template>Allen Ginsberg wrote 'Howl,' first read publicly in 1955 and published in 1956.</template>
+  </category>
+  <category>
+    <pattern>WHICH POET WROTE DO NOT GO GENTLE INTO THAT GOOD NIGHT</pattern>
+    <template>Dylan Thomas wrote that poem, addressed to his dying father, in 1951.</template>
+  </category>
+  <category>
+    <pattern>WHAT POETRY FORM IS CHARACTERIZED BY FOURTEEN LINES AND A SPECIFIC RHYME SCHEME FAMOUSLY USED BY SHAKESPEARE</pattern>
+    <template>The sonnet; Shakespeare's version uses three quatrains and a closing couplet.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN POET WROTE BECAUSE I COULD NOT STOP FOR DEATH</pattern>
+    <template>Emily Dickinson wrote 'Because I could not stop for Death.'</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE NOVEL PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote Pride and Prejudice, published in 1813.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE MOBY DICK</pattern>
+    <template>Herman Melville wrote Moby-Dick, published in 1851.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL TO KILL A MOCKINGBIRD</pattern>
+    <template>Harper Lee wrote To Kill a Mockingbird, published in 1960.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF 1984</pattern>
+    <template>George Orwell wrote 1984, published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHICH CHILDREN S BOOK FEATURES A SPIDER NAMED CHARLOTTE WHO BEFRIENDS A PIG NAMED WILBUR</pattern>
+    <template>Charlotte's Web by E. B. White features the spider Charlotte and the pig Wilbur.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYS DID WILLIAM SHAKESPEARE WRITE</pattern>
+    <template>Shakespeare wrote approximately 39 plays, including collaborations. The exact number varies because some plays are only partially attributed to him.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE THEATER ASSOCIATED WITH SHAKESPEARE IN LONDON</pattern>
+    <template>The Globe Theatre was built by Shakespeare's playing company in 1599. A modern reconstruction, Shakespeare's Globe, stands near the original site.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTER IAGO</pattern>
+    <template>Iago is the antagonist in Othello. He manipulates Othello into believing his wife Desdemona has been unfaithful.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH SHAKESPEARE PLAY DOES THE CHARACTER PUCK APPEAR</pattern>
+    <template>Puck appears in A Midsummer Night's Dream. He is a mischievous fairy known as Robin Goodfellow.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF SHAKESPEARE S SONNET 18</pattern>
+    <template>The first line is 'Shall I compare thee to a summer's day?' The sonnet is one of Shakespeare's most famous love poems.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY CONTAINS THE STAGE DIRECTION EXIT PURSUED BY A BEAR</pattern>
+    <template>The stage direction appears in The Winter's Tale. It occurs when Antigonus is chased off stage by a bear.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE CHARACTER SHERLOCK HOLMES</pattern>
+    <template>Sir Arthur Conan Doyle created Sherlock Holmes. The detective first appeared in the 1887 novel A Study in Scarlet.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL MOBY DICK</pattern>
+    <template>Herman Melville wrote Moby-Dick, published in 1851. The novel tells the story of Captain Ahab's hunt for the white whale.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR WROTE THE HOBBIT</pattern>
+    <template>J.R.R. Tolkien wrote The Hobbit, published in 1937. It is set in Middle-earth and precedes The Lord of the Rings.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY NOVEL A WIZARD OF EARTHSEA</pattern>
+    <template>Ursula K. Le Guin wrote A Wizard of Earthsea, published in 1968. It is the first book in the Earthsea series.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE FICTIONAL WORLD OF NARNIA</pattern>
+    <template>C.S. Lewis created Narnia. The first published book in the series is The Lion, the Witch and the Wardrobe (1950).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL CONTINENT WHERE MOST OF THE LORD OF THE RINGS TAKES PLACE</pattern>
+    <template>Most of The Lord of the Rings takes place in Middle-earth. Middle-earth is part of the larger fictional world of Arda.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL THE LEFT HAND OF DARKNESS</pattern>
+    <template>Ursula K. Le Guin wrote The Left Hand of Darkness, published in 1969. It is a science fiction novel set on the planet Gethen.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE DISCWORLD SERIES</pattern>
+    <template>Terry Pratchett wrote the Discworld series. The first novel, The Colour of Magic, was published in 1983.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL SCHOOL OF WITCHCRAFT AND WIZARDRY IN HARRY POTTER</pattern>
+    <template>The school is Hogwarts School of Witchcraft and Wizardry. It is located in Scotland and divided into four houses.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL FRANKENSTEIN</pattern>
+    <template>Mary Shelley wrote Frankenstein, published in 1818. The novel is often considered an early example of science fiction.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE FANTASY NOVEL THE LION THE WITCH AND THE WARDROBE</pattern>
+    <template>C.S. Lewis wrote The Lion, the Witch and the Wardrobe, published in 1950. It is the first book in the Chronicles of Narnia series.</template>
+  </category>
+  <category>
+    <pattern>WHICH OF SHAKESPEARE S PLAYS IS THE LONGEST</pattern>
+    <template>Hamlet is generally considered Shakespeare's longest play. It contains over 4,000 lines.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE CHARACTER CONAN THE BARBARIAN</pattern>
+    <template>Robert E. Howard created Conan the Barbarian. The character first appeared in the 1932 story 'The Phoenix on the Sword'.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE PROTAGONIST IN JAMES JOYCE S SHORT STORY ARABY</pattern>
+    <template>The protagonist is an unnamed young boy; the story is narrated in first person.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY ERNEST HEMINGWAY FEATURES A CHARACTER NAMED NICK ADAMS AND IS SET IN MICHIGAN</pattern>
+    <template>'Big Two-Hearted River' features Nick Adams and is set in Michigan.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CENTRAL THEME OF FLANNERY O CONNOR S SHORT STORY A GOOD MAN IS HARD TO FIND</pattern>
+    <template>The story explores themes of grace, redemption, and moral decay through a family's encounter with an escaped convict.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY COLLECTION DUBLINERS</pattern>
+    <template>James Joyce wrote 'Dubliners,' published in 1914.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH SHORT STORY DOES A CHARACTER NAMED MISS BRILL APPEAR</pattern>
+    <template>Miss Brill is the protagonist of the short story 'Miss Brill' by Katherine Mansfield.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SHORT STORY BY CHARLOTTE PERKINS GILMAN ABOUT A WOMAN S MENTAL BREAKDOWN</pattern>
+    <template>The story is 'The Yellow Wallpaper,' published in 1892.</template>
+  </category>
+  <category>
+    <pattern>WHICH MYTHOLOGICAL FIGURE IS KNOWN FOR FLYING TOO CLOSE TO THE SUN ON WINGS OF FEATHERS AND WAX</pattern>
+    <template>Icarus is the figure who flew too close to the sun, causing his wings to melt.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHO IS THE GOD OF THE SEA</pattern>
+    <template>Poseidon is the god of the sea in Greek mythology.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE NORSE GOD OF THUNDER</pattern>
+    <template>Thor is the Norse god of thunder.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY WORK RETELLS THE MYTH OF ORPHEUS AND EURYDICE IN A MODERN SETTING</pattern>
+    <template>Jean Cocteau's play 'The Infernal Machine' retells the myth of Orpheus and Eurydice in a modern setting.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE ODYSSEY</pattern>
+    <template>Homer is traditionally credited as the author of 'The Odyssey.'</template>
+  </category>
+  <category>
+    <pattern>IN MYTHOLOGY WHAT IS THE NAME OF THE BOATMAN WHO FERRIES SOULS ACROSS THE RIVER STYX</pattern>
+    <template>Charon is the boatman who ferries souls across the river Styx.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS ASSOCIATED WITH WRITERS LIKE VIRGINIA WOOLF AND JAMES JOYCE</pattern>
+    <template>Modernism is the literary movement associated with Virginia Woolf and James Joyce.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEFINING CHARACTERISTIC OF THE LITERARY MOVEMENT KNOWN AS ROMANTICISM</pattern>
+    <template>Romanticism emphasizes emotion, individualism, and nature, often reacting against Neoclassicism.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN LITERARY MOVEMENT OF THE 1950S INCLUDED WRITERS LIKE JACK KEROUAC AND ALLEN GINSBERG</pattern>
+    <template>The Beat Generation is the literary movement that included Jack Kerouac and Allen Ginsberg.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LITERARY MOVEMENT THAT SOUGHT TO CAPTURE THE FRAGMENTED EXPERIENCE OF MODERN LIFE THROUGH TECHNIQUES LIKE STREAM OF CONSCIOUSNESS</pattern>
+    <template>Modernism is the literary movement that used stream of consciousness to capture fragmented modern experience.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS CHARACTERIZED BY A FOCUS ON THE ABSURD AND A REJECTION OF TRADITIONAL PLOT STRUCTURE EXEMPLIFIED BY SAMUEL BECKETT S WAITING FOR GODOT</pattern>
+    <template>The Theatre of the Absurd is the movement exemplified by Beckett's 'Waiting for Godot.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PRIMARY GOAL OF THE LITERARY MOVEMENT KNOWN AS NATURALISM</pattern>
+    <template>Naturalism aims to depict life with scientific objectivity, often showing characters shaped by environment and heredity.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE NECKLACE</pattern>
+    <template>Guy de Maupassant wrote 'The Necklace.'</template>
+  </category>
+  <category>
+    <pattern>IN HINDU MYTHOLOGY WHO IS THE GOD OF DESTRUCTION AND TRANSFORMATION</pattern>
+    <template>Shiva is the Hindu god of destruction and transformation.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS ASSOCIATED WITH THE SLOGAN ART FOR ART S SAKE</pattern>
+    <template>Aestheticism is associated with the slogan 'art for art's sake.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SHORT STORY BY WASHINGTON IRVING THAT FEATURES THE CHARACTER ICHABOD CRANE</pattern>
+    <template>'The Legend of Sleepy Hollow' features Ichabod Crane.</template>
+  </category>
+  <category>
+    <pattern>IN EGYPTIAN MYTHOLOGY WHO IS THE GOD OF THE AFTERLIFE AND UNDERWORLD</pattern>
+    <template>Osiris is the god of the afterlife and underworld in Egyptian mythology.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST WOMAN TO WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Selma Lagerlöf won it in 1909. She was also the first woman to win any Nobel Prize other than the Peace Prize.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE PLAY THE CHERRY ORCHARD</pattern>
+    <template>Anton Chekhov wrote 'The Cherry Orchard' in 1903. He received the Nobel Prize in Literature in 1909.</template>
+  </category>
+  <category>
+    <pattern>WHY WAS THE 2018 NOBEL PRIZE IN LITERATURE POSTPONED</pattern>
+    <template>It was postponed due to a sexual assault and financial scandal within the Swedish Academy. The 2018 prize was awarded in 2019 alongside the 2019 prize.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST NOBEL LAUREATE IN LITERATURE TO DECLINE THE PRIZE</pattern>
+    <template>Boris Pasternak declined the 1958 prize under pressure from Soviet authorities. He had accepted it initially before being forced to refuse.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE YOUNGEST PERSON TO WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Rudyard Kipling won in 1907 at age 41. He remains the youngest literature laureate.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS ALSO A PHILOSOPHER KNOWN FOR EXISTENTIALISM AND DECLINED THE PRIZE</pattern>
+    <template>Jean-Paul Sartre declined the 1964 Nobel Prize in Literature. He had previously stated he would refuse such honors.</template>
+  </category>
+  <category>
+    <pattern>WHO WON THE NOBEL PRIZE IN LITERATURE IN 2016</pattern>
+    <template>Bob Dylan won the 2016 prize for his songwriting. He was the first musician to receive the literature award.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE DEATH OF A SALESMAN AND WON THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Arthur Miller wrote 'Death of a Salesman' in 1949. He did not win the Nobel Prize; the Nobel laureate playwright among Americans of that era was Eugene O'Neill.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE WASTE LAND</pattern>
+    <template>T.S. Eliot wrote 'The Waste Land' in 1922. He received the Nobel Prize in Literature in 1948.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST AFRICAN TO WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Wole Soyinka won in 1986. He was the first African laureate honored while the prize was awarded to a writer from sub-Saharan Africa.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WON THE NOBEL PRIZE IN LITERATURE IN 1925 AND WROTE PYGMALION</pattern>
+    <template>George Bernard Shaw won the 1925 Nobel Prize in Literature. He wrote 'Pygmalion' in 1912.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY A DOLL S HOUSE</pattern>
+    <template>Henrik Ibsen wrote 'A Doll's House', premiered in 1879. It is a foundational work of realist drama.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE THE IMPORTANCE OF BEING EARNEST</pattern>
+    <template>Oscar Wilde wrote 'The Importance of Being Earnest', first performed in 1895. It is a comic satire of Victorian manners.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANCIENT GREEK PLAYWRIGHT WROTE OEDIPUS REX</pattern>
+    <template>Sophocles wrote 'Oedipus Rex', likely first performed around 429 BCE. It is one of his three Theban plays.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY HAMLET</pattern>
+    <template>William Shakespeare wrote 'Hamlet', believed composed around 1600. It is one of his most performed tragedies.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE THE CRUCIBLE</pattern>
+    <template>Arthur Miller wrote 'The Crucible', premiered in 1953. It dramatizes the Salem witch trials as an allegory of McCarthyism.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT IS KNOWN FOR THE THEATRE OF THE ABSURD WORK THE BALD SOPRANO</pattern>
+    <template>Eugène Ionesco wrote 'The Bald Soprano', premiered in 1950. It is a landmark of the Theatre of the Absurd.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE LEFT HAND OF DARKNESS</pattern>
+    <template>Ursula K. Le Guin wrote 'The Left Hand of Darkness', published in 1969. It won both the Hugo and Nebula awards.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL BY MARY SHELLEY IS OFTEN CONSIDERED THE FIRST SCIENCE FICTION NOVEL</pattern>
+    <template>'Frankenstein' (1818) is often cited as an early or the first science fiction novel. It explores creation through science and its consequences.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE NEUROMANCER AND POPULARIZED THE TERM CYBERSPACE</pattern>
+    <template>William Gibson wrote 'Neuromancer', published in 1984. It won the Hugo, Nebula, and Philip K. Dick awards and helped define cyberpunk.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING SENTENCE OF HERMAN MELVILLE S MOBY DICK</pattern>
+    <template>It is 'Call me Ishmael.'</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE NOVEL MRS DALLOWAY</pattern>
+    <template>Virginia Woolf wrote Mrs Dalloway, published in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHAT FICTIONAL ENGLISH VILLAGE IS THE SETTING OF GEORGE ELIOT S MIDDLEMARCH</pattern>
+    <template>Middlemarch is set in the fictional town of Middlemarch in the English Midlands.</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE WORDS SING GODDESS OF THE RAGE OF ACHILLES</pattern>
+    <template>Homer's Iliad begins with that invocation.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE EPIC POEM PARADISE LOST</pattern>
+    <template>John Milton wrote Paradise Lost, first published in 1667.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH EPIC POEM DOES THE HERO ODYSSEUS RETURN HOME TO ITHACA</pattern>
+    <template>The Odyssey, attributed to Homer, recounts Odysseus's return to Ithaca.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE OLD ENGLISH EPIC POEM ABOUT A GEATISH WARRIOR WHO FIGHTS MONSTERS</pattern>
+    <template>Beowulf is the Old English epic about the Geatish warrior Beowulf.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE ESSAY CIVIL DISOBEDIENCE</pattern>
+    <template>Henry David Thoreau wrote 'Civil Disobedience,' published in 1849.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK THE FEMININE MYSTIQUE</pattern>
+    <template>Betty Friedan wrote The Feminine Mystique, published in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK SILENT SPRING</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE ESSAY A MODEST PROPOSAL</pattern>
+    <template>Jonathan Swift wrote 'A Modest Proposal,' published in 1729.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION MEMOIR THE DIARY OF A YOUNG GIRL</pattern>
+    <template>Anne Frank wrote The Diary of a Young Girl, also known as The Diary of Anne Frank.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE NONFICTION BOOK A ROOM OF ONE S OWN</pattern>
+    <template>Virginia Woolf wrote A Room of One's Own, published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL JANE EYRE</pattern>
+    <template>Charlotte Brontë wrote Jane Eyre, published in 1847.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK THE PRINCE</pattern>
+    <template>Niccolò Machiavelli wrote The Prince, completed in 1513.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION KNOWN AS THE FEDERALIST PAPERS</pattern>
+    <template>Alexander Hamilton, James Madison, and John Jay wrote The Federalist Papers under the pseudonym Publius.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE EPIC POEM THE FAERIE QUEENE</pattern>
+    <template>Edmund Spenser wrote The Faerie Queene, published in the 1590s.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HAIKU S TRADITIONAL LINE AND SYLLABLE STRUCTURE</pattern>
+    <template>A traditional haiku has three lines with a 5-7-5 syllable pattern, often focused on nature.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF HOMER S ODYSSEY IN ENGLISH TRANSLATION COMMONLY RENDERED AS</pattern>
+    <template>It is commonly rendered as 'Tell me, O muse, of that ingenious hero who travelled far and wide.'</template>
+  </category>
+  <category>
+    <pattern>WHAT POETIC FORM DID WILLIAM SHAKESPEARE POPULARIZE IN HIS SONNETS</pattern>
+    <template>Shakespeare used the English sonnet form, now called the Shakespearean sonnet, with three quatrains and a concluding couplet.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE POEM THE TYGER</pattern>
+    <template>William Blake wrote 'The Tyger,' published in his 1794 collection Songs of Experience.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote 'Pride and Prejudice,' published in 1813.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE NINETEEN EIGHTY FOUR</pattern>
+    <template>George Orwell wrote 'Nineteen Eighty-Four,' published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE JANE EYRE</pattern>
+    <template>Charlotte Brontë wrote 'Jane Eyre,' published in 1847 under the pen name Currer Bell.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL SCHOOL ATTENDED BY HARRY POTTER</pattern>
+    <template>Harry Potter attends Hogwarts School of Witchcraft and Wizardry.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH YEAR WAS WILLIAM SHAKESPEARE BAPTIZED</pattern>
+    <template>William Shakespeare was baptized on April 26, 1564, in Stratford-upon-Avon.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE THEATER ASSOCIATED WITH SHAKESPEARE S ACTING COMPANY</pattern>
+    <template>The Globe Theatre was built by Shakespeare's playing company in 1599.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTER LADY MACBETH</pattern>
+    <template>Lady Macbeth appears in William Shakespeare's tragedy Macbeth.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYS DID SHAKESPEARE WRITE</pattern>
+    <template>Shakespeare wrote approximately 39 plays, including collaborations.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY INCLUDES THE PHRASE ALL THE WORLD S A STAGE</pattern>
+    <template>The phrase appears in Shakespeare's comedy As You Like It.</template>
+  </category>
+  <category>
+    <pattern>WHICH CHARLES DICKENS NOVEL FEATURES THE CHARACTER EBENEZER SCROOGE</pattern>
+    <template>Ebenezer Scrooge is the protagonist of Charles Dickens's A Christmas Carol.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY NOVEL THE HOBBIT</pattern>
+    <template>J.R.R. Tolkien wrote The Hobbit, published in 1937.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH YEAR WAS THE LORD OF THE RINGS FIRST PUBLISHED</pattern>
+    <template>The Lord of the Rings was first published in 1954–1955 in three volumes.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE CHRONICLES OF NARNIA SERIES</pattern>
+    <template>C.S. Lewis wrote the Chronicles of Narnia series.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE PRIMARY PROTAGONIST IN J K ROWLING S HARRY POTTER SERIES</pattern>
+    <template>The primary protagonist is Harry Potter, a young wizard.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE REALM OF EARTHSEA</pattern>
+    <template>Ursula K. Le Guin created the realm of Earthsea in her Earthsea series.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL THE NAME OF THE WIND</pattern>
+    <template>Patrick Rothfuss wrote The Name of the Wind, published in 2007.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL CONTINENT WHERE MOST OF A SONG OF ICE AND FIRE TAKES PLACE</pattern>
+    <template>Most of A Song of Ice and Fire takes place on the continent of Westeros.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTERS OBERON AND TITANIA</pattern>
+    <template>Oberon and Titania appear in Shakespeare's A Midsummer Night's Dream.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY SERIES FEATURES THE CHARACTER RAND AL THOR</pattern>
+    <template>Rand al'Thor is a central character in Robert Jordan's The Wheel of Time series.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF THE FIRST BOOK IN THE HARRY POTTER SERIES</pattern>
+    <template>The first book is Harry Potter and the Philosopher's Stone, released in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY DOCTOR FAUSTUS</pattern>
+    <template>Christopher Marlowe wrote the play Doctor Faustus.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY HERMAN MELVILLE FEATURES CAPTAIN AHAB</pattern>
+    <template>Captain Ahab appears in Herman Melville's Moby-Dick.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE FANTASY NOVEL AMERICAN GODS</pattern>
+    <template>Neil Gaiman wrote American Gods, published in 2001.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE GIFT OF THE MAGI</pattern>
+    <template>O. Henry wrote 'The Gift of the Magi,' first published in 1905. It tells of a young couple who each sell a treasured possession to buy a gift for the other.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHORT STORY BY SHIRLEY JACKSON DESCRIBES A VILLAGE S ANNUAL RITUAL STONING</pattern>
+    <template>'The Lottery' by Shirley Jackson, published in 1948, depicts a small town carrying out a ritual annual stoning. Its reception generated widespread reader mail and controversy.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY OPENS WITH THE LINE THE THOUSAND INJURIES OF FORTUNATO I HAD BORNE AS I BEST COULD</pattern>
+    <template>'The Cask of Amontillado' by Edgar Allan Poe, published in 1846. The line introduces the narrator Montresor's account of revenge.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FINAL LONGEST STORY IN JAMES JOYCE S DUBLINERS</pattern>
+    <template>'The Dead' is the final and longest story in 'Dubliners.' It concerns a holiday party in Dublin and ends with Gabriel Conroy's reflection in the snow.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE LADY WITH THE DOG</pattern>
+    <template>Anton Chekhov wrote 'The Lady with the Dog,' published in 1899. It describes an adulterous affair between a Moscow banker and a woman he meets in Yalta.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY CHARLOTTE PERKINS GILMAN IS NARRATED BY A WOMAN CONFINED TO A ROOM WITH YELLOW WALLPAPER</pattern>
+    <template>'The Yellow Wallpaper,' published in 1892, is narrated by a woman undergoing a 'rest cure.' The story depicts her psychological decline and fixation on the wallpaper.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE GREEK GODDESS OF WISDOM AND STRATEGIC WARFARE</pattern>
+    <template>Athena was the Greek goddess of wisdom, craft, and strategic warfare. Her symbols include the owl and the olive tree, and Athens was named for her.</template>
+  </category>
+  <category>
+    <pattern>IN NORSE MYTHOLOGY WHAT IS THE NAME OF THOR S HAMMER</pattern>
+    <template>Thor's hammer is named Mjölnir. It is described as one of the most powerful weapons in Norse myth, capable of returning to Thor's hand when thrown.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE UNDERWORLD OF GREEK MYTHOLOGY CALLED WHERE HADES RULES</pattern>
+    <template>Hades is both the name of the god of the dead and the underworld realm he rules. The realm is also called the House of Hades, and it includes regions such as Tartarus and Elysium.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTH WHO FLEW TOO CLOSE TO THE SUN ON WINGS OF FEATHERS AND WAX</pattern>
+    <template>Icarus, son of the craftsman Daedalus, flew too near the sun despite warnings. The wax in his wings melted, and he fell into the sea.</template>
+  </category>
+  <category>
+    <pattern>WHICH MYTHOLOGICAL FIGURE MUST ROLL A BOULDER UP A HILL FOR ETERNITY</pattern>
+    <template>Sisyphus, king of Corinth, was punished in Tartarus by being forced to roll a boulder up a hill. Each time he neared the top, the boulder rolled back down.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE NORSE GOD OF THE DEAD AND RULER OF HEL</pattern>
+    <template>Hel is the Norse goddess who rules over the realm of the dead that shares her name. She is a daughter of Loki and is described as half living and half dead in appearance.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE GREEK MYTH OF ORPHEUS AND EURYDICE ABOUT</pattern>
+    <template>Orpheus, a legendary musician, descended into the underworld to retrieve his wife Eurydice. He was allowed to lead her out on the condition he not look back, but he did, and she was lost to him.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT WAS LED BY ANDR BRETON AND EMPHASIZED THE UNCONSCIOUS MIND</pattern>
+    <template>Surrealism was founded by André Breton with his 1924 'Manifeste du surréalisme.' It drew on dream imagery and automatism to access the unconscious.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE EARLY 20TH CENTURY MOVEMENT IN ART AND LITERATURE THAT CELEBRATED SPEED AND TECHNOLOGY</pattern>
+    <template>Futurism was launched by Filippo Tommaso Marinetti's 1909 manifesto. It celebrated speed, machines, and modernity and influenced literature through experimental forms.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT EMPHASIZED OBJECTIVE SLICE OF LIFE DEPICTION OF ORDINARY LIFE AND IS ASSOCIATED WITH MILE ZOLA</pattern>
+    <template>Naturalism, associated with Zola, applied determinist and scientific ideas to fiction. It depicted ordinary people shaped by heredity and environment.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LITERARY MOVEMENT KNOWN AS THE LOST GENERATION ASSOCIATED WITH</pattern>
+    <template>The 'Lost Generation' refers to American writers such as Hemingway, Fitzgerald, and Gertrude Stein's circle who came of age during World War I. The term, popularized by Stein, reflects their disillusionment with postwar values.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE NOVEL ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote 'One Hundred Years of Solitude,' published in 1967. He received the Nobel Prize in Literature in 1982.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY NOBEL PRIZES IN LITERATURE HAVE BEEN AWARDED TO WRITERS PRIMARILY WORKING IN THE FRENCH LANGUAGE</pattern>
+    <template>French-language writers have won the Nobel Prize in Literature more than any other language except English. The French Academy and Paris literary culture have produced a large share of laureates.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS ALSO A PROMINENT PHILOSOPHER AND WROTE THE STRANGER</pattern>
+    <template>Albert Camus wrote 'The Stranger' (L'Étranger rev 194 Bry). He won the Nobel Prize in Literature in 1957.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE LAUREATE WAS A PLAYWRIGHT KNOWN FOR THE CHERRY ORCHARD AND THE SEAGULL</pattern>
+    <template>Anton Chekhov did not win the Nobel Prize; the Nobel laureate playwright known for those works is Anton Chekhov? No—correct: The playwright known for 'The Seagull' and 'The Cherry Orchard' is Anton Chekhov, who did not receive the Nobel Prize in Literature. The playwright laureate known for those works is not Chekhov. Eugene O'Neill, a Nobel laureate, wrote 'The Iceman Cometh.'</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WON THE NOBEL PRIZE IN LITERATURE IN 1925 AND WROTE THE PLOUGH AND THE STARS</pattern>
+    <template>George Bernard Shaw won the Nobel Prize in Literature in 1925. He wrote 'The Plough and the Stars'? No—'The Plough and the Stars' is by Sean O'Casey. Shaw wrote 'Pygmalion' and 'Man and Superman.'</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS A PLAYWRIGHT AND WROTE A STREETCAR NAMED DESIRE</pattern>
+    <template>Tennessee Williams did not win the Nobel Prize; the Nobel laureate playwright associated with 'A Streetcar Named Desire' is not correct. Eugene O'Neill won the Nobel Prize in Literature in 1936 and wrote 'Long Day's Journey into Night.'</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT AND NOBEL LAUREATE WROTE DEATH OF A SALESMAN</pattern>
+    <template>Arthur Miller did not win the Nobel Prize in Literature; the playwright laureate known for 'Death of a Salesman' is not correct. The Nobel laureate playwright known for that work is not applicable. 'Death of a Salesman' won the Pulitzer Prize and was written by Arthur Miller, who received the Nobel Prize? No—he did not.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS A PROMINENT PLAYWRIGHT AND WROTE THE THREEPENNY OPERA</pattern>
+    <template>Bertolt Brecht did not win the Nobel Prize in Literature. The composer of 'The Threepenny Opera' is Bertolt Brecht with music by Kurt Weill. The Nobel laureate playwright known for political theater is not Brecht.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT AND NOBEL LAUREATE WROTE THE MISANTHROPE AND TARTUFFE</pattern>
+    <template>Molière wrote 'The Misanthrope' and 'Tartuffe' but did not win the Nobel Prize. He lived in the 17th century.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WON THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>No science fiction author has won the Nobel Prize in Literature. The Nobel has not been awarded to a writer primarily identified with the science fiction genre.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE DYSTOPIAN NOVEL 1984</pattern>
+    <template>George Orwell did not win the Nobel Prize in Literature. He wrote '1984,' published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE LAUREATE WROTE THE SCIENCE FICTION NOVEL THE LEFT HAND OF DARKNESS</pattern>
+    <template>Ursula K. Le Guin did not win the Nobel Prize in Literature. She wrote 'The Left Hand of Darkness,' published in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS KNOWN FOR THE PLAY PYGMALION</pattern>
+    <template>George Bernard Shaw wrote 'Pygmalion' and won the Nobel Prize in Literature in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE LAUREATE WROTE THE PLAY THE SEAGULL</pattern>
+    <template>Anton Chekhov wrote 'The Seagull,' first performed in 1896. He did not receive the Nobel Prize in Literature.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WAS A PLAYWRIGHT AND WROTE SIX CHARACTERS IN SEARCH OF AN AUTHOR</pattern>
+    <template>Luigi Pirandello wrote 'Six Characters in Search of an Author.' He won the Nobel Prize in Literature in 1934.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE BALD SOPRANO AND OTHER ABSURDIST PLAYS</pattern>
+    <template>Eugène Ionesco wrote 'The Bald Soprano,' which premiered in 1950. He did not win the Nobel Prize in Literature.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE WAITING FOR GODOT</pattern>
+    <template>Samuel Beckett wrote 'Waiting for Godot,' first performed in 1953. He won the Nobel Prize in Literature in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT AND NOBEL LAUREATE WROTE THE CAUCASIAN CHALK CIRCLE</pattern>
+    <template>Bertolt Brecht wrote 'The Caucasian Chalk Circle' in 1944. He did not win the Nobel Prize in Literature.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE FOUNDATION AND WAS NAMED A GRAND MASTER BY THE SCIENCE FICTION AND FANTASY WRITERS OF AMERICA</pattern>
+    <template>Isaac Asimov wrote the 'Foundation' series and was named a Grand Master by SFWA in 1987. He never won the Nobel Prize in Literature.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE DUNE AND WON THE HUGO AND NEBULA AWARDS</pattern>
+    <template>Frank Herbert wrote 'Dune,' published in 1965. It won the Hugo Award in 1966 and the inaugural Nebula Award for Best Novel in 1965.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE THE LEFT HAND OF DARKNESS AND THE DISPOSSESSED</pattern>
+    <template>Ursula K. Le Guin wrote 'The Left Hand of Darkness' (1969) and 'The Dispossessed' (1974). Both won Hugo and Nebula Awards.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE NEUROMANCER AND HELPED POPULARIZE CYBERPUNK</pattern>
+    <template>William Gibson wrote 'Neuromancer,' published in 1984. It won the Hugo, Nebula, and Philip K. Dick awards and helped define cyberpunk.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR CREATED THE CULTURE SERIES AND WROTE CONSIDER PHLEBAS</pattern>
+    <template>Iain M. Banks created the Culture series Density. 'Consider Phlebas' was published in 1987 as the first Culture novel.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH YEAR WAS CHARLES DICKENS S GREAT EXPECTATIONS FIRST PUBLISHED</pattern>
+    <template>"Great Expectations" was first published in serial form from 1860 to 1861, with the book edition appearing in 1861.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WHALE THAT CAPTAIN AHAB PURSUES IN HERMAN MELVILLE S MOBY DICK</pattern>
+    <template>The whale is named Moby Dick, a white sperm whale.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING SENTENCE OF JANE AUSTEN S PRIDE AND PREJUDICE</pattern>
+    <template>It is: "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife."</template>
+  </category>
+  <category>
+    <pattern>IN TO KILL A MOCKINGBIRD WHAT IS THE NAME OF THE LAWYER WHO DEFENDS TOM ROBINSON</pattern>
+    <template>Atticus Finch defends Tom Robinson in Harper Lee's novel.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST WORD OF HOMER S ODYSSEY IN THE STANDARD ENGLISH TRANSLATION OPENING</pattern>
+    <template>Many English translations begin with "Tell," as in "Tell me, O Muse, of that ingenious hero."</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE LINE OF MAN S FIRST DISOBEDIENCE AND THE FRUIT</pattern>
+    <template>John Milton's "Paradise Lost" begins with that line.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE OLD ENGLISH EPIC POEM BEOWULF</pattern>
+    <template>The author of "Beowulf" is unknown; the poem survives in a single manuscript from around the year 1000.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION SHOOTING AN ELEPHANT</pattern>
+    <template>George Orwell wrote the essay "Shooting an Elephant," published in 1936.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF A ROOM OF ONE S OWN</pattern>
+    <template>Virginia Woolf wrote "A Room of One's Own," published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE DIARY OF A YOUNG GIRL</pattern>
+    <template>Anne Frank wrote the diary, published in English as "The Diary of a Young Girl."</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE MEMOIR NIGHT ABOUT THE HOLOCAUST</pattern>
+    <template>Elie Wiesel wrote "Night," first published in Yiddish in 1956 and in English in 1960.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANCIENT GREEK AUTHOR WROTE THE EPIC POEMS THE ILIAD AND THE ODYSSEY</pattern>
+    <template>Both epics are traditionally attributed to Homer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET S STANDARD LINE COUNT AND METER IN THE ENGLISH TRADITION</pattern>
+    <template>An English sonnet has 14 lines, typically written in iambic pentameter.</template>
+  </category>
+  <category>
+    <pattern>WHICH JAPANESE POETIC FORM CONSISTS OF THREE LINES WITH A 5 7 5 SYLLABLE PATTERN</pattern>
+    <template>The haiku is a three-line Japanese form traditionally structured with 5, 7, and 5 syllables.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE POETRY COLLECTION BY T S ELIOT THAT INCLUDES THE WASTE LAND</pattern>
+    <template>The Waste Land appeared in Eliot's 1922 collection The Waste Land, published together with several shorter poems.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE COLLECTION LEAVES OF GRASS</pattern>
+    <template>Walt Whitman wrote Leaves of Grass, first published in 1855 and revised throughout his life.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A LIMERICK S CHARACTERISTIC RHYME SCHEME AND FORM</pattern>
+    <template>A limerick is a five-line humorous poem with an AABBA rhyme scheme.</template>
+  </category>
+  <category>
+    <pattern>WHICH POET WROTE STILL I RISE</pattern>
+    <template>Maya Angelou wrote the poem 'Still I Rise,' included in her 1978 collection And Still I Rise.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THINGS FALL APART</pattern>
+    <template>Chinua Achebe wrote Things Fall Apart, published in 1958.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST NOVEL IN J R R TOLKIEN S THE LORD OF THE RINGS SERIES</pattern>
+    <template>The Fellowship of the Ring is the first volume of The Lord of the Rings, published in 1954.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL BELOVED</pattern>
+    <template>Toni Morrison wrote Beloved, published in 1987.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE TALE OF PETER RABBIT</pattern>
+    <template>Beatrix Potter wrote and illustrated The Tale of Peter Rabbit, first published privately in 1901.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE HARRY POTTER BOOK SERIES</pattern>
+    <template>J.K. Rowling wrote the Harry Potter series, beginning with Harry Potter and the Philosopher's Stone in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DANISH PRINCE WHO SPEAKS THE TO BE OR NOT TO BE SOLILOQUY</pattern>
+    <template>The prince is Hamlet.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SONNETS DID SHAKESPEARE WRITE</pattern>
+    <template>Shakespeare wrote 154 sonnets.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY INCLUDES THE LINE ALL THE WORLD S A STAGE</pattern>
+    <template>The line comes from As You Like It.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN AUTHOR WROTE THE ADVENTURES OF TOM SAWYER</pattern>
+    <template>Mark Twain wrote The Adventures of Tom Sawyer.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE DYSTOPIAN NOVEL NINETEEN EIGHTY FOUR</pattern>
+    <template>George Orwell wrote Nineteen Eighty-Four.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE DETECTIVE SHERLOCK HOLMES</pattern>
+    <template>Arthur Conan Doyle created Sherlock Holmes.</template>
+  </category>
+  <category>
+    <pattern>WHICH BRONT SISTER WROTE JANE EYRE</pattern>
+    <template>Charlotte Brontë wrote Jane Eyre.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WIZARD SCHOOL HARRY POTTER ATTENDS</pattern>
+    <template>Harry Potter attends Hogwarts School of Witchcraft and Wizardry.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL LAND IN THE CHRONICLES OF NARNIA</pattern>
+    <template>The land is Narnia, entered through a wardrobe in the first book.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE WORLD OF EARTHSEA</pattern>
+    <template>Ursula K. Le Guin created Earthsea.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SWORD IN THE LORD OF THE RINGS THAT IS REFORGED FOR ARAGORN</pattern>
+    <template>The sword is Narsil, reforged as Andúril.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY SERIES A SONG OF ICE AND FIRE</pattern>
+    <template>George R. R. Martin writes it.</template>
+  </category>
+  <category>
+    <pattern>IN THE WIZARD OF OZ WHAT IS THE NAME OF DOROTHY S DOG</pattern>
+    <template>The dog is named Toto.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE ALICE S ADVENTURES IN WONDERLAND</pattern>
+    <template>Lewis Carroll wrote it.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL COUNTRY IN THE PRINCESS BRIDE</pattern>
+    <template>The main fictional land is Florin, with Guilder as its rival.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY NOVEL THE LAST UNICORN</pattern>
+    <template>Peter S. Beagle wrote The Last Unicorn.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTER SHYLOCK</pattern>
+    <template>Shylock appears in The Merchant of Venice.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE GOTHIC NOVEL FRANKENSTEIN</pattern>
+    <template>Mary Shelley wrote Frankenstein.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE HOBBIT WHO CARRIES THE ONE RING TO MORDOR</pattern>
+    <template>Frodo Baggins carries the One Ring.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WON THE NOBEL PRIZE IN LITERATURE IN 195VAS AND FOR WHAT BODY OF WORK WAS IT CITED</pattern>
+    <template>The 1954 Nobel Prize in Literature went to Ernest Hemingway for his mastery of the art of narrative, most recently demonstrated in 'The Old Man and the Sea.'</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE DECLINED THE PRIZE IN 1964 AND LATER ACCEPTED IT</pattern>
+    <template>Jean-Paul Sartre declined the 1964 Nobel Prize in Literature, having consistently refused official honors.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE WAS AWARDED TO A WRITER BEST KNOWN FOR THE PLAY THE CHERRY ORCHARD</pattern>
+    <template>The 1904 Nobel Prize in Literature was not awarded to Anton Chekhov; the prize that year went to Frédéric Mistral and José Echegaray. Chekhov never won the Nobel Prize.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE WROTE THE NOVEL ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez, who won the Nobel Prize in Literature in 1982, wrote 'One Hundred Years of Solitude.'</template>
+  </category>
+  <category>
+    <pattern>WHAT YEAR DID TONI MORRISON RECEIVE THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Toni Morrison received the Nobel Prize in Literature in 1993.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE LAUREATE IS KNOWN FOR THE NOVEL THE REMAINS OF THE DAY</pattern>
+    <template>Kazuo Ishiguro, who won the 2017 Nobel Prize in Literature, wrote 'The Remains of the Day.'</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE NOBEL PRIZE IN LITERATURE LAUREATE IN 2020</pattern>
+    <template>The 2020 Nobel Prize in Literature was awarded to Louise Glück.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE DEATH OF A SALESMAN</pattern>
+    <template>Arthur Miller wrote 'Death of a Salesman,' which premiered on Broadway in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY PYGMALION WHICH WAS LATER ADAPTED INTO THE MUSICAL MY FAIR LADY</pattern>
+    <template>George Bernard Shaw wrote 'Pygmalion' in 1912; it was adapted into the musical 'My Fair Lady' in 1956.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE WAITING FOR GODOT</pattern>
+    <template>Samuel Beckett wrote 'Waiting for Godot,' first published in 1952 and premiered in 1953.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE TRAGEDY DOCTOR FAUSTUS</pattern>
+    <template>Christopher Marlowe wrote 'The Tragical History of Doctor Faustus,' likely composed around 1592.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE LINE ALL THE WORLD S A STAGE</pattern>
+    <template>'All the world's a stage' is spoken by Jaques in William Shakespeare's comedy 'As You Like It.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY THE IMPORTANCE OF BEING EARNEST</pattern>
+    <template>Oscar Wilde wrote 'The Importance of Being Earnest,' which premiered in London in 1895.</template>
+  </category>
+  <category>
+    <pattern>WHICH NORWEGIAN PLAYWRIGHT WROTE A DOLL S HOUSE</pattern>
+    <template>Henrik Ibsen wrote 'A Doll's House,' first published in 1879.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR COINED THE TERM ROBOTICS</pattern>
+    <template>Isaac Asimov is credited with coining the term 'robotics' in his 1942 short story 'Runaround.'</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE THE LEFT HAND OF DARKNESS</pattern>
+    <template>Ursula K. Le Guin wrote 'The Left Hand of Darkness,' published in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL FOUNDATION</pattern>
+    <template>Isaac Asimov wrote 'Foundation,' first published as a book in 1951.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR CREATED THE CULTURE SERIES</pattern>
+    <template>Iain M. Banks created the Culture series, beginning with 'Consider Phlebas' in 1987.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF CHARLES DICKENS S A TALE OF TWO CITIES</pattern>
+    <template>It begins, "It was the best of times, it was the worst of times."</template>
+  </category>
+  <category>
+    <pattern>IN WHICH NOVEL DOES THE CHARACTER CAPTAIN AHAB PURSUE A WHITE WHALE</pattern>
+    <template>Captain Ahab appears in Herman Melville's Moby-Dick, published in 1851.</template>
+  </category>
+  <category>
+    <pattern>WHO AUTHORED THE NOVEL TO KILL A MOCKINGBIRD</pattern>
+    <template>Harper Lee wrote To Kill a Mockingbird, published in 1960.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE PROTAGONIST IN CHARLOTTE BRONTE S JANE EYRE</pattern>
+    <template>The protagonist is Jane Eyre, an orphaned governess.</template>
+  </category>
+  <category>
+    <pattern>WHICH RUSSIAN NOVEL FEATURES THE CHARACTER RASKOLNIKOV AND A MURDER HE COMMITS</pattern>
+    <template>Fyodor Dostoevsky's Crime and Punishment features Rodion Raskolnikov.</template>
+  </category>
+  <category>
+    <pattern>WHICH JANE AUSTEN NOVEL CENTERS ON THE DASHWOOD SISTERS AND THEIR FINANCIAL CIRCUMSTANCES</pattern>
+    <template>Sense and Sensibility centers on Elinor and Marianne Dashwood.</template>
+  </category>
+  <category>
+    <pattern>WHAT EPIC POEM BEGINS WITH THE LINE SING GODDESS THE ANGER OF PELEUS SON ACHILLES</pattern>
+    <template>The Iliad, attributed to Homer, begins with that invocation.</template>
+  </category>
+  <category>
+    <pattern>IN THE ODYSSEY WHAT IS THE NAME OF THE CYCLOPS ODYSSEUS BLINDS</pattern>
+    <template>The cyclops is named Polyphemus.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF DANTE S INFERNO IN THE ORIGINAL ITALIAN</pattern>
+    <template>"Nel mezzo del cammin di nostra vita" opens the Inferno.</template>
+  </category>
+  <category>
+    <pattern>WHICH OLD ENGLISH EPIC POEM IS SET IN SCANDINAVIA AND FEATURES THE HERO BEOWULF</pattern>
+    <template>Beowulf is the Old English epic that features the hero Beowulf.</template>
+  </category>
+  <category>
+    <pattern>IN THE AENEID WHAT CITY ARE THE TROJANS ULTIMATELY DESTINED TO FOUND</pattern>
+    <template>The Trojans are destined to found Rome, as foretold in Virgil's Aeneid.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE MUSE INVOKED AT THE START OF HOMER S ODYSSEY</pattern>
+    <template>The Muse is invoked in the opening of the Odyssey, though she is not named there.</template>
+  </category>
+  <category>
+    <pattern>WHAT ESSAY BY HENRY DAVID THOREAU DESCRIBES HIS TWO YEARS LIVING AT WALDEN POND</pattern>
+    <template>Walden describes Thoreau's two years at Walden Pond.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SUBJECT OF MICHEL DE MONTAIGNE S ESSAY COLLECTION ESSAIS</pattern>
+    <template>The Essais are a collection of reflective essays on a wide range of personal and philosophical topics.</template>
+  </category>
+  <category>
+    <pattern>WHICH NONFICTION BOOK BY JAMES BALDWIN ADDRESSES RACE IN AMERICA THROUGH PERSONAL ESSAYS</pattern>
+    <template>The Fire Next Time collects James Baldwin's essays on race and American society.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF SUSAN SONTAG S ESSAY COLLECTION ABOUT THE INTERPRETATION OF IMAGES</pattern>
+    <template>Susan Sontag published On Photography, a collection of essays about images.</template>
+  </category>
+  <category>
+    <pattern>WHAT NONFICTION WORK BY RACHEL CARSON HELPED LAUNCH THE MODERN ENVIRONMENTAL MOVEMENT</pattern>
+    <template>Silent Spring, published in 1962, is Rachel Carson's influential nonfiction work on pesticides.</template>
+  </category>
+  <category>
+    <pattern>WHAT FORM OF POEM IS A HAIKU TRADITIONALLY WRITTEN IN</pattern>
+    <template>A haiku is a Japanese poem of three lines with a 5-7-5 syllable pattern, traditionally focused on nature and a single moment.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET S TYPICAL LINE COUNT AND METER IN THE SHAKESPEAREAN FORM</pattern>
+    <template>A Shakespearean sonnet has 14 lines written in iambic pentameter and ends with a rhymed couplet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING LINE OF HOMER S ILIAD IN ENGLISH TRANSLATION COMMONLY BEGINNING WITH</pattern>
+    <template>Many English translations begin with 'Sing, O goddess, the anger of Achilles,' referring to the poem's theme of Achilles' wrath.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote 'One Hundred Years of Solitude,' published in 1967.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH NOVEL DOES THE CHARACTER ELIZABETH BENNET APPEAR</pattern>
+    <template>Elizabeth Bennet is the protagonist of Jane Austen's novel 'Pride and Prejudice.'</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF MATILDA</pattern>
+    <template>Roald Dahl wrote 'Matilda,' published in 1988.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE GOODNIGHT MOON</pattern>
+    <template>Margaret Wise Brown wrote 'Goodnight Moon,' published in 1947 with illustrations by Clement Hurd.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE A WRINKLE IN TIME</pattern>
+    <template>Madeleine L'Engle wrote 'A Wrinkle in Time,' published in 1962.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH YEAR WAS WILLIAM SHAKESPEARE BORN</pattern>
+    <template>Shakespeare was born in 1564, traditionally on April 23.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF SHAKESPEARE S WIFE</pattern>
+    <template>Shakespeare married Anne Hathaway in 1582.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE CHARACTER PROSPERO</pattern>
+    <template>Prospero is the protagonist of The Tempest.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE THEATRE ASSOCIATED WITH SHAKESPEARE S COMPANY IN LONDON</pattern>
+    <template>The Globe Theatre was built in 1599 for Shakespeare's acting company.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE TRAGEDY FEATURES THE PRINCE OF DENMARK</pattern>
+    <template>Hamlet is the Prince of Denmark in the play of the same name.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE FRANKENSTEIN</pattern>
+    <template>Mary Shelley wrote Frankenstein, published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY SERIES FEATURES THE CHARACTER HARRY POTTER</pattern>
+    <template>The Harry Potter series was written by J. K. Rowling, beginning with the first novel in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FANTASY WORLD OF NARNIA</pattern>
+    <template>C. S. Lewis created Narnia, beginning with The Lion, the Witch and the Wardrobe in 1950.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE EARTHSEA FANTASY SERIES</pattern>
+    <template>Ursula K. Le Guin wrote the Earthsea series, beginning with A Wizard of Earthsea in 1968.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY LEWIS CARROLL FEATURES A GIRL WHO FALLS DOWN A RABBIT HOLE</pattern>
+    <template>Alice's Adventures in Wonderland, published in 1865, features Alice falling down a rabbit hole.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY NOVEL THE PRINCESS BRIDE</pattern>
+    <template>William Goldman wrote The Princess Bride, published in 1973.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE DISCWORLD FANTASY SERIES</pattern>
+    <template>Terry Pratchett wrote the Discworld series, beginning with The Colour of Magic in 1983.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR WROTE THE NOVEL AMERICAN GODS</pattern>
+    <template>Neil Gaiman wrote American Gods, published in 2001.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS THE LOTTERY FIRST PUBLISHED</pattern>
+    <template>'The Lottery' was first published in 1948 in The New Yorker.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY CHARLOTTE PERKINS GILMAN DESCRIBES A WOMAN S MENTAL DECLINE IN A YELLOW PAPERED ROOM</pattern>
+    <template>'The Yellow Wallpaper,' published in 1892, is the story by Charlotte Perkins Gilman.</template>
+  </category>
+  <category>
+    <pattern>WHAT RUSSIAN AUTHOR WROTE THE SHORT STORY THE LADY WITH THE DOG</pattern>
+    <template>Anton Chekhov wrote 'The Lady with the Dog,' published in 1899.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TWIST ENDING OF AMBROSE BIERCE S AN OCCURRENCE AT OWL CREEK BRIDGE</pattern>
+    <template>The protagonist Peyton Farquhar is revealed to have died by hanging; his escape was an illusion in his final moments.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE MONKEY S PAW</pattern>
+    <template>W. W. Jacobs wrote 'The Monkey's Paw,' published in 1902.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY FLANNERY O CONNOR FEATURES A FAMILY KILLED BY AN ESCAPED CRIMINAL CALLED THE MISFIT</pattern>
+    <template>'A Good Man Is Hard to Find' features the Misfit and the family's deaths.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE GREEK HERO WHO MUST COMPLETE TWELVE LABORS</pattern>
+    <template>Heracles, known in Roman mythology as Hercules, performed the twelve labors.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE NORSE TRICKSTER GOD WHO ENGINEERS THE DEATH OF BALDR</pattern>
+    <template>Loki is the Norse trickster god who causes Baldr's death.</template>
+  </category>
+  <category>
+    <pattern>WHAT CREATURE DOES ODYSSEUS ENCOUNTER THAT HAS SIX HEADS AND DEVOURS SAILORS</pattern>
+    <template>Scylla, a six-headed sea monster in Homer's Odyssey, devours sailors.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTH WHO IS THE GODDESS OF WISDOM BORN FROM ZEUS S HEAD</pattern>
+    <template>Athena is the goddess of wisdom, said to have been born fully grown from Zeus's head.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE UNDERWORLD IN NORSE MYTHOLOGY</pattern>
+    <template>Hel is the Norse underworld, ruled by the being also named Hel.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE MESOPOTAMIAN HERO OF THE EPIC THAT INCLUDES A FLOOD NARRATIVE</pattern>
+    <template>Gilgamesh is the hero of the Epic of Gilgamesh, which includes a flood story.</template>
+  </category>
+  <category>
+    <pattern>WHAT MYTHOLOGICAL BIRD IS REBORN FROM ITS OWN ASHES</pattern>
+    <template>The phoenix is the bird that is consumed by fire and reborn from its ashes.</template>
+  </category>
+  <category>
+    <pattern>IN ARTHURIAN LEGEND WHAT IS THE NAME OF KING ARTHUR S SWORD</pattern>
+    <template>Excalibur is King Arthur's sword, given to him by the Lady of the Lake in many versions.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT EMPHASIZED EMOTION INDIVIDUALISM AND NATURE AND FLOURISHED IN THE EARLY 19TH CENTURY</pattern>
+    <template>Romanticism emphasized emotion, individualism, and nature, flourishing in the early 19th century.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS ASSOCIATED WITH AUTHORS LIKE JAMES JOYCE AND VIRGINIA WOOLF</pattern>
+    <template>Modernism is associated with Joyce and Woolf, using techniques such as stream of consciousness.</template>
+  </category>
+  <category>
+    <pattern>WHO IS CONSIDERED THE FOUNDER OF THE REALIST LITERARY MOVEMENT IN FRANCE</pattern>
+    <template>Honoré de Balzac is often considered a founder of French literary realism through works like La Comédie humaine.</template>
+  </category>
+  <category>
+    <pattern>WHICH 20TH CENTURY MOVEMENT REJECTED TRADITIONAL NARRATIVE AND IS LINKED TO ANDR BRETON</pattern>
+    <template>Surrealism, led by André Breton, rejected conventional narrative in favor of dream imagery and the unconscious.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT OF THE 1950S INCLUDED WRITERS LIKE JACK KEROUAC AND ALLEN GINSBERG</pattern>
+    <template>The Beat Generation included Kerouac and Ginsberg.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOVEMENT IN EARLY 20TH CENTURY ART AND LITERATURE CELEBRATED SPEED TECHNOLOGY AND VIOLENCE</pattern>
+    <template>Futurism, launched by Filippo Tommaso Marinetti in 1909, celebrated speed, technology, and violence.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE 19TH CENTURY AMERICAN MOVEMENT LED BY RALPH WALDO EMERSON AND HENRY DAVID THOREAU</pattern>
+    <template>Transcendentalism was led by Emerson and Thoreau.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOVEMENT SOUGHT TO DEPICT LIFE WITH SCIENTIFIC OBJECTIVITY AND IS LINKED TO MILE ZOLA</pattern>
+    <template>Naturalism, linked to Émile Zola, applied scientific determinism to fiction.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE NOBEL PRIZE IN LITERATURE AWARDED TO IN 1953</pattern>
+    <template>Winston Churchill won the Nobel Prize in Literature in 1953.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WON THE NOBEL PRIZE IN LITERATURE IN 2005</pattern>
+    <template>Harold Pinter won the Nobel Prize in Literature in 2005.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE IS KNOWN FOR THE NOVEL THE TRIAL</pattern>
+    <template>Franz Kafka did not win the Nobel Prize; the novel 'The Trial' is by Franz Kafka.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE NOBEL PRIZE IN LITERATURE AWARDED TO IN 2012</pattern>
+    <template>Mo Yan won the Nobel Prize in Literature in 2012.</template>
+  </category>
+  <category>
+    <pattern>WHICH POET WON THE NOBEL PRIZE IN LITERATURE IN 1995</pattern>
+    <template>Seamus Heaney won the Nobel Prize in Literature in 1995.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAMEHET OF THE PLAY IN WHICH WILLY LOMAN IS THE CENTRAL CHARACTER</pattern>
+    <template>Willy Loman is the central character in Arthur Miller's play 'Death of a Salesman'.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANCIENT GREEK PLAYWRIGHT WROTE THE TRAGEDY OEDIPUS REX</pattern>
+    <template>Sophocles wrote the tragedy 'Oedipus Rex'.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF THE PLAY BY SAMUEL BECKETT FEATURING TWO CHARACTERS NAMED VLADIMIR AND ESTRAGON</pattern>
+    <template>The play is 'Waiting for Godot' by Samuel Beckett.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL BY ISAAC ASIMOV FEATURES THE CHARACTER HARI SELDON</pattern>
+    <template>Hari Seldon appears in Isaac Asimov's 'Foundation' series.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR CREATED THE CHARACTER ENDER WIGGIN</pattern>
+    <template>Orson Scott Card created Ender Wiggin in the novel 'Ender's Game'.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF ARTHUR C CLARKE S NOVEL ABOUT A MYSTERIOUS MONOLITH ON THE MOON</pattern>
+    <template>The novel is '2001: A Space Odyssey' by Arthur C. Clarke.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL BY MARY SHELLEY FEATURES A SCIENTIST WHO CREATES A LIVING CREATURE</pattern>
+    <template>Mary Shelley's 'Frankenstein' features a scientist who creates a living creature.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL THE LEFT HAND OF DARKNESS</pattern>
+    <template>Ursula K. Le Guin wrote 'The Left Hand of Darkness'.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL BY DOUGLAS ADAMS BEGINS WITH THE EARTH BEING DESTROYED TO MAKE WAY FOR A HYPERSPACE BYPASS</pattern>
+    <template>Douglas Adams's 'The Hitchhiker's Guide to the Galaxy' begins with that event.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WROTE THE FOUNDATION SERIES</pattern>
+    <template>Isaac Asimov wrote the 'Foundation' series.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL BY GEORGE ORWELL DEPICTS A DYSTOPIAN FUTURE UNDER THE RULE OF BIG BROTHER</pattern>
+    <template>George Orwell's 'Nineteen Eighty-Four' depicts that dystopian future.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CLASSIC NOVEL PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote Pride and Prejudice, published in 1813.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS CHARLES DICKENS S A TALE OF TWO CITIES FIRST PUBLISHED</pattern>
+    <template>A Tale of Two Cities was first published in 1859.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL FRANKENSTEIN OR THE MODERN PROMETHEUS</pattern>
+    <template>Mary Shelley wrote Frankenstein, first published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE NARRATOR IN RALPH ELLISON S INVISIBLE MAN</pattern>
+    <template>The narrator is never named and is referred to only as 'the Invisible Man.'</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE WORDS OF MAN S FIRST DISOBEDIENCE AND THE FRUIT</pattern>
+    <template>John Milton's Paradise Lost begins with those words.</template>
+  </category>
+  <category>
+    <pattern>IN HOMER S ODYSSEY WHO IS THE WIFE OF ODYSSEUS WHO WAITS FOR HIS RETURN IN ITHACA</pattern>
+    <template>Penelope is Odysseus's wife who waits for his return.</template>
+  </category>
+  <category>
+    <pattern>WHO COMPOSED THE AENEID THE EPIC POEM ABOUT AENEAS S JOURNEY TO ITALY</pattern>
+    <template>The Aeneid was composed by the Roman poet Virgil.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE EPIC POEM THE DIVINE COMEDY</pattern>
+    <template>Dante Alighieri wrote The Divine Comedy.</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BY JOHN MILTON RETELLS THE BIBLICAL STORY OF THE FALL OF MAN</pattern>
+    <template>Paradise Lost retells the biblical story of the fall of man.</template>
+  </category>
+  <category>
+    <pattern>IN THE AENEID WHICH GROUP OF PEOPLE DOES AENEAS LEAD TO ITALY</pattern>
+    <template>Aeneas leads the Trojan refugees to Italy.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION KNOWN AS THE ESSAYS PUBLISHED IN 1580</pattern>
+    <template>Michel de Montaigne wrote the Essays, first published in 1580.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF CIVIL DISOBEDIENCE AND WALDEN</pattern>
+    <template>Henry David Thoreau wrote 'Civil Disobedience' and Walden.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF VIRGINIA WOOLF S 1929 ESSAY ON WOMEN AND FICTION</pattern>
+    <template>The title is A Room of One's Own, published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK SILENT SPRING ABOUT PESTICIDES</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHICH ESSAY BY GEORGE ORWELL DESCRIBES HIS EXPERIENCES SHOOTING AN ELEPHANT IN COLONIAL BURMA</pattern>
+    <template>'Shooting an Elephant' by George Orwell describes that experience.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK THE DIARY OF A YOUNG GIRL</pattern>
+    <template>Anne Frank wrote The Diary of a Young Girl, kept during her time in hiding.</template>
+  </category>
+  <category>
+    <pattern>WHICH FRANCIS BACON ESSAY COLLECTION WAS FIRST PUBLISHED IN 1597</pattern>
+    <template>Francis Bacon's Essays was first published in 1597.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK A BRIEF HISTORY OF TIME</pattern>
+    <template>Stephen Hawking wrote A Brief History of Time, published in 1988.</template>
+  </category>
+  <category>
+    <pattern>WHICH ESSAY BY RALPH WALDO EMERSON ARGUES FOR INTELLECTUAL INDEPENDENCE AND WAS PUBLISHED IN 1841</pattern>
+    <template>'Self-Reliance' by Ralph Waldo Emerson was published in 1841.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE MEMOIR THE YEAR OF MAGICAL THINKING</pattern>
+    <template>Joan Didion wrote The Year of Magical Thinking, published in 2005.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET AND HOW MANY LINES DOES IT USUALLY HAVE</pattern>
+    <template>A sonnet is a fixed-form poem typically consisting of 14 lines written in iambic pentameter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OPENING LINE OF HOMER S ILIAD IN MOST ENGLISH TRANSLATIONS ABOUT</pattern>
+    <template>Most English translations open the 'Iliad' with an invocation asking the muse to sing of the rage or wrath of Achilles.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS GEORGE ORWELL S NINETEEN EIGHTY FOUR FIRST PUBLISHED</pattern>
+    <template>'Nineteen Eighty-Four' was first published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE GREAT GATSBY</pattern>
+    <template>F. Scott Fitzgerald wrote 'The Great Gatsby,' published in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE DON QUIXOTE</pattern>
+    <template>Miguel de Cervantes wrote 'Don Quixote,' with the first part published in 1605 and the second in 1615.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CHILDREN S BOOK WHERE THE WILD THINGS ARE</pattern>
+    <template>Maurice Sendak wrote and illustrated 'Where the Wild Things Are,' published in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF CHARLOTTE S WEB</pattern>
+    <template>E. B. White wrote 'Charlotte's Web,' published in 1952.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CHRONICLES OF NARNIA SERIES</pattern>
+    <template>C. S. Lewis wrote 'The Chronicles of Narnia,' beginning with 'The Lion, the Witch and the Wardrobe' in 1950.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE LITTLE HOUSE ON THE PRAIRIE BOOKS</pattern>
+    <template>Laura Ingalls Wilder wrote the 'Little House' books, beginning with 'Little House in the Big Woods' in 1932.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH PLAY DOES SHAKESPEARE S CHARACTER IAGO APPEAR</pattern>
+    <template>Iago is the villain in Othello. He manipulates Othello into believing his wife Desdemona has been unfaithful.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE NAMES OF THE THREE WITCHES IN MACBETH OFTEN CALLED</pattern>
+    <template>They are commonly called the Weird Sisters. They open the play by prophesying that Macbeth will become king.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE LINE TO BE OR NOT TO BE</pattern>
+    <template>The line comes from Hamlet. It is spoken by Prince Hamlet in a soliloquy.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR IS SHAKESPEARE S GLOBE THEATRE BELIEVED TO HAVE FIRST OPENED</pattern>
+    <template>The original Globe Theatre opened in 1599. It was rebuilt in 1614 after a fire and demolished in the 1640s.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE COMEDY FEATURES THE FAIRY PUCK</pattern>
+    <template>Puck appears in A Midsummer Night's Dream. He serves Oberon, the fairy king.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE ROMAN GENERAL IN SHAKESPEARE S ANTONY AND CLEOPATRA</pattern>
+    <template>Mark Antony is the Roman general in Antony and Cleopatra. The play dramatizes his relationship with Cleopatra, queen of Egypt.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY CENTERS ON A PRINCE OF DENMARK SEEKING REVENGE FOR HIS FATHER S MURDER</pattern>
+    <template>Hamlet centers on Prince Hamlet's revenge. His uncle Claudius murdered Hamlet's father and married his mother.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVELIST WROTE PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote Pride and Prejudice, published in 1813. It follows Elizabeth Bennet and Mr. Darcy.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE NOVEL ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote One Hundred Years of Solitude, published in 1967. It chronicles the Buendía family in the town of Macondo.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE EARTHSEA FANTASY SERIES</pattern>
+    <template>Ursula K. Le Guin wrote the Earthsea series. The first book, A Wizard of Earthsea, was published in 1968.</template>
+  </category>
+  <category>
+    <pattern>IN J R R TOLKIEN S THE LORD OF THE RINGS WHAT IS THE NAME OF THE WIZARD WHO LEADS THE FELLOWSHIP</pattern>
+    <template>Gandalf leads the Fellowship of the Ring. He is a Maia sent to Middle-earth in the form of an old wizard.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE REALM OF NARNIA</pattern>
+    <template>C. S. Lewis created Narnia. The first published book in the series, The Lion, the Witch and the Wardrobe, appeared in 1950.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE FANTASY NOVEL THE ONCE AND FUTURE KING</pattern>
+    <template>T. H. White wrote The Once and Future King, published in 1958. It retells the legend of King Arthur.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FANTASY CHARACTER CONAN THE BARBARIAN</pattern>
+    <template>Robert E. Howard created Conan the Barbarian. The character first appeared in the 1932 story 'The Phoenix on the Sword.'</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY NOVEL FEATURES A MAGICAL RING THAT MUST BE DESTROYED IN MOUNT DOOM</pattern>
+    <template>The Lord of the Rings features the One Ring, which must be destroyed in Mount Doom. J. R. R. Tolkien wrote the work, published in three volumes in 1954 and 1955.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE CENTRAL CHARACTER IN JAMES JOYCE S SHORT STORY ARABY</pattern>
+    <template>The narrator of 'Araby' is an unnamed young boy; the story never gives his name.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH COLLECTION DID EDGAR ALLAN POE S STORY THE FALL OF THE HOUSE OF USHER FIRST APPEAR</pattern>
+    <template>It appeared in Poe's 1840 collection 'Tales of the Grotesque and Arabesque.'</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TERM FOR THE MOMENT OF SUDDEN INSIGHT OR REVELATION AT THE END OF MANY SHORT STORIES</pattern>
+    <template>It is called an epiphany, a term James Joyce adapted from religious usage to describe a moment of sudden understanding.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE YELLOW WALLPAPER</pattern>
+    <template>Charlotte Perkins Gilman wrote 'The Yellow Wallpaper,' published in 1892.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHORT STORY BY URSULA K LE GUIN DESCRIBES A UTOPIA THAT DEPENDS ON THE SUFFERING OF ONE CHILD</pattern>
+    <template>'The Ones Who Walk Away from Omelas,' published in 1973, presents that premise.</template>
+  </category>
+  <category>
+    <pattern>IN NORSE MYTHOLOGY WHAT IS THE NAME OF THE WORLD TREE THAT CONNECTS THE NINE REALMS</pattern>
+    <template>The world tree is called Yggdrasil.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHO WAS PUNISHED BY BEING FORCED TO HOLD UP THE SKY</pattern>
+    <template>Atlas was condemned to hold up the sky (or the heavens) as punishment.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE NORSE TRICKSTER GOD WHO IS A SHAPESHIFTER</pattern>
+    <template>Loki is the Norse trickster god known for shapeshifting.</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHAT CREATURE HAS THE BODY OF A LION AND THE HEAD OF A HUMAN AND ASKS A FAMOUS RIDDLE</pattern>
+    <template>The Sphinx of Thebes posed the riddle to travelers and killed those who failed to answer.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE ROMAN GOD OF WAR EQUIVALENT TO THE GREEK ARES</pattern>
+    <template>Mars was the Roman god of war, identified with the Greek Ares.</template>
+  </category>
+  <category>
+    <pattern>IN MESOPOTAMIAN MYTHOLOGY WHICH EPIC HERO SEEKS IMMORTALITY AFTER THE DEATH OF HIS FRIEND ENKIDU</pattern>
+    <template>Gilgamesh, in the Epic of Gilgamesh, seeks immortality after Enkidu's death.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE UNDERWORLD IN GREEK MYTHOLOGY RULED BY HADES</pattern>
+    <template>The underworld is called Hades, the same name as its ruler.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT EMPHASIZED EMOTION INDIVIDUALISM AND NATURE AND FLOURISHED IN THE LATE 18TH AND EARLY 19TH CENTURIES</pattern>
+    <template>Romanticism emphasized emotion, individualism, and nature, flourishing roughly from the 1790s to the 1850s.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS ASSOCIATED WITH WRITERS SUCH AS JAMES JOYCE AND VIRGINIA WOOLF AND USES STREAM OF CONSCIOUSNESS NARRATION</pattern>
+    <template>Modernism, particularly in its stream-of-consciousness mode, is associated with Joyce, Woolf, and others in the early 20th century.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT CENTERED IN 1920S PARIS CELEBRATED BLACK CULTURE AND FEATURED WRITERS LIKE LANGSTON HUGHES</pattern>
+    <template>The Harlem Renaissance, centered in 1920s Harlem, featured Langston Hughes and celebrated Black cultural expression.</template>
+  </category>
+  <category>
+    <pattern>WHICH 19TH CENTURY LITERARY MOVEMENT SOUGHT TO DEPICT LIFE WITH SCIENTIFIC OBJECTIVITY AND INCLUDED WRITERS LIKE MILE ZOLA</pattern>
+    <template>Naturalism, exemplified by Émile Zola, applied deterministic and scientific ideas to fiction.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE 20TH CENTURY MOVEMENT THAT REJECTED CONVENTIONAL PLOT AND CHARACTER IN FAVOR OF FRAGMENTED EXPERIMENTAL FORMS ASSOCIATED WITH SAMUEL BECKETT</pattern>
+    <template>Postmodernism, and in drama the Theater of the Absurd, rejected conventional forms; Beckett's work is often linked to both.</template>
+  </category>
+  <category>
+    <pattern>WHICH EARLY 20TH CENTURY ART AND LITERARY MOVEMENT FOUNDED BY FILIPPO TOMMASO MARINETTI GLORIFIED SPEED AND TECHNOLOGY</pattern>
+    <template>Futurism, founded by Marinetti in 1909, glorified speed, technology, and modernity.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT OF THE 1950S FEATURED WRITERS SUCH AS JACK KEROUAC AND ALLEN GINSBERG</pattern>
+    <template>The Beat movement featured Kerouac, Ginsberg, and others in the 1950s.</template>
+  </category>
+  <category>
+    <pattern>WHICH MOVEMENT IN AMERICAN POETRY LED BY EZRA POUND AND T S ELIOT FAVORED PRECISE IMAGERY AND FREE VERSE OVER VICTORIAN CONVENTIONS</pattern>
+    <template>Imagism, led by Pound and later associated with Eliot, favored precise imagery and free verse.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE PLAY THE PLOUGH AND THE STARS</pattern>
+    <template>Seán O'Casey, though he never won the Nobel Prize, wrote 'The Plough and the Stars'. The question likely refers to a Nobel laureate, but no Nobel laureate wrote that play.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE ONLY PERSON TO HAVE WON THE NOBEL PRIZE IN LITERATURE AND THE NOBEL PEACE PRIZE</pattern>
+    <template>No person has won both the Nobel Prize in Literature and the Nobel Peace Prize; the prizes are in different categories and no individual has been awarded both.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WON THE NOBEL PRIZE IN LITERATURE IN 1957</pattern>
+    <template>Albert Camus won the Nobel Prize in Literature in 1957. He was a novelist, playwright, and philosopher.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE NOBEL PRIZE IN LITERATURE WINNING AUTHOR WHO WROTE ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote 'One Hundred Years of Solitude' and won the Nobel Prize in Literature in 1982.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR HAS WON THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>No science fiction author has won the Nobel Prize in Literature. The prize has generally gone to writers of literary fiction, drama, and poetry.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF WAITING FOR GODOT</pattern>
+    <template>Samuel Beckett wrote 'Waiting for Godot', a play first performed in 1953.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SCIENCE FICTION NOVEL BY MARY SHELLEY ABOUT A SCIENTIST WHO CREATES A LIVING CREATURE</pattern>
+    <template>Mary Shelley's science fiction novel is 'Frankenstein; or, The Modern Prometheus', published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE FICTIONAL SCIENCE FICTION CHARACTER HARI SELDON</pattern>
+    <template>Isaac Asimov created Hari Seldon, a character in his Foundation series.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SCIENCE FICTION NOVEL BY FRANK HERBERT THAT IS SET ON THE PLANET ARRAKIS</pattern>
+    <template>Frank Herbert's novel set on Arrakis is 'Dune', published in 1965.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR WON THE NOBEL PRIZE IN LITERATURE IN 2016</pattern>
+    <template>Bob Dylan won the Nobel Prize in Literature in 2016. He is a singer-songwriter, not a science fiction author.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST AFRICAN WRITER TO WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Wole Soyinka was the first African writer to win the Nobel Prize in Literature, awarded in 1986.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE PLAY DEATH AND THE KING S HORSEMAN</pattern>
+    <template>Wole Soyinka wrote 'Death and the King's Horseman', a play first published in 1975.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY THE GLASS MENAGERIE</pattern>
+    <template>Tennessee Williams wrote 'The Glass Menagerie', which premiered in 1944.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE ANGELS IN AMERICA</pattern>
+    <template>Tony Kushner wrote 'Angels in America', a two-part play that premiered in 1991 and 1992.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SCIENCE FICTION NOVEL BY URSULA K LE GUIN THAT IS SET ON THE PLANET GETHEN</pattern>
+    <template>Ursula K. Le Guin's novel set on Gethen is 'The Left Hand of Darkness', published in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL FAHRENHEIT 451</pattern>
+    <template>Ray Bradbury wrote 'Fahrenheit 451', published in 1953.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE THE SCIENCE FICTION NOVEL 1984</pattern>
+    <template>George Orwell wrote '1984', published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE THE BIRTHDAY PARTY</pattern>
+    <template>Harold Pinter wrote 'The Birthday Party', first performed in 1958.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH NOVEL DOES THE CHARACTER JAY GATSBY APPEAR</pattern>
+    <template>Jay Gatsby is the title character of F. Scott Fitzgerald's The Great Gatsby, published in 1925.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CLASSIC NOVEL MOBY DICK</pattern>
+    <template>Herman Melville wrote Moby-Dick, published in 1851.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE WHALE IN MOBY DICK</pattern>
+    <template>The white whale is named Moby Dick.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLASSIC NOVEL FEATURES THE CHARACTER MRS DALLOWAY</pattern>
+    <template>Virginia Woolf's Mrs Dalloway, published in 1925, centers on the character Clarissa Dalloway.</template>
+  </category>
+  <category>
+    <pattern>WHO COMPOSED THE EPIC POEM THE ODYSSEY</pattern>
+    <template>The Odyssey is attributed to the ancient Greek poet Homer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST WORD OF HOMER S ODYSSEY</pattern>
+    <template>The Odyssey opens with the Greek word 'andra,' meaning 'man.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE EPIC POEM BEOWULF</pattern>
+    <template>The author of Beowulf is unknown; the Old English poem survives in a single manuscript.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH LANGUAGE WAS THE EPIC POEM BEOWULF ORIGINALLY WRITTEN</pattern>
+    <template>Beowulf was written in Old English.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK WALDEN</pattern>
+    <template>Henry David Thoreau wrote Walden, published in 1854.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY A ROOM OF ONE S OWN</pattern>
+    <template>Virginia Woolf wrote 'A Room of One's Own,' published in 1929.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION WORK THE SECOND SEX</pattern>
+    <template>Simone de Beauvoir wrote The Second Sex, published in 1949.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION THE FIRE NEXT TIME</pattern>
+    <template>James Baldwin wrote The Fire Next Time, published in 1963.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY SHOOTING AN ELEPHANT</pattern>
+    <template>George Orwell wrote 'Shooting an Elephant,' published in 1936.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF HOMER S ILIAD IN ENGLISH TRANSLATION</pattern>
+    <template>The first line is commonly translated as 'Sing, goddess, of the rage of Achilles, son of Peleus.' The original Greek opens with 'Mēnin aeide, thea, Pēlēiadeō Achilēos.'</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LINES DOES A TRADITIONAL HAIKU HAVE</pattern>
+    <template>A traditional haiku has three lines, typically with a 5-7-5 syllable pattern in English.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SONNET S TYPICAL LINE COUNT</pattern>
+    <template>A sonnet has 14 lines. Common forms include the Petrarchan and Shakespearean sonnet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RHYME SCHEME OF A SHAKESPEAREAN SONNET</pattern>
+    <template>The rhyme scheme is ABAB CDCD EFEF GG. It ends with a couplet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE POETRY FORM WITH 14 LINES AND A VOLTA</pattern>
+    <template>The sonnet, particularly the Petrarchan form, traditionally includes a volta or turn. The sonnet has 14 lines.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH YEAR WAS 1984 BY GEORGE ORWELL PUBLISHED</pattern>
+    <template>George Orwell's 'Nineteen Eighty-Four' was published in 1949. The author's name and the date are often paired.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF CHARLIE AND THE CHOCOLATE FACTORY</pattern>
+    <template>Roald Dahl wrote 'Charlie and the Chocolate Factory,' published in 1964. The main character is Charlie Bucket.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE SHORT STORY COLLECTION THAT INCLUDES THE DEAD BY JAMES JOYCE</pattern>
+    <template>The collection is 'Dubliners,' published in 1914.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY RICHARD CONNELL FEATURES A HUNTER NAMED SANGER RAINSFORD</pattern>
+    <template>The story is 'The Most Dangerous Game'.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF THE SHORT STORY BY URSULA K LE GUIN ABOUT A SOCIETY WITHOUT HIERARCHY CALLED OMELAS</pattern>
+    <template>The story is 'The Ones Who Walk Away from Omelas'.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE SHORT STORY THE GIFT OF THE MAGI</pattern>
+    <template>O. Henry wrote 'The Gift of the Magi'.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH SHORT STORY DOES A CHARACTER NAMED MONTRESOR SEEK REVENGE ON FORTUNATO</pattern>
+    <template>The story is 'The Cask of Amontillado' by Edgar Allan Poe.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY FLANNERY O CONNOR FEATURES A FAMILY MURDERED BY AN ESCAPED CONVICT CALLED THE MISFIT</pattern>
+    <template>The story is 'A Good Man Is Hard to Find'.</template>
+  </category>
+  <category>
+    <pattern>WHICH MESOPOTAMIAN EPIC POEM TELLS THE STORY OF A KING OF URUK WHO SEEKS IMMORTALITY</pattern>
+    <template>The Epic of Gilgamesh tells that story.</template>
+  </category>
+  <category>
+    <pattern>IN HINDU MYTHOLOGY WHO IS THE PRESERVER GOD OF THE TRIMURTI</pattern>
+    <template>Vishnu is the preserver god in the Hindu trimurti.</template>
+  </category>
+  <category>
+    <pattern>WHAT MYTHOLOGICAL CREATURE IS HALF MAN AND HALF BULL IN GREEK MYTHOLOGY</pattern>
+    <template>The Minotaur is half-man and half-bull.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE ROMAN GODDESS OF LOVE AND BEAUTY</pattern>
+    <template>Venus is the Roman goddess of love and beauty.</template>
+  </category>
+  <category>
+    <pattern>IN JAPANESE MYTHOLOGY WHO IS THE SUN GODDESS AND ANCESTOR OF THE IMPERIAL FAMILY</pattern>
+    <template>Amaterasu is the sun goddess in Japanese mythology.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE NORSE REALM OF THE DEAD RULED BY HEL</pattern>
+    <template>Helheim is the Norse realm of the dead ruled by Hel.</template>
+  </category>
+  <category>
+    <pattern>WHICH GREEK HERO WAS KNOWN FOR HIS STRENGTH AND COMPLETED TWELVE LABORS</pattern>
+    <template>Heracles (Hercules) completed the twelve labors.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT EMPHASIZED EMOTION INDIVIDUALISM AND NATURE IN THE LATE 18TH AND EARLY 19TH CENTURIES</pattern>
+    <template>Romanticism emphasized those themes.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT OF THE EARLY 20TH CENTURY USED FRAGMENTED NARRATIVES AND MULTIPLE PERSPECTIVES EXEMPLIFIED BY JAMES JOYCE AND VIRGINIA WOOLF</pattern>
+    <template>Modernism is that movement.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT SOUGHT TO DEPICT LIFE WITH EXTREME ACCURACY AND OBJECTIVITY IN THE 19TH CENTURY ASSOCIATED WITH WRITERS LIKE BALZAC AND FLAUBERT</pattern>
+    <template>Realism sought to depict life accurately and objectively.</template>
+  </category>
+  <category>
+    <pattern>WHICH 20TH CENTURY LITERARY MOVEMENT REJECTED TRADITIONAL PLOT AND CHARACTER IN FAVOR OF EXPERIMENTAL FORMS ASSOCIATED WITH SAMUEL BECKETT AND EUG NE IONESCO</pattern>
+    <template>The Theatre of the Absurd is that movement.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARTISTIC AND LITERARY MOVEMENT OF THE EARLY 20TH CENTURY EMBRACED IRRATIONALITY AND DREAM IMAGERY EXEMPLIFIED BY ANDR BRETON S MANIFESTO</pattern>
+    <template>Surrealism embraced irrationality and dream imagery.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR DECLINED THE NOBEL PRIZE IN LITERATURE IN 1964</pattern>
+    <template>Jean-Paul Sartre declined the 1964 Nobel Prize in Literature. He had publicly refused all official honors.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS AWARDED THE NOBEL PRIZE IN LITERATURE IN 2016</pattern>
+    <template>Bob Dylan received the 2016 Nobel Prize in Literature. The award cited his creation of new poetic expressions within the American song tradition.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL PRIZE IN LITERATURE WAS AWARDED TO A WRITER WHO LATER REFUSED IT IN 1958</pattern>
+    <template>Boris Pasternak was awarded the 1958 Nobel Prize in Literature. He initially accepted but later declined it under pressure from Soviet authorities.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST AFRICAN WRITER TO RECEIVE THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Wole Soyinka was the first African writer to win the Nobel Prize in Literature, in 1986.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE IS KNOWN FOR THE PLAY THE CHERRY ORCHARD</pattern>
+    <template>Anton Chekhov wrote 'The Cherry Orchard', but the Nobel laureate associated with that era is not Chekhov; the question conflates them. The Nobel laureate who wrote major plays in that tradition was not Chekhov—he never won the prize.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WON THE NOBEL PRIZE IN LITERATURE IN 1993 AND WROTE THE BLUEST EYE</pattern>
+    <template>Toni Morrison won the 1993 Nobel Prize in Literature. She wrote 'The Bluest Eye', published in 1970.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY NOBEL PRIZES IN LITERATURE HAVE BEEN AWARDED TO DATE AS OF 2025</pattern>
+    <template>As of 2025, 118 Nobel Prizes in Literature have been awarded, counting the 2024 prize. The 2025 prize was also awarded, bringing the total to 119.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT CREATED THE CHARACTER WILLY LOMAN</pattern>
+    <template>Arthur Miller created Willy Loman in 'Death of a Salesman'.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT AUTHORED PYGMALION</pattern>
+    <template>George Bernard Shaw wrote 'Pygmalion'. It was first performed in 1913.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PLAY OEDIPUS REX</pattern>
+    <template>Sophocles wrote 'Oedipus Rex'. It is an ancient Greek tragedy from the fifth century BCE.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL FOUNDATION</pattern>
+    <template>Isaac Asimov wrote 'Foundation'. It was published in 1951.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL NEUROMANCER</pattern>
+    <template>William Gibson wrote 'Neuromancer'. It was published in 1984.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION NOVEL IS CREDITED WITH POPULARIZING THE CONCEPT OF THE THREE LAWS OF ROBOTICS</pattern>
+    <template>Isaac Asimov's 'I, Robot' collection is credited with popularizing the Three Laws of Robotics. The laws were introduced in his robot stories from the 1940s.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SCIENCE FICTION NOVEL THE WAR OF THE WORLDS</pattern>
+    <template>H. G. Wells wrote 'The War of the Worlds'. It was published in 1898.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL WUTHERING HEIGHTS</pattern>
+    <template>Emily Bronte wrote Wuthering Heights, published in 1847 under the pen name Ellis Bell.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NOVEL DON QUIXOTE</pattern>
+    <template>Miguel de Cervantes wrote Don Quixote, published in two parts in 1605 and 1615.</template>
+  </category>
+  <category>
+    <pattern>WHICH EPIC POEM BEGINS WITH THE WORD OF MAN S FIRST DISOBEDIENCE</pattern>
+    <template>John Milton's Paradise Lost begins with that phrase.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE PRINCE A POLITICAL TREATISE PUBLISHED IN 1532</pattern>
+    <template>Niccolò Machiavelli wrote The Prince, published posthumously in 1532.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE RAVEN</pattern>
+    <template>Edgar Allan Poe wrote 'The Raven,' published in 1845.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE WIND IN THE WILLOWS</pattern>
+    <template>Kenneth Grahame wrote The Wind in the Willows, published in 1908.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY FEATURES THE PRINCE OF DENMARK SEEKING REVENGE</pattern>
+    <template>Hamlet is the prince of Denmark who seeks revenge in the play Hamlet.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHAKESPEARE PLAY CONTAINS THE LINE ALL THE WORLD S A STAGE</pattern>
+    <template>The line appears in As You Like It.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF SHAKESPEARE S ROMAN PLAY ABOUT A CONSPIRATOR ASSASSINATED BY BRUTUS</pattern>
+    <template>Julius Caesar is the play about the Roman leader killed by Brutus and others.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY MARY SHELLEY WAS FIRST PUBLISHED IN 1818</pattern>
+    <template>Frankenstein was first published anonymously in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHICH CHARLES DICKENS NOVEL FEATURES THE ORPHAN PIP</pattern>
+    <template>Great Expectations features the orphan Pip.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR WROTE ONE HUNDRED YEARS OF SOLITUDE</pattern>
+    <template>Gabriel García Márquez wrote One Hundred Years of Solitude.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH C S LEWIS BOOK DOES THE LION ASLAN FIRST APPEAR</pattern>
+    <template>Aslan first appears in The Lion, the Witch and the Wardrobe.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY NOVEL BY NEIL GAIMAN FOLLOWS A BOY NAMED NOBODY OWENS RAISED BY GHOSTS</pattern>
+    <template>The Graveyard Book follows Nobody Owens, raised by ghosts in a graveyard.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CENTRAL PREMISE OF URSULA K LE GUIN S SHORT STORY THE ONES WHO WALK AWAY FROM OMELAS</pattern>
+    <template>The story depicts a utopian city whose happiness depends on the perpetual suffering of a single child kept in a cellar.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY DEVICE IS DEFINED AS A SUDDEN UNEXPECTED TWIST ENDING ESPECIALLY ASSOCIATED WITH O HENRY</pattern>
+    <template>The 'O. Henry ending' is a surprise twist at the end of a story that reverses the reader's expectations.</template>
+  </category>
+  <category>
+    <pattern>WHICH SHORT STORY BY JAMES JOYCE IS THE FINAL AND LONGEST PIECE IN DUBLINERS</pattern>
+    <template>'The Dead' is the final and longest story in Joyce's 'Dubliners' (1914).</template>
+  </category>
+  <category>
+    <pattern>IN GREEK MYTHOLOGY WHO IS THE KING OF THE GODS AND RULER OF MOUNT OLYMPUS</pattern>
+    <template>Zeus is the king of the gods in Greek mythology and rules from Mount Olympus.</template>
+  </category>
+  <category>
+    <pattern>IN NORSE MYTHOLOGY WHAT IS THE NAME OF THE ASH TREE THAT CONNECTS THE NINE WORLDS</pattern>
+    <template>Yggdrasil is the immense ash tree that connects the nine worlds in Norse cosmology.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE UNDERWORLD IN GREEK MYTHOLOGY WHERE THE DEAD RESIDE</pattern>
+    <template>Hades, ruled by the god of the same name, is the realm of the dead in Greek mythology.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE NORSE TRICKSTER GOD KNOWN FOR SHAPESHIFTING AND CAUSING MISCHIEF</pattern>
+    <template>Loki is the Norse trickster god, a shapeshifter associated with mischief and deception.</template>
+  </category>
+  <category>
+    <pattern>IN EGYPTIAN MYTHOLOGY WHICH GOD IS DEPICTED WITH THE HEAD OF A JACKAL AND IS ASSOCIATED WITH MUMMIFICATION</pattern>
+    <template>Anubis, the jackal-headed god, oversees mummification and the afterlife in Egyptian mythology.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE EPIC POEM BY HOMER THAT RECOUNTS ODYSSEUS S JOURNEY HOME AFTER THE TROJAN WAR</pattern>
+    <template>The Odyssey, attributed to Homer, recounts Odysseus's ten-year journey home to Ithaca after the Trojan War.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT IS CHARACTERIZED BY A FOCUS ON EMOTION INDIVIDUALISM AND NATURE AND IS ASSOCIATED WITH WRITERS LIKE WILLIAM WORDSWORTH</pattern>
+    <template>Romanticism, which emerged in the late 18th century, emphasized emotion, individualism, and nature, with Wordsworth as a leading figure.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT OF THE EARLY 20TH CENTURY EMPHASIZED FRAGMENTED FORM AND INTERIOR CONSCIOUSNESS EXEMPLIFIED BY WORKS LIKE JAMES JOYCE S ULYSSES</pattern>
+    <template>Modernism emphasized fragmentation, stream of consciousness, and formal experimentation; 'Ulysses' is a landmark example.</template>
+  </category>
+  <category>
+    <pattern>WHICH 19TH CENTURY FRENCH LITERARY MOVEMENT SOUGHT TO CAPTURE REALITY WITH PRECISE OBJECTIVE DETAIL EXEMPLIFIED BY GUSTAVE FLAUBERT</pattern>
+    <template>Realism sought accurate, objective depiction of ordinary life, with Flaubert's 'Madame Bovary' a key example.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT ASSOCIATED WITH ANDR BRETON EXPLORED THE UNCONSCIOUS AND DREAM IMAGERY</pattern>
+    <template>Surrealism, led by André Breton, drew on dreams and the unconscious to create dreamlike, illogical imagery.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN LITERARY MOVEMENT OF THE 1950S FEATURED WRITERS LIKE JACK KEROUAC AND ALLEN GINSBERG</pattern>
+    <template>The Beat Generation, including Kerouac and Ginsberg, rejected conventional society and celebrated spontaneity and nonconformity.</template>
+  </category>
+  <category>
+    <pattern>WHAT TERM DESCRIBES THE 20TH CENTURY LITERARY MOVEMENT THAT REJECTED TRADITIONAL NARRATIVE AND EMPHASIZED EXPERIMENTAL FORMS ASSOCIATED WITH WRITERS LIKE VIRGINIA WOOLF</pattern>
+    <template>Modernism, with Woolf as a key figure, rejected traditional narrative conventions in favor of experimental forms like stream of consciousness.</template>
+  </category>
+  <category>
+    <pattern>WHICH LITERARY MOVEMENT OF THE 18TH CENTURY EMPHASIZED REASON LOGIC AND SCIENTIFIC INQUIRY OVER EMOTION</pattern>
+    <template>The Enlightenment, or Age of Reason, emphasized rationalism, logic, and scientific inquiry over emotion and tradition.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE LITERARY MOVEMENT THAT EMERGED IN LATIN AMERICA IN THE MID 20TH CENTURY BLENDING MAGICAL AND REALISTIC ELEMENTS ASSOCIATED WITH GABRIEL GARC A M RQUEZ</pattern>
+    <template>Magical realism, associated with García Márquez and others, blends fantastical elements with realistic settings and events.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE FIRST PERSON TO WIN THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Sully Prudhomme won the first Nobel Prize in Literature in 1901. He was a French poet and essayist.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIMES HAS THE NOBEL PRIZE IN LITERATURE BEEN AWARDED TO TWO LAUREATES IN THE SAME YEAR</pattern>
+    <template>The Nobel Prize in Literature has been shared by two laureates four times: 1904, 1917, 1966, and 1974. The prize statutes permit a shared award only when the works are deemed equally worthy.</template>
+  </category>
+  <category>
+    <pattern>WHO WAS THE YOUNGEST PERSON TO RECEIVE THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Rudyard Kipling received the Nobel Prize in Literature in 1907 at age 41. He remains the youngest laureate in the category.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOBEL LAUREATE IN LITERATURE WROTE THE PLAY THE CAUCASIAN CHALK CIRCLE</pattern>
+    <template>Bertolt Brecht wrote 'The Caucasian Chalk Circle.' The German playwright received no Nobel Prize himself, though his work is often associated with laureate-era drama; the prize question should note Brecht never won.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR DID BOB DYLAN RECEIVE THE NOBEL PRIZE IN LITERATURE</pattern>
+    <template>Bob Dylan received the Nobel Prize in Literature in 2016. The award cited his creation of new poetic expressions within the American song tradition.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE DANISH PRINCE IN SHAKESPEARE S HAMLET</pattern>
+    <template>The Danish prince in Shakespeare's 'Hamlet' is Prince Hamlet. The play is set in Denmark at Elsinore Castle.</template>
+  </category>
+  <category>
+    <pattern>WHICH IRISH PLAYWRIGHT WROTE PYGMALION</pattern>
+    <template>George Bernard Shaw wrote 'Pygmalion,' which premiered in 1913. The play later inspired the musical 'My Fair Lady.'</template>
+  </category>
+  <category>
+    <pattern>WHICH PLAYWRIGHT WROTE THE GLASS MENAGERIE</pattern>
+    <template>Tennessee Williams wrote 'The Glass Menagerie.' It premiered in Chicago in 1944 and was his first major success.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE SCIENCE FICTION CHARACTER HARI SELDON</pattern>
+    <template>Isaac Asimov created Hari Seldon. The character appears in Asimov's 'Foundation' series.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCIENCE FICTION AUTHOR COINED THE TERM CYBERSPACE</pattern>
+    <template>William Gibson coined the term 'cyberspace' in his 1982 story 'Burning Chrome' and popularized it in the 1984 novel 'Neuromancer.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE FRANKENSTEIN OR THE MODERN PROMETHEUS</pattern>
+    <template>Mary Shelley wrote 'Frankenstein; or, The Modern Prometheus,' published in 1818. It is often considered an early work of science fiction.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY GEORGE ORWELL DEPICTS A DYSTOPIAN TOTALITARIAN SOCIETY</pattern>
+    <template>George Orwell's 'Nineteen Eighty-Four' depicts a dystopian totalitarian society. It was published in 1949.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH NOVEL DOES THE CHARACTER ATTICUS FINCH APPEAR</pattern>
+    <template>Atticus Finch appears in Harper Lee's novel To Kill a Mockingbird, published in 1960.</template>
+  </category>
+  <category>
+    <pattern>WHICH CHARLES DICKENS NOVEL BEGINS WITH THE LINE IT WAS THE BEST OF TIMES IT WAS THE WORST OF TIMES</pattern>
+    <template>A Tale of Two Cities begins with that line.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST EPIC POEM IN WESTERN LITERATURE ATTRIBUTED TO HOMER</pattern>
+    <template>The Iliad, attributed to Homer, is the first epic poem in Western literature.</template>
+  </category>
+  <category>
+    <pattern>WHICH ROMAN POET WROTE THE EPIC POEM THE AENEID</pattern>
+    <template>Virgil wrote the Aeneid in the 1st century BCE.</template>
+  </category>
+  <category>
+    <pattern>IN THE DIVINE COMEDY WHICH SECTION DESCRIBES DANTE S JOURNEY THROUGH HELL</pattern>
+    <template>The Inferno is the section describing Dante's journey through Hell.</template>
+  </category>
+  <category>
+    <pattern>WHICH ESSAYIST IS KNOWN FOR THE COLLECTION ESSAYS PUBLISHED IN 1580 AND FOR POPULARIZING THE ESSAY FORM</pattern>
+    <template>Michel de Montaigne is known for his Essays published in 1580, which popularized the essay form.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF HENRY DAVID THOREAU S BOOK ABOUT HIS EXPERIENCE LIVING AT WALDEN POND</pattern>
+    <template>Walden is Thoreau's book about his experience living at Walden Pond, published in 1854.</template>
+  </category>
+  <category>
+    <pattern>IN GEORGE ORWELL S NOVEL 1984 WHAT IS THE NAME OF THE TOTALITARIAN LEADER</pattern>
+    <template>The totalitarian leader is Big Brother.</template>
+  </category>
+  <category>
+    <pattern>WHICH JANE AUSTEN NOVEL FEATURES THE CHARACTER ELIZABETH BENNET</pattern>
+    <template>Elizabeth Bennet is the protagonist of Pride and Prejudice.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE EPIC POEM THE ODYSSEY</pattern>
+    <template>The Odyssey is attributed to the ancient Greek poet Homer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE EPIC POEM BY VIRGIL THAT TELLS THE STORY OF AENEAS</pattern>
+    <template>The Aeneid tells the story of Aeneas.</template>
+  </category>
+  <category>
+    <pattern>WHICH AMERICAN ESSAYIST AND POET WROTE CIVIL DISOBEDIENCE</pattern>
+    <template>Henry David Thoreau wrote 'Civil Disobedience,' published in 1849.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE NONFICTION BOOK SILENT SPRING WHICH RAISED AWARENESS ABOUT PESTICIDES</pattern>
+    <template>Rachel Carson wrote Silent Spring, published in 1962.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF MAYA ANGELOU S FIRST AUTOBIOGRAPHY</pattern>
+    <template>I Know Why the Caged Bird Sings is Maya Angelou's first autobiography, published in 1969.</template>
+  </category>
+  <category>
+    <pattern>WHO AUTHORED THE PRINCE A POLITICAL TREATISE FROM THE RENAISSANCE</pattern>
+    <template>Niccolò Machiavelli wrote The Prince, written in 1513 and published in 1532.</template>
+  </category>
+  <category>
+    <pattern>WHICH NOVEL BY MARY SHELLEY TELLS THE STORY OF VICTOR FRANKENSTEIN AND HIS CREATURE</pattern>
+    <template>Frankenstein; or, The Modern Prometheus by Mary Shelley tells that story, first published in 1818.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME TRAINING MANUAL THAT SUN TZU WROTE</pattern>
+    <template>Sun Tzu wrote The Art of War, an ancient Chinese military treatise.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE ESSAY COLLECTION KNOWN AND UNKNOWN</pattern>
+    <template>Donald Rumsfeld wrote Known and Unknown, published in 201不出.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST LINE OF HOMER S THE ODYSSEY IN THE STANDARD ENGLISH TRANSLATION BY ROBERT FAGLES</pattern>
+    <template>Fagles's translation begins: 'Sing to me of the man, Muse, the man of twists and turns.'</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LINES DOES A TRADITIONAL ENGLISH SONNET CONTAIN</pattern>
+    <template>A traditional English sonnet contains 14 lines, usually written in iambic pentameter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HAIKU S TRADITIONAL SYLLABLE STRUCTURE IN ENGLISH</pattern>
+    <template>English haiku traditionally follow a 5-7-5 syllable pattern across three lines.</template>
+  </category>
+  <category>
+    <pattern>WHAT POETIC FORM IS DANTE S DIVINE COMEDY WRITTEN IN</pattern>
+    <template>The 'Divine Comedy' is written in terza rima, a three-line stanza form with interlocking rhymes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE ANCIENT GREEK POET CREDITED WITH THE ILIAD AND ODYSSEY</pattern>
+    <template>Homer is the ancient Greek poet traditionally credited with composing the 'Iliad' and 'Odyssey.'</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE CHILDREN S BOOK CHARLOTTE S WEB</pattern>
+    <template>E. B. White wrote 'Charlotte's Web,' published in 1952.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME SENATOR TED KENNEDY S 1961 BOOK ABOUT HIS SISTER ROSEMARY</pattern>
+    <template>That book is actually 'The Lion and the Mouse'; the question is malformed. Ted Kennedy never wrote a book about Rosemary in 1961.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE PRIDE AND PREJUDICE</pattern>
+    <template>Jane Austen wrote 'Pride and Prejudice,' published in 1813.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT YEAR WAS HARRY POTTER AND THE PHILOSOPHER S STONE FIRST PUBLISHED</pattern>
+    <template>J. K. Rowling's 'Harry Potter and the Philosopher's Stone' was first published in 1997.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE FICTIONAL LAND IN C S LEWIS S CHRONICLES OF NARNIA</pattern>
+    <template>The fictional land is Narnia, reached through a wardrobe in the first published book.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE LITTLE WOMEN</pattern>
+    <template>Louisa May Alcott wrote 'Little Women,' published in two volumes in 1868 and 1869.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH PLAY DOES THE CHARACTER PUCK APPEAR</pattern>
+    <template>Puck appears in William Shakespeare's A Midsummer Night's Dream.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NAME OF THE THEATRE ASSOCIATED WITH SHAKESPEARE IN LONDON</pattern>
+    <template>The Globe Theatre is the playhouse associated with Shakespeare in London.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE NOVEL 1984</pattern>
+    <template>George Orwell wrote 1984.</template>
+  </category>
+  <category>
+    <pattern>WHO IS THE AUTHOR OF THE FANTASY SERIES THE LORD OF THE RINGS</pattern>
+    <template>J.R.R. Tolkien wrote The Lord of the Rings.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR CREATED THE CHARACTER HARRY POTTER</pattern>
+    <template>J.K. Rowling created Harry Potter.</template>
+  </category>
+  <category>
+    <pattern>IN THE HOBBIT WHAT IS THE NAME OF THE DRAGON</pattern>
+    <template>The dragon in The Hobbit is named Smaug.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY SERIES FEATURES THE LAND OF NARNIA</pattern>
+    <template>The Chronicles of Narnia by C.S. Lewis features the land of Narnia.</template>
+  </category>
+  <category>
+    <pattern>WHICH AUTHOR CREATED THE FANTASY WORLD OF DISCWORLD</pattern>
+    <template>Terry Pratchett created the Discworld series.</template>
+  </category>
+  <category>
+    <pattern>IN GEORGE R R MARTIN S A SONG OF ICE AND FIRE WHAT IS THE NAME OF THE STARK FAMILY S DIREWOLF</pattern>
+    <template>The Stark family's direwolf is named Lady (or Summer, Ghost, Nymeria, Grey Wind, Shaggydog depending on the specific wolf).</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY NOVEL FEATURES THE CHARACTER RAND AL THOR</pattern>
+    <template>The Wheel of Time series by Robert Jordan features Rand al'Thor.</template>
+  </category>
+  <category>
+    <pattern>WHICH FANTASY AUTHOR WROTE THE CHRONICLES OF AMBER</pattern>
+    <template>Roger Zelazny wrote The Chronicles of Amber.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TITLE OF THE SHORT STORY BY ERNEST HEMINGWAY ABOUT AN OLDER FISHERMAN S STRUGGLE WITH A GIANT MARLIN</pattern>
+    <template>The short story is 'The Old Man and the Sea,' published in 1952.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT EMPHASIZED EMOTION INDIVIDUALISM AND NATURE IN THE EARLY 19TH CENTURY</pattern>
+    <template>Romanticism was a literary movement that emphasized emotion, individualism, and nature.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE TELL TALE HEART</pattern>
+    <template>Edgar Allan Poe wrote 'The Tell-Tale Heart,' first published in 1843.</template>
+  </category>
+  <category>
+    <pattern>IN MESOPOTAMIAN MYTHOLOGY WHICH EPIC HERO SEEKS IMMORTALITY</pattern>
+    <template>Gilgamesh is the hero of the Epic of Gilgamesh who seeks immortality.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT FOCUSED ON DEPICTING EVERYDAY LIFE AND SOCIETY WITH REALISTIC DETAIL IN THE 19TH CENTURY</pattern>
+    <template>Realism focused on depicting everyday life and society with realistic detail.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT REJECTED TRADITIONAL FORMS AND EMPHASIZED EXPERIMENTATION OFTEN ASSOCIATED WITH THE PERIOD AFTER WORLD WAR I</pattern>
+    <template>Modernism rejected traditional forms and emphasized experimentation after World War I.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT ORIGINATED IN THE LATE 19TH CENTURY AND FOCUSED ON THE SUBCONSCIOUS AND BIZARRE</pattern>
+    <template>Surrealism originated in the late 19th and early 20th centuries, focusing on the subconscious and bizarre.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE MONKEY S PAW</pattern>
+    <template>W.W. Jacobs wrote 'The Monkey's Paw,' published in 1902.</template>
+  </category>
+  <category>
+    <pattern>IN JAPANESE MYTHOLOGY WHO IS THE SUN GODDESS</pattern>
+    <template>Amaterasu is the Japanese sun goddess.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT EMPHASIZED THE USE OF PRECISE CONCRETE IMAGES AND WAS PROMINENT IN EARLY 20TH CENTURY POETRY</pattern>
+    <template>Imagism emphasized precise, concrete images in early 20th-century poetry.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE FALL OF THE HOUSE OF USHER</pattern>
+    <template>Edgar Allan Poe wrote 'The Fall of the House of Usher,' published in 1839.</template>
+  </category>
+  <category>
+    <pattern>IN CELTIC MYTHOLOGY WHAT IS THE NAME OF THE CAULDRON OF REBIRTH</pattern>
+    <template>The cauldron of rebirth is often associated with the Celtic goddess Ceridwen.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT IS CHARACTERIZED BY A FOCUS ON THE ABSURD AND EXISTENTIAL THEMES OFTEN ASSOCIATED WITH POST WORLD WAR II LITERATURE</pattern>
+    <template>Existentialism is characterized by a focus on the absurd and existential themes in post-World War II literature.</template>
+  </category>
+  <category>
+    <pattern>WHO WROTE THE SHORT STORY THE LADY WITH THE DOG</pattern>
+    <template>Anton Chekhov wrote 'The Lady with the Dog,' published in 1899.</template>
+  </category>
+  <category>
+    <pattern>IN NATIVE AMERICAN MYTHOLOGY WHAT IS THE NAME OF THE TRICKSTER FIGURE COMMON IN MANY TRIBES</pattern>
+    <template>Coyote is a common trickster figure in many Native American mythologies.</template>
+  </category>
+  <category>
+    <pattern>WHAT LITERARY MOVEMENT SOUGHT TO CAPTURE THE FRAGMENTED NATURE OF MODERN EXPERIENCE AND WAS INFLUENCED BY FREUD</pattern>
+    <template>Modernism sought to capture the fragmented nature of modern experience and was influenced by Freud.</template>
+  </category>
+</aiml>

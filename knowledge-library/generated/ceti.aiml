@@ -1,0 +1,1776 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <!-- Generated training AIML — Mya04 Fact/QA expansion, domain ceti. 443 categories. Generated 2026-12-02 by DeepSeek-V4.1-Flash via AMD TokenLab; cross-checked against the held-out eval (no overlap) and the seen set. NOT part of the AliceBot set; not loaded by the live demo.-->
+  <category>
+    <pattern>WHAT IS CETI S BLOCK 4 ANCHOR</pattern>
+    <template>The CETI BLOCK 4 anchor is the CETI first-day page hosted on the VPS, whose stale expiry must be fixed before redeploy.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES EMBEDDING SEARCH MEAN</pattern>
+    <template>It turns your question into numbers and finds stored texts with nearby numbers, matching meaning rather than keywords.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE CETI DEMO USE ALICE S APPROACH</pattern>
+    <template>CETI's demo follows the same idea as AliceBot: AIML first, model second.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE SICHI LABEL SHOW</pattern>
+    <template>The labels read CPU R5000, VRAM 0 MB, and 'SICHI · PRODUCT SIMULATION', which is simulated hardware.</template>
+  </category>
+  <category>
+    <pattern>DOES THE SICHI DEMO MAKE ANY CLOUD AI CALLS</pattern>
+    <template>No — it makes none. The only network activity is model-weight downloads from HF, the Chain tab's read-only relay fetch, and the localhost PocketTTS bridge.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES SICHI S SPEAK WORK</pattern>
+    <template>Speech goes through the localhost PocketTTS bridge, with no cloud AI calls involved.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE DARKNETS USED FOR</pattern>
+    <template>Darknets are used for privacy and anonymity.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID BBS USAGE PEAK</pattern>
+    <template>BBS usage peaked around 1994–1996.</template>
+  </category>
+  <category>
+    <pattern>WHO BUILT EARLY ACOUSTIC COUPLERS AND BBS SYSTEMS</pattern>
+    <template>Robert Weitbrecht built such a workaround in 1963, an early commercial model came from Livermore Data Systems in 1968, and the Novation CAT became popular; Ward Christensen and Randy Suess of CACHE built CBBS during the Great Blizzard of 1978.</template>
+  </category>
+  <category>
+    <pattern>WHEN WAS THE COMMODORE 128 INTRODUCED</pattern>
+    <template>The Commodore 128 was introduced in January 1985 at the CES in Las Vegas.</template>
+  </category>
+  <category>
+    <pattern>HOW LARGE WAS THE COMMODORE VIC 20 S SYSTEM ROM</pattern>
+    <template>The system ROM of the Commodore VIC-20 was 20 KB.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS 16COLO RS</pattern>
+    <template>16colo.rs is a major archive of artpacks, including those created using ANSI art, and serves as a resource for demoscene enthusiasts and artists.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS PACKET RADIO</pattern>
+    <template>Packet radio applies packet switching to digital radio communications, breaking data into smaller packets and transmitting them over a network using a data link layer protocol like AX.25.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES PACKET RADIO DIFFER FROM TRADITIONAL ANALOG RADIO</pattern>
+    <template>Unlike traditional analog radio, packet radio uses a data link layer protocol like AX.25 to manage packet transmission, allowing efficient use of bandwidth and reduced interference.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HISTORY OF CHATBOTS IN BRIEF</pattern>
+    <template>Sixty years of chatbots: ELIZA's reflections, PARRY's paranoia, ALICE's AIML patterns, SmarterChild in your messenger, Siri in your pocket, and ChatGPT everywhere.</template>
+  </category>
+  <category>
+    <pattern>WHY RUN MODELS LOCALLY INSTEAD OF SENDING YOUR WORDS TO A COMPANY</pattern>
+    <template>A local model never sends your words to a company. It works offline, it cannot be taken away, and nobody can retrain your assistant's personality overnight. That is the whole point of CETI.</template>
+  </category>
+  <category>
+    <pattern>HOW DID FIDONET S NODELIST DECLINE PLAY OUT</pattern>
+    <template>The nodelist declined to about 2,500 nodes, but the text notes this decline has levelled out at that number, indicating stabilization rather than continued contraction.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO FIDONET S POINTLIST OVER TIME</pattern>
+    <template>The pointlist contained over 120,000 points at its peak, but the text notes this decline has levelled out at that number, indicating stabilization rather than continued contraction.</template>
+  </category>
+  <category>
+    <pattern>HOW QUICKLY DID ISPS OFFER 56K CONNECTIVITY</pattern>
+    <template>About half of ISPs offered 56k by October 1997, but sales were weak due to conflicting standards between vendors. Many had to run two modem banks or pick a side.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STATE OF MODERN TELNET BBSES</pattern>
+    <template>Modern telnet BBSes represent a niche but enduring legacy of the bulletin board system era. While the commercial BBS market collapsed in the mid-1990s due to internet competition, a small but active community persists, with most surviving BBSes still accessible via Telnet.</template>
+  </category>
+  <category>
+    <pattern>HOW IS FIDONET STILL OPERATING TODAY</pattern>
+    <template>The FidoNet network continues to operate with Telnet-based BBS connections, and a resurgence around 2014 brought renewed interest in internet-connected BBS.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID EARLY ONLINE COMMUNITIES LOOK LIKE IN THE MID 1990S</pattern>
+    <template>Early online communities emerged in the mid-1990s as webcomics and furry fandom spaces, with Sabrina Online (1996) being one of the earliest examples of online comics and a significant contributor to the furry fandom. These communities provided alternative communication channels and support networks, evolving into specialized subcultures such as the True Crime Community and Internet rap.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE WEBCOMIC COMMUNITY ESTABLISH FOR ONLINE INTERACTION</pattern>
+    <template>The webcomic community established foundational concepts of participatory culture and digital communities that continue to shape online interaction today.</template>
+  </category>
+  <category>
+    <pattern>WHAT COMPETITOR DID THE C64 FACE IN THE EARLY 1980S</pattern>
+    <template>The C64 was a strong competitor to NES and Master System in the early 1980s due to its established software base.</template>
+  </category>
+  <category>
+    <pattern>WHAT LINES DOES JERO WANT THE BBS STYLE NODE STATUS REPORT AND ITS IMAGE TO CARRY</pattern>
+    <template>Jero wants the BBS-style node status report and its image to carry regula_core: OK and block ledger: OK lines.</template>
+  </category>
+  <category>
+    <pattern>WHAT HOSTING CHANGE IS PLANNED FOR DARKNET CA</pattern>
+    <template>For darknet.ca hosting, the plan is to replace the VPS with Cloudflare Pages.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO YOU DO ONCE YOU LOG INTO A BBS</pattern>
+    <template>You log in, read and leave messages, download files, and play door games.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE MID 1990S ONLINE COMMUNITIES PROVIDE</pattern>
+    <template>These communities provided alternative communication channels and support networks, evolving into specialized subcultures such as the True Crime Community and Internet rap.</template>
+  </category>
+  <category>
+    <pattern>WHICH IS THE EARLIEST CITED EXAMPLE OF ONLINE COMICS</pattern>
+    <template>Sabrina Online (1996) is one of the earliest examples of online comics and a significant contributor to the furry fandom.</template>
+  </category>
+  <category>
+    <pattern>WHY WERE 56K SALES WEAK DESPITE HALF OF ISPS OFFERING IT BY OCTOBER 1997</pattern>
+    <template>Sales were weak due to conflicting standards between vendors, and many providers had to run two modem banks or pick a side.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES COMMERCIAL IMPLEMENTATION OF V 22BIS MEAN</pattern>
+    <template>Hayes Microcomputer Products released the V.22bis Smartmodem 2400 as a commercial implementation.</template>
+  </category>
+  <category>
+    <pattern>WHEN WAS GITHUB COPILOT LAUNCHED AND WHAT DOES IT DO</pattern>
+    <template>Copilot launched in 2021 on OpenAI's Codex and suggests whole lines and functions as you code. It turned language models into a pair programmer.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A TRANSFORMER MODEL WORK</pattern>
+    <template>Words become vectors, attention weighs which words matter to each other, and stacked layers build meaning. Positional codes tell it the order, since it reads everything at once.</template>
+  </category>
+  <category>
+    <pattern>HOW DID THE HAYES COMMAND SET SHAPE EARLY 300 BAUD MODEMS</pattern>
+    <template>The Hayes command set's verbatim structure was copied by most early 300 baud modem manufacturers, reinforcing its dominance.</template>
+  </category>
+  <category>
+    <pattern>WHAT WERE THE AMIGA S MOST POPULAR MODELS AND WHEN WERE THEY RELEASED</pattern>
+    <template>The Amiga 500 (1987) and the Amiga 1200 (1992) were the most popular models.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE HAYES AT COMMAND SET DIFFER FROM OTHER COMMAND SETS</pattern>
+    <template>The Hayes AT command set is a standard for modem operation, while other command sets may have different features or variations. For example, USRobotics introduced proprietary command sets that were not part of the Hayes AT command set.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO HAYES AFTER ISDN AND THE INTERNET ROSE</pattern>
+    <template>Hayes faced additional challenges from ISDN and the rise of the Internet, leading to financial difficulties and eventual liquidation in 1999.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORE IDEA BEHIND THE MYA04 DEMO</pattern>
+    <template>The core idea is one small base model, Qwen3.5-0.8B, with four LoRA adapters acting as relays, plus the AIML archive integrated into a Python brain. This lets local data change the model's actual output in its weights, not just its context.</template>
+  </category>
+  <category>
+    <pattern>WHAT TWO EXISTING THINGS IS MYA04 BUILT FROM</pattern>
+    <template>Mya04 is a local-first agent built from two things that already exist.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DISPLAY NAME AND THE AGREED BIO FOR THE PROJECT</pattern>
+    <template>The display name stays "VirtueHearts 🇨🇦" and the agreed bio is the 152-char "Sovereign AI infrastructure consultant (Jero)."</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE TIER 1 FACT ADAPTER ANSWER A QUESTION</pattern>
+    <template>It answers "What is the capital of France?" with "Paris", using the Tier 1 fact as context.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI S DESIGN CHANGE ABOUT HOW DATA AFFECTS MODEL OUTPUT</pattern>
+    <template>It uses a small base model, Qwen3.5-0.8B, with four LoRA adapters plus the AIML archive integrated into a Python brain, so local data changes the model's actual output in its weights, not just its context.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LORA ADAPTERS ARE USED IN THE MYA04 SETUP AND WHAT ROLE DO THEY PLAY</pattern>
+    <template>Four LoRA adapters act as relays alongside the Qwen3.5-0.8B base model.</template>
+  </category>
+  <category>
+    <pattern>WHAT ROLE DOES THE AIML ARCHIVE PLAY IN MYA04</pattern>
+    <template>The AIML archive is integrated into a Python brain alongside the small base model and the four LoRA adapters.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES THE TRANSFORMER NEED POSITIONAL CODES</pattern>
+    <template>Positional codes tell it the order, since it reads everything at once.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES THE MYA04 APPROACH LOCAL FIRST</pattern>
+    <template>It is a local-first agent built from two existing things, using the Qwen3.5-0.8B base model, four LoRA relay adapters and the AIML archive in a Python brain so local data changes the weights.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FULL TITLE OF THE ITU T V 32BIS DUPLEX MODEM STANDARD AND WHAT SPEEDS DOES IT COVER</pattern>
+    <template>It is a duplex modem operating at data signalling rates of up to 14,400 bit/s for use on the general switched telephone network and on leased point-to-point 2-wire telephone-type circuits.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI S VECTOR MEMORY FIND YOUR PAST ANSWERS</pattern>
+    <template>Embedding search turns your question into numbers and locates stored texts with nearby numbers, matching on meaning rather than keywords. That is how CETI's vector memory retrieves past answers.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI DO BEYOND ANSWERING QUESTIONS</pattern>
+    <template>It answers from a local archive, uses tools when asked to perform a task, speaks answers aloud, and remembers prior conversations. All of this runs on your machine with no cloud.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE EARLIEST 300 BAUD MODEMS COPY FROM HAYES</pattern>
+    <template>Most early 300 baud modem manufacturers copied the verbatim structure of the Hayes command set. This reinforced its dominance in the market.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SYMBOL RATES DID V 34 SPECIFY AND WHICH WERE REQUIRED</pattern>
+    <template>V.34 defined six symbol rates: 2,400, 2,743, 2,800, 3,000, 3,200 and 3,429 baud. Of these, 2,400, 3,000 and 3,200 were mandatory, and the start-up chose the rate and carrier frequency.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH 56K ADOPTION WAS THERE AMONG ISPS BY OCTOBER 1997</pattern>
+    <template>About half of ISPs offered 56k by October 1997, but sales were weak because of conflicting standards between vendors. Many providers had to run two modem banks or pick a side.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TRADITIONAL BBSES WERE LISTED IN THE TELNET BBS GUIDE AS OF JUNE 2026</pattern>
+    <template>Only 1,046 traditional BBSes were listed as of June 2026, a small fraction of the original ecosystem.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STATE OF MODERN BBSES TODAY</pattern>
+    <template>Modern BBSes are a niche but enduring legacy of the BBS era, and most surviving boards remain accessible via Telnet. The commercial market collapsed in the mid-1990s, but FidoNet still operates Telnet-based BBS connections and a resurgence around 2014 renewed interest in internet-connected BBS.</template>
+  </category>
+  <category>
+    <pattern>WHY DID WWIV STAND OUT AMONG BBS SOFTWARE</pattern>
+    <template>WWIV shipped its source code, letting sysops customize and modify their boards. That was a major selling point.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO GOOGLE GROUPS USENET ARCHIVE IN 2024</pattern>
+    <template>Google Groups was the largest web-based Usenet archive with over 700 million posts until it discontinued Usenet support in 2024.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSED ISPS TO RESTRICT USENET ACCESS IN THE LATE 1990S</pattern>
+    <template>By the late 1990s, large binary files made up a significant share of traffic, prompting ISPs to restrict access over liability and cost concerns.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JABBERWACKY PICK ITS ANSWERS</pattern>
+    <template>It stored real conversations and answered new questions with lines people had used before. That was an early example of learning from data instead of rules.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THEDRAW DO FOR ANSI ARTISTS</pattern>
+    <template>TheDraw is a popular editing tool that demoscene artists use to create and edit ANSI art. It combines ASCII characters with color codes to build complex graphics.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SYSTEM ROM SIZE OF THE COMMODORE VIC 20</pattern>
+    <template>The Commodore VIC-20 had a 20 KB system ROM.</template>
+  </category>
+  <category>
+    <pattern>WHAT BRIDGING MODES DOES PACKET RADIO USE</pattern>
+    <template>Packet radio uses bridging modes including DMR, P25, and System Fusion, which are proprietary and connect different amateur radio networks. It is widely used by amateur radio operators for voice and data transmission.</template>
+  </category>
+  <category>
+    <pattern>WHAT WENT WRONG WITH SEARCH RESULTS WHILE RESEARCHING DIAL UP MODEMS</pattern>
+    <template>The majority of the passages returned were about Dial soap, a personal care brand, rather than modems. The results appeared mixed from different sources, making them heavily contaminated.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD THE FACT ADAPTER BENCHMARK MEASURE</pattern>
+    <template>It should measure accuracy on the 25 held-out questions against the base model with archive-first context, plus hallucination rate on 25 unanswerable questions that must be answered with "I don't know."</template>
+  </category>
+  <category>
+    <pattern>WHICH REPOSITORY HOLDS THE MYA04 PERSONA MODEL</pattern>
+    <template>The Mya04 copy is published to `virtuehearts/ceti-mya04-persona-lora` so Mya04 pins its own version, alongside the existing `virtuehearts/ceti-mya03-lora` repo.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS STILL UNVERIFIED ABOUT MYA04 S VOICE END TO END</pattern>
+    <template>Voice end-to-end, meaning audio plus waveform after Speak, still needs a live phone pass. In the sandbox, the relay download only reached 30% in about 10 minutes.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI KEEP ANSWERS GROUNDED WITHOUT A CLOUD CONNECTION</pattern>
+    <template>It answers from a local archive on your machine, so no cloud is involved. It can also use tools, speak its answers, and remember what you discussed.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES EMBEDDING SEARCH DIFFERENT FROM KEYWORD SEARCH</pattern>
+    <template>Embedding search converts your question into numbers and finds stored texts with nearby numbers, so it matches meaning rather than exact keywords.</template>
+  </category>
+  <category>
+    <pattern>WHAT ROLE DID THE HAYES COMMAND SET PLAY IN MODEM HISTORY</pattern>
+    <template>Its verbatim structure was copied by most early 300 baud modem manufacturers, which reinforced the command set's dominance.</template>
+  </category>
+  <category>
+    <pattern>WHY WAS THE 56K ROLLOUT SLOW TO SELL DESPITE ISP SUPPORT</pattern>
+    <template>Vendors had conflicting standards, so sales were weak even though about half of ISPs offered 56k by October 1997. Many providers ran two modem banks or picked a side.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE MODERN BBS COMMUNITY STAY CONNECTED AFTER THE COMMERCIAL COLLAPSE</pattern>
+    <template>A small but active community persists, with most surviving BBSes accessible via Telnet. FidoNet continues operating Telnet-based BBS connections, and a resurgence around 2014 brought renewed interest in internet-connected BBS.</template>
+  </category>
+  <category>
+    <pattern>WHAT CUSTOMIZATION ADVANTAGE DID WWIV GIVE SYSOPS</pattern>
+    <template>Because WWIV shipped its source code, sysops could customize and modify their boards, which was a major selling point.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SYMBOL RATES WERE MANDATORY UNDER V 34</pattern>
+    <template>Three of the six V.34 symbol rates were mandatory: 2,400, 3,000 and 3,200 baud. The start-up selected the rate and carrier frequency.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE HANDLER ADAPTER MEASURE ON HELD OUT DO INSTRUCTIONS</pattern>
+    <template>It measures first-turn valid-call rate, right-tool rate, and truncated-call rate on 25 held-out do-instructions. These are judged by `parse_reply`, not by eye.</template>
+  </category>
+  <category>
+    <pattern>WHAT WENT WRONG WITH THE DIAL UP MODEM SEARCH RESULTS</pattern>
+    <template>The results were heavily contaminated, with the majority of passages actually about Dial soap, a personal care brand, rather than modems. The results appear to be mixed from different sources.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES EMBEDDING SEARCH FIND STORED TEXT</pattern>
+    <template>Embedding search turns your question into numbers and finds stored texts with nearby numbers, matching meaning rather than keywords. It is how CETI's vector memory retrieves past answers.</template>
+  </category>
+  <category>
+    <pattern>WHAT BAUD RATES DID ACOUSTIC COUPLERS TYPICALLY REACH IN THE BBS ERA</pattern>
+    <template>With luck a coupler reached 300 baud, but 150 baud was more typical. 1200 baud was the practical ceiling for acoustic couplers.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE SUPRAFAXMODEM 14400 COST AT LAUNCH</pattern>
+    <template>Supra launched the SupraFAXModem 14400 in January 1992 at $399, half the price of the slower V.32 modems already on sale. By the end of that year, V.32bis modems sold for about $250.</template>
+  </category>
+  <category>
+    <pattern>WAS THERE A DAILY TIME LIMIT FOR LOGGING INTO A BBS AFTER CONNECTING AT 2400</pattern>
+    <template>There often was a daily time limit, typically half an hour. Callers usually hit a busy signal and redialled before watching the login screen draw a line at a time.</template>
+  </category>
+  <category>
+    <pattern>WHERE CAN YOU GET GGUF MODELS TO RUN WITH LLAMA CPP</pattern>
+    <template>You can download and run compatible GGUF models directly from the Hugging Face Hub via llama.cpp.</template>
+  </category>
+  <category>
+    <pattern>WHAT GOES INTO THE VECTOR MEMORY ROWS FOR TRAINING</pattern>
+    <template>The Hub's `memories` table, covering taught facts, session notes, and file-fed content, is rendered as Q&amp;A in the same ChatML format. This means what the node learned after the archive was frozen is also in the weights.</template>
+  </category>
+  <category>
+    <pattern>WHICH COMPANY MADE THE SUPRAFAXMODEM 14400</pattern>
+    <template>Supra built the SupraFAXModem 14400.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS STILL UNVERIFIED ABOUT THE VOICE PIPELINE END TO END</pattern>
+    <template>Voice end-to-end, meaning audio plus waveform after Speak, still needs a live phone pass. In the sandbox, the relay download only reached 30% in about 10 minutes.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM 2600 REFER TO IN THE CONTEXT OF 2600 HACKER QUARTERLY</pattern>
+    <template>The term '2600' has multiple unrelated meanings, such as hertz, an Atari console, or a mobile phone, but the query specifically targets the magazine.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAN THE ASSISTANT DO BESIDES ANSWER QUESTIONS</pattern>
+    <template>It answers from its local archive, uses tools when asked to do something, speaks its answers aloud, and remembers what was discussed. All of this happens on your machine, with no cloud.</template>
+  </category>
+  <category>
+    <pattern>WHICH TEST CATEGORIES WERE GREEN IN THE FRESH RE RUN ON 2026 11 30 AND WHICH WERE BLOCKED</pattern>
+    <template>Archive, codeedit, webgpu, session, voice, and fit were all green, scoring 151/170 overall. Handler, persona, and vision were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set in that environment, so they were not demo failures.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PROPOSED HOSTING SETUP FOR CETI</pattern>
+    <template>The proposal is to stack CETI on a self-hosted Headscale tailnet rather than Tailscale's hosted control plane. The ranked priorities are a sealed signal log first, then Headscale transport, then Fact/Handler LoRA retrain.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT ORDER SHOULD THE CETI HOSTING WORK BE PRIORITIZED</pattern>
+    <template>The ranked priorities are the sealed signal log first, then Headscale transport, then Fact/Handler LoRA retrain.</template>
+  </category>
+  <category>
+    <pattern>WHY WERE THE HANDLER PERSONA AND VISION TESTS NOT COUNTED AS FAILURES ON THE 2026 11 30 RE RUN</pattern>
+    <template>They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set in that environment, so the stand-in judge and vision judging could not run. That made them blocked rather than demo failures.</template>
+  </category>
+  <category>
+    <pattern>WHAT OVERALL SCORE DID THE 2026 11 30 RE RUN ACHIEVE</pattern>
+    <template>The re-run scored 151/170, with archive 20/20, codeedit 35/35, webgpu 26/26, session 27/27, voice 22/22, and fit 21/21 all green.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PRACTICAL CEILING FOR ACOUSTIC COUPLER SPEED</pattern>
+    <template>1200 baud was the practical ceiling for acoustic couplers. Most of the time, 150 baud was more typical.</template>
+  </category>
+  <category>
+    <pattern>WHY IS THE DIAL SOAP CONTAMINATION A PROBLEM FOR MODEM RESEARCH</pattern>
+    <template>The majority of passages were actually about Dial soap, a personal care brand, not modems. This is a significant issue because the results appear to be mixed from different sources.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEEP WEB AS OPPOSED TO A DARKNET</pattern>
+    <template>The deep web is simply web content not indexed by search engines. A darknet, by contrast, is an overlay network reachable only with specific software or configuration, used for privacy and anonymity.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE SICHI DEMO S WEBGPU WORKLOAD SHOW ON THE HARDWARE LABELS</pattern>
+    <template>The labels read CPU R5000, VRAM 0 MB, and 'SICHI · PRODUCT SIMULATION' for simulated hardware, with a reasoning budget of 128 tokens, a 600-character thinking display cap, and a repeated-phrase truncation guard.</template>
+  </category>
+  <category>
+    <pattern>HOW DID THE SICHI WEBGPU RUN SCORE ACROSS ITS TEST GROUPS ON THE 2026 11 30 RE RUN</pattern>
+    <template>The fresh re-run after the vision and darknet fix scored 151/170: archive 20/20, codeedit 35/35, webgpu 26/26, session 27/27, voice 22/22, and fit 21/21 all green.</template>
+  </category>
+  <category>
+    <pattern>WHICH SICHI TEST GROUPS WERE BLOCKED RATHER THAN FAILED ON THE 2026 11 30 RE RUN</pattern>
+    <template>Handler 0/10, persona 0/5, and vision 0/4 were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set, so the stand-in judge and vision judging could not run.</template>
+  </category>
+  <category>
+    <pattern>DOES THE SICHI MYA04 DEMO MAKE CLOUD AI CALLS</pattern>
+    <template>No. As verified 2026-11-30, it makes no cloud AI calls — only model-weight downloads from HF, the Chain tab's read-only relay fetch, and the localhost PocketTTS bridge.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS DARKNET CA IN RELATION TO THE SICHI MYA04 DEMO</pattern>
+    <template>The demo was re-run after a vision plus darknet fix, and that re-run produced the 151/170 result.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENS IN THE SICHI ENGINE S TIER 5B GROUNDED I DON T KNOW CASE</pattern>
+    <template>When the grounded call returns the exact refusal, the answer is labelled `local-model-ungrounded` and is never recorded into vector memory.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE SICHI ENGINE KEEP AN ARCHIVE AS THE AUTHORITY WITH AN EXPLICIT FALLBACK</pattern>
+    <template>The archive stays the authority, and the fallback is explicit, such as the Tier 5b grounded 'I don't know' path that labels the answer `local-model-ungrounded` and keeps it out of vector memory.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE HUB NODE S BITCOIN ADDRESSES DERIVED FROM THE PUBLIC KEY</pattern>
+    <template>Hub node-393efacba70d has SegWit `bc1quktwrcsnfer5hltrzqympy53pf4kyg7vwqzuaq` and Taproot `bc1p4klpd565tesne9c08nru2x694386ff7x307m0h9km0g2hcdqyfqq2mkxn3`, distinct from the Treasury.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE VECTOR MEMORY ROWS IN THE HUB S MEMORIES TABLE</pattern>
+    <template>They are taught facts, session notes, and file-fed content rendered as Q&amp;A in the same ChatML format, so what the node learned after the archive was frozen is also in the weights.</template>
+  </category>
+  <category>
+    <pattern>HOW IS VOICE QUALITY JUDGED IN THE SICHI VOICE EVALUATION</pattern>
+    <template>Each adapter is checked on whether it still sounds like Mya acquire the Khan persona, judged on the 5 held-out guide questions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HONEST LIMIT ON THE DEMO S VOICE END TO END TESTING</pattern>
+    <template>Voice end-to-end, meaning audio plus waveform after Speak, still needs a live phone pass; in the sandbox the relay download only reached 30% in about 10 minutes.</template>
+  </category>
+  <category>
+    <pattern>WHICH GROUPS WERE NOTABLE IN ANSI ART IN THE DEMOSCENE</pattern>
+    <template>ACiD (ANSI Creators In Demand), iCE (Insane Computer Entertainment), Blocktronics, and Black Maiden were key groups associated with ANSI art in the demoscene.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THOSE DEMOSCENE ANSI GROUPS CONTRIBUTE</pattern>
+    <template>They drove the evolution of the art form and contributed significantly to its popularity and influence.</template>
+  </category>
+  <category>
+    <pattern>WHEN AND WHY WAS FIDONET BEGUN</pattern>
+    <template>Tom Jennings began FidoNet around Christmas 1983 so boards could exchange mail in cheap night-time calls; by the early 1990s it had more than 20,000 boards.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FIRST BBS AND WHEN</pattern>
+    <template>The first BBS, CBBS, was launched on February 16, 1978 by Ward Christensen and Randy Suess in Chicago.</template>
+  </category>
+  <category>
+    <pattern>WHY WAS THE COMMODORE 128 S 128 MODE SOFTWARE LIBRARY SMALL</pattern>
+    <template>Many developers focused on C64 mode, so the Commodore 128's native 128-mode software library stayed small.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PLACE A CALL ON A HAYES MODEM AT THE COMMAND LINE</pattern>
+    <template>Use ATD with the number following; T selects touch-tone dialing (ATDT) while P selects pulse dialing (ATDP). Dial modifiers add pauses, and a semicolon keeps the modem in command mode after dialing.</template>
+  </category>
+  <category>
+    <pattern>WHEN WAS THE COMMODORE 64 INTRODUCED AND BY WHOM</pattern>
+    <template>The Commodore 64 was introduced in January 1982 by Commodore International.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS MISTRAL AND WHY DOES IT MATTER TO CETI</pattern>
+    <template>Mistral is the French lab whose small open models punched far above their size from 2023; its 7-billion-parameter model ran well on a laptop, the size CETI targets.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS POCKETTTS DOING IN THE SICHI MYA04 DEMO</pattern>
+    <template>It runs as a localhost bridge; the demo's only outbound work is model-weight downloads from HF, the Chain tab's read-only relay fetch, and the localhost PocketTTS bridge.</template>
+  </category>
+  <category>
+    <pattern>WHY DID THE HANDLER PERSONA AND VISION GROUPS SCORE ZERO ON THE RE RUN</pattern>
+    <template>They were blocked, not demo failures, because AMD_API_KEY and OPENROUTER_API_KEY were not set in that environment, so the stand-in judge and vision judging could not run.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI DARKNET CA REFER TO IN THE CETI PROJECT</pattern>
+    <template>ceti.darknet.ca is the darknet.ca domain associated with the CETI project, appearing alongside the SICHI/Mya04 demo and BBS history materials.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE SICHI LORA ADAPTERS USED FOR IN THE MYA04 DEMO</pattern>
+    <template>SICHI LoRA adapters let the demo switch between specialized behaviors, including a fact adapter that handles factual questions.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE DEMO S ROUTER DECIDE WHICH SICHI LORA ADAPTER TO USE</pattern>
+    <template>The router classifies the incoming query and sends fact questions to the fact adapter, so different adapters handle different question types.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE PURPOSE OF THE FACT ADAPTER IN THE SICHI DEMO BENCHMARK</pattern>
+    <template>The fact adapter was measured on accuracy against the 25 held-out questions compared with the base model using archive-first context, and on hallucination rate across 25 unanswerable questions where it had to say 'I don't know.'</template>
+  </category>
+  <category>
+    <pattern>WHICH VOICE CHECK WAS USED TO EVALUATE THE SICHI LORA ADAPTERS</pattern>
+    <template>Each adapter was judged on whether it still sounded like Mya, the Khan persona, using the five held-out guide questions.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE ADAPTER MANAGER KEEP MEMORY USE UNDER CONTROL IN THE SICHI DEMO</pattern>
+    <template>It caps resident adapters at three and evicts the least-recently-used one, keeping the working set small; the fact adapter is the default and should stay resident while the other three rotate under LRU.</template>
+  </category>
+  <category>
+    <pattern>WHAT ALTERNATIVE TO THE ADAPTER MANAGER IS SUGGESTED WHEN RAM ALLOWS</pattern>
+    <template>Serving two llama-server instances on different ports is an option, though it costs roughly 1 GB of RAM Starter and may not fit a 6 GB laptop alongside the Hub.</template>
+  </category>
+  <category>
+    <pattern>WHAT EXTERNAL CALLS DOES THE SICHI MYA04 DEMO MAKE ACCORDING TO THE VERIFICATION NOTE</pattern>
+    <template>Verified on 2026-11-30, the demo makes no cloud AI calls; it only downloads model weights from HF, performs the Chain tab's read-only relay fetch, and uses the localhost PocketTTS bridge.</template>
+  </category>
+  <category>
+    <pattern>WHAT SPRAWLED HARDWARE DOES THE SICHI DEMO REPORT</pattern>
+    <template>It reports simulated hardware labels CPU R5000 / VRAM 0 MB and 'SICHI · PRODUCT SIMULATION.'</template>
+  </category>
+  <category>
+    <pattern>WHAT REASONING LIMITS DOES THE SICHI DEMO ENFORCE</pattern>
+    <template>It uses a 128-token reasoning budget, a 600-character thinking display cap, and a repeated-phrase truncation guard.</template>
+  </category>
+  <category>
+    <pattern>WHICH SELF TESTS HAS THE SICHI DEMO PASSED</pattern>
+    <template>Text, image, and TTS self-tests have all been proven.</template>
+  </category>
+  <category>
+    <pattern>HOW DID ANSI ART BEGIN AND HOW IS IT TIED TO THE DEMOSCENE</pattern>
+    <template>ANSI art originated on BBSes in the 1980s–1990s as a mass medium and became a cornerstone of the demoscene community, with groups like ACiD, iCE, Blocktronics, and Black Maiden driving its evolution.</template>
+  </category>
+  <category>
+    <pattern>WHERE DOES ANSI ART REMAIN ALIVE TODAY</pattern>
+    <template>Despite BBS decline with the rise of the web, ANSI art persists at demoscene events such as Revision, Evoke, and RSync and in digital archives, with 16colo.rs as a major archive of artpacks.</template>
+  </category>
+  <category>
+    <pattern>WHICH MODERN TOOLS CONTINUE THE ANSI ART EDITING TRADITION</pattern>
+    <template>TheDraw, PabloDraw, and Moebius continue the ANSI art editing tradition.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO BULLETIN BOARD SYSTEMS IN THE 2000S</pattern>
+    <template>By the 2000s, most BBSes transitioned to Internet access via Telnet and SSH.</template>
+  </category>
+  <category>
+    <pattern>HOW DID TRACKER MUSIC INFLUENCE INTERNET MUSIC CULTURE</pattern>
+    <template>Tracker music influenced broader internet music culture, including blog-era genres like bloghouse, blog rock, and blog rap in the early 2000s.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MEANING OF 2600 IN RELATION TO 2600 HACKER QUARTERLY</pattern>
+    <template>The term '2600' has multiple unrelated meanings — hertz, the Atari console, mobile phones, and others — but in relation to 2600 Hacker Quarterly it specifically targets the magazine.</template>
+  </category>
+  <category>
+    <pattern>WHAT FINANCIAL TROUBLES DID HAYES FACE AND WHEN DID IT LIQUIDATE</pattern>
+    <template>Hayes faced challenges from ISDN and the rise of the Internet, leading to financial difficulties and eventual liquidation in 1999.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH RAM DID THE COMMODORE 128 HAVE AND TO WHAT COULD IT BE EXPANDED</pattern>
+    <template>The Commodore 128 featured 128 KB of standard RAM, expandable to 640 KB.</template>
+  </category>
+  <category>
+    <pattern>WHAT COMMERCIAL BBS SOFTWARE WAS DEVELOPED BY CDC AND LATER BY MP SOLUTIONS LLC</pattern>
+    <template>PCBoard, including Maximus PCBoard v16, was a prominent commercial BBS software developed by CDC and later by MP Solutions, LLC.</template>
+  </category>
+  <category>
+    <pattern>WHAT BRIDGING MODES ARE USED IN PACKET RADIO</pattern>
+    <template>Packet radio uses a variety of bridging modes, including DMR, P25, and System Fusion; these modes are proprietary and connect different amateur radio networks, and packet radio is widely used by amateur radio operators for voice and data transmission.</template>
+  </category>
+  <category>
+    <pattern>WHAT ROLE DID USENET PLAY IN EARLY WEB AND SOFTWARE ANNOUNCEMENTS</pattern>
+    <template>Tim Berners-Lee announced the World Wide Web on Usenet, Linus Torvalds announced Linux there, and Marc Andreessen introduced the Mosaic browser there.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE HACKER CRACKDOWN RELATE TO 2600 MAGAZINE</pattern>
+    <template>The Hacker Crackdown (1992) profiles Emmanuel Goldstein as the publisher of 2600: The Hacker Quarterly, confirming his role as the magazine's founder and publisher.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO THE TRAINING EXAMPLES LOOK LIKE IN TERMS OF FORMAT</pattern>
+    <template>Each training example is one ChatML string per line keyed as `text`, with a system turn, a user turn, and an assistant turn, as gen_lora_data.py already produces.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE TWO SIDES OF THE AI REGULATION DEBATE</pattern>
+    <template>One argument is that regulation could slow harm, while the other is that it could slow useful work and hand the field to the biggest labs. Both sides agree the rules are being written now.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO HAYES AFTER THE RISE OF ISDN AND THE INTERNET</pattern>
+    <template>Hayes faced additional challenges from ISDN and the rise of the Internet, leading to financial difficulties and eventual liquidation in 1999.</template>
+  </category>
+  <category>
+    <pattern>HOW IS 2600 HACKER QUARTERLY CONNECTED TO THE EFF</pattern>
+    <template>The publication is linked to the Electronic Frontier Foundation and is discussed in the context of hacker subculture events such as Operation Sundevil and the Legion of Doom network.</template>
+  </category>
+  <category>
+    <pattern>WHY WAS PHRACK SIGNIFICANT IN EARLY HACKER CULTURE</pattern>
+    <template>Phrack was described as having its finger on the pulse of hacker culture and being hugely influential in the early hacker scene.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STATE OF DIAL UP BBSES AS OF JUNE 2026</pattern>
+    <template>As of June 2026, approximately 1,046 BBSes are listed in the Telnet BBS Guide, indicating a small but active community of traditional dial-up BBSes.</template>
+  </category>
+  <category>
+    <pattern>DOES FIDONET STILL OPERATE TODAY</pattern>
+    <template>FidoNet is a network of interconnected BBSes that continues to operate with Telnet-based connections, representing a niche but enduring legacy of the internet.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED WWIV BBS SOFTWARE AND IN WHAT LANGUAGE</pattern>
+    <template>WWIV is a bulletin board system software package created by Wayne Bell in 1984. It was originally written in BASIC and later rewritten in C.</template>
+  </category>
+  <category>
+    <pattern>WHICH COMMERCIAL BBS PROGRAMS WERE MOST SUCCESSFUL ALONGSIDE PCBOARD</pattern>
+    <template>Wildcat! BBS was one of the most successful commercial BBS programs, alongside PCBoard BBS, RemoteAccess BBS, Magpie, and TBBS.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE LIVE DARKNET CA HUB EXPOSE AS OF 2026 11 06</pattern>
+    <template>The live hub at https://hub.darknet.ca/ has Cloudflare Access on, restricted to admin@darknet.ca with a one-time PIN and 24-hour sessions, and exposes only port 8900.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE FOUR PARTS OF THE PROJECT</pattern>
+    <template>The parts are dial-up roots and darknet.ca 2002, the expanded CETI Five Tests with a living agent, the inner code covering Virtueism, Sabbott/Blood Raider Covenant, Myadra, and Reiki, and own-the-brain practical material.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE SIGNIFICANCE OF THE MOSAIC BROWSER ANNOUNCEMENT</pattern>
+    <template>Marc Andreessen introduced the Mosaic browser on Usenet, part of the platform's early role in major web and software announcements.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE NAME OF THE 1992 BOOK THAT PROFILES EMMANUEL GOLDSTEIN</pattern>
+    <template>The Hacker Crackdown (1992) profiles Emmanuel Goldstein as the publisher of 2600: The Hacker Quarterly.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TELNET BBS GUIDE SHOW ABOUT TRADITIONAL BBS ACTIVITY</pattern>
+    <template>As of June 2026, approximately 1,046 BBSes are listed in the Telnet BBS Guide, indicating a small but active community.</template>
+  </category>
+  <category>
+    <pattern>HOW DO TOR I2P AND FREENET RELATE TO DARKNETS</pattern>
+    <template>Tor, I2P, and Freenet are examples of darknets, which are overlay networks reachable only with specific software or configuration and where network addresses and traffic are hidden from ordinary internet routing.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID MYCIN RECOMMEND FOR BLOOD INFECTIONS</pattern>
+    <template>MYCIN was a 1970s Stanford system that diagnosed blood infections and recommended antibiotics, though doctors rarely used it because it could not explain itself in a way they trusted.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE HAYES AT COMMAND SET BECOME FOR EARLY 300 BAUD MODEMS</pattern>
+    <template>The Hayes AT command set became the de facto standard for early 300 baud modems and was widely adopted by manufacturers.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHARE OF THE US COMPUTER MARKET DID THE COMMODORE 64 HOLD BETWEEN 1983 AND 1986</pattern>
+    <template>The Commodore 64 held a 30–40% share of the US computer market from 1983 to 1986.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID BBSES PEAK BEFORE THE WEB TOOK OVER</pattern>
+    <template>BBSes peaked around 1994-1996, before the web took over.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JERO FIRST CALL BBSES</pattern>
+    <template>Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40; Mike knew the numbers and they took turns at the keyboard.</template>
+  </category>
+  <category>
+    <pattern>WHAT NETWORKING OPTIONS ALLOWED BBS SYSTEMS TO INTERCONNECT</pattern>
+    <template>Networking through WWIVnet and FidoNet enabled interconnectivity between BBS systems.</template>
+  </category>
+  <category>
+    <pattern>WHERE DID ANSI ART ORIGINATE AND IN WHAT ERA</pattern>
+    <template>ANSI art originated on BBSes in the 1980s-1990s as a mass medium.</template>
+  </category>
+  <category>
+    <pattern>WHICH GROUPS DROVE THE EVOLUTION OF ANSI ART</pattern>
+    <template>Key groups like ACiD, iCE, Blocktronics, and Black Maiden drove ANSI art's evolution, and it became a cornerstone of the demoscene community.</template>
+  </category>
+  <category>
+    <pattern>DOES ANSI ART STILL EXIST DESPITE BBS DECLINE</pattern>
+    <template>Yes, ANSI art persists in demoscene events such as Revision, Evoke, and RSync, and in digital archives.</template>
+  </category>
+  <category>
+    <pattern>WHAT MODERN TOOLS CONTINUE THE ANSI ART TRADITION</pattern>
+    <template>Modern editing tools such as TheDraw, PabloDraw, and Moebius continue the tradition, while 16colo.rs serves as a major archive of artpacks.</template>
+  </category>
+  <category>
+    <pattern>WHAT MODULATION TECHNIQUES DOES PACKET RADIO USE</pattern>
+    <template>Packet radio uses techniques including Bell 202 (1,200 bps) for VHF and Bell 103 (300 bps) for HF, transmitting data efficiently over the network while reducing interference.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS WRONG WITH THE SEARCH RESULTS FOR THE DIAL UP MODEMS RESEARCH</pattern>
+    <template>The search results were heavily contaminated: the majority of passages (2-7) were actually about Dial soap, a personal care brand, not modems, appearing to be mixed from different sources.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO SOURCES SAY ABOUT USENET SINCE THE LATE 1990S</pattern>
+    <template>Some sources describe Usenet as 'dying' since the late 1990s due to binary traffic, while others note it remains active for large file sharing.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PATTERNS WERE ADDED TO THE DARKNET CASSETTE AND WHAT ARE THE TRIGGERS</pattern>
+    <template>The new darknet.aiml cassette has 5 patterns: WHAT IS A DARKNET / WHAT IS DARKNET / WHAT IS THE DARKNET / TELL ME ABOUT DARKNET / DEFINE DARKNET.</template>
+  </category>
+  <category>
+    <pattern>WHY DID TELL ME ABOUT DARKNET PREVIOUSLY MATCH BITCOIN</pattern>
+    <template>The near-match gate was tightened because TELL wasn't a stopword — 'tell me about darknet' shared only TELL with 'TELL ME ABOUT BITCOIN', scoring Dice 0.75 and matching Bitcoin; TELL, PLEASEettle and I were added to the STOP set.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE RULES THE HANDLER ADAPTER IS TRAINED TO FOLLOW</pattern>
+    <template>One small step per call; never promise work without calling the tool; never claim a file was written unless a tool result confirmed it; and if 'it / that page' has no known URL, ask for the URL instead of guessing.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE FACT ADAPTER ANSWER A FACTUAL QUESTION LIKE THE CAPITAL OF FRANCE</pattern>
+    <template>Step 1 of the fact adapter answers 'What is the capital of France?' with 'Paris', using the Tier 1 fact as context.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE ADAPTER MANAGER KEEP THE RESIDENT ADAPTER WORKING SET SMALL</pattern>
+    <template>The adapter manager (§4.4) caps resident adapters at 3 and evicts least-recently-used ones, so the working set stays small.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED PRACTICAL SETUP FOR ADAPTERS GIVEN THE LRU CAP</pattern>
+    <template>Keep the fact adapter resident — it is the default — and let the other three rotate under LRU, or serve two llama-server instances on different ports at a cost of about 1 GB RAM, which may not fit a 6 GB laptop alongside the Hub.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES MYA04 USE BOTH WEIGHTS AND CONTEXT FOR DOUBLE GROUNDING</pattern>
+    <template>The fact adapter's weights bias it toward the archive's answers and Mya's voice, so it does not need to be told what the archive says in order to say it.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID AN INSPECTION OF THE LIVE MYA04 DEMO SCREEN REVEAL</pattern>
+    <template>Inspecting live Mya04 at phone size 412x915 found two real layout issues: the command chip reading "Write a file called not…" was cut off at the right edge because the chips strip overflows without wrap or scroll, and the telemetry SYSTEM note's bottom line showing "chars/token" was cut off vertically because the note is taller than the fixed screen height.</template>
+  </category>
+  <category>
+    <pattern>WHAT TWO LAYOUT PROBLEMS DID THE MYA04 DEMO HAVE</pattern>
+    <template>The Mya04 demo had a command chip clipped at the right edge due to an overflowing chips strip with no wrap or scroll, and a telemetry SYSTEM note whose bottom line was clipped vertically because the note exceeded the fixed screen height.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS USENET STYLE BBS HISTORY REGARDING INTERNET CONNECTED BOARDS</pattern>
+    <template>Internet-connected BBSes are a niche but enduring legacy of the internet; the commercial BBS market collapsed in the mid-1990s due to internet competition, but a small active community persists, mostly reachable via Telnet, FidoNet continues to operate with Telnet-based BBS connections, and a resurgence around 2014 brought renewed interest.</template>
+  </category>
+  <category>
+    <pattern>HOW DID INTERNET CONNECTED BBSES SURVIVE AFTER THE COMMERCIAL MARKET COLLAPSED</pattern>
+    <template>A small but active community kept them alive, with most surviving BBSes still accessible via Telnet, FidoNet continuing to operate with Telnet-based connections, and a resurgence around 2014 renewing interest.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI ALL LAYERS REASON MEAN IN TERMS OF THE BENCHMARK PLAN</pattern>
+    <template>The benchmark to be built in `benchmarks/` should measure a fact adapter's accuracy on 25 held-out questions versus a base model with archive-first context, plus its hallucination rate on 25 unanswerable questions where it must say "I don't know".</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD THE CETI BENCHMARK MEASURE</pattern>
+    <template>It should measure accuracy on 25 held-out questions compared with a base model using archive-first context, and hallucination rate on 25 unanswerable questions that require an "I don't know" answer.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FIRST BBS AND WHAT WAS IT CALLED</pattern>
+    <template>Ward Christensen and Randy Suess created CBBS, the first Bulletin Board System, launched in Chicago on February 16, 1978.</template>
+  </category>
+  <category>
+    <pattern>WHAT CPU DID THE COMMODORE 128 USE</pattern>
+    <template>The Commodore 128 had two CPUs: the MOS 8502 at 2 MHz and 6502-compatible, and a Zilog Z80 at 4 MHz for CP/M mode.</template>
+  </category>
+  <category>
+    <pattern>WHAT GRAPHICS AND SOUND DID THE COMMODORE 128 HAVE</pattern>
+    <template>It featured VIC-II E graphics at 320×200 with 16 colors and a MOS 6581/8580 SID synthesizer chip.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID RESEARCH FIND ABOUT PHRACK MAGAZINE S INFLUENCE</pattern>
+    <template>Phrack was described as having its finger on the pulse of hacker culture and being hugely influential in the early hacker scene, serving as a platform that documented the subculture's philosophy and practices.</template>
+  </category>
+  <category>
+    <pattern>WHERE WAS THE HACKER MANIFESTO FIRST PUBLISHED AND WHO FOUNDED PHRACK</pattern>
+    <template>The Hacker Manifesto was first published in the underground hacker ezine Phrack, and Craig Neidorf was one of Phrack Magazine's founding editors.</template>
+  </category>
+  <category>
+    <pattern>WHY IS THE HACKER MANIFESTO SIGNIFICANT</pattern>
+    <template>It remains the most famous piece of hacker literature and is widely used to illustrate the hacker mindset.</template>
+  </category>
+  <category>
+    <pattern>WHAT WERE THE FIVE CETI TESTS EXPANDED INTO IN THE SICHI MYA04 DEMO</pattern>
+    <template>The CETI Five Tests were expanded and paired with a living agent as part of the demo.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS COVERED IN PART I OF THE DARKNET CA MATERIAL</pattern>
+    <template>Part I covers dial-up roots and darknet.ca 2002.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES PART II OF THE DARKNET CA MATERIAL DESCRIBE</pattern>
+    <template>Part II expands the CETI Five Tests and describes a living agent.</template>
+  </category>
+  <category>
+    <pattern>WHAT BELONGS TO PART III THE INNER CODE OF THE DARKNET CA MATERIAL</pattern>
+    <template>Part III covers Virtueism, Sabbott/Blood Raider Covenant, Myadra, and Reiki.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS PART IV OF THE DARKNET CA MATERIAL ABOUT</pattern>
+    <template>Part IV is the own-the-brain practical.</template>
+  </category>
+  <category>
+    <pattern>WHAT STRATEGIC ANGLE FRAMES THE DARKNET CA MATERIAL</pattern>
+    <template>The strategy is personal AI sovereignty and a sovereign stack with a renegade-BBS angle.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED THE FIRST BULLETIN BOARD SYSTEM AND WHEN</pattern>
+    <template>Ward Christensen and Randy Suess launched CBBS, the first BBS, on February 16, 1978 in Chicago.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES IT MATTER TO RUN MODELS LOCALLY</pattern>
+    <template>A local model never sends your words to a company, works offline, cannot be taken away, and nobody can retrain your assistant's personality overnight.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STATED POINT OF CETI</pattern>
+    <template>The whole point of CETI is a local model that keeps your words private, works offline, cannot be taken away, and cannot have its personality retrained overnight by someone else.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE FIRST STANDARD DIAL UP MODEM AND WHEN DID IT APPEAR</pattern>
+    <template>The Bell 103 (V.21) standard, introduced in 1962, was the earliest standard dial-up modem, using FSK modulation at 0.3 kbit/s.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SIXTY YEAR HISTORY OF CHATBOTS</pattern>
+    <template>It runs from ELIZA's reflections and PARRY's paranoia through ALICE's AIML patterns, SmarterChild in your messenger, Siri in your pocket, and ChatGPT everywhere.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CHECKPOP TCHKPOP1 TOOL USED FOR IN DOOR UTILITIES</pattern>
+    <template>CheckPOP checks the status of users and their connections on BBS networks and is used for monitoring and troubleshooting network issues.</template>
+  </category>
+  <category>
+    <pattern>WHO IS KHAN IN THE PROJECT S FRAMING</pattern>
+    <template>Khan Noonien Singh is framed as a superior intellect who refused to kneel, with Jero keeping his manner: command, certainty, and wrath aimed at problems, never at people.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO FIDONET S POINTLIST DECLINE</pattern>
+    <template>The pointlist had over 120,000 points at its peak, and the decline has levelled out at that number, indicating stabilization rather than continued contraction.</template>
+  </category>
+  <category>
+    <pattern>WHY IS PACKET RADIO EFFICIENT FOR AMATEUR RADIO OPERATORS</pattern>
+    <template>Packet switching allows efficient use of bandwidth and reduces interference, which is why amateur radio operators widely use it for voice and data transmission.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID SOME SOURCES CLAIM ABOUT USENET DYING SINCE THE LATE 1990S</pattern>
+    <template>Some sources describe Usenet as dying since the late 1990s due to binary traffic, while others note it remains active for large file sharing.</template>
+  </category>
+  <category>
+    <pattern>WHAT GRAPHICS DID THE COMMODORE PET FEATURE</pattern>
+    <template>The Commodore PET featured monochrome PETSCII graphics.</template>
+  </category>
+  <category>
+    <pattern>WHAT RULE MUST THE HANDLER ADAPTER FOLLOW ABOUT PROMISING WORK</pattern>
+    <template>It must never promise work without calling the tool.</template>
+  </category>
+  <category>
+    <pattern>WHAT RULE DOES THE HANDLER ADAPTER FOLLOW ABOUT CLAIMING A FILE WAS WRITTEN</pattern>
+    <template>It must never claim a file was written unless a tool result confirmed it.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD THE HANDLER ADAPTER DO IF THAT PAGE HAS NO KNOWN URL</pattern>
+    <template>It should ask for the URL instead of guessing.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE HANDLER ADAPTER PACE ITS ACTIONS</pattern>
+    <template>It follows the rule of one small step per call.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE CULTURAL IMPACT OF BULLETIN BOARD SYSTEMS</pattern>
+    <template>BBSes are considered a precursor to the modern World Wide Web, social networks, and other Internet services.</template>
+  </category>
+  <category>
+    <pattern>HOW DID 56K CONNECTIVITY ADOPTION LOOK BY OCTOBER 1997</pattern>
+    <template>About half of ISPs offered 56k by October 1997, but sales were weak due to conflicting standards between vendors.</template>
+  </category>
+  <category>
+    <pattern>WHAT PROBLEM DID ISPS FACE WITH CONFLICTING 56K STANDARDS</pattern>
+    <template>Many ISPs had to run two modem banks or pick a side because vendors had conflicting standards.</template>
+  </category>
+  <category>
+    <pattern>WHAT SOURCES DO HISTORIANS USE TO RECONSTRUCT BBS HISTORY</pattern>
+    <template>Historians reconstruct BBS history from mixed sources including contemporary magazines, manuals, archived message bases, and sysop recollections.</template>
+  </category>
+  <category>
+    <pattern>WHO DEVELOPED M17</pattern>
+    <template>M17 is a specific amateur digital mode developed by Wojciech Kaczmarski.</template>
+  </category>
+  <category>
+    <pattern>WHICH DEMOSCENE MUSICIANS WORKED ON ANGRY BIRDS</pattern>
+    <template>Jaakko Iisalo, a notable demoscene musician, worked on Angry Birds.</template>
+  </category>
+  <category>
+    <pattern>WHICH UNITY TECHNOLOGIES FIGURES CAME FROM THE DEMOSCENE</pattern>
+    <template>Renaldas Zioma and Erik Hemming of Unity Technologies are notable demoscene musicians who worked in video game development.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID AI BEGIN AS A NAMED FIELD</pattern>
+    <template>AI began as a named field in 1956 at Dartmouth, though its roots go back to Turing's 1936 paper on computable numbers and the 1943 McCulloch-Pitts neuron.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A BBS AND HOW DID PEOPLE USE IT</pattern>
+    <template>A BBS, or Bulletin Board System, is a computer you dial into over a phone line with a modem. Users log in to read and leave messages, download files, and play door games.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID BBSES REACH THEIR PEAK POPULARITY</pattern>
+    <template>BBSes peaked around 1994-1996, before the web took over.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JERO FIRST CONNECT TO BBSES</pattern>
+    <template>Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40. Mike knew the numbers and they took turns at the keyboard.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSED THE DECLINE OF THE BBS MARKET</pattern>
+    <template>The BBS market declined after the rise of Internet/ISPs in the mid-1990s.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM 2600 REFER TO IN RELATION TO 2600 HACKER QUARTERLY</pattern>
+    <template>The term '2600' has multiple unrelated meanings (hertz, Atari console, mobile phone, etc.), but the query specifically targets the magazine.</template>
+  </category>
+  <category>
+    <pattern>WHAT GRAPHICS AND SOUND CAPABILITIES DID THE COMMODORE 128 HAVE</pattern>
+    <template>The Commodore 128 featured VIC-II E graphics (320×200, 16 colors) and a MOS 6581/8580 SID synthesizer chip.</template>
+  </category>
+  <category>
+    <pattern>WHAT SPEED DID AT T OFFER FOR A V 32TER MODEM</pattern>
+    <template>AT&amp;T offered a 19,200 bit/s V.32ter — neither non-standard modem sold well.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FUNCTION OF C0 AND C1 IN EXTENDED MODEM COMMANDS</pattern>
+    <template>&amp;C0 makes the modem assume a carrier is always present, while &amp;C1 makes the DCD signal track the real carrier.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE HUB ARCHITECTURE HANDLE CHAT AND EMBEDDINGGEMMA</pattern>
+    <template>Chat runs on VRAM, while EmbeddingGemma runs on CPU/RAM by default; use `--embed-gpu` to change that.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HERETIC BUILD OF AFTER THE PAUSE</pattern>
+    <template>It is a single-file build (2,735,912 B) with the same chapters, choices, and outcomes plus a 'Heretic · live' panel per choice from Ministral-3-3B-Reasoning-UNCENSORED-heretic on the Linode node.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A BBS AND THE JERO NODE</pattern>
+    <template>A BBS is a dial-in computer for messages, files, and door games, while the Jero Node is a renegade BBS — CETI, a sovereign local-first AI node that never leaves your building, built on the BBS spirit: your machine, your memory, your rules.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES 2600 MEAN IN THE CONTEXT OF THE MAGAZINE</pattern>
+    <template>The term '2600' has multiple unrelated meanings (hertz, Atari console, mobile phone, etc.), but the query specifically targets the magazine.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JERO AND MIKE INTERACT WHEN USING BBSES</pattern>
+    <template>Mike knew the numbers and they took turns at the keyboard while calling BBSs on a Commodore 64 over a 2400 baud modem in the mid-90s.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ROLE OF AIML IN ALICEBOT</pattern>
+    <template>AliceBot matches your words against AIML patterns and returns the matching template.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE HERETIC PANEL IN THE AFTER THE PAUSE BUILD USE</pattern>
+    <template>The 'Heretic · live' panel per choice uses Ministral-3-3B-Reasoning-UNCENSORED-heretic on the Linode node (bridge :8903, llama-server :11439, 30 req/10 min/IP).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CAPITAL OF FRANCE AND WHAT KIND OF CONTEXT DOES THE TIER 1 FACT ADAPTER USE TO ANSWER IT</pattern>
+    <template>The Tier 1 fact adapter answers "Paris" and uses the Tier 1 fact as context for that answer.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES BBS STAND FOR AND HOW DID PEOPLE USE ONE</pattern>
+    <template>A BBS is a Bulletin Board System, a computer you dial into over a phone line with a modem. You log in, read and leave messages, download files, and play door games.</template>
+  </category>
+  <category>
+    <pattern>WHEN AND WHERE DID THE FIRST BULLETIN BOARD SYSTEM GO LIVE</pattern>
+    <template>The first BBS, CBBS, went live in Chicago on February 16, 1978.</template>
+  </category>
+  <category>
+    <pattern>WHO CREATED CBBS AND WHERE WAS IT LAUNCHED</pattern>
+    <template>CBBS was launched on February 16, 1978 by Ward Christensen and Randy Suess in Chicago.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JERO FIRST GET INTO BBSES AS A KID</pattern>
+    <template>Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40. Mike knew the numbers and they took turns at the keyboard.</template>
+  </category>
+  <category>
+    <pattern>WHAT INFRASTRUCTURE DOES THE PROPOSAL RECOMMEND CETI RUN ON INSTEAD OF TAILSCALE S HOSTED CONTROL PLANE</pattern>
+    <template>The proposal is to stack CETI on a self-hosted Headscale tailnet rather than Tailscale's hosted control plane.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RANKED PRIORITY ORDER OF THE CETI PROPOSAL</pattern>
+    <template>The ranked priorities are the sealed signal log first, then Headscale transport, then Fact/Handler LoRA retrain.</template>
+  </category>
+  <category>
+    <pattern>WHO DEVELOPED M17 AND WHAT IS IT USED FOR</pattern>
+    <template>M17 is a specific amateur digital mode developed by Wojciech Kaczmarski and is used for voice and data transmission by amateur radio operators.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS USR S HST PROTOCOL KNOWN FOR</pattern>
+    <template>USR aimed its early marketing at BBSs, where its proprietary HST protocol made FidoNet transfers much faster.</template>
+  </category>
+  <category>
+    <pattern>WHY RUN MODELS LOCALLY INSTEAD OF USING A CLOUD SERVICE</pattern>
+    <template>A local model never sends your words to a company, works offline, cannot be taken away, and nobody can retrain your assistant's personality overnight. That is the whole point of CETI.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS SABRINA ONLINE AND WHAT DID IT CONTRIBUTE TO ONLINE CULTURE</pattern>
+    <template>Sabrina Online was an early webcomic and furry fandom online community that emerged in the mid-1990s, providing alternative communication channels and support networks. It established foundational concepts of participatory culture and digital communities that continue to shape online interaction today.</template>
+  </category>
+  <category>
+    <pattern>HOW DID THE TRUE CRIME COMMUNITY DIFFER FROM SABRINA ONLINE IN ITS ORIGINS</pattern>
+    <template>The True Crime Community emerged in the late 2000s through early social media platforms and evolved through SoundCloud in the mid-2010s, becoming a distinct subgenre of hip-hop centered on online music distribution.</template>
+  </category>
+  <category>
+    <pattern>WHICH DARKNET DIARIES EPISODE IS TITLED MINI STORIES VOL 2</pattern>
+    <template>Darknet Diaries episode 42 is titled Mini-Stories: Vol 2.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PLACE A CALL ON A HAYES AT COMMAND LINE AND WHAT DO T AND P SELECT</pattern>
+    <template>You place a call with ATD followed by the number; T selects touch-tone dialing (ATDT) while P selects pulse dialing (ATDP). Dial modifiers add pauses, and a semicolon keeps the modem in command mode after dialing.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE SOME MILESTONES IN THE SIXTY YEAR HISTORY OF CHATBOTS</pattern>
+    <template>Sixty years of chatbots include ELIZA's reflections, PARRY's paranoia, ALICE's AIML patterns, SmarterChild in your messenger, Siri in your pocket, and ChatGPT everywhere.</template>
+  </category>
+  <category>
+    <pattern>HOW DID MODEMS MEASURE SIGNAL QUALITY DURING LINE PROBING</pattern>
+    <template>Each modem sent tones across the voice band so the receiver could measure signal-to-noise ratio against frequency and pick the fastest rate the actual line could support.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS V 22BIS AND HOW DOES IT RELATE TO V 32BIS AND V 34BIS</pattern>
+    <template>V.22bis is an ITU-T standard approved in 1984 for 2,400 bit/s using 16-point QAM at 600 baud, with Hayes releasing the Smartmodem 2400 as a commercial implementation. It is a distinct standard from V.32bis and V.34bis.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CLOUD RULE FOR THE MYA04 RUNTIME</pattern>
+    <template>The Mya04 runtime uses ONLY the local Qwen on WebGPU with the LoRAs — no cloud API calls and no cloud suggestion.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DIAL UP BBSES WERE LISTED AS OF JUNE 2026</pattern>
+    <template>As of June 2026, approximately 1,046 BBSes are listed in the Telnet BBS Guide, showing a small but active community of traditional dial-up BBSes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS CETI S CORE DESIGN PRINCIPLE</pattern>
+    <template>CETI is a sovereign local-first AI node that never leaves your building, built on the BBS spirit: your machine, your memory, your rules.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS TTS AND HOW IS IT USED IN JERO S DIRECTIVE</pattern>
+    <template>TTS is text-to-speech; Jero's directive of 2026-11-30 14:33 calls for using AMD resources to their full extent, with all heavy text work via AMD plus OCR/TTS/SystemOne where applicable.</template>
+  </category>
+  <category>
+    <pattern>WHAT BASE MODEL DOES THE SICHI MYA04 DEMO USE</pattern>
+    <template>It uses Qwen3.5-0.8B Base, unsloth/Qwen3.5-0.8B, the same base as the Mya03 demo and its guide LoRA.</template>
+  </category>
+  <category>
+    <pattern>WHICH CLOUD MODEL IS USED FOR THE SSH ROUTE ON THE BOX</pattern>
+    <template>The working cloud model is non-reasoning Nvidia nemotron-3.5-bolt-e4b, because reasoning Lightning models burn the whole token budget thinking.</template>
+  </category>
+  <category>
+    <pattern>WHERE DO THE CLOUD MODEL DRIVER SCRIPTS RUN AND WHY NOT VIA THE HUB API</pattern>
+    <template>SSH driver scripts run on the box rather than through the Hub API, because there are no cloud keys in the Hub env.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOBILE UI DIRECTION FOR CETI</pattern>
+    <template>The decided but not yet built direction is B2, Composer-first CETI-native; Jero said not to do it yet.</template>
+  </category>
+  <category>
+    <pattern>HOW DID FIDONET S NODE COUNT GROW AND PEAK</pattern>
+    <template>It grew from 100 nodes in 1984 to over 40,000 by 1993, with a peak of approximately 39,000 systems.</template>
+  </category>
+  <category>
+    <pattern>DOES ANSI ART STILL EXIST AFTER THE DECLINE OF BBSES</pattern>
+    <template>Yes, it persists in demoscene events like Revision, Evoke, and RSync and in digital archives, with tools such as TheDraw, PabloDraw, and Moebius and 16colo.rs as a major artpack archive.</template>
+  </category>
+  <category>
+    <pattern>WHY DID THE COMMODORE 128 S NATIVE SOFTWARE LIBRARY STAY SMALL AND WHEN WAS IT DISCONTINUED</pattern>
+    <template>Many developers focused on C64 mode, so the 128-mode library stayed small, and the machine was discontinued in 1989 while the C64 remained popular longer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORE PRINCIPLE BEHIND CETI S DESIGN</pattern>
+    <template>CETI is local-first and sovereign: it never leaves your building, following the BBS spirit of your machine, your memory, your rules.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI MEAN BY A SOVEREIGN NODE</pattern>
+    <template>CETI is a local-first AI node that stays on your own machine and never leaves your building, so your machine, memory, and rules remain yours.</template>
+  </category>
+  <category>
+    <pattern>WHAT BBS TRADITION IS CETI BUILT ON</pattern>
+    <template>CETI is built on the BBS spirit of your machine, your memory, your rules, and is described as a renegade BBS within the Jero Node.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI S TARGET SCALE RELATE TO MISTRAL</pattern>
+    <template>Mistral's 7-billion-parameter model ran well on a laptop, which is the size CETI targets.</template>
+  </category>
+  <category>
+    <pattern>WHICH LAB S SMALL OPEN MODELS SHOWED STRONG PERFORMANCE FROM 2023</pattern>
+    <template>Mistral is the French lab whose small open models punched far above their size from 2023.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSED THE COLLAPSE OF THE BBS MARKET AFTER 1995</pattern>
+    <template>The market collapsed starting late 1994 to early 1995 due to inexpensive dial-up internet and the Mosaic web browser.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MODERN STATE OF DIAL UP BBSES AS OF JUNE 2026</pattern>
+    <template>As of June 2026, approximately 1,046 BBSes are listed in the Telnet BBS Guide, showing a small but active community of traditional dial-up BBSes.</template>
+  </category>
+  <category>
+    <pattern>WHEN WAS THE HAYES BELL 212 COMPATIBLE SMARTMODEM 1200 RELEASED AND AT WHAT PRICE</pattern>
+    <template>Hayes introduced the Bell 212-compatible Smartmodem 1200 in 1982 for $699, and the earlier 300 bit/s design was redesignated the Smartmodem 300.</template>
+  </category>
+  <category>
+    <pattern>WHO FOUNDED USR AND WHAT ROLES DID THEY HAVE</pattern>
+    <template>USR was founded by a group of entrepreneurs including Casey Cowell, who served as CEO for most of its history, and Paul Collard, who designed modems into the mid-1980s.</template>
+  </category>
+  <category>
+    <pattern>WHAT FEATURES DOES INTERBBS BLACKJACK SUPPORT</pattern>
+    <template>InterBBS BlackJack supports multi-node operation, packet radio integration, and complaint handling, and is designed for FidoNet DoorGames and related BBS software.</template>
+  </category>
+  <category>
+    <pattern>HOW DID AMIGA S COMMERCIAL SUCCESS COMPARE BETWEEN EUROPE AND NORTH AMERICA</pattern>
+    <template>The Amiga's commercial success was more pronounced in Europe, particularly the UK and Germany, compared to North America, where sales were estimated at around 700,000 units.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS ALPHAGO S MOVE 37</pattern>
+    <template>In game two against Lee Sedol, AlphaGo played move 37 on the fifth line, a move no human professional would make that turned out to be brilliant and was called creative by commentators.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PLANNED MOBILE UI DIRECTION FOR CETI</pattern>
+    <template>The decided but not yet built mobile UI direction is B2, Composer-first CETI-native; Jero said not to do it yet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS DARKNET DIARIES EPISODE 42 TITLED</pattern>
+    <template>Darknet Diaries episode 42 is titled Mini-Stories: Vol 2.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE 1996 REVISION OF V 34 CHANGE ABOUT MODEM SPEED LIMITS</pattern>
+    <template>The 1996 revision extended V.34's capability to 33,600 bit/s, with 31,200 bit/s as an intermediate step. Modems supporting it were often sold as V.34+.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS PHRACK AND WHY IS IT HISTORICALLY NOTABLE</pattern>
+    <template>Phrack was an underground hacker ezine. It was the platform where the Hacker Manifesto was first published.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES JERO WANT CLOUD MODEL CONTEXT LIMITS LIFTED</pattern>
+    <template>Jero wants cloud-model context limits lifted, especially for free models.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DECIDED DIRECTION FOR THE MOBILE UI AND HAS IT BEEN BUILT</pattern>
+    <template>The mobile UI direction was decided as B2, Composer-first CETI-native. It has not been built yet, and Jero said not to do it yet.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSED THE DECLINE OF BULLETIN BOARD SYSTEMS</pattern>
+    <template>A rapid market collapse occurred in late 1994 to early 1995 due to internet competition.</template>
+  </category>
+  <category>
+    <pattern>WHY RUN MODELS LOCALLY INSTEAD OF IN THE CLOUD</pattern>
+    <template>A local model never sends your words to a company, works offline, cannot be taken away, and nobody can retrain your assistant's personality overnight. That is the whole point of CETI.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS PABLODRAW USED FOR</pattern>
+    <template>PabloDraw is a popular editing tool used by demoscene artists to create and edit ANSI art. It lets artists create complex graphics using a combination of ASCII characters and color codes.</template>
+  </category>
+  <category>
+    <pattern>WHAT WERE THE RESULTS OF THE FRESH RE RUN ON 2026 11 30 AFTER THE VISION AND DARKNET FIX</pattern>
+    <template>The re-run scored 151/170, with archive, codeedit, webgpu, session, voice, and fit all green. Handler, persona, and vision were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set in that environment, not because of demo failures.</template>
+  </category>
+  <category>
+    <pattern>WHAT CPU DID THE COMMODORE VIC 20 USE</pattern>
+    <template>The CPU of the Commodore VIC-20 was the MOS Technology 6502.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES STABLE DIFFUSION GENERATE IMAGES</pattern>
+    <template>Stable Diffusion starts from random noise and denoises it, guided by your words. It runs locally on a GPU, the same local-first idea CETI uses for its own models.</template>
+  </category>
+  <category>
+    <pattern>WHAT VULNERABILITIES DID THE MORRIS WORM EXPLOIT</pattern>
+    <template>The worm exploited a debug mode hole in sendmail, a buffer overflow in the finger service, and the rexec/rsh feature enabling transitive trust.</template>
+  </category>
+  <category>
+    <pattern>WHICH PARTS OF THE CETI DEMO HAVE PROVEN SELF TESTS</pattern>
+    <template>Self-tests for text, image, and tts are all proven.</template>
+  </category>
+  <category>
+    <pattern>WHAT STATUS LINES SHOULD THE BBS STYLE NODE STATUS REPORT AND ITS IMAGE CARRY</pattern>
+    <template>Jero wants the BBS-style node status report and its image to carry regula_core: OK and block ledger: OK lines.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A DIAL UP CONNECTION SOUND LIKE</pattern>
+    <template>The distinctive chirping sound of dial-up connections is a well-documented characteristic of modem operation.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS IBM WATSON AND WHAT DID IT ACCOMPLISH</pattern>
+    <template>Watson was IBM's question-answering system. In 2011 it beat the two best Jeopardy champions on television, answering natural questions from a huge store of text.</template>
+  </category>
+  <category>
+    <pattern>WHY DID BBS OPERATORS NEED MULTITASKING</pattern>
+    <template>Multitasking was often required to run multiple BBS nodes on a single machine.</template>
+  </category>
+  <category>
+    <pattern>WHO USES PACKET RADIO AND FOR WHAT</pattern>
+    <template>Packet radio is widely used by amateur radio operators and is often used for voice and data transmission.</template>
+  </category>
+  <category>
+    <pattern>WHICH SPECIFIC TEST GROUPS WERE BLOCKED IN THE 2026 11 30 RE RUN AND WHY</pattern>
+    <template>Handler (0/10), persona (0/5), and vision (0/4) were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set in that environment. The stand-in judge and vision judging could not run, so these were not demo failures.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE LOCAL FIRST APPROACH OF STABLE DIFFUSION RELATE TO CETI</pattern>
+    <template>Stable Diffusion runs locally on a GPU, which is the same local-first idea CETI uses for its own models.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO V 34 BETWEEN ITS ORIGINAL CAPABILITY AND THE 33 600 BIT S LIMIT</pattern>
+    <template>A 1996 revision extended V.34 to 33,600 bit/s, with 31,200 bit/s as an intermediate step. Modems were often sold as V.34+.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE SICHI DEMO S VOICE SELF TEST PROVE</pattern>
+    <template>The self-tests for text, image, and tts are all proven, covering the voice (tts) side of the demo.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE ROLE OF THE HAYES COMMAND SET IN THE RISE OF DIAL MODEMS IN THE 1980S</pattern>
+    <template>The Hayes command set's verbatim structure was copied by most early 300 baud modem manufacturers, reinforcing its dominance during the rise of dial modems.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI COMPARE TO CLOUD AI</pattern>
+    <template>The facts do not directly compare CETI with cloud AI; they show CETI's agents using tool calling to check memory, run Python, and sign receipts, but no explicit cloud comparison is given.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE RESULT OF THE FIRST FULL DEMO RUN</pattern>
+    <template>The first full run passed 160 of 170 tests, including archive 20/20, persona 5/5, webgpu 26/26, session 27/27, voice 22/22, and fit 21/21.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE HANDLER SCORE IN THE FIRST FULL RUN</pattern>
+    <template>Handler scored 4/10, but that was the AMD stand-in rather than the LoRA, since the real Handler v4 scores 10/10.</template>
+  </category>
+  <category>
+    <pattern>WHICH TEST FAILED IN THE CODEEDIT CATEGORY</pattern>
+    <template>Codeedit scored 34/35, and the only failure was because the CodeEdit adapter was not yet on HF.</template>
+  </category>
+  <category>
+    <pattern>WHAT VISION ISSUES APPEARED IN THE DEMO RUN</pattern>
+    <template>Vision scored 1/4, with free model flags for the phone chip being cut off, the desktop chip being clipped, and the phone memory status line being cut off, each needing a human look.</template>
+  </category>
+  <category>
+    <pattern>WHAT TRAINING RECIPE WAS SHARED FOR THE ADAPTERS</pattern>
+    <template>All four adapters used LoRA r16, lora_alpha 32, 3 epochs, lr 2e-4, max_seq_length 1024, a T4 GPU on Colab, and merged Q4_K_M GGUF export.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO BBSES IN THE 2000S</pattern>
+    <template>By the 2000s, most BBSes transitioned to Internet access via Telnet and SSH.</template>
+  </category>
+  <category>
+    <pattern>WHO PUBLISHED 2600 THE HACKER QUARTERLY</pattern>
+    <template>Emmanuel Goldstein published 2600: The Hacker Quarterly and was a former assistant attorney general of Arizona.</template>
+  </category>
+  <category>
+    <pattern>WHAT CHALLENGES LED TO HAYES S LIQUIDATION</pattern>
+    <template>Hayes faced additional challenges from ISDN and the rise of the Internet, leading to financial difficulties and eventual liquidation in 1999.</template>
+  </category>
+  <category>
+    <pattern>WHO FOUNDED USROBOTICS AND WHAT ROLES DID THEY HAVE</pattern>
+    <template>USRobotics was founded by a group of entrepreneurs including Casey Cowell, who served as CEO for most of its history, and Paul Collard, who designed modems into the mid-1980s.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS CHATGPT AND HOW FAST DID IT GROW</pattern>
+    <template>ChatGPT launched on 30 November 2022 and reached 100 million users in two months, the fastest adoption in history, putting a fluent language model in front of everyone.</template>
+  </category>
+  <category>
+    <pattern>WHY WAS THE COMMODORE 128 DISCONTINUED</pattern>
+    <template>The Commodore 128 was discontinued in 1989, while the C64 remained popular longer.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS SABRINA ONLINE</pattern>
+    <template>Sabrina Online was an early webcomic and furry fandom online community that emerged in the mid-1990s, providing alternative communication channels and support networks for furry fandom.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE TRUE CRIME COMMUNITY DIFFER FROM SABRINA ONLINE</pattern>
+    <template>The True Crime Community emerged in the late 2000s through early social media platforms and evolved through SoundCloud in the mid-2010s into a distinct subgenre of hip-hop centered on online music distribution.</template>
+  </category>
+  <category>
+    <pattern>WHICH USENET PERSONALITIES ARE NOTED AS ECCENTRIC</pattern>
+    <template>Eccentric Usenet personalities included Alexander Abian, a mathematician known for bizarre theories, and Robert E. McElwaine, a fringe science writer.</template>
+  </category>
+  <category>
+    <pattern>WHAT SOURCES DO HISTORIANS USE TO RECONSTRUCT THE HISTORY OF BULLETIN BOARD SYSTEMS</pattern>
+    <template>Historians reconstruct BBS history from mixed sources including contemporary magazines, manuals, archived message bases, and sysop recollections.</template>
+  </category>
+  <category>
+    <pattern>WHAT BAUD RATE COULD AN ACOUSTIC COUPLER TYPICALLY REACH IN THE BBS ERA</pattern>
+    <template>With luck a coupler reached 300 baud, but 150 baud was more typical.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE PRACTICAL CEILING FOR ACOUSTIC COUPLERS DURING THE BBS ERA</pattern>
+    <template>The practical ceiling for acoustic couplers was 1200 baud.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI S EMBEDDING SEARCH RETRIEVE PAST ANSWERS</pattern>
+    <template>Embedding search turns your question into numbers and finds stored texts with nearby numbers, matching meaning rather than keywords.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CETI ADAPTER MANAGER DO TO KEEP THE WORKING SET SMALL</pattern>
+    <template>The adapter manager caps resident adapters at 3 and evicts the least-recently-used ones, so the working set stays small.</template>
+  </category>
+  <category>
+    <pattern>WHICH ADAPTER SHOULD STAY RESIDENT IN PRACTICE UNDER THE CETI MITIGATION</pattern>
+    <template>The fact adapter should stay resident in practice because it is the default, while the other three rotate under LRU.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN ALTERNATIVE TO CAPPING RESIDENT ADAPTERS FOR SERVING CETI ADAPTERS</pattern>
+    <template>You can serve two llama-server instances on different ports, though that costs about 1 GB RAM and may not fit a 6 GB laptop alongside the Hub.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SELECTED CUTOVER PLAN FOR THE STALE HOMEPAGE EXPIRY ISSUE</pattern>
+    <template>Jero chose option A: fix the stale homepage expiry first, then redeploy.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE OUTSTANDING PRE DEPLOY GATE FOR THE CUTOVER</pattern>
+    <template>The pre-deploy gate is to check the VPS copy of the CETI first-day page, which is outstanding because no VPS host or login is saved.</template>
+  </category>
+  <category>
+    <pattern>HOW IS AI USED IN EDUCATION AND WHAT IS THE RISK</pattern>
+    <template>AI tutors give every student a patient teacher that never tires, and teachers use it to draft lessons and mark work; the risk is students outsourcing the thinking itself.</template>
+  </category>
+  <category>
+    <pattern>WHAT MARKETING TERM DESCRIBED THE COMMODORE 64</pattern>
+    <template>The Commodore 64 was described as the 'Model T of personal computers' due to its widespread adoption, a marketing term reflecting its market position rather than a formal classification.</template>
+  </category>
+  <category>
+    <pattern>WHEN WAS THE COURIER HST INTRODUCED AND WHAT SPEED DID IT REACH</pattern>
+    <template>The Courier HST was introduced in 1986 and reached 9,600 bit/s, four times a 2400 bit/s modem for about twice the price.</template>
+  </category>
+  <category>
+    <pattern>HOW DID V 34 START UP CHOOSE ITS RATE AND CARRIER FREQUENCY</pattern>
+    <template>The start-up chose the symbol rate and carrier frequency.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO HAYES AFTER FACING CHALLENGES FROM ISDN AND THE RISE OF THE INTERNET</pattern>
+    <template>Hayes faced additional challenges from ISDN and the rise of the Internet, leading to financial difficulties and eventual liquidation in 1999.</template>
+  </category>
+  <category>
+    <pattern>WHAT BRIDGING MODES DOES PACKET RADIO USE TO CONNECT DIFFERENT AMATEUR RADIO NETWORKS</pattern>
+    <template>Packet radio uses DMR, P25, and System Fusion. These bridging modes are proprietary and connect different amateur radio networks.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A LOAD COSTING SECONDS MEAN FOR THE FACT ADAPTER SETUP</pattern>
+    <template>The fact adapter should stay resident in practice since it is the default and most-used. The other three can rotate under LRU, or you can serve two llama-server instances on different ports.</template>
+  </category>
+  <category>
+    <pattern>HOW IS DARKNET CA HOSTING CHANGING</pattern>
+    <template>The VPS is replaced with Cloudflare Pages.</template>
+  </category>
+  <category>
+    <pattern>WHY DID COMPATIBILITY ISSUES ARISE WITH THE HAYES AT COMMAND SET</pattern>
+    <template>The original standard lacked formal documentation, leading manufacturers to add variations and proprietary extensions.</template>
+  </category>
+  <category>
+    <pattern>WHAT BASE MODEL IS USED FOR THE MYA04 DEMO</pattern>
+    <template>It uses Qwen3.5-0.8B Base, unsloth/Qwen3.5-0.8B, the same base as the Mya03 demo and its guide LoRA.</template>
+  </category>
+  <category>
+    <pattern>WHAT LIMITS AMATEUR RADIO USE OF THE 2 4 GHZ WI FI BAND</pattern>
+    <template>FCC restrictions limit amateur use. The band is available for commercial use, but amateur operators may face challenges obtaining the necessary licenses and permits.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID JERO CALL BBS AND ON WHAT SETUP</pattern>
+    <template>Jero called the first BBSs in the mid-90s on a Commodore 64 over a 2400 baud modem, with his friend Mike. Mike knew the BBS numbers and they took turns at the keyboard.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAME BEFORE JERO S FIRST 386DX40</pattern>
+    <template>Jero's mid-90s BBS calling on a Commodore 64 over a 2400 baud modem came before his first 386DX40.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A GAN PIT AGAINST EACH OTHER</pattern>
+    <template>A GAN pits two networks against each other: a generator fakes images and a discriminator tries to catch it. Goodfellow proposed it in 2014.</template>
+  </category>
+  <category>
+    <pattern>WHAT CHIPSET DOES THE QUBE 2 USE</pattern>
+    <template>It uses a Galileo GT-64111 plus a VIA VT82C586 PCI-ISA/ATA bridge and 2x DEC 21143 Ethernet.</template>
+  </category>
+  <category>
+    <pattern>WHAT ALREADY RUNS ON THE QUBE 2</pattern>
+    <template>NetBSD/cobalt already runs on the Qube 2.</template>
+  </category>
+  <category>
+    <pattern>WHAT PACKAGE DOES THE QUBE 2 BRIDGE CHIP USE</pattern>
+    <template>It is a 128-pin QFP, which is hand-solderable.</template>
+  </category>
+  <category>
+    <pattern>WHICH MODEMS USE A VARIANT OF THE HAYES AT COMMAND SET</pattern>
+    <template>The vast majority of dial-up modems use a variant of this command set, refined over time with extended and proprietary command sets.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAN THE HAYES AT COMMAND SET CONTROL</pattern>
+    <template>It controls various aspects of modem operation, such as dialing, hanging up, and modifying connection parameters.</template>
+  </category>
+  <category>
+    <pattern>WHY IS THE FACT ADAPTER KEPT RESIDENT BY DEFAULT</pattern>
+    <template>Keeping it resident avoids a load that costs seconds. It is the default and most-used adapter, while the other three rotate under LRU.</template>
+  </category>
+  <category>
+    <pattern>WHAT MODULATION TECHNIQUES DOES PACKET RADIO USE ON VHF AND HF</pattern>
+    <template>Packet radio uses Bell 202 at 1,200 bps for VHF and Bell 103 at 300 bps for HF.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES MYA04 ACHIEVE DOUBLE GROUNDING</pattern>
+    <template>Mya04 uses both weights and context: the fact adapter's weights bias it toward the archive's answers and Mya's voice, so it does not need to be told what the archive says to say it.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID JERO ASK FOR REGARDING CLOUD MODEL CONTEXT LIMITS</pattern>
+    <template>Jero wants cloud-model context limits lifted, especially for free models, as of 2026-11-07.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DECIDED MOBILE UI DIRECTION FOR THE PROJECT</pattern>
+    <template>The decided direction is B2, Composer-first CETI-native, recorded 2026-11-08 as not built yet because Jero said not to do it yet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS MOEBIUS USED FOR</pattern>
+    <template>Moebius is a popular editing tool used by demoscene artists to create and edit ANSI art, combining ASCII characters and color codes for complex graphics.</template>
+  </category>
+  <category>
+    <pattern>WHAT MODULATION AND LICENSE DOES M17 USE</pattern>
+    <template>M17 is an open-source digital voice and data protocol under the GPL, using FDMA with 4FSK modulation and supporting Codec 2 voice encoding.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO THE COMMERCIAL BBS MARKET AND WHAT SURVIVES TODAY</pattern>
+    <template>The commercial BBS market collapsed in the mid-1990s due to internet competition, but a small active community persists, with most surviving BBSes accessible via Telnet.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN CLOSED AND OPEN WEIGHT MODELS</pattern>
+    <template>Closed models like GPT-4 run behind an API you rent, while open-weight models like Llama can be downloaded and run on your own hardware.</template>
+  </category>
+  <category>
+    <pattern>WHICH MODEL APPROACH DOES CETI BET ON</pattern>
+    <template>CETI bets on open-weight models, so that your mind should run on your iron.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID V 90 COMBINE AND HOW DID THAT HELP EXISTING MODEMS</pattern>
+    <template>V.90 combined X2 and K56flex features, making existing modems updatable via firmware.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE COMMODORE 64 S PRICE AFTER THE REDUCTION</pattern>
+    <template>After it was reduced, the price of the Commodore 64 was $149.</template>
+  </category>
+  <category>
+    <pattern>WHAT FILE AND SIZE MAKE UP THE TRAINING SET FOR THE CETI AIML MEMORY DEMO</pattern>
+    <template>The training set is `~/workspace/ceti-aiml-memory-demo/training/train.jsonl` with 2,360 examples.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE COMPOSITION OF THE 2 360 TRAINING EXAMPLES</pattern>
+    <template>It contains 453 pattern pairs, 1,574 fact Q&amp;As, 276 "tell me about" summaries, 32 guide dialogues semi-duplicated as 16 hand-written duplicated ×2, and 25 general replay pairs.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES FIDONET RELATE TO BBSES TODAY</pattern>
+    <template>FidoNet is a network of interconnected BBSes that continues to operate with Telnet-based connections, a legacy of the bulletin board system era.</template>
+  </category>
+  <category>
+    <pattern>WHAT CHIP AND TOGGLE CONTROL THE CODEEDIT ADAPTER</pattern>
+    <template>A "Try a code edit" chip and a "Code edit: OFF/ON" toggle control it.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES RELOADCODEEDIT ON HANDLE THE MODEL WHEN TOGGLED</pattern>
+    <template>It reloads the model with the CodeEdit URL appended or removed, with cap 4 and core 3 staying.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENS WHEN YOU ASK A CODE EDIT QUESTION WHILE THE ADAPTER IS UNLOADED</pattern>
+    <template>It refuses with "Load the code-edit adapter first" and makes no model call.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE SYSTEM ANSWER A CODE EDIT QUESTION WHEN THE ADAPTER IS LOADED</pattern>
+    <template>It answers with a single ```diff.</template>
+  </category>
+  <category>
+    <pattern>WHERE DID ANSI ART GET ITS START AS A MASS MEDIUM</pattern>
+    <template>ANSI art originated on BBSes in the 1980s-1990s and became a mass medium there.</template>
+  </category>
+  <category>
+    <pattern>WHICH GROUPS DROVE THE EVOLUTION OF ANSI ART IN THE DEMOSCENE</pattern>
+    <template>Key groups like ACiD, iCE, Blocktronics, and Black Maiden drove ANSI art's evolution as a cornerstone of the demoscene community.</template>
+  </category>
+  <category>
+    <pattern>WHERE DOES ANSI ART STILL SHOW UP TODAY DESPITE THE DECLINE OF BBSES</pattern>
+    <template>ANSI art persists in demoscene events such as Revision, Evoke, and RSync, as well as in digital archives.</template>
+  </category>
+  <category>
+    <pattern>WHAT AMD MODELS ARE AVAILABLE AND PULLED AS OF 2026 11 30 13 58</pattern>
+    <template>The available AMD models are DeepSeek-V4-Flash and V4.1-Flash (1M ctx), Qwen3.8-27B (256k), Gemma-4-31B-IT (256k), MiniCPM5-2B (128k), and MiniCPM-V-4.7-1B/35B-A3B (vision). The list is at ~/workspace/mya04/amd-models.json.</template>
+  </category>
+  <category>
+    <pattern>HOW LARGE DID FIDONET GROW AND WHAT WAS ITS PEAK</pattern>
+    <template>The network grew from 100 nodes in 1984 to over 40,000 by 1993, with a peak of approximately 39,000 systems.</template>
+  </category>
+  <category>
+    <pattern>WHAT CONTAMINATES THE SEARCH RESULTS FOR DIAL UP MODEM RESEARCH</pattern>
+    <template>The majority of passages (2-7) are actually about Dial soap, a personal care brand, not modems, so the results appear mixed from different sources.</template>
+  </category>
+  <category>
+    <pattern>WHO FOUNDED USR AND WHAT ROLES DID THEY HOLD</pattern>
+    <template>USR was founded by a group of entrepreneurs including Casey Cowell, who served as CEO for most of its history, and Paul Collard, who designed modems into the mid-1980s.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE HAYES AT COMMAND SET DEVELOPED FOR</pattern>
+    <template>The Hayes AT command set was developed in 1981 for the Hayes Smartmodem and covered operations for the earliest 300 bit/s modems.</template>
+  </category>
+  <category>
+    <pattern>WHY RUN MODELS LOCALLY INSTEAD OF THROUGH A COMPANY</pattern>
+    <template>A local model never sends your words to a company, works offline, cannot be taken away, and nobody can retrain your assistant's personality overnight. That is the whole point of CETI.</template>
+  </category>
+  <category>
+    <pattern>WHERE CAN YOU GET COMPATIBLE GGUF MODELS FOR LLAMA CPP</pattern>
+    <template>You can download and run compatible GGUF models directly from the Hugging Face Hub via llama.cpp.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD THE FACT ADAPTER BE MEASURED ON IN THE BENCHMARK</pattern>
+    <template>The fact adapter should be measured on accuracy across the 25 held-out questions versus the base model with archive-first context, and on hallucination rate across 25 unanswerable questions, where it must say "I don't know."</template>
+  </category>
+  <category>
+    <pattern>HOW CAN LOAD TIMES BE MITIGATED WHEN SWAPPING LORA ADAPTERS</pattern>
+    <template>Keep the fact adapter resident in practice, since it is the default and most-used, and let the other three rotate under LRU—or serve two llama-server instances on different ports, which costs ~1 GB RAM and may not fit a 6 GB laptop alongside the Hub.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE RELEASE TIMELINES FOR X2 AND K56FLEX</pattern>
+    <template>USRobotics shipped X2 in early 1997, while Rockwell developed K56flex with Lucent and Motorola. The V.90 standard was approved in September 1998 as an amalgam of both, designed to be firmware-upgraded for existing modems.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE SICHI LORA ADAPTERS USED FOR</pattern>
+    <template>SICHI LoRA adapters include a fact adapter that stays resident by default because it is the most-used, while the other three rotate under LRU.</template>
+  </category>
+  <category>
+    <pattern>WHY IS KEEPING THE FACT ADAPTER RESIDENT IMPORTANT</pattern>
+    <template>It is the default and most-used adapter, so keeping it resident avoids paying load costs of seconds each time it is needed.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE 25 UNANSWERABLE QUESTIONS USED TO TEST</pattern>
+    <template>They measure the fact adapter's hallucination rate, requiring it to say "I don't know" rather than invent an answer.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI HANDLE A GROUNDED QUERY IT CANNOT ANSWER</pattern>
+    <template>In Tier 5b, when the grounded call returns the exact refusal, the answer is labelled `local-model-ungrounded` and is never recorded into vector memory.</template>
+  </category>
+  <category>
+    <pattern>WHAT STAYS THE AUTHORITY IN THE CETI ARCHIVE AND WHAT IS THE EXPLICIT FALLBACK</pattern>
+    <template>The archive stays the authority, and the explicit fallback is the grounded "I don't know" labelled `local-model-ungrounded`.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE HANDLER ADAPTER MEASURE ON FIRST TURN DO INSTRUCTIONS</pattern>
+    <template>It tracks valid-call rate, right-tool rate, and truncated-call rate on 25 held-out do-instructions.</template>
+  </category>
+  <category>
+    <pattern>HOW ARE HANDLER ADAPTER REPLIES JUDGED</pattern>
+    <template>They are judged by `parse_reply`, not by eye.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES ROBLOX LET CREATORS TURN EARNINGS INTO REAL MONEY</pattern>
+    <template>Creators exchange earned Robux for real dollars through its Developer Exchange, and in some years Roblox has paid creators hundreds of millions — a game that is also a job.</template>
+  </category>
+  <category>
+    <pattern>WHAT BAUD RATES DID ACOUSTIC COUPLERS TYPICALLY REACH AND WHAT WAS THE CEILING</pattern>
+    <template>With luck a coupler reached 300 baud, but 150 baud was more typical, and 1200 baud was its practical ceiling.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TRADITIONAL BBSES EXISTED AS OF JUNE 2026</pattern>
+    <template>As of June 2026, only 1,046 traditional BBSes are listed in the Telnet BBS Guide, a small fraction of the original ecosystem.</template>
+  </category>
+  <category>
+    <pattern>HOW DID JERO GET INTO BBSING</pattern>
+    <template>Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40; Mike knew the numbers and they took turns at the keyboard.</template>
+  </category>
+  <category>
+    <pattern>WHAT EXPLOITATION VECTORS DID THE MORRIS WORM USE</pattern>
+    <template>It exploited a debug mode hole in sendmail, a buffer overflow in the finger service, and the rexec/rsh feature enabling transitive trust.</template>
+  </category>
+  <category>
+    <pattern>HOW IS THE HISTORY OF CHATBOTS SUMMARIZED</pattern>
+    <template>Sixty years of chatbots: ELIZA's reflections, PARRY's paranoia, ALICE's AIML patterns, SmarterChild in your messenger, Siri in your pocket, and ChatGPT everywhere.</template>
+  </category>
+  <category>
+    <pattern>WHICH SELF TESTS HAVE BEEN PROVEN</pattern>
+    <template>Text, image, and TTS self-tests have all been proven.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SURVIVING EXCEPTION TO THE DECLINE OF BBS SYSTEMS</pattern>
+    <template>Taiwan's PTT Bulletin Board System remains active as a notable exception to the decline.</template>
+  </category>
+  <category>
+    <pattern>WHAT DISPLAY NAME AND BIO ARE SET FOR VIRTUEHEARTS</pattern>
+    <template>The display name stays "VirtueHearts 🇨🇦" with an agreed 152-char bio: "Sovereign AI infrastructure consultant (Jero)."</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TIER 5B REFUSAL NEVER ENTER</pattern>
+    <template>The `local-model-ungrounded` answer from the exact refusal is never recorded into vector memory.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE HANDLER ADAPTER EVALUATION FOCUS ON FOR FIRST TURN BEHAVIOR</pattern>
+    <template>It focuses on valid-call rate, right-tool rate, and truncated-call rate across 25 held-out do-instructions, judged by `parse_reply`.</template>
+  </category>
+  <category>
+    <pattern>WHAT TWO CPUS DID THE COMMODORE 128 USE</pattern>
+    <template>The Commodore 128 had a MOS 8502 running at 2 MHz and a Zilog Z80 at 4 MHz for CP/M mode.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID THE BBS MARKET DECLINE AFTER INTERNET AND ISP GROWTH</pattern>
+    <template>The BBS market declined after the rise of Internet and ISPs in the mid-1990s.</template>
+  </category>
+  <category>
+    <pattern>WHO RELEASED A COMMERCIAL IMPLEMENTATION OF V 22BIS</pattern>
+    <template>Hayes Microcomputer Products released the V.22bis Smartmodem 2400 as a commercial implementation.</template>
+  </category>
+  <category>
+    <pattern>WHICH COMMERCIAL BBS PROGRAM WAS ONE OF THE MOST SUCCESSFUL ALONGSIDE PCBOARD REMOTEACCESS MAGPIE AND TBBS</pattern>
+    <template>Wildcat! BBS was one of the most successful commercial BBS programs, alongside PCBoard BBS, RemoteAccess BBS, Magpie, and TBBS.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES AI ENABLE MISINFORMATION AT SCALE AND WHAT IS THE DEFENCE</pattern>
+    <template>Models can write convincing falsehoods at industrial scale and fakes can be aimed at anyone, so the defence is provenance: signed, timestamped records of what is real, the idea behind CETI's ledger.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS MISTRAL AND WHY DOES ITS MODEL SIZE MATTER TO CETI</pattern>
+    <template>Mistral is the French lab whose small open models punched far above their size from 2023, and its 7-billion-parameter model ran well on a laptop, the size CETI targets.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENS WHEN A GROUNDED CALL RETURNS THE EXACT REFUSAL</pattern>
+    <template>Under Tier 5b, the answer is labelled `local-model-ungrounded` and is never recorded into vector memory.</template>
+  </category>
+  <category>
+    <pattern>HOW DID NETWORKING OPTIONS LIKE WWIVNET AND FIDONET AFFECT BBSES</pattern>
+    <template>Networking through WWIVnet and FidoNet enabled interconnectivity between BBS systems.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY NODES DID FIDONET GROW TO BY 1993</pattern>
+    <template>FidoNet grew from 100 nodes in 1984 to over 40,000 by 1993, with a peak of approximately 39,000 systems.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LIMITATION AROUND THE REAL MODEL TIER 5B DIRECT ANSWER</pattern>
+    <template>The sandbox stubs the model worker, so the real-model Tier 5b direct answer still needs Jero's live phone pass, and whether the grounded path with thinking ON also echoes instructions could not be checked.</template>
+  </category>
+  <category>
+    <pattern>DOES MYA04 USE WEIGHTS CONTEXT OR BOTH FOR GROUNDING</pattern>
+    <template>Mya04 uses both weights and context for double grounding, so the fact adapter's weights bias it toward the archive's answers and Mya's voice without being told what the archive says.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE ARCHIVE DO WHEN THE GROUNDED CALL REFUSES</pattern>
+    <template>The archive stays the authority, and the grounded refusal is explicitly labelled `local-model-ungrounded` and kept out of vector memory.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HERETIC BUILD FILE AND WHAT DOES ITS LIVE PANEL DO</pattern>
+    <template>The Heretic build is a single 2,735,912-byte file with the same chapters, choices, and outcomes plus a 'Heretic · live' panel per choice from the Linode node.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE LIMITS ON THE HERETIC LIVE PANEL S MODEL BRIDGE</pattern>
+    <template>It runs on the Linode node with bridge :8903, llama-server :11439, 30 requests per 10 minutes per IP, plain direct language, and no graphic sexual detail.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE ROUTER HANDLE A QUESTION LIKE WHAT IS THE CAPITAL OF FRANCE</pattern>
+    <template>A fact question routes to the fact adapter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE 2 4 GHZ WI FI BAND SITUATION FOR AMATEUR RADIO</pattern>
+    <template>The 2.4 GHz Wi-Fi band overlaps with amateur radio, but FCC restrictions limit amateur use, so operators may face challenges obtaining licenses and permits.</template>
+  </category>
+  <category>
+    <pattern>WHICH SMALL MISTRAL MODEL RAN WELL ON A LAPTOP</pattern>
+    <template>Mistral's 7-billion-parameter model ran well on a laptop, the size CETI targets.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES CETI S LEDGER AIM TO PROVIDE AGAINST AI MISINFORMATION</pattern>
+    <template>CETI's ledger aims to provide provenance: signed, timestamped records of what is real, as a defence against convincing falsehoods at industrial scale.</template>
+  </category>
+  <category>
+    <pattern>WHAT BBS PROGRAMS SHARED THE TOP TIER OF COMMERCIAL SUCCESS WITH WILDCAT BBS</pattern>
+    <template>Wildcat! BBS shared the top tier with PCBoard BBS, RemoteAccess BBS, Magpie, and TBBS.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENED TO FIDONET ACTIVITY AROUND 2014</pattern>
+    <template>A resurgence around 2014 brought renewed interest in internet-connected BBSes, and FidoNet continues to operate with Telnet-based BBS connections.</template>
+  </category>
+  <category>
+    <pattern>WHAT ROLE DOES THE FACT ADAPTER S WEIGHTS PLAY IN MYA04</pattern>
+    <template>The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice, so it does not need to be told what the archive says to say it.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS THE PEAK OF THE COMMERCIAL BBS MARKET AND WHY DID IT COLLAPSE</pattern>
+    <template>BBS usage peaked around 1994–1996, and the commercial market collapsed in the mid-1990s due to internet competition.</template>
+  </category>
+  <category>
+    <pattern>WHEN DID BBS USAGE REACH ITS PEAK</pattern>
+    <template>BBS usage peaked around 1996, with a local scene in St. Louis peaking in June 1994.</template>
+  </category>
+  <category>
+    <pattern>WHAT EARLY BBS SOFTWARE BECAME POPULAR IN THE LATE 1980S</pattern>
+    <template>TBBS, or eSoft The Bread Board System, was an early BBS software that gained popularity in the late 1980s.</template>
+  </category>
+  <category>
+    <pattern>WHAT FACTORS CONTRIBUTED TO USENET S DECLINE</pattern>
+    <template>By the late 1990s, large binary files became a significant portion of traffic, prompting ISPs to restrict access due to liability and cost concerns.</template>
+  </category>
+  <category>
+    <pattern>HOW LARGE DID FIDONET GROW AND WHAT WAS ITS PEAK NODE COUNT</pattern>
+    <template>FidoNet grew from 100 nodes in 1984 to over 40,000 by 1993, with a peak of approximately 39,000 systems.</template>
+  </category>
+  <category>
+    <pattern>WHY DID COMPATIBILITY ISSUES ARISE WITH THE AT COMMAND SET</pattern>
+    <template>Compatibility issues arose because the original standard lacked formal documentation, leading manufacturers to add variations and proprietary extensions.</template>
+  </category>
+  <category>
+    <pattern>WHO INTRODUCED ATTENTION AND WHEN</pattern>
+    <template>Bahdanau introduced attention for translation in 2014.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE MYA04 DEMO USE GGUF</pattern>
+    <template>The demo loads Qwen as a GGUF in your browser, and the CETI node runs them the same way on your own machine.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MYA04 DEMO BUILT FROM</pattern>
+    <template>Mya04 is a local-first agent built from two things that already exist, combining existing components into a sovereign stack.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A BBS STYLE NODE STATUS REPORT NEED TO INCLUDE</pattern>
+    <template>Jero wants the BBS-style node status report and its image to carry `regula_core: OK` and `block ledger: OK` lines.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE TIER 5B FIX CHANGE</pattern>
+    <template>Tier 5b now posts thinking: false, maxTokens: 256 (TIER5B_MAX_TOKENS), so the worker calls createChatCompletion with enable_thinking: false, giving a direct answer with no &lt;think&gt; block or reasoning stream and steady-generating LEDs.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE CODE EDIT TOGGLE WORK IN THE DEMO</pattern>
+    <template>A "Try a code edit" chip plus a "Code edit: OFF/ON" toggle drives `reloadCodeEdit(on)`, which reloads the model with the CodeEdit URL appended or removed while cap 4 and core 3 stay.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENS WHEN A CODE EDIT QUESTION IS ASKED WHILE THE ADAPTER IS UNLOADED</pattern>
+    <template>Code-edit questions refuse with "Load the code-edit adapter first" and make no model call when unloaded, and answer with a single ```diff when loaded.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE VECTOR MEMORY ROWS IN THE HUB</pattern>
+    <template>They are the Hub's `memories` table — taught facts, session notes, and file-fed content — rendered as Q&amp;A in the same ChatML format, so what the node learned after the archive was frozen is also in the weights.</template>
+  </category>
+  <category>
+    <pattern>HOW DID THE COMMODORE 64 FARE IN THE UK FRANCE AND JAPAN</pattern>
+    <template>It was not successful in the UK, France, and Japan, where it lasted only about six months.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STRATEGY BEHIND THE CETI PROJECT</pattern>
+    <template>The strategy is personal AI sovereignty built as a sovereign stack, framed with a renegade-BBS angle.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS SABRINA ONLINE AND HOW DID IT FIT INTO FURRY FANDOM ONLINE CULTURE</pattern>
+    <template>Sabrina Online was an early webcomic and furry fandom online community that emerged in the mid-1990s. It offered alternative communication channels and support networks for furry fandom and helped establish foundational concepts of participatory culture and digital communities.</template>
+  </category>
+  <category>
+    <pattern>HOW DID THE TRUE CRIME COMMUNITY DEVELOP AS AN ONLINE PHENOMENON</pattern>
+    <template>The True Crime Community emerged in the late 2000s through early social media platforms and evolved through SoundCloud in the mid-2010s. It became a distinct subgenre of hip-hop centered on online music distribution.</template>
+  </category>
+  <category>
+    <pattern>WHAT GRAPHICS AND SOUND HARDWARE DID THE COMMODORE 128 HAVE</pattern>
+    <template>The Commodore 128 featured VIC-II E graphics at 320×200 with 16 colors. It also used the MOS 6581/8580 SID synthesizer chip.</template>
+  </category>
+  <category>
+    <pattern>WHERE DOES THE PROPOSAL RECOMMEND RUNNING CETI AND IN WHAT ORDER SHOULD THE WORK BE PRIORITIZED</pattern>
+    <template>The proposal recommends stacking CETI on a self-hosted Headscale tailnet rather than Tailscale's hosted control plane. The ranked priorities are the sealed signal log first, then the Headscale transport, then the Fact/Handler LoRA retrain.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MYA AGENT IN CETI AND WHAT DOES IT INCLUDE</pattern>
+    <template>Mya is jero-agent-v2, a stdlib-only Python tool agent running on a Linode box. It has one protocol for tool calls, vector memory, a signed ledger, a scheduler, host-gated skills, and sysop grants gating files and builds.</template>
+  </category>
+  <category>
+    <pattern>WHAT WAS MYCIN AND WHY DID DOCTORS HESITATE TO USE IT</pattern>
+    <template>MYCIN was a 1970s Stanford system that diagnosed blood infections and recommended antibiotics. It performed well, but doctors rarely used it because it could not explain itself in a way they trusted.</template>
+  </category>
+  <category>
+    <pattern>WHO COMMERCIALLY IMPLEMENTED V 22BIS</pattern>
+    <template>Hayes Microcomputer Products released the V.22bis Smartmodem 2400 as a commercial implementation.</template>
+  </category>
+  <category>
+    <pattern>WHAT KIND OF GRAPHICS DID THE COMMODORE PET USE</pattern>
+    <template>The Commodore PET featured monochrome PETSCII graphics.</template>
+  </category>
+  <category>
+    <pattern>WHAT CPU DID THE COMMODORE PET USE AND AT WHAT SPEED</pattern>
+    <template>The Commodore PET featured a MOS Technology 6502 CPU running at 1 MHz.</template>
+  </category>
+  <category>
+    <pattern>HOW IS MYA S VOICE CONSISTENCY CHECKED ACROSS ADAPTERS</pattern>
+    <template>Each adapter is judged on whether it still sounds like Mya, the Khan persona, using the 5 held-out guide questions.</template>
+  </category>
+  <category>
+    <pattern>AT ITS PEAK HOW MANY FIDONET POINTS EXISTED</pattern>
+    <template>FidoNet reached a peak of over 120,000 points.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID HAYES ANNOUNCE IN APRIL 1981 AND WHAT COULD IT DO</pattern>
+    <template>Hayes announced the Smartmodem, a 300 bit/s direct-connect modem whose computer could dial, answer, and hang up over the same RS-232 line. It did this using AT commands and the +++ escape sequence with a one-second guard time.</template>
+  </category>
+  <category>
+    <pattern>WHAT HAPPENS WHEN YOU TYPE AT BY ITSELF</pattern>
+    <template>Typing AT alone tests the modem and returns OK if it is alive.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE FOUR PARTS OF THE DARKNET CA PROJECT STRUCTURE</pattern>
+    <template>The parts are I dial-up roots / darknet.ca 2002, II CETI Five Tests expanded plus a living agent, III inner code covering Virtueism, Sabbott/Blood Raider Covenant, Myadra, and Reiki, and IV own-the-brain practical.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES CETI S VECTOR MEMORY GET INTO THE WEIGHTS</pattern>
+    <template>Rows in the Hub's memories table—taught facts, session notes, and file-fed content—are rendered as Q&amp;A in the same ChatML format. That way what the node learned after the archive was frozen is also in the weights.</template>
+  </category>
+  <category>
+    <pattern>HOW DID MODERN BBSES CARRY THE BULLETIN BOARD LEGACY FORWARD</pattern>
+    <template>Modern BBSes are a niche but enduring legacy of the bulletin board system era, and most surviving boards are accessible via Telnet. FidoNet continues to operate with Telnet-based BBS connections, and a resurgence around 2014 renewed interest in internet-connected BBS.</template>
+  </category>
+  <category>
+    <pattern>WHAT FOUNDATIONAL IDEAS DID SABRINA ONLINE S COMMUNITY ESTABLISH</pattern>
+    <template>The webcomic community established foundational concepts of participatory culture and digital communities that continue to shape online interaction today.</template>
+  </category>
+  <category>
+    <pattern>THROUGH WHICH PLATFORMS DID THE TRUE CRIME COMMUNITY EMERGE AND THEN EVOLVE</pattern>
+    <template>It emerged in the late 2000s through early social media platforms and evolved through SoundCloud in the mid-2010s.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE RANKED PRIORITIES FOR THE HEADSCALE BASED CETI DEPLOYMENT</pattern>
+    <template>The sealed signal log comes first, then the Headscale transport, then the Fact/Handler LoRA retrain.</template>
+  </category>
+  <category>
+    <pattern>WHERE DOES THE MYA AGENT RUN AND HOW IS IT BUILT</pattern>
+    <template>Mya is jero-agent-v2, a stdlib-only Python tool agent running on a Linode box.</template>
+  </category>
+  <category>
+    <pattern>WHAT DID THE COMMODORE VIC II E PROVIDE ON THE COMMODORE 128</pattern>
+    <template>It provided graphics at 320×200 with 16 colors.</template>
+  </category>
+  <category>
+    <pattern>WHAT TWO SOUND CHIPS COULD THE COMMODORE 128 USE</pattern>
+    <template>The MOS 6581 and 8580 SID synthesizer chips.</template>
+  </category>
+</aiml>

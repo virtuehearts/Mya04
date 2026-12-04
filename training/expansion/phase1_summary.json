@@ -1,0 +1,41 @@
+{
+  "total_loaded": 5052,
+  "per_domain_loaded": {
+    "science": 817,
+    "history": 812,
+    "geography": 752,
+    "literature": 703,
+    "technology": 805,
+    "everyday": 713,
+    "ceti": 450
+  },
+  "eval_rows": 5000,
+  "eval_dropped": 32,
+  "eval_drop_reasons": {
+    "eval_content_key": 10,
+    "eval_norm_q": 22
+  },
+  "eval_dropped_per_domain": {
+    "science": 6,
+    "history": 2,
+    "geography": 3,
+    "literature": 2,
+    "technology": 7,
+    "everyday": 8,
+    "ceti": 4
+  },
+  "kept_after_eval": 5020,
+  "kept_per_domain": {
+    "science": 811,
+    "history": 810,
+    "geography": 749,
+    "literature": 701,
+    "technology": 798,
+    "everyday": 705,
+    "ceti": 446
+  },
+  "bank_facts": 317,
+  "ceti_after_eval": 446,
+  "ceti_ans_overlap_lt_0.5": 7,
+  "ceti_keyword_flagged": 12
+}

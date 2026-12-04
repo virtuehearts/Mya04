@@ -1,0 +1,15 @@
+{"question": "In this episode, what number does the darknet pattern count come to after the fix?", "answer": "478.", "unit": "478", "reason": "too_short"}
+{"question": "What total count results once the darknet patterns are added in the project's tally?", "answer": "478.", "unit": "478", "reason": "too_short"}
+{"question": "How many pixels were saved by tightening the Memory flow-line on phone?", "answer": "44px.", "unit": "44px", "reason": "too_short"}
+{"question": "After the darknet fix, how many chips are fully visible on phone and desktop?", "answer": "All 6.", "unit": "all-6", "reason": "too_short"}
+{"question": "Besides Tor, which software is named in the project notes as an example for reaching a darknet?", "answer": "I2P.", "unit": "i2p", "reason": "too_short"}
+{"question": "Which overlay network example in the demo hides addresses and traffic from ordinary internet routing?", "answer": "Tor.", "unit": "tor", "reason": "too_short"}
+{"question": "In the demo series, is the darknet near-match gate tightened against inputs like TELL and PLEASE?", "answer": "Yes.", "unit": "gate-tight", "reason": "too_short"}
+{"question": "Is a Hub restart needed for the demo-net relay to become live in the demonstration series?", "answer": "Yes.", "unit": "demonet-restart-yes", "reason": "too_short"}
+{"question": "Alongside image and tts, what is the third demo-net self-test that has been proven in the demo?", "answer": "Text.", "unit": "demonet-third", "reason": "too_short"}
+{"question": "In the archive, which Darknet Diaries episode carries the title 'Grifter'?", "answer": "157.", "unit": "157", "reason": "too_short"}
+{"question": "Which Darknet Diaries episode in the series is titled 'Ricky'?", "answer": "181.", "unit": "181", "reason": "too_short"}
+{"question": "In the packet radio episode, which data link layer protocol is named for handling packet transmission?", "answer": "AX.25.", "unit": "ax-25", "reason": "too_short"}
+{"question": "For the packet radio project, what data link layer protocol differs from traditional analog radio?", "answer": "AX.25.", "unit": "ax-25", "reason": "too_short"}
+{"question": "In the Node tab Jobs UI, which voice box type do you enter to use the voice box?", "answer": "mya-02.", "unit": "mya-02", "reason": "too_short"}
+{"question": "Which voice box type does the Node tab Jobs UI use by default?", "answer": "mya-03.", "unit": "mya-03", "reason": "too_short"}

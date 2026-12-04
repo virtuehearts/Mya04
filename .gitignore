@@ -1,0 +1,12 @@
+# No model weights in this repo — adapters live on Hugging Face.
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.ckpt
+models/
+kaggle/output/
+__pycache__/
+*.pyc

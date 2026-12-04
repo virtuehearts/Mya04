@@ -1,0 +1,44 @@
+{
+  "total_loaded": 5052,
+  "eval_dropped": 32,
+  "ceti_audit_dropped": 3,
+  "ceti_drop_detail": [
+    {
+      "question": "What does the CETI Community chain refer to?",
+      "answer": "It is the chain of concepts for the CETI Community, grouped under the CETI five tests, the Community chain, and SICHI.",
+      "reason": "circular answer; wrongly groups Community chain under the five tests"
+    },
+    {
+      "question": "What is SICHI in the Mya04 demo?",
+      "answer": "SICHI is a key concept in the SICHI/Mya04 demo, alongside the CETI five tests and the CETI Community chain.",
+      "reason": "vacuous/circular answer; no bank definition of SICHI"
+    },
+    {
+      "question": "What is the SICHI engine in the Mya04 demo?",
+      "answer": "SICHI is the engine behind the Mya04 demo, and ceti.darknet.ca is the site associated with it.",
+      "reason": "vacuous/circular answer; 'engine' not grounded in bank"
+    }
+  ],
+  "final_total": 5017,
+  "final_per_domain": {
+    "science": 811,
+    "history": 810,
+    "geography": 749,
+    "literature": 701,
+    "technology": 798,
+    "everyday": 705,
+    "ceti": 443
+  },
+  "seen_q_hits": 0,
+  "seen_cw_hits": 0,
+  "aiml_categories": {
+    "ceti": 443,
+    "everyday": 705,
+    "geography": 749,
+    "history": 810,
+    "literature": 701,
+    "science": 811,
+    "technology": 798
+  },
+  "aiml_total": 5017
+}

@@ -1,0 +1,527 @@
+2026-12-02 03:53:35 loaded seen_q=115109 seen_cw=88163
+2026-12-02 03:53:35 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 03:55:13 loaded seen_q=115109 seen_cw=88163
+2026-12-02 03:55:13 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 03:55:13 bank facts loaded: 317
+2026-12-02 03:56:14 [science] call 1 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 03:57:30 [science] call 2 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 03:58:46 [science] call 3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:00:01 [science] call 4 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:01:18 [science] call 5 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:01:47 loaded seen_q=115109 seen_cw=88163
+2026-12-02 04:01:47 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 04:01:47 resumed: counts={'science': 0, 'history': 0, 'geography': 0, 'literature': 0, 'technology': 0, 'everyday': 0, 'ceti': 0} total=0
+2026-12-02 04:01:47 bank facts loaded: 317
+2026-12-02 04:02:48 [science] attempt 1/5 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:08:17 loaded seen_q=115109 seen_cw=88163
+2026-12-02 04:08:17 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 04:08:17 resumed: counts={'science': 0, 'history': 0, 'geography': 0, 'literature': 0, 'technology': 0, 'everyday': 0, 'ceti': 0} total=0
+2026-12-02 04:08:17 bank facts loaded: 317
+2026-12-02 04:08:32 [science] call 1: got 15, added 13, total 13/800
+2026-12-02 04:09:33 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:10:51 [science] call 2: got 15, added 15, total 28/800
+2026-12-02 04:10:59 [science] call 3: got 15, added 14, total 42/800
+2026-12-02 04:12:00 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:12:56 [science] call 4: got 15, added 14, total 56/800
+2026-12-02 04:13:07 [science] call 5: got 15, added 15, total 71/800
+2026-12-02 04:13:25 [science] call 6: got 15, added 15, total 86/800
+2026-12-02 04:13:34 [science] call 7: got 15, added 15, total 101/800
+2026-12-02 04:14:33 [science] call 8: got 15, added 14, total 115/800
+2026-12-02 04:14:49 [science] call 9: got 15, added 12, total 127/800
+2026-12-02 04:14:59 [science] call 10: got 15, added 12, total 139/800
+2026-12-02 04:15:10 [science] call 11: got 15, added 13, total 152/800
+2026-12-02 04:15:25 [science] call 12: got 15, added 9, total 161/800
+2026-12-02 04:15:36 [science] call 13: got 15, added 14, total 175/800
+2026-12-02 04:15:46 [science] call 14: got 15, added 12, total 187/800
+2026-12-02 04:16:02 [science] call 15: got 15, added 13, total 200/800
+2026-12-02 04:16:10 [science] call 16: got 15, added 12, total 212/800
+2026-12-02 04:17:11 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:18:21 [science] call 17: got 15, added 13, total 225/800
+2026-12-02 04:19:00 [science] call 18: got 15, added 12, total 237/800
+2026-12-02 04:19:21 [science] call 19: got 15, added 13, total 250/800
+2026-12-02 04:19:56 [science] call 20: got 15, added 13, total 263/800
+2026-12-02 04:20:16 [science] call 21: got 15, added 11, total 274/800
+2026-12-02 04:20:30 [science] call 22: got 15, added 10, total 284/800
+2026-12-02 04:20:54 [science] call 23: got 15, added 13, total 297/800
+2026-12-02 04:21:13 [science] call 24: got 15, added 14, total 311/800
+2026-12-02 04:22:14 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:23:35 [science] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:25:10 [science] call 25: got 15, added 12, total 323/800
+2026-12-02 04:25:19 [science] call 26: got 15, added 11, total 334/800
+2026-12-02 04:25:56 [science] call 27: got 15, added 10, total 344/800
+2026-12-02 04:26:57 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:27:12 loaded seen_q=115109 seen_cw=88163
+2026-12-02 04:27:12 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 04:27:12 resumed: counts={'science': 344, 'history': 0, 'geography': 0, 'literature': 0, 'technology': 0, 'everyday': 0, 'ceti': 0} total=344
+2026-12-02 04:27:12 bank facts loaded: 317
+2026-12-02 04:28:34 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:29:31 [science] call 1: got 25, added 18, total 362/800
+2026-12-02 04:29:58 [science] call 2: got 25, added 22, total 384/800
+2026-12-02 04:30:59 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:32:19 [science] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:34:20 [science] call 3: got 25, added 23, total 407/800
+2026-12-02 04:34:35 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:35:23 [science] call 4: got 25, added 24, total 431/800
+2026-12-02 04:35:53 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:37:01 [science] call 5: got 25, added 21, total 452/800
+2026-12-02 04:37:45 [science] call 6: got 25, added 20, total 472/800
+2026-12-02 04:38:46 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:39:35 [science] call 7: got 25, added 16, total 488/800
+2026-12-02 04:39:57 [science] call 8: got 25, added 19, total 507/800
+2026-12-02 04:40:58 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:42:40 [science] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:44:12 [science] call 9: got 25, added 19, total 526/800
+2026-12-02 04:45:13 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:46:13 [science] call 10: got 25, added 18, total 544/800
+2026-12-02 04:47:07 [science] call 11: got 25, added 13, total 557/800
+2026-12-02 04:48:09 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:49:23 [science] call 12: got 25, added 16, total 573/800
+2026-12-02 04:50:16 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:51:37 [science] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:53:51 [science] call 13: got 25, added 11, total 584/800
+2026-12-02 04:54:19 [science] call 14: got 25, added 15, total 599/800
+2026-12-02 04:54:52 [science] call 15: got 25, added 17, total 616/800
+2026-12-02 04:55:29 [science] call 16: got 25, added 17, total 633/800
+2026-12-02 04:56:12 [science] call 17: got 25, added 20, total 653/800
+2026-12-02 04:56:41 [science] call 18: got 25, added 12, total 665/800
+2026-12-02 04:57:13 [science] call 19: got 25, added 13, total 678/800
+2026-12-02 04:57:39 [science] call 20: got 24, added 13, total 691/800
+2026-12-02 04:58:39 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 04:59:21 [science] call 21: got 25, added 15, total 706/800
+2026-12-02 05:00:42 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:01:43 [science] call 22: got 25, added 15, total 721/800
+2026-12-02 05:03:04 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:03:55 [science] call 23: got 25, added 11, total 732/800
+2026-12-02 05:04:56 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:05:37 [science] call 24: got 25, added 20, total 752/800
+2026-12-02 05:06:37 [science] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:07:58 [science] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:09:54 [science] call 25: got 25, added 14, total 766/800
+2026-12-02 05:10:29 [science] call 26: got 25, added 11, total 777/800
+2026-12-02 05:10:46 [science] call 27: got 25, added 19, total 796/800
+2026-12-02 05:11:28 [science] call 28: got 26, added 21, total 817/800
+2026-12-02 05:11:28 [science] DONE: 817/800 after 28 calls
+2026-12-02 05:12:13 [history] call 1: got 25, added 25, total 25/800
+2026-12-02 05:12:50 [history] call 2: got 25, added 24, total 49/800
+2026-12-02 05:13:17 [history] call 3: got 25, added 25, total 74/800
+2026-12-02 05:14:18 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:15:38 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:17:44 [history] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:17:44 [history] batch aborted after retries; moving on
+2026-12-02 05:18:07 [history] call 5: got 26, added 24, total 98/800
+2026-12-02 05:19:07 [history] call 6: got 25, added 25, total 123/800
+2026-12-02 05:19:44 [history] call 7: got 25, added 22, total 145/800
+2026-12-02 05:20:27 [history] call 8: got 25, added 22, total 167/800
+2026-12-02 05:21:22 [history] call 9: got 25, added 24, total 191/800
+2026-12-02 05:21:47 [history] attempt 1/3 FAILED: Remote end closed connection without response
+2026-12-02 05:22:08 loaded seen_q=115109 seen_cw=88163
+2026-12-02 05:22:08 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 05:22:08 resumed: counts={'science': 817, 'history': 191, 'geography': 0, 'literature': 0, 'technology': 0, 'everyday': 0, 'ceti': 0} total=1008
+2026-12-02 05:22:08 bank facts loaded: 317
+2026-12-02 05:22:08 [science] DONE: 817/800 after 0 calls
+2026-12-02 05:23:26 [history] call 1: got 25, added 22, total 213/800
+2026-12-02 05:23:56 [history] call 2: got 25, added 15, total 228/800
+2026-12-02 05:24:15 [history] call 3: got 25, added 19, total 247/800
+2026-12-02 05:24:56 [history] call 4: got 25, added 23, total 270/800
+2026-12-02 05:25:37 [history] call 5: got 25, added 18, total 288/800
+2026-12-02 05:26:24 [history] call 6: got 25, added 21, total 309/800
+2026-12-02 05:26:55 [history] call 7: got 25, added 18, total 327/800
+2026-12-02 05:29:45 [history] call 8: got 25, added 14, total 341/800
+2026-12-02 05:30:46 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:32:07 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:33:39 [history] call 9: got 25, added 23, total 364/800
+2026-12-02 05:34:43 [history] call 10: got 25, added 20, total 384/800
+2026-12-02 05:35:37 [history] call 11: got 26, added 22, total 406/800
+2026-12-02 05:36:37 [history] call 12: got 26, added 25, total 431/800
+2026-12-02 05:37:27 [history] call 13: got 25, added 19, total 450/800
+2026-12-02 05:38:43 [history] call 14: got 25, added 16, total 466/800
+2026-12-02 05:39:33 [history] call 15: got 25, added 20, total 486/800
+2026-12-02 05:40:39 [history] call 16: got 25, added 16, total 502/800
+2026-12-02 05:41:14 [history] call 17: got 25, added 13, total 515/800
+2026-12-02 05:41:54 [history] call 18: got 25, added 21, total 536/800
+2026-12-02 05:42:21 [history] call 19: got 25, added 21, total 557/800
+2026-12-02 05:43:00 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:43:53 [history] call 20: got 25, added 19, total 576/800
+2026-12-02 05:44:36 [history] call 21: got 25, added 15, total 591/800
+2026-12-02 05:45:37 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:46:31 [history] call 22: got 22, added 16, total 607/800
+2026-12-02 05:47:32 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:48:53 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:50:58 [history] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:50:58 [history] batch aborted after retries; moving on
+2026-12-02 05:51:48 [history] call 24: got 25, added 24, total 631/800
+2026-12-02 05:52:24 [history] call 25: got 25, added 21, total 652/800
+2026-12-02 05:52:49 [history] call 26: got 25, added 16, total 668/800
+2026-12-02 05:53:16 [history] call 27: got 25, added 19, total 687/800
+2026-12-02 05:53:52 [history] call 28: got 25, added 19, total 706/800
+2026-12-02 05:54:52 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:57:14 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 05:59:11 [history] call 29: got 25, added 15, total 721/800
+2026-12-02 06:00:08 [history] call 30: got 25, added 20, total 741/800
+2026-12-02 06:01:09 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:02:50 [history] call 31: got 25, added 21, total 762/800
+2026-12-02 06:02:58 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:04:19 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:05:54 [history] call 32: got 25, added 21, total 783/800
+2026-12-02 06:06:14 [history] call 33: got 25, added 15, total 798/800
+2026-12-02 06:07:14 [history] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:08:34 [history] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:10:40 [history] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:10:40 [history] batch aborted after retries; moving on
+2026-12-02 06:11:18 [history] call 35: got 25, added 14, total 812/800
+2026-12-02 06:11:18 [history] DONE: 812/800 after 35 calls
+2026-12-02 06:11:57 [geography] call 1: got 25, added 19, total 19/750
+2026-12-02 06:12:30 [geography] call 2: got 25, added 25, total 44/750
+2026-12-02 06:13:09 [geography] call 3: got 25, added 25, total 69/750
+2026-12-02 06:13:29 [geography] call 4: got 25, added 23, total 92/750
+2026-12-02 06:13:56 [geography] call 5: got 25, added 22, total 114/750
+2026-12-02 06:14:40 [geography] call 6: got 25, added 24, total 138/750
+2026-12-02 06:15:10 [geography] call 7: got 25, added 16, total 154/750
+2026-12-02 06:15:32 [geography] call 8: got 25, added 21, total 175/750
+2026-12-02 06:16:32 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:17:15 [geography] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:19:08 [geography] call 9: got 35, added 28, total 203/750
+2026-12-02 06:19:30 [geography] call 10: got 25, added 19, total 222/750
+2026-12-02 06:19:56 [geography] call 11: got 25, added 17, total 239/750
+2026-12-02 06:21:17 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:21:53 [geography] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:23:59 [geography] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:23:59 [geography] batch aborted after retries; moving on
+2026-12-02 06:24:27 [geography] call 13: got 25, added 13, total 252/750
+2026-12-02 06:25:15 [geography] call 14: got 25, added 16, total 268/750
+2026-12-02 06:26:16 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:27:11 [geography] call 15: got 25, added 15, total 283/750
+2026-12-02 06:27:42 [geography] call 16: got 25, added 15, total 298/750
+2026-12-02 06:28:34 [geography] call 17: got 25, added 22, total 320/750
+2026-12-02 06:29:10 [geography] call 18: got 25, added 13, total 333/750
+2026-12-02 06:30:10 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:31:10 [geography] call 19: got 25, added 19, total 352/750
+2026-12-02 06:31:32 [geography] call 20: got 25, added 12, total 364/750
+2026-12-02 06:32:14 [geography] call 21: got 25, added 9, total 373/750
+2026-12-02 06:33:35 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:34:45 [geography] call 22: got 25, added 15, total 388/750
+2026-12-02 06:35:09 [geography] call 23: got 25, added 17, total 405/750
+2026-12-02 06:35:14 [geography] call 24: got 3, added 3, total 408/750
+2026-12-02 06:35:37 [geography] call 25: got 28, added 12, total 420/750
+2026-12-02 06:38:31 [geography] call 26: got 25, added 17, total 437/750
+2026-12-02 06:39:32 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:41:54 [geography] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 429: {"error":{"message":"Model 'DeepSeek-V4.1-Flash' is at capacity; please retry later or use another model","type":"rate_limit_error","code":"model_concurrency_rate_limit_exceeded"}}
+2026-12-02 06:43:36 [geography] call 27: got 25, added 12, total 449/750
+2026-12-02 06:44:12 [geography] call 28: got 25, added 15, total 464/750
+2026-12-02 06:44:57 [geography] call 29: got 25, added 21, total 485/750
+2026-12-02 06:45:36 [geography] call 30: got 26, added 8, total 493/750
+2026-12-02 06:47:23 [geography] call 31: got 25, added 11, total 504/750
+2026-12-02 06:48:19 [geography] call 32: got 25, added 19, total 523/750
+2026-12-02 06:49:55 [geography] call 33: got 25, added 13, total 536/750
+2026-12-02 06:50:55 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:52:16 [geography] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:54:22 [geography] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:54:22 [geography] batch aborted after retries; moving on
+2026-12-02 06:54:49 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 06:55:42 [geography] call 35: got 25, added 14, total 550/750
+2026-12-02 06:56:24 [geography] call 36: got 25, added 18, total 568/750
+2026-12-02 06:56:53 [geography] call 37: got 25, added 10, total 578/750
+2026-12-02 06:57:29 [geography] call 38: got 25, added 11, total 589/750
+2026-12-02 06:58:23 [geography] call 39: got 25, added 14, total 603/750
+2026-12-02 06:59:44 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:01:09 [geography] call 40: got 25, added 12, total 615/750
+2026-12-02 07:01:23 [geography] call 41: got 25, added 6, total 621/750
+2026-12-02 07:01:47 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:03:03 [geography] call 42: got 25, added 10, total 631/750
+2026-12-02 07:03:36 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:04:45 [geography] call 43: got 25, added 21, total 652/750
+2026-12-02 07:05:37 [geography] call 44: got 25, added 12, total 664/750
+2026-12-02 07:06:26 [geography] call 45: got 25, added 10, total 674/750
+2026-12-02 07:07:07 [geography] call 46: got 25, added 11, total 685/750
+2026-12-02 07:07:28 [geography] call 47: got 25, added 9, total 694/750
+2026-12-02 07:08:04 [geography] call 48: got 25, added 12, total 706/750
+2026-12-02 07:08:34 [geography] call 49: got 25, added 18, total 724/750
+2026-12-02 07:09:34 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:10:31 [geography] call 50: got 25, added 14, total 738/750
+2026-12-02 07:11:31 [geography] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:12:29 [geography] call 51: got 25, added 14, total 752/750
+2026-12-02 07:12:29 [geography] DONE: 752/750 after 51 calls
+2026-12-02 07:13:10 [literature] call 1: got 25, added 25, total 25/700
+2026-12-02 07:14:04 [literature] call 2: got 25, added 22, total 47/700
+2026-12-02 07:14:33 [literature] call 3: got 25, added 23, total 70/700
+2026-12-02 07:15:34 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:16:54 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:18:42 [literature] call 4: got 25, added 23, total 93/700
+2026-12-02 07:19:21 [literature] call 5: got 25, added 25, total 118/700
+2026-12-02 07:20:02 [literature] call 6: got 25, added 20, total 138/700
+2026-12-02 07:21:03 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:21:52 [literature] call 7: got 25, added 16, total 154/700
+2026-12-02 07:22:52 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:24:13 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:25:26 [literature] attempt 3/3 FAILED: Remote end closed connection without response
+2026-12-02 07:25:26 [literature] batch aborted after retries; moving on
+2026-12-02 07:25:26 [literature] attempt 1/3 FAILED: <urlopen error [Errno 111] Connection refused>
+2026-12-02 07:25:44 loaded seen_q=115109 seen_cw=88163
+2026-12-02 07:25:44 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 07:25:44 resumed: counts={'science': 817, 'history': 812, 'geography': 752, 'literature': 154, 'technology': 0, 'everyday': 0, 'ceti': 0} total=2535
+2026-12-02 07:25:44 bank facts loaded: 317
+2026-12-02 07:25:44 [science] DONE: 817/800 after 0 calls
+2026-12-02 07:25:44 [history] DONE: 812/800 after 0 calls
+2026-12-02 07:25:44 [geography] DONE: 752/750 after 0 calls
+2026-12-02 07:26:39 [literature] call 1: got 26, added 18, total 172/700
+2026-12-02 07:27:03 [literature] call 2: got 25, added 14, total 186/700
+2026-12-02 07:27:46 [literature] call 3: got 25, added 19, total 205/700
+2026-12-02 07:28:38 [literature] call 4: got 25, added 23, total 228/700
+2026-12-02 07:29:27 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:30:28 [literature] call 5: got 25, added 20, total 248/700
+2026-12-02 07:30:50 [literature] call 6: got 25, added 17, total 265/700
+2026-12-02 07:31:51 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:33:27 [literature] call 7: got 25, added 8, total 273/700
+2026-12-02 07:34:28 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:35:49 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:37:54 [literature] call 8: got 25, added 19, total 292/700
+2026-12-02 07:39:06 [literature] call 9: got 25, added 17, total 309/700
+2026-12-02 07:39:57 [literature] call 10: got 25, added 23, total 332/700
+2026-12-02 07:40:19 [literature] call 11: got 25, added 12, total 344/700
+2026-12-02 07:40:44 [literature] call 12: got 25, added 11, total 355/700
+2026-12-02 07:41:04 [literature] call 13: got 25, added 19, total 374/700
+2026-12-02 07:42:05 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:43:26 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:45:32 [literature] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:45:32 [literature] batch aborted after retries; moving on
+2026-12-02 07:46:10 [literature] call 15: got 25, added 18, total 392/700
+2026-12-02 07:46:38 [literature] call 16: got 26, added 17, total 409/700
+2026-12-02 07:47:37 [literature] call 17: got 25, added 8, total 417/700
+2026-12-02 07:48:30 [literature] call 18: got 25, added 13, total 430/700
+2026-12-02 07:49:01 [literature] call 19: got 25, added 22, total 452/700
+2026-12-02 07:50:02 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:51:23 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:53:58 [literature] call 20: got 25, added 16, total 468/700
+2026-12-02 07:55:00 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 07:55:46 [literature] call 21: got 25, added 20, total 488/700
+2026-12-02 07:56:10 [literature] call 22: got 25, added 9, total 497/700
+2026-12-02 07:57:05 [literature] call 23: got 25, added 15, total 512/700
+2026-12-02 07:57:38 [literature] call 24: got 25, added 20, total 532/700
+2026-12-02 07:58:09 [literature] call 25: got 25, added 18, total 550/700
+2026-12-02 07:59:33 [literature] call 26: got 26, added 13, total 563/700
+2026-12-02 08:00:04 [literature] call 27: got 25, added 7, total 570/700
+2026-12-02 08:01:05 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:02:25 [literature] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:04:52 [literature] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:04:52 [literature] batch aborted after retries; moving on
+2026-12-02 08:05:53 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:07:05 [literature] call 29: got 25, added 18, total 588/700
+2026-12-02 08:08:06 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:09:01 [literature] call 30: got 25, added 14, total 602/700
+2026-12-02 08:09:19 [literature] call 31: got 25, added 4, total 606/700
+2026-12-02 08:09:37 [literature] call 32: got 25, added 2, total 608/700
+2026-12-02 08:10:09 [literature] call 33: got 25, added 8, total 616/700
+2026-12-02 08:10:50 [literature] call 34: got 25, added 17, total 633/700
+2026-12-02 08:11:50 [literature] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:13:03 [literature] call 35: got 25, added 12, total 645/700
+2026-12-02 08:13:28 [literature] call 36: got 25, added 19, total 664/700
+2026-12-02 08:14:11 [literature] call 37: got 25, added 11, total 675/700
+2026-12-02 08:14:30 [literature] call 38: got 25, added 12, total 687/700
+2026-12-02 08:15:20 [literature] call 39: got 25, added 16, total 703/700
+2026-12-02 08:15:20 [literature] DONE: 703/700 after 39 calls
+2026-12-02 08:15:48 [technology] call 1: got 25, added 23, total 23/800
+2026-12-02 08:17:09 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:18:30 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:20:38 [technology] call 2: got 6, added 6, total 29/800
+2026-12-02 08:22:40 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:23:27 [technology] call 3: got 25, added 24, total 53/800
+2026-12-02 08:24:16 [technology] call 4: got 24, added 23, total 76/800
+2026-12-02 08:25:37 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:26:58 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:28:37 [technology] call 5: got 25, added 24, total 100/800
+2026-12-02 08:29:38 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:30:58 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:32:22 [technology] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:32:22 [technology] batch aborted after retries; moving on
+2026-12-02 08:32:48 [technology] call 7: got 25, added 21, total 121/800
+2026-12-02 08:33:20 [technology] call 8: got 25, added 20, total 141/800
+2026-12-02 08:34:41 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:36:02 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:38:08 [technology] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:38:08 [technology] batch aborted after retries; moving on
+2026-12-02 08:38:50 [technology] call 10: got 25, added 21, total 162/800
+2026-12-02 08:39:50 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:40:52 [technology] call 11: got 25, added 25, total 187/800
+2026-12-02 08:41:23 [technology] call 12: got 25, added 18, total 205/800
+2026-12-02 08:41:50 [technology] call 13: got 25, added 22, total 227/800
+2026-12-02 08:43:11 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:44:29 [technology] call 14: got 25, added 19, total 246/800
+2026-12-02 08:45:03 [technology] call 15: got 25, added 24, total 270/800
+2026-12-02 08:45:55 [technology] call 16: got 25, added 21, total 291/800
+2026-12-02 08:46:35 [technology] call 17: got 25, added 22, total 313/800
+2026-12-02 08:47:51 [technology] call 18: got 26, added 21, total 334/800
+2026-12-02 08:48:27 [technology] call 19: got 25, added 15, total 349/800
+2026-12-02 08:49:27 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:50:18 [technology] call 20: got 25, added 16, total 365/800
+2026-12-02 08:51:02 [technology] call 21: got 25, added 20, total 385/800
+2026-12-02 08:51:39 [technology] call 22: got 25, added 17, total 402/800
+2026-12-02 08:52:38 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:53:18 [technology] call 23: got 25, added 20, total 422/800
+2026-12-02 08:54:19 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:55:39 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 08:57:44 [technology] call 24: got 25, added 17, total 439/800
+2026-12-02 08:58:14 [technology] call 25: got 25, added 13, total 452/800
+2026-12-02 08:59:14 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:00:18 [technology] call 26: got 25, added 17, total 469/800
+2026-12-02 09:01:07 [technology] call 27: got 28, added 18, total 487/800
+2026-12-02 09:02:08 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:03:27 [technology] call 28: got 25, added 22, total 509/800
+2026-12-02 09:04:28 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:05:14 [technology] call 29: got 25, added 18, total 527/800
+2026-12-02 09:06:15 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:07:36 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:09:30 [technology] call 30: got 25, added 18, total 545/800
+2026-12-02 09:11:32 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:12:34 [technology] call 31: got 25, added 18, total 563/800
+2026-12-02 09:13:16 [technology] call 32: got 25, added 18, total 581/800
+2026-12-02 09:13:45 [technology] call 33: got 25, added 19, total 600/800
+2026-12-02 09:14:46 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:15:41 [technology] call 34: got 25, added 21, total 621/800
+2026-12-02 09:16:24 [technology] call 35: got 26, added 18, total 639/800
+2026-12-02 09:17:06 [technology] call 36: got 25, added 10, total 649/800
+2026-12-02 09:18:27 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:19:48 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:21:53 [technology] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:21:53 [technology] batch aborted after retries; moving on
+2026-12-02 09:22:27 [technology] call 38: got 25, added 15, total 664/800
+2026-12-02 09:22:55 [technology] call 39: got 25, added 17, total 681/800
+2026-12-02 09:23:55 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:24:43 [technology] call 40: got 25, added 17, total 698/800
+2026-12-02 09:26:20 [technology] call 41: got 25, added 15, total 713/800
+2026-12-02 09:27:41 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:28:33 [technology] call 42: got 25, added 11, total 724/800
+2026-12-02 09:29:28 [technology] call 43: got 25, added 20, total 744/800
+2026-12-02 09:30:36 loaded seen_q=115109 seen_cw=88163
+2026-12-02 09:30:36 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 09:30:36 resumed: counts={'science': 817, 'history': 812, 'geography': 752, 'literature': 703, 'technology': 744, 'everyday': 0, 'ceti': 0} total=3828
+2026-12-02 09:30:36 bank facts loaded: 317
+2026-12-02 09:30:36 [science] DONE: 817/800 after 0 calls
+2026-12-02 09:30:36 [history] DONE: 812/800 after 0 calls
+2026-12-02 09:30:36 [geography] DONE: 752/750 after 0 calls
+2026-12-02 09:30:36 [literature] DONE: 703/700 after 0 calls
+2026-12-02 09:31:00 [technology] call 1: got 19, added 13, total 757/800
+2026-12-02 09:31:14 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:32:35 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:34:41 [technology] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:34:41 [technology] batch aborted after retries; moving on
+2026-12-02 09:35:41 [technology] call 3: got 25, added 15, total 772/800
+2026-12-02 09:36:42 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:38:02 [technology] call 4: got 25, added 16, total 788/800
+2026-12-02 09:38:39 [technology] call 5: got 25, added 17, total 805/800
+2026-12-02 09:38:39 [technology] DONE: 805/800 after 5 calls
+2026-12-02 09:39:27 [everyday] call 1: got 25, added 23, total 23/700
+2026-12-02 09:40:03 [everyday] call 2: got 25, added 21, total 44/700
+2026-12-02 09:40:47 [everyday] call 3: got 23, added 22, total 66/700
+2026-12-02 09:41:41 [everyday] call 4: got 25, added 24, total 90/700
+2026-12-02 09:44:43 [everyday] call 5: got 25, added 22, total 112/700
+2026-12-02 09:45:31 [everyday] call 6: got 25, added 21, total 133/700
+2026-12-02 09:45:54 [everyday] call 7: got 25, added 17, total 150/700
+2026-12-02 09:46:55 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:48:10 [everyday] call 8: got 25, added 23, total 173/700
+2026-12-02 09:49:11 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:50:53 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:53:20 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:53:20 [everyday] batch aborted after retries; moving on
+2026-12-02 09:54:21 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:56:47 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 429: {"error":{"message":"Model 'DeepSeek-V4.1-Flash' is at capacity; please retry later or use another model","type":"rate_limit_error","code":"model_concurrency_rate_limit_exceeded"}}
+2026-12-02 09:59:14 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:59:14 [everyday] batch aborted after retries; moving on
+2026-12-02 09:59:37 [everyday] call 11: got 25, added 18, total 191/700
+2026-12-02 09:59:54 [everyday] call 12: got 25, added 15, total 206/700
+2026-12-02 10:00:43 [everyday] call 13: got 25, added 21, total 227/700
+2026-12-02 10:01:43 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:03:03 [everyday] call 14: got 26, added 23, total 250/700
+2026-12-02 10:03:43 [everyday] call 15: got 25, added 25, total 275/700
+2026-12-02 10:04:41 [everyday] call 16: got 25, added 13, total 288/700
+2026-12-02 10:05:32 [everyday] call 17: got 25, added 14, total 302/700
+2026-12-02 10:06:33 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:07:53 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:09:59 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:09:59 [everyday] batch aborted after retries; moving on
+2026-12-02 10:10:59 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:12:10 [everyday] call 19: got 25, added 22, total 324/700
+2026-12-02 10:13:03 [everyday] call 20: got 24, added 23, total 347/700
+2026-12-02 10:14:01 [everyday] call 21: got 25, added 15, total 362/700
+2026-12-02 10:15:02 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:16:41 [everyday] call 22: got 25, added 11, total 373/700
+2026-12-02 10:17:15 [everyday] call 23: got 25, added 10, total 383/700
+2026-12-02 10:17:46 [everyday] call 24: got 25, added 17, total 400/700
+2026-12-02 10:17:57 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:19:18 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:21:23 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:21:23 [everyday] batch aborted after retries; moving on
+2026-12-02 10:22:24 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:23:38 [everyday] call 26: got 27, added 25, total 425/700
+2026-12-02 10:24:38 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:25:25 [everyday] call 27: got 25, added 6, total 431/700
+2026-12-02 10:26:25 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:27:46 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:29:51 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:29:51 [everyday] batch aborted after retries; moving on
+2026-12-02 10:30:21 [everyday] call 29: got 25, added 20, total 451/700
+2026-12-02 10:31:06 [everyday] call 30: got 25, added 19, total 470/700
+2026-12-02 10:31:55 [everyday] call 31: got 25, added 17, total 487/700
+2026-12-02 10:32:23 [everyday] call 32: got 25, added 9, total 496/700
+2026-12-02 10:32:39 [everyday] call 33: got 25, added 10, total 506/700
+2026-12-02 10:33:22 [everyday] call 34: got 25, added 18, total 524/700
+2026-12-02 10:34:22 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:35:44 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:37:40 [everyday] call 35: got 25, added 19, total 543/700
+2026-12-02 10:38:17 [everyday] call 36: got 25, added 22, total 565/700
+2026-12-02 10:39:17 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:40:12 [everyday] call 37: got 25, added 10, total 575/700
+2026-12-02 10:40:28 [everyday] call 38: got 25, added 11, total 586/700
+2026-12-02 10:40:58 [everyday] call 39: got 25, added 11, total 597/700
+2026-12-02 10:41:59 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:42:46 [everyday] call 40: got 25, added 8, total 605/700
+2026-12-02 10:43:19 [everyday] call 41: got 25, added 19, total 624/700
+2026-12-02 10:44:20 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:45:40 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:47:16 [everyday] call 42: got 25, added 21, total 645/700
+2026-12-02 10:48:16 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:49:18 [everyday] call 43: got 25, added 8, total 653/700
+2026-12-02 10:49:36 [everyday] call 44: got 25, added 15, total 668/700
+2026-12-02 10:50:36 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:51:49 [everyday] call 45: got 25, added 13, total 681/700
+2026-12-02 10:52:12 [everyday] call 46: got 25, added 17, total 698/700
+2026-12-02 10:53:13 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:54:04 [everyday] call 47: got 25, added 15, total 713/700
+2026-12-02 10:54:04 [everyday] DONE: 713/700 after 47 calls
+2026-12-02 10:54:51 [ceti] call 1: got 25, added 16, total 16/450
+2026-12-02 10:55:14 [ceti] call 2: got 25, added 15, total 31/450
+2026-12-02 10:55:46 [ceti] call 3: got 25, added 17, total 48/450
+2026-12-02 10:56:26 [ceti] call 4: got 25, added 25, total 73/450
+2026-12-02 10:56:59 [ceti] call 5: got 25, added 20, total 93/450
+2026-12-02 10:57:10 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:57:59 [ceti] call 6: got 25, added 21, total 114/450
+2026-12-02 10:58:45 [ceti] call 7: got 25, added 21, total 135/450
+2026-12-02 10:59:45 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:01:06 [ceti] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:02:42 [ceti] call 8: got 25, added 18, total 153/450
+2026-12-02 11:03:06 [ceti] call 9: got 25, added 19, total 172/450
+2026-12-02 11:03:34 [ceti] call 10: got 25, added 12, total 184/450
+2026-12-02 11:04:57 [ceti] call 11: got 25, added 15, total 199/450
+2026-12-02 11:05:23 [ceti] call 12: got 25, added 16, total 215/450
+2026-12-02 11:05:57 [ceti] call 13: got 25, added 15, total 230/450
+2026-12-02 11:06:34 [ceti] call 14: got 25, added 18, total 248/450
+2026-12-02 11:07:35 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:09:16 [ceti] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:11:22 [ceti] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:11:22 [ceti] batch aborted after retries; moving on
+2026-12-02 11:12:16 [ceti] call 16: got 25, added 10, total 258/450
+2026-12-02 11:12:58 [ceti] call 17: got 25, added 14, total 272/450
+2026-12-02 11:13:38 [ceti] call 18: got 25, added 22, total 294/450
+2026-12-02 11:14:04 [ceti] call 19: got 25, added 15, total 309/450
+2026-12-02 11:14:12 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:15:03 [ceti] call 20: got 25, added 14, total 323/450
+2026-12-02 11:15:53 [ceti] call 21: got 25, added 16, total 339/450
+2026-12-02 11:16:38 [ceti] call 22: got 25, added 19, total 358/450
+2026-12-02 11:17:38 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:18:25 [ceti] call 23: got 25, added 17, total 375/450
+2026-12-02 11:19:02 [ceti] call 24: got 25, added 15, total 390/450
+2026-12-02 11:20:03 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:20:57 [ceti] call 25: got 26, added 23, total 413/450
+2026-12-02 11:21:23 [ceti] call 26: got 24, added 15, total 428/450
+2026-12-02 11:21:50 [ceti] call 27: got 25, added 22, total 450/450
+2026-12-02 11:21:50 [ceti] DONE: 450/450 after 27 calls
+2026-12-02 11:21:50 ALL DONE: total=5052 counts={'science': 817, 'history': 812, 'geography': 752, 'literature': 703, 'technology': 805, 'everyday': 713, 'ceti': 450} rej={'seen_q': 192, 'seen_cw': 108, 'internal_q': 1481, 'internal_cw': 241, 'pattern_dup': 0, 'few_content_words': 142, 'too_short': 13, 'bad_format': 0, 'ceti_ungrounded': 0}

@@ -1,0 +1,2866 @@
+[
+ {
+  "id": "1-gb",
+  "topic": "adapters",
+  "pairs_target": 2,
+  "answer": "~1 GB RAM alongside the Hub",
+  "source_qs": [
+   "Why might two llama-server instances not fit a 6 GB laptop?",
+   "The two-llama-server mitigation costs roughly how much RAM?",
+   "Why might serving two llama-server instances not fit a 6 GB laptop alongside the Hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "3",
+  "topic": "adapters",
+  "pairs_target": 2,
+  "answer": "3",
+  "source_qs": [
+   "How many resident adapters does the adapter manager cap under section 4.4?",
+   "At what number does the adapter manager cap resident adapters?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "4-4",
+  "topic": "adapters",
+  "pairs_target": 1,
+  "answer": "\u00a74.4",
+  "source_qs": [
+   "Which section describes the adapter manager capping resident adapters at 3?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "it-stays-small",
+  "topic": "adapters",
+  "pairs_target": 1,
+  "answer": "It stays small",
+  "source_qs": [
+   "What happens to the working set when the adapter manager caps residents at 3 and evicts LRU?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "least-recently-used",
+  "topic": "adapters",
+  "pairs_target": 2,
+  "answer": "Least-recently-used (LRU)",
+  "source_qs": [
+   "Which eviction policy does the adapter manager use to keep the working set small?",
+   "Which eviction policy does the adapter manager use for resident adapters?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-other-three",
+  "topic": "adapters",
+  "pairs_target": 1,
+  "answer": "The other three",
+  "source_qs": [
+   "Which adapters rotate under LRU while the fact adapter stays resident?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "1936-paper",
+  "topic": "ai-history",
+  "pairs_target": 2,
+  "answer": "computable numbers",
+  "source_qs": [
+   "Which paper on computable numbers preceded AI's naming by Turing?",
+   "Whose 1936 paper on computable numbers predates AI as a field?",
+   "Which 1936 Turing paper underlies AI's roots?",
+   "Which Turing paper roots AI back to 1936?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "1956",
+  "topic": "ai-history",
+  "pairs_target": 2,
+  "answer": "1956",
+  "source_qs": [
+   "In what year was AI named as a field at Dartmouth?",
+   "In what year did AI begin as a named field at Dartmouth?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mcculloch-pitts-neuron",
+  "topic": "ai-history",
+  "pairs_target": 2,
+  "answer": "McCulloch-Pitts neuron",
+  "source_qs": [
+   "What neuron model from 1943 is a root of AI?",
+   "What year is on McCulloch-Pitts neuron in the AI history account?",
+   "What 1943 model is cited among AI's roots?",
+   "What 1943 neuron model precedes the naming of AI?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "around-700-000-units",
+  "topic": "amiga",
+  "pairs_target": 1,
+  "answer": "Around 700,000 units",
+  "source_qs": [
+   "About how many Amiga units were estimated sold in North America?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "uk-germany",
+  "topic": "amiga",
+  "pairs_target": 1,
+  "answer": "UK, Germany",
+  "source_qs": [
+   "Which European countries are cited for the Amiga's more pronounced commercial success?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "101-files",
+  "topic": "archive-counts",
+  "pairs_target": 1,
+  "answer": "101 files",
+  "source_qs": [
+   "What is the file total after the darknet fix?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "478",
+  "topic": "archive-counts",
+  "pairs_target": 2,
+  "answer": "478",
+  "source_qs": [
+   "After the darknet fix, what is the count?",
+   "How many darknet patterns make up the post-fix count of 478?",
+   "Adding 473 plus the darknet patterns gives which count?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "answer-from-my-local-archive",
+  "topic": "archive-sayings",
+  "pairs_target": 1,
+  "answer": "Answer from my local archive",
+  "source_qs": [
+   "What does Jero do with answers from his local archive?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "on-your-machine",
+  "topic": "archive-sayings",
+  "pairs_target": 1,
+  "answer": "On your machine",
+  "source_qs": [
+   "Where does Jero say all his processing happens, with no cloud?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "services-tab",
+  "topic": "banner",
+  "pairs_target": 1,
+  "answer": "SERVICES tab",
+  "source_qs": [
+   "Which tab is meant to fix the est 2003 vs 2002 date inconsistency?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "site-and-whois-say-2002",
+  "topic": "banner",
+  "pairs_target": 1,
+  "answer": "Site and whois say 2002",
+  "source_qs": [
+   "The banner's 'est 2003' conflicts with which other year sources?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "archived-message-bases",
+  "topic": "bbs",
+  "pairs_target": 1,
+  "answer": "Archived message bases",
+  "source_qs": [
+   "Besides contemporary magazines and manuals, what archived sources do historians use for BBS history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "multitasking",
+  "topic": "bbs",
+  "pairs_target": 1,
+  "answer": "Multitasking",
+  "source_qs": [
+   "What was often required to run multiple BBS nodes on a single machine?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sysop-recollections",
+  "topic": "bbs",
+  "pairs_target": 1,
+  "answer": "Sysop recollections",
+  "source_qs": [
+   "Whose recollections do historians use to reconstruct BBS history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "bbs-collapse",
+  "topic": "bbs-modern",
+  "pairs_target": 1,
+  "answer": "Mid-1990s",
+  "source_qs": [
+   "When did the commercial BBS market collapse due to internet competition?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "fidonet",
+  "topic": "bbs-modern",
+  "pairs_target": 1,
+  "answer": "FidoNet",
+  "source_qs": [
+   "Which network continues to operate with Telnet-based BBS connections?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "other-internet-services",
+  "topic": "bbs-modern",
+  "pairs_target": 1,
+  "answer": "Other Internet services",
+  "source_qs": [
+   "Besides social networks and the web, what other Internet services are BBSes considered precursors to?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "via-telnet",
+  "topic": "bbs-modern",
+  "pairs_target": 1,
+  "answer": "Via Telnet",
+  "source_qs": [
+   "How are most surviving BBSes still accessible?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sovereign-ai-infrastructure-consultant-jero",
+  "topic": "bio",
+  "pairs_target": 1,
+  "answer": "Sovereign AI infrastructure consultant (Jero)",
+  "source_qs": [
+   "What is the agreed 152-character bio for Jero?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "el-salvador",
+  "topic": "bitcoin",
+  "pairs_target": 1,
+  "answer": "El Salvador",
+  "source_qs": [
+   "Which country made Bitcoin legal tender in 2021, becoming the first to do so?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "january-2024",
+  "topic": "bitcoin",
+  "pairs_target": 2,
+  "answer": "Buy Bitcoin through the stock market",
+  "source_qs": [
+   "In which month and year did the United States approve spot Bitcoin ETFs?",
+   "What did approving spot Bitcoin ETFs in January 2024 let ordinary investors do?",
+   "When did ordinary investors gain stock-market access to Bitcoin via spot ETFs?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "tell",
+  "topic": "darknet-aiml",
+  "pairs_target": 2,
+  "answer": "TELL",
+  "source_qs": [
+   "What word was added to the STOP set to fix the darknet near-match gate?",
+   "Which word did 'TELL ME ABOUT BITCOIN' share with the darknet query before the fix?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "tell-me-about-darknet",
+  "topic": "darknet-aiml",
+  "pairs_target": 1,
+  "answer": "tell me about darknet",
+  "source_qs": [
+   "Which query leaked into a Bitcoin match due to TELL not being a stopword?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "after-training",
+  "topic": "brain",
+  "pairs_target": 1,
+  "answer": "After training",
+  "source_qs": [
+   "Retrieved context lets answers include facts added at what stage?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "now",
+  "topic": "brain",
+  "pairs_target": 1,
+  "answer": "Now",
+  "source_qs": [
+   "Retrieved hits let answers reflect the archive as it is when?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "tier-1-tier-2-tier-4-hits",
+  "topic": "brain",
+  "pairs_target": 2,
+  "answer": "Tier 1, Tier 2, Tier 4 hits",
+  "source_qs": [
+   "What does the brain retrieve and put in the prompt as context?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "whether-they-help-learning-or-replace-it",
+  "topic": "canaiteach",
+  "pairs_target": 1,
+  "answer": "whether they help learning or replace it",
+  "source_qs": [
+   "What does the open question in 'CAN AI TEACH' ask about instant answers?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "16-february-1978",
+  "topic": "cbbs",
+  "pairs_target": 2,
+  "answer": "February 16, 1978",
+  "source_qs": [
+   "When did the first Bulletin Board System, CBBS, go live in Chicago?",
+   "When did CBBS go online in Chicago?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "bulletin-board-system-era",
+  "topic": "cbbs",
+  "pairs_target": 1,
+  "answer": "Bulletin board system era",
+  "source_qs": [
+   "Modern BBSes represent a niche legacy of what era?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "cbbs",
+  "topic": "cbbs",
+  "pairs_target": 1,
+  "answer": "CBBS",
+  "source_qs": [
+   "What first BBS went live in Chicago on February 16, 1978?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "computer",
+  "topic": "cbbs",
+  "pairs_target": 1,
+  "answer": "computer",
+  "source_qs": [
+   "What device did a Bulletin Board System require you to dial into over a phone line?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "read-and-leave-messages-download-files-play-door",
+  "topic": "cbbs",
+  "pairs_target": 1,
+  "answer": "Read and leave messages, download files, play door games",
+  "source_qs": [
+   "What does a Bulletin Board System let users do over a phone line with a modem?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-renegade-bbs",
+  "topic": "ceti-core",
+  "pairs_target": 1,
+  "answer": "A renegade BBS",
+  "source_qs": [
+   "What does Jero want the Jero Node peer network to feel like?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "four",
+  "topic": "ceti-core",
+  "pairs_target": 1,
+  "answer": "Four",
+  "source_qs": [
+   "How many LoRA adapters serve as relays in the CETI core idea?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mya03",
+  "topic": "ceti-core",
+  "pairs_target": 2,
+  "answer": "Mya03 demo",
+  "source_qs": [
+   "Which demo already loads the browser model in this exact role?",
+   "What does the Hub already serve on that model?",
+   "In the Mya03 demo, what already loads the model in the browser, supporting the claim that no new serving path is needed?",
+   "What already serves a LoRA on the model, reinforcing that the serving path needs no change?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "qwen3-5-0-8b",
+  "topic": "ceti-core",
+  "pairs_target": 2,
+  "answer": "Qwen3.5-0.8B",
+  "source_qs": [
+   "Which small base model does CETI pair with four LoRA adapters acting as relays?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "runs-locally-on-a-gpu",
+  "topic": "ceti-core",
+  "pairs_target": 1,
+  "answer": "Runs locally on a GPU",
+  "source_qs": [
+   "What local-first idea does CETI use for its own models?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-aiml-archive",
+  "topic": "ceti-core",
+  "pairs_target": 1,
+  "answer": "The AIML archive",
+  "source_qs": [
+   "Besides the base model and LoRA relays, what archive is integrated into a Python brain?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "alice",
+  "topic": "chatbots",
+  "pairs_target": 2,
+  "answer": "ALICE",
+  "source_qs": [
+   "Which chatbot is known for AIML patterns?",
+   "Which chatbot used AIML patterns in the chatbots history?",
+   "Which chatbot is linked to AIML patterns in the chatbots history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "chatgpt",
+  "topic": "chatbots",
+  "pairs_target": 1,
+  "answer": "ChatGPT",
+  "source_qs": [
+   "Which chatbot is described as everywhere?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "eliza",
+  "topic": "chatbots",
+  "pairs_target": 2,
+  "answer": "ELIZA",
+  "source_qs": [
+   "Which chatbot is known for reflections?",
+   "Which chatbot's reflections are cited in the sixty-year chatbots history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "parry",
+  "topic": "chatbots",
+  "pairs_target": 2,
+  "answer": "PARRY",
+  "source_qs": [
+   "Which chatbot is known for paranoia?",
+   "Which chatbot is associated with paranoia in the chatbots history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sixty-years",
+  "topic": "chatbots",
+  "pairs_target": 1,
+  "answer": "Sixty years",
+  "source_qs": [
+   "How long a span of chatbots does the history cover?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "chatml-key",
+  "topic": "chatml",
+  "pairs_target": 2,
+  "answer": "text",
+  "source_qs": [
+   "In the required training format, what key holds each one-line ChatML string?",
+   "What key holds each training example's ChatML string?",
+   "In the training example format, which key labels the ChatML string?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "gen-lora-data-py",
+  "topic": "chatml",
+  "pairs_target": 2,
+  "answer": "gen_lora_data.py",
+  "source_qs": [
+   "Which script already produces the one-ChatML-string-per-line training format?",
+   "Which script already produces the one-ChatML-string-per-line format?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "im-start-system-and-im-start-assistant",
+  "topic": "chatml",
+  "pairs_target": 2,
+  "answer": "<|im_start|>system and <|im_start|>assistant",
+  "source_qs": [
+   "Which system roles open and close each ChatML training string?",
+   "What ChatML role tags appear in each training example line?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "one-chatml-string-per-line",
+  "topic": "chatml",
+  "pairs_target": 1,
+  "answer": "One ChatML string per line",
+  "source_qs": [
+   "What line format does gen_lora_data.py already produce for training examples?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "checkpop",
+  "topic": "checkpop",
+  "pairs_target": 1,
+  "answer": "CheckPOP",
+  "source_qs": [
+   "What tool checks the status of users and connections on BBS networks?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "network-issues",
+  "topic": "checkpop",
+  "pairs_target": 1,
+  "answer": "Network issues",
+  "source_qs": [
+   "CheckPOP's TCHKPOP1 utility is used for monitoring and troubleshooting what on BBS networks?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "44px",
+  "topic": "chips",
+  "pairs_target": 1,
+  "answer": "44px",
+  "source_qs": [
+   "How many pixels did tightening the Memory flow-line on phone save?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "all-6",
+  "topic": "chips",
+  "pairs_target": 1,
+  "answer": "All 6",
+  "source_qs": [
+   "How many chips are fully visible on phone and desktop after the darknet fix?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "chars-token",
+  "topic": "chips",
+  "pairs_target": 1,
+  "answer": "chars/token",
+  "source_qs": [
+   "Which label now shows token-related info after the SYSTEM note was shortened?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "flex-wrap-wrap",
+  "topic": "chips",
+  "pairs_target": 1,
+  "answer": "flex-wrap:wrap",
+  "source_qs": [
+   "Which CSS property value made all 6 chips wrap on phone and desktop?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "memory-flow-line",
+  "topic": "chips",
+  "pairs_target": 1,
+  "answer": "Memory flow-line",
+  "source_qs": [
+   "What feature was tightened to save 44px on phone?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-darknet",
+  "topic": "darknet",
+  "pairs_target": 2,
+  "answer": "A darknet",
+  "source_qs": [
+   "What type of network is reachable only with specific software or configuration such as Tor?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "an-overlay-network",
+  "topic": "darknet",
+  "pairs_target": 2,
+  "answer": "An overlay network",
+  "source_qs": [
+   "What is a darknet defined as, reachable only with specific software or configuration?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "deep-web-is-unindexed-content",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "Deep web is unindexed content",
+  "source_qs": [
+   "How does the deep web differ from a darknet?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "i2p",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "I2P",
+  "source_qs": [
+   "Name one example software used to reach a darknet besides Tor."
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "network-addresses-and-traffic",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "Network addresses and traffic",
+  "source_qs": [
+   "In a darknet, what is hidden from ordinary internet routing?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "privacy-and-anonymity",
+  "topic": "darknet",
+  "pairs_target": 2,
+  "answer": "Privacy and anonymity",
+  "source_qs": [
+   "What are darknets used for according to the project facts?",
+   "What are darknets used for, according to the definition?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "tor",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "Tor",
+  "source_qs": [
+   "Which overlay network example hides addresses and traffic from ordinary internet routing?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "tor-i2p-freenet",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "Tor, I2P, Freenet",
+  "source_qs": [
+   "Which three examples are named as darknet technologies?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "web-content-not-indexed-by-search-engines",
+  "topic": "darknet",
+  "pairs_target": 1,
+  "answer": "Web content not indexed by search engines",
+  "source_qs": [
+   "What is the deep web, as distinct from a darknet?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "5-patterns",
+  "topic": "darknet-aiml",
+  "pairs_target": 1,
+  "answer": "5 patterns",
+  "source_qs": [
+   "How many patterns does the darknet.aiml cassette use?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "darknet-aiml",
+  "topic": "darknet-aiml",
+  "pairs_target": 1,
+  "answer": "darknet.aiml",
+  "source_qs": [
+   "Which AIML cassette was added for darknet queries?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "gate-tight",
+  "topic": "darknet-aiml",
+  "pairs_target": 1,
+  "answer": "Yes",
+  "source_qs": [
+   "Is the darknet near-match gate tightened against things like TELL and PLEASE?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-hub-restart",
+  "topic": "demonet",
+  "pairs_target": 2,
+  "answer": "A Hub restart",
+  "source_qs": [
+   "What restart is needed before the demo-net relay goes live while the real ledger stays untouched?",
+   "What does the demo-net relay require to go live?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "demonet-restart-yes",
+  "topic": "demonet",
+  "pairs_target": 1,
+  "answer": "Yes",
+  "source_qs": [
+   "Does the demo-net relay require a Hub restart to go live?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "demonet-third",
+  "topic": "demonet",
+  "pairs_target": 1,
+  "answer": "Text",
+  "source_qs": [
+   "The demo-net self-tests proven include image and tts along with what third check?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "hub-restart",
+  "topic": "demonet",
+  "pairs_target": 1,
+  "answer": "Hub restart",
+  "source_qs": [
+   "In demo-net relay testing, the real ledger remains unaffected while what must happen to go live?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "real-ledger-untouched",
+  "topic": "demonet",
+  "pairs_target": 2,
+  "answer": "Real ledger untouched",
+  "source_qs": [
+   "When demo-net relay tests run, what stays untouched in the real environment?",
+   "During demo-net relay work, is the real ledger modified?",
+   "What happens to the real ledger when the demo-net relay needs a Hub restart?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "text-image-tts",
+  "topic": "demonet",
+  "pairs_target": 2,
+  "answer": "Text, image, tts",
+  "source_qs": [
+   "Which three self-tests are proven for the demo-net relay and signed blocks work?",
+   "Besides text and image, what self-test category is proven on the demo-net relay setup?",
+   "Which self-test types have been proven for the demo-net relay and signed blocks?",
+   "Which three self-tests are proven for the demo-net relay and signed blocks?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "random-noise",
+  "topic": "diffusion",
+  "pairs_target": 1,
+  "answer": "Random noise",
+  "source_qs": [
+   "What does Stable Diffusion start from before denoising?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "your-words",
+  "topic": "diffusion",
+  "pairs_target": 1,
+  "answer": "Your words",
+  "source_qs": [
+   "What guides Stable Diffusion's denoising process?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-position",
+  "topic": "embeddings",
+  "pairs_target": 1,
+  "answer": "A position",
+  "source_qs": [
+   "What do word embeddings give every word in a high-dimensional space?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-first-step",
+  "topic": "embeddings",
+  "pairs_target": 1,
+  "answer": "The first step",
+  "source_qs": [
+   "What step did word embeddings mark from symbols to vectors?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "157",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "157",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled 'Grifter'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "181",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "181",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled 'Ricky'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-103",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 103",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Cloud Hopper?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-11",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 11",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Strictly Confidential?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-113",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 113",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Adam?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-126",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 126",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled REvil?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-13",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 13",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Carna Botnet?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-133",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 133",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title I'm the Real Connor?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-155",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Episode 155",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title Kingpin?",
+   "Which episode is titled 'Kingpin'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-159",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Episode 159",
+  "source_qs": [
+   "What Darknet Diaries episode is titled Vastaamo?",
+   "Which episode is titled 'Vastaamo'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-160",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 160",
+  "source_qs": [
+   "What Darknet Diaries episode is titled Greg?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-162",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 162",
+  "source_qs": [
+   "What Darknet Diaries episode is titled Hieu?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-165",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 165",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title Tanya?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-22",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 22",
+  "source_qs": [
+   "Which episode is titled 'Mini-Stories: Vol 1'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-28",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Episode 28",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Unit 8200?",
+   "Which episode is titled 'Unit 8200'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-32",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 32",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled The Carder?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-41",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 41",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title Just Visiting?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-50",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 50",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title Operation Glowing Symphony?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-65",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 65",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled PSYOP?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-69",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Episode 69",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Human Hacker?",
+   "Which Darknet Diaries episode shares its title with the term 'Human Hacker'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-72",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 72",
+  "source_qs": [
+   "Which Darknet Diaries episode covers the Bangladesh Bank Heist?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-8",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 8",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Manfred (Part 2)?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-82",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 82",
+  "source_qs": [
+   "Which episode number of Darknet Diaries is Master of Pwn?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-86",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 86",
+  "source_qs": [
+   "Which Darknet Diaries episode title concerns a LinkedIn incident?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "episode-88",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 88",
+  "source_qs": [
+   "Which Darknet Diaries episode title refers to Victor?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mobman-ep20",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 20",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled mobman? => Episode 20"
+  ],
+  "fact_note": "CORRECT per archive facts: mobman is episode 20. Eval rows claiming 110 are swapped/wrong; do not train 110."
+ },
+ {
+  "id": "rachel",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Episode 144",
+  "source_qs": [
+   "Which Darknet Diaries episode carries the title Rachel?",
+   "Which episode title is associated with Darknet Diaries episode 144?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "ricky",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Ricky",
+  "source_qs": [
+   "What title does Darknet Diaries episode 181 carry?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "spam-ep110",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Episode 110",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Spam Botnets? => Episode 110"
+  ],
+  "fact_note": "CORRECT per archive facts: Spam Botnets is episode 110. Eval rows claiming 20 are swapped/wrong; do not train 20."
+ },
+ {
+  "id": "tarjeteros",
+  "topic": "episodes",
+  "pairs_target": 1,
+  "answer": "Tarjeteros",
+  "source_qs": [
+   "What title does Darknet Diaries episode 173 carry?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "zero-day-brokers",
+  "topic": "episodes",
+  "pairs_target": 2,
+  "answer": "Zero Day Brokers (Episode 98)",
+  "source_qs": [
+   "Which Darknet Diaries episode is titled Zero Day Brokers?",
+   "Which episode of Darknet Diaries shares the title with a zero-day broker theme?",
+   "Which episode title is associated with Darknet Diaries episode 98?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "at-training-time",
+  "topic": "fact-adapter",
+  "pairs_target": 2,
+  "answer": "At training time",
+  "source_qs": [
+   "At what point does the fact adapter freeze the archive?",
+   "What does the fact adapter do to the archive at training time?",
+   "What does the fact adapter freeze at training time?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "fact-adapter",
+  "topic": "fact-adapter",
+  "pairs_target": 1,
+  "answer": "fact adapter",
+  "source_qs": [
+   "What does a fact question route to in the worked fact adapter example?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-fact-adapter-default",
+  "topic": "fact-adapter",
+  "pairs_target": 2,
+  "answer": "The fact adapter (default)",
+  "source_qs": [
+   "Which adapter should remain resident in practice, according to the mitigations?",
+   "Which adapter should stay resident in practice under the mitigation?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-fact-adapter-s-weights",
+  "topic": "fact-adapter",
+  "pairs_target": 1,
+  "answer": "The fact adapter's weights",
+  "source_qs": [
+   "What biases Mya04's fact adapter toward the archive's answers and Mya's voice?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "routing",
+  "topic": "fixes",
+  "pairs_target": 1,
+  "answer": "routing",
+  "source_qs": [
+   "What kind of fixes were the recent changes, rather than training fixes?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "africa",
+  "topic": "geo",
+  "pairs_target": 1,
+  "answer": "Africa",
+  "source_qs": [
+   "In what region is Equatorial Guinea placed?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "kna",
+  "topic": "geo",
+  "pairs_target": 1,
+  "answer": "KNA",
+  "source_qs": [
+   "What is the iso_alpha3 code for Saint Kitts and Nevis?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "403",
+  "topic": "github",
+  "pairs_target": 1,
+  "answer": "403",
+  "source_qs": [
+   "What error did MCP push_files return for GitHub pushes?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "fine-grained-pat",
+  "topic": "github",
+  "pairs_target": 1,
+  "answer": "Fine-grained PAT",
+  "source_qs": [
+   "What token type accompanied the Git Data API for GitHub pushes?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "git-data-api",
+  "topic": "github",
+  "pairs_target": 1,
+  "answer": "Git Data API",
+  "source_qs": [
+   "Which API was used for GitHub pushes after MCP push_files was refused 403?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "workspace-gh-tree-push-py",
+  "topic": "github",
+  "pairs_target": 1,
+  "answer": "~/workspace/gh_tree_push.py",
+  "source_qs": [
+   "Where is the GitHub push script for Git Data API located?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "context",
+  "topic": "grounding",
+  "pairs_target": 1,
+  "answer": "Context",
+  "source_qs": [
+   "For double grounding, what does Mya04 use besides weights?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-model-s-actual-weights",
+  "topic": "grounding",
+  "pairs_target": 1,
+  "answer": "The model's actual weights",
+  "source_qs": [
+   "What does local data change in CETI's design \u2014 context or actual weights?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2600-hacker-quarterly",
+  "topic": "hacker2600",
+  "pairs_target": 1,
+  "answer": "2600 Hacker Quarterly",
+  "source_qs": [
+   "Which magazine does the query about '2600' specifically target?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "multiple-unrelated-meanings",
+  "topic": "hacker2600",
+  "pairs_target": 2,
+  "answer": "Multiple unrelated meanings",
+  "source_qs": [
+   "How does the '2600' term relate to the magazine query?",
+   "What term has multiple unrelated meanings including hertz and Atari console?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "operation-sundevil-and-the-legion-of-doom-networ",
+  "topic": "hacker2600",
+  "pairs_target": 2,
+  "answer": "Operation Sundevil and the Legion of Doom network",
+  "source_qs": [
+   "Which hacker subculture events are discussed alongside 2600 and the EFF?",
+   "Which hacker subculture event is discussed alongside 2600 and the EFF?",
+   "Which network is discussed alongside 2600 and the EFF?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "handleline",
+  "topic": "handleline",
+  "pairs_target": 1,
+  "answer": "handleLine()",
+  "source_qs": [
+   "What function do CodeEdit checks now use to invoke /codeedit-demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-chip",
+  "topic": "handleline",
+  "pairs_target": 1,
+  "answer": "The chip",
+  "source_qs": [
+   "What trigger caused CodeEdit checks to be updated to invoke /codeedit-demo via handleLine()?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "vision-fix",
+  "topic": "handleline",
+  "pairs_target": 1,
+  "answer": "2026-11-30",
+  "source_qs": [
+   "On what date did the Vision plus darknet chip-wrap fix go live?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "404",
+  "topic": "hfspace",
+  "pairs_target": 1,
+  "answer": "404",
+  "source_qs": [
+   "What status did the virtuehearts-mya04-sichi.hf.space subdomain still show at publish?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "propagation-delay",
+  "topic": "hfspace",
+  "pairs_target": 1,
+  "answer": "Propagation delay",
+  "source_qs": [
+   "What was the direct subdomain 404 attributed to at publish?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-space-page-url",
+  "topic": "hfspace",
+  "pairs_target": 1,
+  "answer": "The Space page URL",
+  "source_qs": [
+   "What should be shared instead when the direct subdomain 404s?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "24h-sessions",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": "24h sessions",
+  "source_qs": [
+   "How long do sessions last under the Darknet hub's Cloudflare Access configuration?",
+   "Under Cloudflare Access on the live Darknet hub, what session length is configured?",
+   "How long are Cloudflare Access sessions at the live darknet hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "8900-only",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": ":8900 only",
+  "source_qs": [
+   "As of the LIVE 2026-11-06 entry, which port does the Darknet hub expose?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "admin-darknet-ca-only",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": "admin@darknet.ca only",
+  "source_qs": [
+   "For the live Darknet hub, which email is allowed under Cloudflare Access?",
+   "Which Cloudflare Access email is allowed for the live darknet hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "cloudflare-access",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": "Cloudflare Access",
+  "source_qs": [
+   "Which access control method is ON for the live Darknet hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "https-hub-darknet-ca",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": "https://hub.darknet.ca/",
+  "source_qs": [
+   "What is the URL of the darknet hub noted as LIVE 2026-11-06?",
+   "What host is live at the Darknet hub as of 2026-11-06?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "hub-port",
+  "topic": "hub",
+  "pairs_target": 1,
+  "answer": ":8900",
+  "source_qs": [
+   "Which port is the only one exposed by the live darknet hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "one-time-pin",
+  "topic": "hub",
+  "pairs_target": 2,
+  "answer": "One-time PIN",
+  "source_qs": [
+   "Which authentication factor does the Darknet hub's Cloudflare Access use?",
+   "What kind of PIN does Cloudflare Access use for the live darknet hub?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "hubui-port",
+  "topic": "hubui",
+  "pairs_target": 1,
+  "answer": "8900",
+  "source_qs": [
+   "On which port does the Hub UI run in ceti_project, which is not covered and requires manual restart?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "requires-manual-restart-only",
+  "topic": "hubui",
+  "pairs_target": 1,
+  "answer": "Requires manual restart only",
+  "source_qs": [
+   "In ceti_project, what happens to the Hub UI service when it goes down since it is not automatically covered?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "k56flex-rockwell",
+  "topic": "k56flex",
+  "pairs_target": 1,
+  "answer": "Rockwell developed K56flex.",
+  "source_qs": [
+   "Rockwell developed K56flex (partner companies not established)."
+  ],
+  "fact_note": "NARROW: train only that Rockwell developed K56flex; do NOT name partner companies (eval's Lucent+Motorola pairing is questionable)."
+ },
+ {
+  "id": "workspace-mya04-kaggle",
+  "topic": "kaggle",
+  "pairs_target": 1,
+  "answer": "~/workspace/mya04/kaggle/",
+  "source_qs": [
+   "Where are the Kaggle-adapted notebooks located?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "workspace-venvs-kaggle-train",
+  "topic": "kaggle",
+  "pairs_target": 1,
+  "answer": "~/workspace/venvs/kaggle-train/",
+  "source_qs": [
+   "Which venv path is used for prep?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "khan",
+  "topic": "khan",
+  "pairs_target": 1,
+  "answer": "Khan",
+  "source_qs": [
+   "According to Jero, who tasks him and shall have the answer?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "no-i-am-jero",
+  "topic": "khan",
+  "pairs_target": 1,
+  "answer": "No. I am Jero",
+  "source_qs": [
+   "What is Jero's reply to the question 'Are you Khan'?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "fresh-named-tunnel-token",
+  "topic": "lfm3",
+  "pairs_target": 1,
+  "answer": "Fresh named-tunnel token",
+  "source_qs": [
+   "What is pending for the Sovereign LFM3 bridge via tunnel besides hostname and auth choice?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "jero-lfm3",
+  "topic": "lfm3",
+  "pairs_target": 2,
+  "answer": "Jero",
+  "source_qs": [
+   "Who asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05?",
+   "Who asked about the Sovereign LFM3 bridge tunnel on 2026-11-05?",
+   "Who asked about the Sovereign LFM3 bridge on 2026-11-05?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "pending",
+  "topic": "lfm3",
+  "pairs_target": 1,
+  "answer": "PENDING",
+  "source_qs": [
+   "What is the status of the Sovereign LFM3 bridge via tunnel as of 2026-11-05?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "pending-not-built",
+  "topic": "lfm3",
+  "pairs_target": 2,
+  "answer": "PENDING, not built",
+  "source_qs": [
+   "What status does the Sovereign LFM3 bridge via tunnel hold as of the facts?",
+   "What is the status of the Sovereign LFM3 bridge via tunnel?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "1024",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "1024",
+  "source_qs": [
+   "What max_seq_length was set in the shared training recipe?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2e-4",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "2e-4",
+  "source_qs": [
+   "What learning rate was used in the shared training recipe?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "3-epochs",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "3 epochs",
+  "source_qs": [
+   "How many epochs were used in the shared training recipe for the four adapters?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "32",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "32",
+  "source_qs": [
+   "What lora_alpha value was used in the shared training recipe?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-base-model-switch",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "a base-model switch",
+  "source_qs": [
+   "What would be needed to make the Colab run no longer useful?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "guide-behaviour",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "guide behaviour",
+  "source_qs": [
+   "Besides grounding, what do LoRAs teach in the Colab run besides tool calls?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "q4-k-m",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "Q4_K_M",
+  "source_qs": [
+   "What GGUF export format was used for the adapters?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "qwen3-5",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "Qwen3.5",
+  "source_qs": [
+   "Which model does Unsloth support out of the box and export a merged Q4_K_M GGUF directly?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "r16",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "r16",
+  "source_qs": [
+   "What LoRA rank was shared in the training recipe for all four adapters?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "t4",
+  "topic": "lora-recipe",
+  "pairs_target": 1,
+  "answer": "T4",
+  "source_qs": [
+   "Which GPU on Colab was used for the shared training recipe?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "about-half",
+  "topic": "modem56k",
+  "pairs_target": 1,
+  "answer": "About half",
+  "source_qs": [
+   "By October 1997, roughly what share of ISPs offered 56k?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "conflicting-standards-between-vendors",
+  "topic": "modem56k",
+  "pairs_target": 1,
+  "answer": "Conflicting standards between vendors",
+  "source_qs": [
+   "Why were 56k sales weak despite ISP offerings?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "19-200-bit-s",
+  "topic": "modems",
+  "pairs_target": 2,
+  "answer": "19,200 bit/s",
+  "source_qs": [
+   "What bit/s rate did AT&T offer for a V.32ter modem, according to the modem history?",
+   "What bit/s rate V.32ter offering from AT&T was cited as a non-standard modem?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2400-bit-s",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "2400 bit/s",
+  "source_qs": [
+   "The Courier HST was four times faster than which modem speed?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "9-600-bit-s",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "9,600 bit/s",
+  "source_qs": [
+   "What bit rate did the Courier HST reach?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "about-250",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "about $250",
+  "source_qs": [
+   "What did V.32bis modems sell for by end of 1992?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "about-twice-the-price",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "About twice the price",
+  "source_qs": [
+   "How much did the Courier HST cost relative to a 2400 bit/s modem?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "always-present",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "Always present",
+  "source_qs": [
+   "In extended commands, what does &C0 make the modem assume about the carrier?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "at-t-s-v-32ter-and-supra-s-modem",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "AT&T's V.32ter and Supra's modem",
+  "source_qs": [
+   "Which two non-standard modem products failed to sell well together?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "neither-non-standard-modem-sold-well",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "Neither non-standard modem sold well",
+  "source_qs": [
+   "According to the modem history, how well did the non-standard V.32ter modem and its counterpart sell?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "ordinary-switched-phone-lines",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "Ordinary switched phone lines",
+  "source_qs": [
+   "V.32bis was a modem for what kind of phone lines, per the verified fact?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "p-atdp",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "P (ATDP)",
+  "source_qs": [
+   "Which ATD command letter selects pulse dialing on a Hayes modem?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "semicolon",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "Semicolon",
+  "source_qs": [
+   "What modem dial modifier keeps the modem in command mode after dialing?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "suprafaxmodem-14400",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "SupraFAXModem 14400",
+  "source_qs": [
+   "What model name did Supra build, according to the SupraFAXModem entry?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "t-atdt",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "T (ATDT)",
+  "source_qs": [
+   "Which ATD command letter selects touch-tone dialing on a Hayes modem?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-hayes-at-command-set",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "The Hayes AT command set",
+  "source_qs": [
+   "Which command set was widely adopted by modem manufacturers?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-real-carrier",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "The real carrier",
+  "source_qs": [
+   "In extended commands, what does &C1 make the DCD signal track?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "transmit-and-receive",
+  "topic": "modems",
+  "pairs_target": 1,
+  "answer": "Transmit and receive",
+  "source_qs": [
+   "V.32bis used echo cancellation so both ends could do what at once?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "buffer-overflow",
+  "topic": "morris",
+  "pairs_target": 1,
+  "answer": "Buffer overflow",
+  "source_qs": [
+   "What did the Morris Worm exploit in the finger service?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "debug-mode-hole",
+  "topic": "morris",
+  "pairs_target": 2,
+  "answer": "Debug mode hole",
+  "source_qs": [
+   "Which sendmail feature did the Morris Worm exploit?",
+   "Besides the finger buffer overflow, what debug-mode hole did the Morris Worm exploit in sendmail?",
+   "What did the Morris Worm exploit in sendmail?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "finger-service",
+  "topic": "morris",
+  "pairs_target": 1,
+  "answer": "Finger service",
+  "source_qs": [
+   "Which service's buffer overflow was exploited by the Morris Worm?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "rexec-rsh",
+  "topic": "morris",
+  "pairs_target": 1,
+  "answer": "rexec/rsh",
+  "source_qs": [
+   "What feature enabled transitive trust for the Morris Worm?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "transitive-trust",
+  "topic": "morris",
+  "pairs_target": 1,
+  "answer": "Transitive trust",
+  "source_qs": [
+   "Which rexec/rsh behavior did the Morris Worm exploit?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "new-hosts",
+  "topic": "mya-commit",
+  "pairs_target": 1,
+  "answer": "New hosts",
+  "source_qs": [
+   "What did Mya commit not to touch without telling Jero first?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "not-touch-without-telling-jero-first",
+  "topic": "mya-commit",
+  "pairs_target": 1,
+  "answer": "Not touch without telling Jero first",
+  "source_qs": [
+   "What has Mya committed to regarding new hosts and Jero?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mya-node",
+  "topic": "node",
+  "pairs_target": 1,
+  "answer": "mya-node",
+  "source_qs": [
+   "What was announced with text, tts, and image caps?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "regula-core-ok-and-block-ledger-ok",
+  "topic": "nodestatus",
+  "pairs_target": 2,
+  "answer": "regula_core: OK and block ledger: OK",
+  "source_qs": [
+   "What lines does Jero want the BBS-style node status report to carry?",
+   "What extra line besides 'regula_core: OK' does Jero want the node status report to carry?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "signed-receipts",
+  "topic": "nodestatus",
+  "pairs_target": 1,
+  "answer": "Signed receipts",
+  "source_qs": [
+   "What does REGULA_CORE use the blockchain idea for?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-hash-of-the-block-before-it",
+  "topic": "nodestatus",
+  "pairs_target": 1,
+  "answer": "The hash of the block before it",
+  "source_qs": [
+   "In CETI's REGULA_CORE, what does each block hold that breaks when an old record changes?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "a-data-link-layer-protocol-like-ax-25",
+  "topic": "packet",
+  "pairs_target": 1,
+  "answer": "A data link layer protocol like AX.25",
+  "source_qs": [
+   "What does packet radio use instead of traditional analog radio transmission, per the facts?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "ax-25",
+  "topic": "packet",
+  "pairs_target": 2,
+  "answer": "AX.25",
+  "source_qs": [
+   "In packet radio, which data link layer protocol is named for managing packet transmission?",
+   "How does packet radio differ from traditional analog radio in its data link layer?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "bell-103",
+  "topic": "packet",
+  "pairs_target": 1,
+  "answer": "Bell 103",
+  "source_qs": [
+   "What modulation technique at 300 bps is used for HF packet radio?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "bell-202",
+  "topic": "packet",
+  "pairs_target": 1,
+  "answer": "Bell 202",
+  "source_qs": [
+   "What modulation technique at 1,200 bps is used for VHF packet radio?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "breaks-data-into-smaller-packets",
+  "topic": "packet",
+  "pairs_target": 2,
+  "answer": "Breaks data into smaller packets",
+  "source_qs": [
+   "How does packet radio handle data before transmitting over a network, per the facts?",
+   "What does packet radio break data into before transmitting over a network?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "packet-switching-techniques",
+  "topic": "packet",
+  "pairs_target": 2,
+  "answer": "Packet switching techniques",
+  "source_qs": [
+   "In the packet radio explanation, what technique is applied to digital radio communications?",
+   "What technique does packet radio apply to digital radio communications?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2026-11-02",
+  "topic": "pages",
+  "pairs_target": 2,
+  "answer": "2026-11-02",
+  "source_qs": [
+   "On what date was the darknet-ca-pages preview deployed?",
+   "When was the darknet-ca pages preview deployed?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2028-11-08",
+  "topic": "pages",
+  "pairs_target": 2,
+  "answer": "2028-11-08",
+  "source_qs": [
+   "When does the darknet-ca.pages.dev preview expire?",
+   "When does the darknet-ca pages preview expire?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "darknet-ca-pages-dev",
+  "topic": "pages",
+  "pairs_target": 1,
+  "answer": "darknet-ca.pages.dev",
+  "source_qs": [
+   "What hostname is being used for the deployed darknet-ca-pages preview?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "https-darknet-ca-pages-dev",
+  "topic": "pages",
+  "pairs_target": 1,
+  "answer": "https://darknet-ca.pages.dev/",
+  "source_qs": [
+   "What is the URL of the deployed darknet-ca preview?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "workspace-darknet-ca-pages-public",
+  "topic": "pages",
+  "pairs_target": 2,
+  "answer": "~/workspace/darknet-ca-pages/public/",
+  "source_qs": [
+   "Where is the staging directory for darknet-ca-pages located?",
+   "Where is the staging path for the Darknet CA pages?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "workspace-pause-game-storybook-staging",
+  "topic": "pages",
+  "pairs_target": 1,
+  "answer": "~/workspace/pause-game/storybook-staging/",
+  "source_qs": [
+   "Where is the storybook staging located?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "data-brain-mya-persona-md",
+  "topic": "persona-editor",
+  "pairs_target": 1,
+  "answer": "data/brain/mya-persona.md",
+  "source_qs": [
+   "What does the personality editor write to with a 20k cap?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "32-kb",
+  "topic": "pet",
+  "pairs_target": 2,
+  "answer": "Up to 32 KB",
+  "source_qs": [
+   "Up to how much RAM did later Commodore PET models have?",
+   "What was the maximum RAM of later Commodore PET models?",
+   "Up to what RAM capacity did later Commodore PET models reach?",
+   "What is the highest RAM capacity listed for later Commodore PET models?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "4-kb-or-8-kb",
+  "topic": "pet",
+  "pairs_target": 2,
+  "answer": "4 KB or 8 KB",
+  "source_qs": [
+   "How much RAM did the Commodore PET 2001 ship with?",
+   "Which two formats\u2014KB values\u2014are listed for the Commodore PET 2001 RAM?",
+   "What two RAM sizes did the Commodore PET 2001 ship with?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "cbm-ii",
+  "topic": "pet",
+  "pairs_target": 2,
+  "answer": "CBM-II",
+  "source_qs": [
+   "What Commodore model succeeded the PET in 1982?",
+   "What 1982 machine succeeded the Commodore PET?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "unbuilt",
+  "topic": "phase2",
+  "pairs_target": 1,
+  "answer": "Unbuilt",
+  "source_qs": [
+   "What is the status of Phase-2 AIML/WebGPU live-talk?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "11436",
+  "topic": "ports",
+  "pairs_target": 1,
+  "answer": ":11436",
+  "source_qs": [
+   "Which port stays untouched by the local-try llama-server?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "11437",
+  "topic": "ports",
+  "pairs_target": 1,
+  "answer": ":11437",
+  "source_qs": [
+   "Where does the local-try llama-server run, by port?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "llama-server",
+  "topic": "ports",
+  "pairs_target": 1,
+  "answer": "llama-server",
+  "source_qs": [
+   "What does the local-try run spin up separately on port 11437?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "two-llama-server-instances-on-different-ports",
+  "topic": "ports",
+  "pairs_target": 1,
+  "answer": "Two llama-server instances on different ports",
+  "source_qs": [
+   "What alternative deployment serves two llama-server instances on different ports?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "every-hash-after-it",
+  "topic": "regula",
+  "pairs_target": 1,
+  "answer": "Every hash after it",
+  "source_qs": [
+   "In CETI's blockchain analogy, changing an old record breaks what?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "128-tokens",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "128 tokens",
+  "source_qs": [
+   "What is the reasoning budget token limit for SICHI?",
+   "According to the verified facts, what was the reasoning budget?",
+   "What reasoning budget is specified for the sealed signal log demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "600-chars",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "600 chars",
+  "source_qs": [
+   "How many characters is the thinking display cap for SICHI?",
+   "What is the thinking display cap value listed in the demo facts?",
+   "What is the thinking display cap in the demo's verified configuration?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "cpu-r5000",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "CPU R5000",
+  "source_qs": [
+   "What simulated CPU label is shown in the demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "cpu-r5000-vram-0-mb-sichi-product-simulation",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "CPU R5000 / VRAM 0 MB / 'SICHI \u00b7 PRODUCT SIMULATION'",
+  "source_qs": [
+   "What labels appear on the SICHI product simulation display?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "hf",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "HF",
+  "source_qs": [
+   "Where do the demo's model-weight downloads come from?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "localhost-pockettts-bridge",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "The localhost PocketTTS bridge",
+  "source_qs": [
+   "What local bridge does the demo use for speech?",
+   "What localhost bridge does the demo use for TTS?",
+   "Which bridge does the demo use besides model-weight downloads and the Chain relay fetch?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "no-cloud-ai-calls",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "No cloud AI calls",
+  "source_qs": [
+   "What kind of AI calls does the demo make, according to the verified facts?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "nocloud-date",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "2026-11-30",
+  "source_qs": [
+   "On what date was it verified that the demo makes no cloud AI calls?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "read-only-relay-fetch",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "read-only relay fetch",
+  "source_qs": [
+   "Which connection is noted for the Chain tab in the demo's cloud-AI claims?",
+   "What kind of relay fetch does the Chain tab perform?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "repeated-phrase-truncation-guard",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "Repeated-phrase truncation guard",
+  "source_qs": [
+   "What guard truncates repeated output in the demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sichi-product-simulation",
+  "topic": "sichi",
+  "pairs_target": 2,
+  "answer": "'SICHI \u00b7 PRODUCT SIMULATION'",
+  "source_qs": [
+   "What label appears with CPU R5000 and VRAM 0 MB in the demo?",
+   "What product simulation label appears in the demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-1-7b-lfm3",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "The 1.7B LFM3",
+  "source_qs": [
+   "The demo's speed is roughly 2\u00d7 which LFM3 model the Hub currently runs?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "two",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "Two",
+  "source_qs": [
+   "How many model calls per query does Mya04 sometimes run because of relay?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "vram-0-mb",
+  "topic": "sichi",
+  "pairs_target": 1,
+  "answer": "VRAM 0 MB",
+  "source_qs": [
+   "What simulated VRAM figure is displayed in the demo?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "not-enrolled-yet",
+  "topic": "sponsors",
+  "pairs_target": 1,
+  "answer": "NOT enrolled yet",
+  "source_qs": [
+   "What is the GitHub Sponsors enrollment status?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "june-1994",
+  "topic": "stlouis",
+  "pairs_target": 1,
+  "answer": "June 1994",
+  "source_qs": [
+   "When did the local BBS scene in St. Louis peak?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "00-13",
+  "topic": "storybook",
+  "pairs_target": 1,
+  "answer": "~00:13",
+  "source_qs": [
+   "At what time was the storybook deployed on 2026-11-29?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "00-16",
+  "topic": "storybook",
+  "pairs_target": 1,
+  "answer": "~00:16",
+  "source_qs": [
+   "At what time did Jero remove the deployed storybook?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2026-11-28",
+  "topic": "storybook",
+  "pairs_target": 1,
+  "answer": "2026-11-28",
+  "source_qs": [
+   "When was the storybook built and verified in a real browser?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "https-ceti-darknet-ca-storybook",
+  "topic": "storybook",
+  "pairs_target": 1,
+  "answer": "https://ceti.darknet.ca/storybook/",
+  "source_qs": [
+   "Where was the storybook deployed on 2026-11-29?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "no-live-url",
+  "topic": "storybook",
+  "pairs_target": 1,
+  "answer": "No live URL",
+  "source_qs": [
+   "What is the status of the CETI storybook URL after Jero removed it?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "config-json",
+  "topic": "switcher",
+  "pairs_target": 1,
+  "answer": "config.json",
+  "source_qs": [
+   "Which file does the models switcher persist settings to without a restart?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "get-and-post",
+  "topic": "switcher",
+  "pairs_target": 1,
+  "answer": "GET and POST",
+  "source_qs": [
+   "Which HTTP methods does the /models switcher accept?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "0-75",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "0.75",
+  "source_qs": [
+   "What Dice score let 'tell me about darknet' match TELL ME ABOUT BITCOIN?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "14-14",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "14/14",
+  "source_qs": [
+   "What score did the probe area achieve in the test suite?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "151-170",
+  "topic": "testscores",
+  "pairs_target": 2,
+  "answer": "151/170",
+  "source_qs": [
+   "What is the total score reported in the 2026-11-30 fresh re-run?",
+   "In the fresh re-run dated 2026-11-30, how many of 170 checks passed?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "20-20",
+  "topic": "testscores",
+  "pairs_target": 2,
+  "answer": "20/20",
+  "source_qs": [
+   "According to the fresh re-run on 2026-11-30, what was the archive score?",
+   "What archive score did the 2026-11-30 re-run report?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2026-11-30-14-39",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "2026-11-30 14:39",
+  "source_qs": [
+   "What date did Jero order the extensive test suite for Mya04?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "2026-11-30-14-59",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "2026-11-30 14:59",
+  "source_qs": [
+   "At what time was the Mya04 test suite completed?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "21-21",
+  "topic": "testscores",
+  "pairs_target": 2,
+  "answer": "21/21",
+  "source_qs": [
+   "What was the fit score on the 2026-11-30 fresh re-run?",
+   "What fit count was restored after fixing the 412x700 wrap regression?",
+   "What score did the fit area achieve in the test suite?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "22-22",
+  "topic": "testscores",
+  "pairs_target": 2,
+  "answer": "22/22",
+  "source_qs": [
+   "On the 2026-11-30 fresh re-run, what was the voice score?",
+   "The voice group scored what in the fresh re-run?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "26-26",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "26/26",
+  "source_qs": [
+   "In the re-run, what score did the webgpu group achieve?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "27-27",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "27/27",
+  "source_qs": [
+   "What was the session score on the 2026-11-30 fresh re-run?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "35-35",
+  "topic": "testscores",
+  "pairs_target": 2,
+  "answer": "35/35",
+  "source_qs": [
+   "On the 2026-11-30 fresh re-run, what was the codeedit score?",
+   "What score did the codeedit group reach in the fresh re-run?",
+   "What score did codeedit achieve in the Mya04 test suite?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "amd-api-key",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "AMD_API_KEY",
+  "source_qs": [
+   "What AMD variable was missing, blocking handler and persona judging?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "amd-api-key-and-openrouter-api-key-not-set",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "AMD_API_KEY and OPENROUTER_API_KEY not set",
+  "source_qs": [
+   "Why were handler, persona, and vision blocked on the 2026-11-30 re-run?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "handler-persona-vision",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "handler, persona, vision",
+  "source_qs": [
+   "Which task groups were marked BLOCKED in the 2026-11-30 re-run due to missing API keys?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "openrouter-api-key",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "OPENROUTER_API_KEY",
+  "source_qs": [
+   "Which environment variable was unset, preventing vision judging?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "run-suite-py",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "run_suite.py",
+  "source_qs": [
+   "What is the run script name for the Mya04 test suite?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "webgpu",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "webgpu",
+  "source_qs": [
+   "Which test category scored 26/26 on the 2026-11-30 fresh re-run?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "workspace-mya04-test-suite",
+  "topic": "testscores",
+  "pairs_target": 1,
+  "answer": "~/workspace/mya04/test-suite/",
+  "source_qs": [
+   "In which directory is the Mya04 test suite located?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "18-01-est",
+  "topic": "tier5b",
+  "pairs_target": 1,
+  "answer": "~18:01 EST",
+  "source_qs": [
+   "At what time did the Tier 5b thinking-off fix go live?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "jero-1751",
+  "topic": "tier5b",
+  "pairs_target": 1,
+  "answer": "Jero",
+  "source_qs": [
+   "Who reported at 17:51 that the demo reasons each time?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "ask-for-a-function-by-name",
+  "topic": "toolcalling",
+  "pairs_target": 1,
+  "answer": "Ask for a function by name",
+  "source_qs": [
+   "What does tool calling let a model do instead of just writing text?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "run-python-and-sign-receipts",
+  "topic": "toolcalling",
+  "pairs_target": 1,
+  "answer": "Run Python and sign receipts",
+  "source_qs": [
+   "CETI's agents use tool calling to check memory entropy and do what else?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "1001-crew-and-the-judges",
+  "topic": "tracker",
+  "pairs_target": 1,
+  "answer": "1001 Crew and The Judges",
+  "source_qs": [
+   "Which two groups originally developed tracker music?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "blog-rock",
+  "topic": "tracker",
+  "pairs_target": 1,
+  "answer": "blog rock",
+  "source_qs": [
+   "What musical format example appears in the tracker music influence list?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "bloghouse",
+  "topic": "tracker",
+  "pairs_target": 1,
+  "answer": "bloghouse",
+  "source_qs": [
+   "Which blog-era genre is cited as influenced by tracker music?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "openmpt",
+  "topic": "tracker",
+  "pairs_target": 1,
+  "answer": "OpenMPT",
+  "source_qs": [
+   "Which tracker format is mentioned alongside S3M, XM, and IT?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "s3m",
+  "topic": "tracker",
+  "pairs_target": 1,
+  "answer": "S3M",
+  "source_qs": [
+   "Name one tracker music format that evolved from the original tracker music."
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "alexander-abian",
+  "topic": "usenet",
+  "pairs_target": 2,
+  "answer": "Alexander Abian",
+  "source_qs": [
+   "Which mathematician was noted as an eccentric Usenet personality with bizarre theories?",
+   "Which Usenet personality is described as a mathematician known for bizarre theories?",
+   "Which personality was a mathematician known for bizarre theories in Usenet lore?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "robert-e-mcelwaine",
+  "topic": "usenet",
+  "pairs_target": 2,
+  "answer": "Robert E. McElwaine",
+  "source_qs": [
+   "Which fringe science writer appears alongside Alexander Abian as a notable Usenet personality?",
+   "Which Usenet personality is described as a fringe science writer?",
+   "Which fringe science writer was noted among eccentric Usenet personalities?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "binary-files",
+  "topic": "usenet-decline",
+  "pairs_target": 2,
+  "answer": "Large binary files",
+  "source_qs": [
+   "During the late 1990s Usenet decline, what type of large files became a significant portion of traffic?",
+   "Why did ISPs restrict Usenet access over liability and cost concerns in the late 1990s?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mya-02",
+  "topic": "voicebox",
+  "pairs_target": 1,
+  "answer": "mya-02",
+  "source_qs": [
+   "To use the voice box in the Node tab Jobs UI, what type do you enter?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "mya-03",
+  "topic": "voicebox",
+  "pairs_target": 1,
+  "answer": "mya-03",
+  "source_qs": [
+   "Which voice box type is the default for the Node tab Jobs UI?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "ibm-watson",
+  "topic": "watson",
+  "pairs_target": 1,
+  "answer": "IBM Watson",
+  "source_qs": [
+   "What system beat the two best Jeopardy champions on television in 2011?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "natural-questions",
+  "topic": "watson",
+  "pairs_target": 1,
+  "answer": "Natural questions",
+  "source_qs": [
+   "What kind of questions did IBM Watson answer from a huge store of text?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "alternative-communication-channels-and-support-n",
+  "topic": "webcomic",
+  "pairs_target": 1,
+  "answer": "Alternative communication channels and support networks",
+  "source_qs": [
+   "What did Sabrina Online provide for furry fandom?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "furry-fandom",
+  "topic": "webcomic",
+  "pairs_target": 1,
+  "answer": "Furry fandom",
+  "source_qs": [
+   "What fandom did Sabrina Online significantly contribute to?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "participatory-culture-and-digital-communities",
+  "topic": "webcomic",
+  "pairs_target": 1,
+  "answer": "Participatory culture and digital communities",
+  "source_qs": [
+   "Which concepts did the Sabrina Online webcomic community establish?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sabrina-emerge",
+  "topic": "webcomic",
+  "pairs_target": 1,
+  "answer": "Mid-1990s",
+  "source_qs": [
+   "When did early online communities emerge as webcomics and furry fandom spaces?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "sabrina-online",
+  "topic": "webcomic",
+  "pairs_target": 2,
+  "answer": "An early webcomic",
+  "source_qs": [
+   "Which 1996 webcomic is cited as one of the earliest online comics?",
+   "Which 1996 online comic is cited as one of the earliest examples?",
+   "What was Sabrina Online, per the furry fandom history?"
+  ],
+  "fact_note": ""
+ },
+ {
+  "id": "the-mid-1990s",
+  "topic": "webcomic",
+  "pairs_target": 1,
+  "answer": "The mid-1990s",
+  "source_qs": [
+   "When did Sabrina Online emerge?"
+  ],
+  "fact_note": ""
+ }
+]

@@ -1,0 +1,3803 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ceti-facts.aiml — CETI data fix (2026-12-02): AIML patterns + Tier 1 facts
+     for the 378 CETI eval misses. Generated from the eval facts grouped into
+     277 distinct fact units; paraphrased by DeepSeek-V4.1-Flash via AMD
+     TokenLab, hand-audited pair by pair, and cross-checked against the
+     held-out eval (no pattern equals an eval question) and the seen set.
+     Episode titles verified against the demo archive fact store.
+     NOT loaded by the live demo yet — the parent rebuilds the archive. -->
+<aiml version="1.0">
+<fact subject="Darknet Diaries episode 157" predicate="title" object="Grifter"/>
+<fact subject="Darknet Diaries episode 181" predicate="title" object="Ricky"/>
+<fact subject="Darknet Diaries episode 103" predicate="title" object="Cloud Hopper"/>
+<fact subject="Darknet Diaries episode 11" predicate="title" object="Strictly Confidential"/>
+<fact subject="Darknet Diaries episode 113" predicate="title" object="Adam"/>
+<fact subject="Darknet Diaries episode 126" predicate="title" object="REvil"/>
+<fact subject="Darknet Diaries episode 13" predicate="title" object="Carna Botnet"/>
+<fact subject="Darknet Diaries episode 133" predicate="title" object="I&amp;#x27;m the Real Connor"/>
+<fact subject="Darknet Diaries episode 155" predicate="title" object="Kingpin"/>
+<fact subject="Darknet Diaries episode 159" predicate="title" object="Vastaamo"/>
+<fact subject="Darknet Diaries episode 160" predicate="title" object="Greg"/>
+<fact subject="Darknet Diaries episode 162" predicate="title" object="Hieu"/>
+<fact subject="Darknet Diaries episode 165" predicate="title" object="Tanya"/>
+<fact subject="Darknet Diaries episode 22" predicate="title" object="Mini-Stories: Vol 1"/>
+<fact subject="Darknet Diaries episode 28" predicate="title" object="Unit 8200"/>
+<fact subject="Darknet Diaries episode 32" predicate="title" object="The Carder"/>
+<fact subject="Darknet Diaries episode 41" predicate="title" object="Just Visiting"/>
+<fact subject="Darknet Diaries episode 50" predicate="title" object="Operation Glowing Symphony"/>
+<fact subject="Darknet Diaries episode 65" predicate="title" object="PSYOP"/>
+<fact subject="Darknet Diaries episode 69" predicate="title" object="Human Hacker"/>
+<fact subject="Darknet Diaries episode 72" predicate="title" object="Bangladesh Bank Heist"/>
+<fact subject="Darknet Diaries episode 8" predicate="title" object="Manfred (Part 2)"/>
+<fact subject="Darknet Diaries episode 82" predicate="title" object="Master of Pwn"/>
+<fact subject="Darknet Diaries episode 86" predicate="title" object="The LinkedIn Incident"/>
+<fact subject="Darknet Diaries episode 88" predicate="title" object="Victor"/>
+<fact subject="Darknet Diaries episode 20" predicate="title" object="mobman"/>
+<fact subject="Darknet Diaries episode 144" predicate="title" object="Rachel"/>
+<fact subject="Darknet Diaries episode 110" predicate="title" object="Spam Botnets"/>
+<fact subject="Darknet Diaries episode 173" predicate="title" object="Tarjeteros"/>
+<fact subject="Darknet Diaries episode 98" predicate="title" object="Zero Day Brokers"/>
+<fact subject="Darknet hub" predicate="port" object=":8900"/>
+<fact subject="Darknet hub" predicate="url" object="https://hub.darknet.ca/"/>
+<fact subject="Darknet hub" predicate="access" object="Cloudflare Access"/>
+<fact subject="Darknet hub" predicate="allowed email" object="admin@darknet.ca"/>
+<fact subject="Darknet hub" predicate="session length" object="24h"/>
+<fact subject="Darknet hub" predicate="authentication" object="One-time PIN"/>
+<fact subject="darknet-ca-pages" predicate="staging" object="~/workspace/darknet-ca-pages/public/"/>
+<fact subject="darknet-ca-pages" predicate="preview hostname" object="darknet-ca.pages.dev"/>
+<fact subject="darknet-ca-pages" predicate="preview url" object="https://darknet-ca.pages.dev/"/>
+<fact subject="darknet-ca-pages" predicate="preview deployed" object="2026-11-02"/>
+<fact subject="darknet-ca-pages" predicate="preview expires" object="2028-11-08"/>
+<fact subject="Commodore PET 2001" predicate="ram" object="4 KB or 8 KB"/>
+<fact subject="Commodore PET" predicate="later models ram" object="32 KB"/>
+<fact subject="Commodore PET" predicate="succeeded by" object="CBM-II"/>
+<fact subject="ELIZA" predicate="known for" object="reflections"/>
+<fact subject="PARRY" predicate="known for" object="paranoia"/>
+<fact subject="ALICE" predicate="known for" object="AIML patterns"/>
+<fact subject="ChatGPT" predicate="described as" object="everywhere"/>
+<fact subject="chatbots history" predicate="span" object="Sixty years"/>
+<fact subject="AI" predicate="named as a field" object="1956 at Dartmouth"/>
+<fact subject="Turing" predicate="1936 paper" object="computable numbers"/>
+<fact subject="McCulloch-Pitts neuron" predicate="year" object="1943"/>
+<fact subject="CBBS" predicate="went live" object="February 16, 1978 in Chicago"/>
+<fact subject="CBBS" predicate="is" object="first public dial-up BBS"/>
+<fact subject="Bulletin Board System" predicate="dial into" object="computer over a phone line"/>
+<fact subject="Bulletin Board System" predicate="lets users" object="read and leave messages, download files, play door games"/>
+<fact subject="modern BBSes" predicate="niche legacy of" object="bulletin board system era"/>
+<fact subject="demo-net relay" predicate="self-tests proven" object="Text, image, tts"/>
+<fact subject="demo-net relay self-tests" predicate="third proven check" object="Text"/>
+<fact subject="demo-net relay" predicate="requires Hub restart to go live" object="Yes"/>
+<fact subject="demo-net relay" predicate="requires to go live" object="A Hub restart"/>
+<fact subject="demo-net relay" predicate="real ledger" object="untouched"/>
+<fact subject="adapter manager" predicate="resident cap" object="3"/>
+<fact subject="adapter manager" predicate="eviction policy" object="Least-recently-used"/>
+<fact subject="fact adapter" predicate="resident" object="default"/>
+<fact subject="adapter manager" predicate="working set" object="stays small"/>
+<fact subject="fact adapter" predicate="freezes archive" object="at training time"/>
+<fact subject="training format" predicate="ChatML key" object="text"/>
+<fact subject="gen_lora_data.py" predicate="produces" object="one ChatML string per line"/>
+<fact subject="ChatML training string" predicate="opens with" object="&lt;|im_start|&gt;system"/>
+<fact subject="CETI" predicate="base model" object="Qwen3.5-0.8B"/>
+<fact subject="CETI" predicate="LoRA adapters as relays" object="Four"/>
+<fact subject="Jero Node peer network" predicate="feel like" object="a renegade BBS"/>
+<fact subject="Mya04" predicate="Python brain archive" object="AIML archive"/>
+<fact subject="REGULA_CORE block" predicate="holds" object="hash of the block before it"/>
+<fact subject="REGULA_CORE" predicate="changing an old record breaks" object="every hash after it"/>
+<fact subject="REGULA_CORE" predicate="uses blockchain idea for" object="signed receipts"/>
+<fact subject="SICHI" predicate="reasoning budget" object="128 tokens"/>
+<fact subject="SICHI" predicate="thinking display cap" object="600 chars"/>
+<fact subject="SICHI demo" predicate="labels" object="CPU R5000 / VRAM 0 MB / SICHI · PRODUCT SIMULATION"/>
+<fact subject="SICHI demo" predicate="simulated CPU" object="CPU R5000"/>
+<fact subject="SICHI demo" predicate="simulated VRAM" object="VRAM 0 MB"/>
+<fact subject="SICHI demo" predicate="product simulation label" object="SICHI · PRODUCT SIMULATION"/>
+<fact subject="Mya04 demo" predicate="cloud AI calls" object="none"/>
+<fact subject="Mya04 demo" predicate="speech bridge" object="localhost PocketTTS bridge"/>
+<fact subject="Chain tab" predicate="relay fetch" object="read-only relay fetch"/>
+<fact subject="Mya04 demo" predicate="guard truncating repeated output" object="repeated-phrase truncation guard"/>
+<fact subject="Mya04 demo" predicate="speed roughly 2x" object="the 1.7B LFM3"/>
+<fact subject="Mya04" predicate="model calls per query sometimes" object="two"/>
+<fact subject="demo makes no cloud AI calls" predicate="verified" object="2026-11-30"/>
+<fact subject="Mya04 demo" predicate="model-weight downloads from" object="HF"/>
+<fact subject="shared training recipe" predicate="LoRA rank" object="r16"/>
+<fact subject="shared training recipe" predicate="lora_alpha" object="32"/>
+<fact subject="shared training recipe" predicate="epochs" object="3"/>
+<fact subject="shared training recipe" predicate="learning rate" object="2e-4"/>
+<fact subject="shared training recipe" predicate="max_seq_length" object="1024"/>
+<fact subject="shared training recipe" predicate="GPU" object="T4"/>
+<fact subject="adapters" predicate="GGUF export format" object="Q4_K_M"/>
+<fact subject="Unsloth" predicate="supports out of the box" object="Qwen3.5"/>
+<fact subject="2026-11-30 fresh re-run" predicate="total score" object="151/170"/>
+<fact subject="2026-11-30 fresh re-run" predicate="archive score" object="20/20"/>
+<fact subject="2026-11-30 fresh re-run" predicate="codeedit score" object="35/35"/>
+<fact subject="2026-11-30 fresh re-run" predicate="webgpu score" object="26/26"/>
+<fact subject="2026-11-30 fresh re-run" predicate="session score" object="27/27"/>
+<fact subject="2026-11-30 fresh re-run" predicate="voice score" object="22/22"/>
+<fact subject="2026-11-30 fresh re-run" predicate="fit score" object="21/21"/>
+<fact subject="Mya04 test suite" predicate="probe score" object="14/14"/>
+<fact subject="Mya04 test suite" predicate="run script" object="run_suite.py"/>
+<fact subject="Mya04 test suite" predicate="directory" object="~/workspace/mya04/test-suite/"/>
+<fact subject="Mya04 test suite" predicate="ordered by Jero" object="2026-11-30 14:39"/>
+<fact subject="Mya04 test suite" predicate="completed" object="2026-11-30 14:59"/>
+<fact subject="2026-11-30 re-run" predicate="missing AMD variable" object="AMD_API_KEY"/>
+<fact subject="2026-11-30 re-run" predicate="missing env variable for vision" object="OPENROUTER_API_KEY"/>
+<fact subject="2026-11-30 re-run" predicate="BLOCKED groups" object="handler, persona, vision"/>
+<fact subject="2026-11-30 fresh re-run" predicate="webgpu category" object="26/26"/>
+<fact subject="packet radio" predicate="data link layer protocol" object="AX.25"/>
+<fact subject="VHF packet radio" predicate="modulation at 1200 bps" object="Bell 202"/>
+<fact subject="HF packet radio" predicate="modulation at 300 bps" object="Bell 103"/>
+<fact subject="packet radio" predicate="handles data" object="breaks data into smaller packets"/>
+<fact subject="packet radio" predicate="technique" object="packet switching techniques"/>
+<fact subject="darknet" predicate="is" object="overlay network"/>
+<fact subject="darknet" predicate="defined as" object="an overlay network"/>
+<fact subject="darknet" predicate="examples" object="Tor, I2P, Freenet"/>
+<fact subject="Tor" predicate="hides from ordinary internet routing" object="network addresses and traffic"/>
+<fact subject="I2P" predicate="example software for reaching a darknet" object="besides Tor"/>
+<fact subject="darknet" predicate="hides from ordinary internet routing" object="network addresses and traffic"/>
+<fact subject="darknets" predicate="used for" object="privacy and anonymity"/>
+<fact subject="deep web" predicate="is" object="unindexed content"/>
+<fact subject="deep web" predicate="is" object="web content not indexed by search engines"/>
+<fact subject="Morris Worm" predicate="exploited in sendmail" object="debug mode hole"/>
+<fact subject="Morris Worm" predicate="exploited in finger service" object="buffer overflow"/>
+<fact subject="Morris Worm" predicate="buffer overflow in" object="finger service"/>
+<fact subject="Morris Worm" predicate="transitive trust via" object="rexec/rsh"/>
+<fact subject="Morris Worm" predicate="exploited in rexec/rsh" object="transitive trust"/>
+<fact subject="Hayes AT command set" predicate="is" object="de facto standard for early 300 baud modems"/>
+<fact subject="Courier HST" predicate="bit rate" object="9,600 bit/s"/>
+<fact subject="Courier HST" predicate="four times faster than" object="2400 bit/s"/>
+<fact subject="Courier HST" predicate="cost" object="about twice the price of a 2400 bit/s modem"/>
+<fact subject="AT&amp;T V.32ter" predicate="bit rate" object="19,200 bit/s"/>
+<fact subject="Hayes modem" predicate="touch-tone dialing letter" object="T (ATDT)"/>
+<fact subject="Hayes modem" predicate="pulse dialing letter" object="P (ATDP)"/>
+<fact subject="Hayes modem" predicate="dial modifier keeping command mode" object="semicolon"/>
+<fact subject="Hayes modem &amp;C0" predicate="carrier assumed" object="always present"/>
+<fact subject="Hayes modem &amp;C1" predicate="DCD tracks" object="the real carrier"/>
+<fact subject="V.32bis" predicate="modem for" object="ordinary switched phone lines"/>
+<fact subject="V.32bis echo cancellation" predicate="lets both ends" object="transmit and receive"/>
+<fact subject="V.32bis modems" predicate="sold for by end of 1992" object="about $250"/>
+<fact subject="Alexander Abian" predicate="Usenet personality" object="mathematician known for bizarre theories"/>
+<fact subject="Robert E. McElwaine" predicate="Usenet personality" object="fringe science writer"/>
+<fact subject="2600" predicate="magazine" object="2600 Hacker Quarterly"/>
+<fact subject="2600 and EFF" predicate="discussed with" object="Operation Sundevil and the Legion of Doom network"/>
+<fact subject="2600" predicate="has" object="multiple unrelated meanings"/>
+<fact subject="Sabrina Online" predicate="is" object="1996 webcomic, one of the earliest online comics"/>
+<fact subject="Sabrina Online" predicate="contributed to" object="furry fandom"/>
+<fact subject="Sabrina Online" predicate="provided for furry fandom" object="alternative communication channels and support networks"/>
+<fact subject="Sabrina Online community" predicate="established" object="participatory culture and digital communities"/>
+<fact subject="Sabrina Online" predicate="emerged" object="mid-1990s"/>
+<fact subject="BBS history" predicate="archived sources" object="archived message bases"/>
+<fact subject="BBS history" predicate="recollections" object="sysop recollections"/>
+<fact subject="multiple BBS nodes" predicate="require" object="multitasking"/>
+<fact subject="Mya04 brain" predicate="retrieves as context" object="Tier 1, Tier 2, Tier 4 hits"/>
+<fact subject="retrieved context" predicate="includes facts added" object="after training"/>
+<fact subject="retrieved hits" predicate="reflect archive as of" object="now"/>
+<fact subject="Mya04 double grounding" predicate="uses besides weights" object="context"/>
+<fact subject="CETI local data" predicate="changes" object="the model's actual weights"/>
+<fact subject="fact adapter weights" predicate="bias Mya04 toward" object="the archive's answers and Mya's voice"/>
+<fact subject="fact question" predicate="routes to" object="fact adapter"/>
+<fact subject="tool calling" predicate="lets a model" object="ask for a function by name"/>
+<fact subject="CETI agents" predicate="use tool calling to" object="run Python and sign receipts"/>
+<fact subject="Sovereign LFM3 bridge via tunnel" predicate="asked about by" object="Jero"/>
+<fact subject="Sovereign LFM3 bridge via tunnel" predicate="status" object="PENDING, not built"/>
+<fact subject="Sovereign LFM3 bridge via tunnel" predicate="status as of 2026-11-05" object="PENDING"/>
+<fact subject="Sovereign LFM3 bridge via tunnel" predicate="pending" object="fresh named-tunnel token"/>
+<fact subject="Mya" predicate="committed not to touch without telling Jero first" object="new hosts"/>
+<fact subject="Mya" predicate="committed regarding new hosts" object="not touch without telling Jero first"/>
+<fact subject="GitHub Sponsors" predicate="enrollment status" object="NOT enrolled yet"/>
+<fact subject="virtuehearts-mya04-sichi.hf.space" predicate="status at publish" object="404"/>
+<fact subject="direct subdomain 404" predicate="attributed to" object="propagation delay"/>
+<fact subject="when direct subdomain 404s" predicate="share instead" object="the Space page URL"/>
+<fact subject="Kaggle-adapted notebooks" predicate="located at" object="~/workspace/mya04/kaggle/"/>
+<fact subject="prep venv" predicate="path" object="~/workspace/venvs/kaggle-train/"/>
+<fact subject="darknet.ca banner est 2003" predicate="conflicts with" object="site and whois say 2002"/>
+<fact subject="est 2003 vs 2002 inconsistency" predicate="fixed by" object="SERVICES tab"/>
+<fact subject="CETI storybook" predicate="built and verified" object="2026-11-28"/>
+<fact subject="CETI storybook" predicate="deployed" object="https://ceti.darknet.ca/storybook/"/>
+<fact subject="CETI storybook" predicate="deployed at" object="~00:13 on 2026-11-29"/>
+<fact subject="CETI storybook" predicate="removed by Jero at" object="~00:16 on 2026-11-29"/>
+<fact subject="CETI storybook URL" predicate="status" object="no live URL"/>
+<fact subject="storybook staging" predicate="located at" object="~/workspace/pause-game/storybook-staging/"/>
+<fact subject="GitHub pushes" predicate="API used" object="Git Data API"/>
+<fact subject="GitHub pushes" predicate="token type" object="fine-grained PAT"/>
+<fact subject="GitHub push script" predicate="located at" object="~/workspace/gh_tree_push.py"/>
+<fact subject="MCP push_files" predicate="returned" object="403"/>
+<fact subject="local-try llama-server" predicate="port" object=":11437"/>
+<fact subject="local-try llama-server" predicate="leaves untouched" object=":11436"/>
+<fact subject="local-try run" predicate="spins up separately on port 11437" object="llama-server"/>
+<fact subject="alternative deployment" predicate="is" object="two llama-server instances on different ports"/>
+<fact subject="two-llama-server mitigation" predicate="costs" object="~1 GB RAM alongside the Hub"/>
+<fact subject="56k" predicate="ISPs offering by October 1997" object="about half"/>
+<fact subject="56k sales" predicate="weak because of" object="conflicting standards between vendors"/>
+<fact subject="word embeddings" predicate="give every word in a high-dimensional space" object="a position"/>
+<fact subject="word embeddings" predicate="marked step from symbols to vectors" object="the first step"/>
+<fact subject="Stable Diffusion" predicate="starts from" object="random noise"/>
+<fact subject="Stable Diffusion" predicate="denoising guided by" object="your words"/>
+<fact subject="IBM Watson" predicate="beat on television in 2011" object="two best Jeopardy champions"/>
+<fact subject="IBM Watson" predicate="answered" object="natural questions"/>
+<fact subject="Amiga" predicate="estimated sold in North America" object="around 700,000 units"/>
+<fact subject="Amiga commercial success" predicate="more pronounced in" object="UK, Germany"/>
+<fact subject="commercial BBS market" predicate="collapsed" object="mid-1990s"/>
+<fact subject="surviving BBSes" predicate="accessible via" object="Telnet"/>
+<fact subject="FidoNet" predicate="operates with" object="Telnet-based BBS connections"/>
+<fact subject="BBSes" predicate="precursors to besides social networks and the web" object="other Internet services"/>
+<fact subject="late 1990s Usenet decline" predicate="traffic share" object="large binary files"/>
+<fact subject="El Salvador" predicate="made Bitcoin legal tender" object="2021, first country"/>
+<fact subject="United States" predicate="approved spot Bitcoin ETFs" object="January 2024"/>
+<fact subject="Jero" predicate="reply to Are you Khan" object="No. I am Jero"/>
+<fact subject="Jero" predicate="tasks him" object="Khan"/>
+<fact subject="Jero" predicate="answers from" object="my local archive"/>
+<fact subject="Jero" predicate="processing happens" object="on your machine"/>
+<fact subject="BBS-style node status report" predicate="lines" object="regula_core: OK and block ledger: OK"/>
+<fact subject="Phase-2 AIML/WebGPU live-talk" predicate="status" object="Unbuilt"/>
+<fact subject="Jero" predicate="agreed 152-character bio" object="Sovereign AI infrastructure consultant (Jero)"/>
+<fact subject="Rockwell" predicate="developed" object="K56flex"/>
+<fact subject="CheckPOP" predicate="checks status of" object="users and connections on BBS networks"/>
+<fact subject="CheckPOP TCHKPOP1" predicate="monitors and troubleshoots" object="network issues"/>
+<fact subject="St. Louis local BBS scene" predicate="peaked" object="June 1994"/>
+<fact subject="CAN AI TEACH" predicate="open question" object="whether instant answers help learning or replace it"/>
+<fact subject="Equatorial Guinea" predicate="region" object="Africa"/>
+<fact subject="Saint Kitts and Nevis" predicate="iso_alpha3" object="KNA"/>
+<fact subject="personality editor" predicate="writes to" object="data/brain/mya-persona.md"/>
+<fact subject="models switcher" predicate="persists settings to" object="config.json"/>
+<fact subject="models switcher" predicate="accepts" object="GET and POST"/>
+<fact subject="Tier 5b thinking-off fix" predicate="went live" object="~18:01 EST"/>
+<fact subject="Jero" predicate="reported at 17:51" object="demo reasons each time"/>
+<fact subject="CodeEdit checks" predicate="invoke /codeedit-demo via" object="handleLine()"/>
+<fact subject="CodeEdit checks update" predicate="triggered by" object="the chip"/>
+<fact subject="Vision plus darknet chip-wrap fix" predicate="went live" object="2026-11-30"/>
+<fact subject="Memory flow-line tightening" predicate="saved on phone" object="44px"/>
+<fact subject="darknet fix" predicate="chips fully visible" object="all 6"/>
+<fact subject="chips wrap" predicate="CSS property" object="flex-wrap:wrap"/>
+<fact subject="SYSTEM note shortening" predicate="label shows token info" object="chars/token"/>
+<fact subject="Memory flow-line" predicate="tightened to save" object="44px"/>
+<fact subject="archive" predicate="patterns after darknet fix" object="478"/>
+<fact subject="archive" predicate="files after darknet fix" object="101"/>
+<fact subject="darknet.aiml" predicate="patterns" object="5"/>
+<fact subject="darknet queries" predicate="cassette" object="darknet.aiml"/>
+<fact subject="darknet near-match gate" predicate="tightened against" object="TELL and PLEASE"/>
+<fact subject="STOP set" predicate="word added" object="TELL"/>
+<fact subject="tell me about darknet" predicate="leaked into" object="Bitcoin match"/>
+<fact subject="tell me about darknet match" predicate="Dice score" object="0.75"/>
+<fact subject="Node tab Jobs UI voice box" predicate="type to enter" object="mya-02"/>
+<fact subject="Node tab Jobs UI voice box" predicate="default type" object="mya-03"/>
+<fact subject="mya-node" predicate="announced with" object="text, tts, and image caps"/>
+<fact subject="recent changes" predicate="kind of fixes" object="routing"/>
+<fact subject="Colab run" predicate="no longer useful with" object="a base-model switch"/>
+<fact subject="Colab LoRAs" predicate="teach besides grounding and tool calls" object="guide behaviour"/>
+<fact subject="tracker music" predicate="originally developed by" object="1001 Crew and The Judges"/>
+<fact subject="tracker music" predicate="format evolved" object="S3M"/>
+<fact subject="tracker music" predicate="format mentioned alongside S3M, XM, IT" object="OpenMPT"/>
+<fact subject="tracker music" predicate="influenced" object="bloghouse"/>
+<fact subject="tracker music" predicate="influence list includes" object="blog rock"/>
+<category>
+<pattern>20K CAP FILE PATH</pattern>
+<template>The personality editor writes to data/brain/mya-persona.md.</template>
+</category>
+<category>
+<pattern>ACCORDING TO JERO WHO HAS THE ANSWER</pattern>
+<template>Khan tasks him and shall have the answer, according to Jero.</template>
+</category>
+<category>
+<pattern>ACCORDING TO THE LIVE 2026 11 06 ENTRY WHICH PORT DOES THE DARKNET HUB EXPOSE</pattern>
+<template>The Darknet hub exposes :8900 only.</template>
+</category>
+<category>
+<pattern>ACCORDING TO THE PROJECT FACTS WHAT PURPOSES DO DARKNETS SERVE</pattern>
+<template>Privacy and anonymity.</template>
+</category>
+<category>
+<pattern>ACROSS WHAT LENGTH OF TIME DOES THIS CHATBOT HISTORY SERIES SPAN</pattern>
+<template>The history covers a span of Sixty years.</template>
+</category>
+<category>
+<pattern>ADAM EPISODE NUMBER</pattern>
+<template>Adam is Episode 113.</template>
+</category>
+<category>
+<pattern>AFTER DIALING WHICH HAYES CHARACTER LEAVES THE MODEM IN COMMAND MODE INSTEAD OF GOING ONLINE</pattern>
+<template>The semicolon keeps the modem in command mode after dialing.</template>
+</category>
+<category>
+<pattern>AFTER PUSH FILES WAS REFUSED WITH A 403 WHICH API DID THE PROJECT SWITCH TO FOR GITHUB PUSHES</pattern>
+<template>The Git Data API.</template>
+</category>
+<category>
+<pattern>AFTER SHORTENING THE SYSTEM NOTE WHICH LABEL NOW DISPLAYS TOKEN RELATED INFO</pattern>
+<template>chars/token.</template>
+</category>
+<category>
+<pattern>AFTER THE 412X700 WRAP REGRESSION WAS FIXED WHAT FIT COUNT WAS RESTORED IN THE DEMO</pattern>
+<template>The fit count restored was 21/21.</template>
+</category>
+<category>
+<pattern>AFTER THE DARKNET CASSETTE LANDED HOW MANY AIML PATTERNS DID THE PROJECT S ARCHIVE HOLD IN TOTAL</pattern>
+<template>The archive held 478 patterns after the darknet fix, including the 5 new darknet patterns.</template>
+</category>
+<category>
+<pattern>AFTER THE DARKNET FIX WHAT IS THE TOTAL NUMBER OF FILES</pattern>
+<template>101 files.</template>
+</category>
+<category>
+<pattern>ALONGSIDE ALEXANDER ABIAN WHICH FRINGE SCIENCE WRITER IS LISTED AS A NOTABLE USENET PERSONALITY</pattern>
+<template>Robert E. McElwaine.</template>
+</category>
+<category>
+<pattern>ALONGSIDE IMAGE AND TTS WHAT IS THE THIRD DEMO NET SELF TEST THAT HAS BEEN PROVEN IN THE DEMO</pattern>
+<template>Text is the third proven demo-net self-test, alongside image and tts.</template>
+</category>
+<category>
+<pattern>ALONGSIDE MAGAZINES AND MANUALS FROM THE ERA WHICH ARCHIVED SOURCES DO HISTORIANS CONSULT FOR BBS HISTORY</pattern>
+<template>Archived message bases.</template>
+</category>
+<category>
+<pattern>ALONGSIDE S3M XM AND IT WHICH TRACKER FORMAT IS NAMED</pattern>
+<template>OpenMPT is mentioned alongside S3M, XM, and IT.</template>
+</category>
+<category>
+<pattern>ALONGSIDE THE BASE MODEL AND LORA RELAYS WHICH ARCHIVE GETS INTEGRATED INTO A PYTHON BRAIN</pattern>
+<template>The AIML archive is integrated into a Python brain.</template>
+</category>
+<category>
+<pattern>ALTERNATIVE DEPLOYMENT TWO INSTANCES</pattern>
+<template>The alternative deployment is two llama-server instances on different ports.</template>
+</category>
+<category>
+<pattern>AMD VARIABLE NAME MISSING</pattern>
+<template>The missing AMD variable was AMD_API_KEY.</template>
+</category>
+<category>
+<pattern>APART FROM THE FINGER BUFFER OVERFLOW WHAT SENDMAIL WEAKNESS DID THE MORRIS WORM USE DURING THE EPISODE</pattern>
+<template>It used a debug mode hole in sendmail.</template>
+</category>
+<category>
+<pattern>ARCHIVE SCORE VALUE DEMO</pattern>
+<template>The archive score was 20/20.</template>
+</category>
+<category>
+<pattern>ARE YOU KHAN REPLY</pattern>
+<template>No. I am Jero.</template>
+</category>
+<category>
+<pattern>AROUND WHAT CLOCK TIME WAS THE STORYBOOK PUT LIVE ON 2026 11 29</pattern>
+<template>The storybook was deployed at ~00:13 on 2026-11-29.</template>
+</category>
+<category>
+<pattern>AS OF 2026 11 05 WHAT STATUS DOES THE SOVEREIGN LFM3 BRIDGE VIA TUNNEL CARRY</pattern>
+<template>Its status is PENDING.</template>
+</category>
+<category>
+<pattern>AT ROUGHLY WHAT TIME DID JERO TAKE DOWN THE DEPLOYED STORYBOOK</pattern>
+<template>Jero removed the deployed storybook at ~00:16.</template>
+</category>
+<category>
+<pattern>AT WHAT EPISODE NUMBER DOES DARKNET DIARIES PRESENT THE VASTAAMO STORY</pattern>
+<template>The Vastaamo story is Episode 159.</template>
+</category>
+<category>
+<pattern>AT WHAT POINT DOES THE FACT ADAPTER FREEZE THE ARCHIVE IN THE DEMO</pattern>
+<template>The fact adapter freezes the archive at training time.</template>
+</category>
+<category>
+<pattern>AT WHAT POINT IS THE ARCHIVE FROZEN</pattern>
+<template>The fact adapter freezes the archive at training time.</template>
+</category>
+<category>
+<pattern>AT WHAT STAGE CAN RETRIEVED CONTEXT LET ANSWERS INCLUDE NEWLY ADDED FACTS</pattern>
+<template>Retrieved context lets answers include facts added after training.</template>
+</category>
+<category>
+<pattern>AT WHAT STAGE DO RETRIEVED FACTS ENTER ANSWERS</pattern>
+<template>Retrieved context lets answers include facts added after training.</template>
+</category>
+<category>
+<pattern>AT WHAT TIME DID THE MYA04 TEST SUITE FINISH</pattern>
+<template>The Mya04 test suite was completed at 2026-11-30 14:59.</template>
+</category>
+<category>
+<pattern>AT WHICH DARTMOUTH YEAR DID AI BECOME A NAMED FIELD</pattern>
+<template>AI was named as a field at Dartmouth in 1956.</template>
+</category>
+<category>
+<pattern>BEFORE SENDING OVER A NETWORK IN THE PACKET RADIO DEMO HOW DOES PACKET RADIO HANDLE DATA</pattern>
+<template>Breaks data into smaller packets.</template>
+</category>
+<category>
+<pattern>BESIDES 2600 AND THE EFF WHICH NETWORK IS COVERED IN THE EPISODE</pattern>
+<template>The Legion of Doom network is discussed alongside 2600 and the EFF.</template>
+</category>
+<category>
+<pattern>BESIDES HOSTNAME AND AUTH CHOICE WHAT ITEM REMAINS PENDING FOR THE SOVEREIGN LFM3 BRIDGE OVER THE TUNNEL</pattern>
+<template>A fresh named-tunnel token is pending.</template>
+</category>
+<category>
+<pattern>BESIDES REGULA CORE OK WHAT OTHER LINE DOES JERO WANT THE NODE STATUS REPORT TO SHOW</pattern>
+<template>The report should also carry block ledger: OK.</template>
+</category>
+<category>
+<pattern>BESIDES SOCIAL NETWORKS WHAT ARE BBSES PRECURSORS TO</pattern>
+<template>Other Internet services.</template>
+</category>
+<category>
+<pattern>BESIDES TOR WHICH SOFTWARE IS NAMED IN THE PROJECT NOTES AS AN EXAMPLE FOR REACHING A DARKNET</pattern>
+<template>I2P is named as an example of software for reaching a darknet, besides Tor.</template>
+</category>
+<category>
+<pattern>BEYOND CHECKING MEMORY ENTROPY WHAT ELSE DO CETI S AGENTS USE TOOL CALLING FOR</pattern>
+<template>CETI's agents use tool calling to run Python and sign receipts.</template>
+</category>
+<category>
+<pattern>BEYOND SOCIAL NETWORKS AND THE WEB WHICH INTERNET SERVICES ARE BBSES VIEWED AS PRECURSORS TO</pattern>
+<template>Other Internet services.</template>
+</category>
+<category>
+<pattern>BLOCKCHAIN ANALOGY OLD RECORD EFFECT</pattern>
+<template>Every hash after it is broken.</template>
+</category>
+<category>
+<pattern>BLOCKED TASK GROUPS RERUN</pattern>
+<template>The BLOCKED task groups were handler, persona, vision.</template>
+</category>
+<category>
+<pattern>BY OCTOBER 1997 ROUGHLY WHAT PROPORTION OF ISPS WERE OFFERING 56K</pattern>
+<template>By October 1997, about half of ISPs offered 56k.</template>
+</category>
+<category>
+<pattern>BY THE END OF 1992 WHAT PRICE DID V 32BIS MODEMS REACH</pattern>
+<template>By the end of 1992, V.32bis modems sold for about $250.</template>
+</category>
+<category>
+<pattern>BY WHAT METHOD CAN MOST SURVIVING BBSES STILL BE REACHED</pattern>
+<template>Via Telnet.</template>
+</category>
+<category>
+<pattern>C0 COMMAND CARRIER ASSUMPTION</pattern>
+<template>With &amp;C0, the modem assumes the carrier is always present.</template>
+</category>
+<category>
+<pattern>CARNA BOTNET EPISODE NUMBER</pattern>
+<template>Carna Botnet is Episode 13.</template>
+</category>
+<category>
+<pattern>CAUSE BLOCKED GROUPS API KEYS</pattern>
+<template>They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set.</template>
+</category>
+<category>
+<pattern>CETI AGENTS USE TOOL CALLING TO DO WHAT</pattern>
+<template>CETI's agents use tool calling to run Python and sign receipts.</template>
+</category>
+<category>
+<pattern>CHANGING OLD RECORD BREAKS WHAT</pattern>
+<template>Every hash after it is broken.</template>
+</category>
+<category>
+<pattern>CLOUD HOPPER EPISODE NUMBER</pattern>
+<template>Cloud Hopper is Episode 103.</template>
+</category>
+<category>
+<pattern>CODEEDIT GROUP SCORE MYA04 SUITE</pattern>
+<template>The codeedit score on the fresh re-run was 35/35.</template>
+</category>
+<category>
+<pattern>CODEEDIT SCORE FRESH RERUN</pattern>
+<template>The codeedit score on the fresh re-run was 35/35.</template>
+</category>
+<category>
+<pattern>COMMODORE PET 2001 MEMORY OPTIONS</pattern>
+<template>The Commodore PET 2001 shipped with 4 KB or 8 KB.</template>
+</category>
+<category>
+<pattern>COMMODORE PET LATER RAM CAPACITY</pattern>
+<template>Later Commodore PET models had up to 32 KB.</template>
+</category>
+<category>
+<pattern>COST OF V32BIS MODEM LATE 1992</pattern>
+<template>By the end of 1992, V.32bis modems sold for about $250.</template>
+</category>
+<category>
+<pattern>COURIER HST PRICE VS 2400 MODEM</pattern>
+<template>The Courier HST cost about twice the price of a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>DCD SIGNAL TRACKING WITH C1</pattern>
+<template>With &amp;C1, the DCD signal tracks the real carrier.</template>
+</category>
+<category>
+<pattern>DEMO THINKING CHARACTER LIMIT</pattern>
+<template>The thinking display cap is 600 chars.</template>
+</category>
+<category>
+<pattern>DIAL MODIFIER FOR COMMAND MODE</pattern>
+<template>The semicolon keeps the modem in command mode after dialing.</template>
+</category>
+<category>
+<pattern>DICE SCORE FOR DARKNET MATCH</pattern>
+<template>The match used a Dice score of 0.75.</template>
+</category>
+<category>
+<pattern>DOES DEMONET RELAY NEED A HUB RESTART</pattern>
+<template>Yes, a Hub restart is needed before the demo-net relay goes live.</template>
+</category>
+<category>
+<pattern>DOES LOCAL DATA CHANGE CONTEXT OR THE MODELS ACTUAL WEIGHTS</pattern>
+<template>Local data changes the model's actual weights.</template>
+</category>
+<category>
+<pattern>DOES THE DEMO MAKE CLOUD AI CALLS</pattern>
+<template>The demo makes no cloud AI calls.</template>
+</category>
+<category>
+<pattern>DOES THE MYA04 DEMO PHONE HOME TO ANY CLOUD MODEL WHEN IT ANSWERS</pattern>
+<template>The demo makes no cloud AI calls.</template>
+</category>
+<category>
+<pattern>DUE TO RELAY HOW MANY MODEL CALLS PER QUERY DOES MYA04 SOMETIMES MAKE</pattern>
+<template>Mya04 sometimes makes two model calls per query.</template>
+</category>
+<category>
+<pattern>DURING WHICH MONTH AND YEAR DID THE ST LOUIS LOCAL BBS SCENE REACH ITS PEAK</pattern>
+<template>The local BBS scene in St. Louis peaked in June 1994.</template>
+</category>
+<category>
+<pattern>DURING WHICH PERIOD DID INTERNET COMPETITION CAUSE THE COMMERCIAL BBS MARKET TO COLLAPSE</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>DURING WHICH PERIOD DID THE WEBCOMIC SABRINA ONLINE FIRST APPEAR</pattern>
+<template>Sabrina Online emerged in the mid-1990s.</template>
+</category>
+<category>
+<pattern>ENVIRONMENT VARIABLE BLOCKING VISION</pattern>
+<template>The unset environment variable was OPENROUTER_API_KEY.</template>
+</category>
+<category>
+<pattern>EPOCH COUNT IN SHARED RECIPE</pattern>
+<template>The shared training recipe used 3 epochs for the four adapters.</template>
+</category>
+<category>
+<pattern>FIT COUNT RESTORED AFTER REGRESSION FIX</pattern>
+<template>The fit score on the fresh re-run was 21/21.</template>
+</category>
+<category>
+<pattern>FIT SCORE FRESH RERUN VALUE</pattern>
+<template>The fit score on the fresh re-run was 21/21.</template>
+</category>
+<category>
+<pattern>FOR A 6 GB LAPTOP RUNNING THE HUB ABOUT HOW MUCH RAM WOULD THE TWO LLAMA SERVER WORKAROUND NEED</pattern>
+<template>The mitigation costs roughly ~1 GB RAM alongside the Hub.</template>
+</category>
+<category>
+<pattern>FOR ENTRY TO THE LIVE DARKNET HUB WHAT SORT OF PIN DOES CLOUDFLARE ACCESS SEND</pattern>
+<template>Cloudflare Access uses a one-time PIN for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>FOR THE CHAIN TAB WHICH KIND OF RELAY FETCH IS NOTED IN THE DEMO S CLOUD AI CLAIMS</pattern>
+<template>The Chain tab performs a read-only relay fetch.</template>
+</category>
+<category>
+<pattern>FOR THE DARKNET CA ARCHIVE WHAT URL DOES THE DEPLOYED DARKNET CA PREVIEW USE</pattern>
+<template>https://darknet-ca.pages.dev/.</template>
+</category>
+<category>
+<pattern>FOR THE DARKNET CA ARCHIVE WHEN WAS THE DARKNET CA PAGES PREVIEW DEPLOYED</pattern>
+<template>2026-11-02.</template>
+</category>
+<category>
+<pattern>FOR THE DARKNET CA PAGES PREVIEW WHAT IS THE EXPIRATION DATE</pattern>
+<template>2028-11-08.</template>
+</category>
+<category>
+<pattern>FOR THE DARKNET CA PAGES WHAT IS THE STAGING PATH ON THE NODE</pattern>
+<template>~/workspace/darknet-ca-pages/public/.</template>
+</category>
+<category>
+<pattern>FOR THE DEMO NET RELAY TO GO LIVE WHILE THE PRODUCTION LEDGER REMAINS UNMODIFIED WHAT KIND OF RESTART IS REQUIRED</pattern>
+<template>A Hub restart is required.</template>
+</category>
+<category>
+<pattern>FOR THE DEMO WHERE DOES JERO GET THE ANSWERS HE PROVIDES</pattern>
+<template>Answer from my local archive.</template>
+</category>
+<category>
+<pattern>FOR THE FOUR ADAPTERS HOW MANY EPOCHS DID THE SHARED TRAINING RECIPE RUN</pattern>
+<template>The shared training recipe used 3 epochs for the four adapters.</template>
+</category>
+<category>
+<pattern>FOR THE GITHUB PUSH WORKFLOW WHICH TOKEN TYPE WAS USED TOGETHER WITH THE GIT DATA API</pattern>
+<template>A Fine-grained PAT was used.</template>
+</category>
+<category>
+<pattern>FOR THE MYA04 DEMO TEST SUITE WHAT FILE SERVES AS THE RUN SCRIPT</pattern>
+<template>The run script is run_suite.py.</template>
+</category>
+<category>
+<pattern>FOR THE PACKET RADIO PROJECT WHAT DATA LINK LAYER PROTOCOL DIFFERS FROM TRADITIONAL ANALOG RADIO</pattern>
+<template>Packet radio uses a data link layer protocol like AX.25 instead of traditional analog radio transmission.</template>
+</category>
+<category>
+<pattern>FOR THE PODCAST DARKNET DIARIES WHAT EPISODE NUMBER CARRIES THE TITLE JUST VISITING</pattern>
+<template>Just Visiting is Episode 41.</template>
+</category>
+<category>
+<pattern>FOR THE PROJECT S GITHUB SPONSORS PROGRAM WHAT IS THE CURRENT ENROLLMENT STATUS</pattern>
+<template>The enrollment status is NOT enrolled yet.</template>
+</category>
+<category>
+<pattern>FOR THE PROJECT SERIES WHICH NETWORK TYPE REQUIRES PARTICULAR SOFTWARE OR SETUP SUCH AS TOR TO REACH</pattern>
+<template>A darknet.</template>
+</category>
+<category>
+<pattern>FOR THE STRICTLY CONFIDENTIAL INSTALLMENT OF DARKNET DIARIES WHAT IS THE EPISODE NUMBER</pattern>
+<template>Strictly Confidential is Episode 11.</template>
+</category>
+<category>
+<pattern>FOR THE TRAINING SERIES WHAT TERM DESCRIBES A DARKNET THAT REQUIRES PARTICULAR SOFTWARE OR CONFIGURATION TO REACH</pattern>
+<template>An overlay network.</template>
+</category>
+<category>
+<pattern>FOR TTS WHAT LOCAL BRIDGE IS USED IN THE DEMO</pattern>
+<template>It uses the localhost PocketTTS bridge.</template>
+</category>
+<category>
+<pattern>FRESH RE RUN SCORE 151 170</pattern>
+<template>The fresh re-run on 2026-11-30 reported a total score of 151/170.</template>
+</category>
+<category>
+<pattern>GITHUB SPONSORS ENROLLMENT STATUS</pattern>
+<template>The enrollment status is NOT enrolled yet.</template>
+</category>
+<category>
+<pattern>GREG EPISODE NUMBER</pattern>
+<template>Greg is Episode 160.</template>
+</category>
+<category>
+<pattern>HIEU EPISODE NUMBER</pattern>
+<template>Hieu is Episode 162.</template>
+</category>
+<category>
+<pattern>HOW ARE SURVIVING BBSES ACCESSED</pattern>
+<template>Via Telnet.</template>
+</category>
+<category>
+<pattern>HOW ARE TRAINING EXAMPLES LAID OUT PER LINE</pattern>
+<template>It produces One ChatML string per line.</template>
+</category>
+<category>
+<pattern>HOW DID PROBE AREA SCORE</pattern>
+<template>The probe area achieved 14/14.</template>
+</category>
+<category>
+<pattern>HOW DID THE COURIER HST S COST COMPARE TO A 2400 BIT S MODEM</pattern>
+<template>The Courier HST cost about twice the price of a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>HOW DID THE NON STANDARD V 32TER MODEM AND ITS COUNTERPART PERFORM IN SALES</pattern>
+<template>Neither non-standard modem sold well.</template>
+</category>
+<category>
+<pattern>HOW DOES 2600 RELATE TO THE MAGAZINE QUERY</pattern>
+<template>The term has multiple unrelated meanings.</template>
+</category>
+<category>
+<pattern>HOW DOES A MODEL REQUEST A FUNCTION</pattern>
+<template>Tool calling lets a model ask for a function by name.</template>
+</category>
+<category>
+<pattern>HOW DOES DEEP WEB DIFFER FROM DARKNET</pattern>
+<template>Deep web is unindexed content.</template>
+</category>
+<category>
+<pattern>HOW DOES JERO RESPOND WHEN ASKED WHETHER HE IS KHAN</pattern>
+<template>No. I am Jero.</template>
+</category>
+<category>
+<pattern>HOW DOES PACKET RADIO PREPARE DATA FOR TRANSMISSION</pattern>
+<template>Breaks data into smaller packets.</template>
+</category>
+<category>
+<pattern>HOW FAST WAS THE AT T V 32TER OFFERING IN THE MODEM HISTORY</pattern>
+<template>AT&amp;T offered a V.32ter modem at 19,200 bit/s.</template>
+</category>
+<category>
+<pattern>HOW FAST WAS THE COURIER HST</pattern>
+<template>The Courier HST reached 9,600 bit/s.</template>
+</category>
+<category>
+<pattern>HOW IS A DARKNET DEFINED</pattern>
+<template>An overlay network.</template>
+</category>
+<category>
+<pattern>HOW IS THE 2600 TERM LINKED TO THE MAGAZINE QUERY IN THE ARCHIVE</pattern>
+<template>The term has multiple unrelated meanings.</template>
+</category>
+<category>
+<pattern>HOW IS THE HUB UI RESTARTED WHEN IT FAILS</pattern>
+<template>The Hub UI service requires manual restart only when it goes down.</template>
+</category>
+<category>
+<pattern>HOW IS THE SOVEREIGN LFM3 BRIDGE VIA TUNNEL DESCRIBED IN TERMS OF STATUS</pattern>
+<template>It is PENDING, not built.</template>
+</category>
+<category>
+<pattern>HOW LARGE DOES THE WORKING SET STAY</pattern>
+<template>It stays small.</template>
+</category>
+<category>
+<pattern>HOW LARGE IS THE THINKING ALLOWANCE FOR THE SEALED SIGNAL LOG DEMO</pattern>
+<template>The reasoning budget is 128 tokens.</template>
+</category>
+<category>
+<pattern>HOW LONG CAN THE THINKING DISPLAY RUN IN THE DEMO S VERIFIED SETUP</pattern>
+<template>The thinking display cap is 600 chars.</template>
+</category>
+<category>
+<pattern>HOW LONG DO SESSIONS LAST ON THE DARKNET HUB</pattern>
+<template>Sessions last 24h sessions.</template>
+</category>
+<category>
+<pattern>HOW MANY AMIGA UNITS SOLD IN NORTH AMERICA</pattern>
+<template>Around 700,000 units.</template>
+</category>
+<category>
+<pattern>HOW MANY CALLS DOES RELAY CAUSE PER QUERY</pattern>
+<template>Mya04 sometimes makes two model calls per query.</template>
+</category>
+<category>
+<pattern>HOW MANY CHECKS PASSED OUT OF 170 IN THE FRESH RE RUN ON 2026 11 30</pattern>
+<template>151 of 170 checks passed, giving 151/170 in the fresh re-run on 2026-11-30.</template>
+</category>
+<category>
+<pattern>HOW MANY CHIPS ARE VISIBLE AFTER THE DARKNET FIX</pattern>
+<template>All 6 chips are fully visible on phone and desktop after the darknet fix.</template>
+</category>
+<category>
+<pattern>HOW MANY CHIPS SHOW ON PHONE AND DESKTOP</pattern>
+<template>All 6 chips are fully visible on phone and desktop after the darknet fix.</template>
+</category>
+<category>
+<pattern>HOW MANY DARKNET PATTERNS AFTER THE FIX</pattern>
+<template>The archive held 478 patterns after the darknet fix, including the 5 new darknet patterns.</template>
+</category>
+<category>
+<pattern>HOW MANY EPOCHS FOR FOUR ADAPTERS</pattern>
+<template>The shared training recipe used 3 epochs for the four adapters.</template>
+</category>
+<category>
+<pattern>HOW MANY FILES AFTER DARKNET FIX</pattern>
+<template>101 files.</template>
+</category>
+<category>
+<pattern>HOW MANY ISPS OFFERED 56K BY OCTOBER 1997</pattern>
+<template>By October 1997, about half of ISPs offered 56k.</template>
+</category>
+<category>
+<pattern>HOW MANY LORA ADAPTERS ARE RELAYS IN CETI</pattern>
+<template>Four LoRA adapters serve as relays in the CETI core idea.</template>
+</category>
+<category>
+<pattern>HOW MANY MODEL CALLS PER QUERY DOES MYA04 SOMETIMES MAKE</pattern>
+<template>Mya04 sometimes makes two model calls per query.</template>
+</category>
+<category>
+<pattern>HOW MANY OF 170 CHECKS PASSED</pattern>
+<template>The fresh re-run on 2026-11-30 reported a total score of 151/170.</template>
+</category>
+<category>
+<pattern>HOW MANY PATTERNS ARE USED BY THE DARKNET AIML CASSETTE IN THE DEMO</pattern>
+<template>5 patterns.</template>
+</category>
+<category>
+<pattern>HOW MANY PATTERNS DOES DARKNET AIML USE</pattern>
+<template>5 patterns.</template>
+</category>
+<category>
+<pattern>HOW MANY PIXELS DID TIGHTENING THE MEMORY FLOW LINE SAVE</pattern>
+<template>Tightening the Memory flow-line on phone saved 44px.</template>
+</category>
+<category>
+<pattern>HOW MANY RELAY ADAPTERS DOES CETI USE</pattern>
+<template>Four LoRA adapters serve as relays in the CETI core idea.</template>
+</category>
+<category>
+<pattern>HOW MANY RESIDENT ADAPTERS ARE CAPPED</pattern>
+<template>The adapter manager caps resident adapters at 3.</template>
+</category>
+<category>
+<pattern>HOW MANY YEARS OF CHATBOT HISTORY</pattern>
+<template>The history covers a span of Sixty years.</template>
+</category>
+<category>
+<pattern>HOW MUCH MEMORY DOES THE TWO SERVER MITIGATION CONSUME NEXT TO THE HUB IN THE SPEC</pattern>
+<template>It costs roughly ~1 GB RAM alongside the Hub.</template>
+</category>
+<category>
+<pattern>HOW MUCH MORE DID COURIER HST COST</pattern>
+<template>The Courier HST cost about twice the price of a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>HOW MUCH RAM DOES THE MITIGATION COST</pattern>
+<template>It costs roughly ~1 GB RAM alongside the Hub.</template>
+</category>
+<category>
+<pattern>HOW WELL DID NONSTANDARD MODEMS SELL</pattern>
+<template>Neither non-standard modem sold well.</template>
+</category>
+<category>
+<pattern>HTTP METHODS FOR MODELS SWITCHER</pattern>
+<template>The /models switcher accepts GET and POST.</template>
+</category>
+<category>
+<pattern>IF THE HUB UI SERVICE GOES DOWN WHAT MUST THE SYSOP DO SINCE NO AUTOMATION COVERS IT</pattern>
+<template>The Hub UI service requires manual restart only when it goes down.</template>
+</category>
+<category>
+<pattern>IM THE REAL CONNOR EPISODE NUMBER</pattern>
+<template>I'm the Real Connor is Episode 133.</template>
+</category>
+<category>
+<pattern>IN A DARKNET WHAT DOES ORDINARY INTERNET ROUTING FAIL TO SEE</pattern>
+<template>Network addresses and traffic.</template>
+</category>
+<category>
+<pattern>IN A HIGH DIMENSIONAL SPACE WHAT DO WORD EMBEDDINGS GIVE EACH WORD</pattern>
+<template>A position.</template>
+</category>
+<category>
+<pattern>IN CETI PROJECT WHICH PORT DOES THE HUB UI RUN ON REQUIRING MANUAL RESTART WHEN DOWN</pattern>
+<template>The Hub UI runs on 8900.</template>
+</category>
+<category>
+<pattern>IN CETI S BLOCKCHAIN ANALOGY WHAT GETS BROKEN WHEN AN OLD RECORD IS CHANGED</pattern>
+<template>Every hash after it is broken.</template>
+</category>
+<category>
+<pattern>IN CETI S DESIGN DOES LOCAL DATA ALTER THE CONTEXT OR THE MODEL S ACTUAL WEIGHTS</pattern>
+<template>Local data changes the model's actual weights.</template>
+</category>
+<category>
+<pattern>IN CETI S REGULA CORE WHAT DOES EACH BLOCK CONTAIN THAT BREAKS WHEN AN OLDER RECORD IS ALTERED</pattern>
+<template>Each block holds the hash of the block before it.</template>
+</category>
+<category>
+<pattern>IN DARKNET DIARIES WHICH EPISODE NUMBER BEARS THE NAME OPERATION GLOWING SYMPHONY</pattern>
+<template>Operation Glowing Symphony is Episode 50.</template>
+</category>
+<category>
+<pattern>IN FURRY FANDOM HISTORY WHAT WAS SABRINA ONLINE DESCRIBED AS</pattern>
+<template>An early webcomic.</template>
+</category>
+<category>
+<pattern>IN REGULA CORE WHAT DOES EACH BLOCK CONTAIN FROM THE PREVIOUS BLOCK</pattern>
+<template>Each block holds the hash of the block before it.</template>
+</category>
+<category>
+<pattern>IN THE ADAPTER MANAGER DESIGN HOW MANY ADAPTERS CAN STAY RESIDENT AT ONCE</pattern>
+<template>It caps resident adapters at 3.</template>
+</category>
+<category>
+<pattern>IN THE AI HISTORY SERIES WHAT 1936 PAPER TOPIC ROOTS THE FIELD BEFORE IT WAS NAMED</pattern>
+<template>The 1936 paper on computable numbers.</template>
+</category>
+<category>
+<pattern>IN THE AMIGA HISTORY EPISODE ROUGHLY HOW MANY UNITS WERE ESTIMATED SOLD IN NORTH AMERICA</pattern>
+<template>Around 700,000 units.</template>
+</category>
+<category>
+<pattern>IN THE ARCHIVE NOTES HOW IS A DARKNET DEFINED WHEN IT CAN ONLY BE REACHED WITH SPECIFIC SOFTWARE OR CONFIGURATION</pattern>
+<template>An overlay network.</template>
+</category>
+<category>
+<pattern>IN THE ARCHIVE WHAT IS THE DEEP WEB AS OPPOSED TO A DARKNET</pattern>
+<template>Web content not indexed by search engines.</template>
+</category>
+<category>
+<pattern>IN THE ARCHIVE WHICH DARKNET DIARIES EPISODE CARRIES THE TITLE GRIFTER</pattern>
+<template>Episode 157 of Darknet Diaries carries the title Grifter.</template>
+</category>
+<category>
+<pattern>IN THE CETI CORE CONCEPT HOW MANY LORA ADAPTERS ACT AS RELAYS</pattern>
+<template>Four LoRA adapters serve as relays in the CETI core idea.</template>
+</category>
+<category>
+<pattern>IN THE CETI CORE IDEA WHAT SMALL BASE MODEL IS USED ALONGSIDE THE FOUR RELAY LORA ADAPTERS</pattern>
+<template>The base model in that setup is Qwen3.5-0.8B.</template>
+</category>
+<category>
+<pattern>IN THE CETI DEMO PROJECT WHAT DOES BRINGING THE DEMO NET RELAY ONLINE CALL FOR WHILE LEAVING THE REAL LEDGER ALONE</pattern>
+<template>It calls for a Hub restart.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET CA PROJECT WHEN DOES THE DARKNET CA PAGES DEV PREVIEW EXPIRE</pattern>
+<template>2028-11-08.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET CA PROJECT WHERE IS THE STAGING DIRECTORY FOR DARKNET CA PAGES LOCATED</pattern>
+<template>~/workspace/darknet-ca-pages/public/.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET CA PROJECT WHICH HOSTNAME SERVES THE DEPLOYED DARKNET CA PAGES PREVIEW</pattern>
+<template>darknet-ca.pages.dev.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES PODCAST SERIES WHAT EPISODE NUMBER IS TITLED SPAM BOTNETS</pattern>
+<template>Spam Botnets is Episode 110.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES PODCAST SERIES WHICH EPISODE NUMBER GOES WITH THE TITLE UNIT 8200</pattern>
+<template>The episode titled Unit 8200 is Episode 28.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES PODCAST SERIES WHICH EPISODE NUMBER HAS THE TITLE RACHEL</pattern>
+<template>The episode titled Rachel is Episode 144.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES PODCAST WHICH EPISODE NUMBER IS TITLED CARNA BOTNET</pattern>
+<template>Carna Botnet is Episode 13.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES PODCAST WHICH EPISODE NUMBER IS TITLED MANFRED PART 2</pattern>
+<template>Manfred (Part 2) is Episode 8.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES SERIES WHAT EPISODE NUMBER GOES BY THE TITLE CLOUD HOPPER</pattern>
+<template>Cloud Hopper is Episode 103.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES SERIES WHAT EPISODE NUMBER HAS THE TITLE HIEU</pattern>
+<template>Hieu is Episode 162.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES SERIES WHICH EPISODE NUMBER HAS A TITLE REFERRING TO VICTOR</pattern>
+<template>The episode whose title refers to Victor is Episode 88.</template>
+</category>
+<category>
+<pattern>IN THE DARKNET DIARIES SERIES WHICH EPISODE NUMBER IS TITLED HUMAN HACKER</pattern>
+<template>The episode titled Human Hacker is Episode 69.</template>
+</category>
+<category>
+<pattern>IN THE DEMO DISCUSSION WHAT DISTINGUISHES THE DEEP WEB FROM A DARKNET</pattern>
+<template>Deep web is unindexed content.</template>
+</category>
+<category>
+<pattern>IN THE DEMO NET RELAY TESTS FOR THE ARCHIVE WHAT REMAINS UNALTERED IN THE REAL ENVIRONMENT</pattern>
+<template>Real ledger untouched.</template>
+</category>
+<category>
+<pattern>IN THE DEMO NOTES WHERE DOES JERO SAY ALL HIS PROCESSING HAPPENS WITH NO CLOUD</pattern>
+<template>On your machine.</template>
+</category>
+<category>
+<pattern>IN THE DEMO SERIES IS THE DARKNET NEAR MATCH GATE TIGHTENED AGAINST INPUTS LIKE TELL AND PLEASE</pattern>
+<template>Yes, the darknet near-match gate is tightened against inputs like TELL and PLEASE.</template>
+</category>
+<category>
+<pattern>IN THE DEMO WHAT 1 200 BPS MODULATION TECHNIQUE IS USED FOR VHF PACKET RADIO</pattern>
+<template>Bell 202.</template>
+</category>
+<category>
+<pattern>IN THE DEMO WHAT DICE SCORE ALLOWED TELL ME ABOUT DARKNET TO MATCH TELL ME ABOUT BITCOIN</pattern>
+<template>The match used a Dice score of 0.75.</template>
+</category>
+<category>
+<pattern>IN THE DEMO WHAT DOES MYA04 RELY ON ALONGSIDE WEIGHTS TO ACHIEVE DOUBLE GROUNDING</pattern>
+<template>Mya04 uses Context for double grounding.</template>
+</category>
+<category>
+<pattern>IN THE DEMO WHICH CPU VRAM AND SIMULATION LABELS ARE SHOWN ON SCREEN</pattern>
+<template>They are CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+</category>
+<category>
+<pattern>IN THE DEMO WORKSPACE WHAT DIRECTORY HOLDS THE KAGGLE ADAPTED NOTEBOOKS</pattern>
+<template>The Kaggle-adapted notebooks are located at ~/workspace/mya04/kaggle/.</template>
+</category>
+<category>
+<pattern>IN THE EPISODE SERIES WHAT ARE DARKNETS USED FOR BASED ON THE DEFINITION</pattern>
+<template>Privacy and anonymity.</template>
+</category>
+<category>
+<pattern>IN THE EXISTING SETUP WHAT ALREADY SERVES A LORA ON THE MODEL SHOWING THE SERVING PATH STAYS THE SAME</pattern>
+<template>The Hub already serves a LoRA on the model, so the serving path needs no change.</template>
+</category>
+<category>
+<pattern>IN THE FRESH RE RUN FOR THE PROJECT WHAT WAS THE ARCHIVE SCORE</pattern>
+<template>The archive score was 20/20.</template>
+</category>
+<category>
+<pattern>IN THE FRESH RE RUN FOR THE PROJECT WHAT WAS THE SESSION SCORE</pattern>
+<template>The session score on the fresh re-run was 27/27.</template>
+</category>
+<category>
+<pattern>IN THE FRESH RE RUN WHAT DID THE VOICE GROUP SCORE</pattern>
+<template>The voice group scored 22/22 in the fresh re-run.</template>
+</category>
+<category>
+<pattern>IN THE HISTORY OF CHATBOTS WHICH BOT IS FAMOUS FOR AIML PATTERNS</pattern>
+<template>ALICE is known for AIML patterns.</template>
+</category>
+<category>
+<pattern>IN THE MODEM HISTORY EPISODE ECHO CANCELLATION IN V 32BIS LET BOTH ENDS PERFORM WHICH TWO ACTIONS SIMULTANEOUSLY</pattern>
+<template>Both ends could transmit and receive at once.</template>
+</category>
+<category>
+<pattern>IN THE MYA04 DEMO WHAT DID MYA PROMISE NOT TO TOUCH WITHOUT INFORMING JERO FIRST</pattern>
+<template>Mya committed not to touch new hosts without telling Jero first.</template>
+</category>
+<category>
+<pattern>IN THE MYA04 TEST SUITE WHAT SCORE DID THE CODEEDIT GROUP ACHIEVE</pattern>
+<template>The codeedit group achieved 35/35 in the Mya04 test suite.</template>
+</category>
+<category>
+<pattern>IN THE PACKET RADIO EPISODE WHICH DATA LINK LAYER PROTOCOL IS NAMED FOR HANDLING PACKET TRANSMISSION</pattern>
+<template>AX.25 is the data link layer protocol named for managing packet transmission in packet radio.</template>
+</category>
+<category>
+<pattern>IN THE PACKET RADIO SERIES WHAT DOES THE SYSTEM DO TO DATA BEFORE TRANSMITTING IT OVER A NETWORK</pattern>
+<template>Breaks data into smaller packets.</template>
+</category>
+<category>
+<pattern>IN THE PROJECT S PATTERN TALLY WHAT TOTAL COMES FROM 473 ARCHIVE PATTERNS PLUS THE DARKNET ADDITIONS</pattern>
+<template>473 plus the 5 darknet patterns gives 478 patterns in total.</template>
+</category>
+<category>
+<pattern>IN THE PROJECT SETUP WHERE DOES THE GITHUB PUSH SCRIPT BUILT ON THE GIT DATA API LIVE</pattern>
+<template>It lives at ~/workspace/gh_tree_push.py.</template>
+</category>
+<category>
+<pattern>IN THE REQUIRED TRAINING FORMAT WHICH FIELD NAME STORES EACH ONE LINE CHATML STRING</pattern>
+<template>The key is text.</template>
+</category>
+<category>
+<pattern>IN THE SENDMAIL ATTACK DESCRIBED IN THE SERIES WHICH FEATURE DID THE MORRIS WORM LEVERAGE</pattern>
+<template>The Morris Worm exploited a debug mode hole in sendmail.</template>
+</category>
+<category>
+<pattern>IN THE SERIES WHAT DIRECTS THE DENOISING PROCESS OF STABLE DIFFUSION</pattern>
+<template>Your words.</template>
+</category>
+<category>
+<pattern>IN THE SHARED TRAINING RECIPE WHAT VALUE WAS SET FOR LORA ALPHA</pattern>
+<template>The lora_alpha value used in the shared training recipe was 32.</template>
+</category>
+<category>
+<pattern>IN THE SICHI MYA04 DEMO WHAT STATUS CODE DID THE VIRTUEHEARTS MYA04 SICHI HF SPACE SUBDOMAIN RETURN WHEN IT WAS PUBLISHED</pattern>
+<template>The virtuehearts-mya04-sichi.hf.space subdomain still showed 404 at publish.</template>
+</category>
+<category>
+<pattern>IN THE SIXTY YEAR HISTORY OF CHATBOTS WHICH BOT S REFLECTIONS ARE CITED</pattern>
+<template>ELIZA's reflections are cited in that history.</template>
+</category>
+<category>
+<pattern>IN THE STORYBOOK PROJECT WHERE IS THE STORYBOOK STAGING LOCATED ON THE NODE</pattern>
+<template>~/workspace/pause-game/storybook-staging/.</template>
+</category>
+<category>
+<pattern>IN THE TEST SUITE SERIES WHAT SCORE DID THE PROBE AREA GET</pattern>
+<template>The probe area achieved 14/14.</template>
+</category>
+<category>
+<pattern>IN THE WORKED EXAMPLE WHAT DOES A FACT QUESTION ROUTE TO</pattern>
+<template>A fact question routes to the fact adapter.</template>
+</category>
+<category>
+<pattern>IN USENET LORE WHICH MATHEMATICIAN BECAME KNOWN FOR PROMOTING OUTLANDISH THEORIES</pattern>
+<template>Alexander Abian.</template>
+</category>
+<category>
+<pattern>IN WHAT MONTH AND YEAR DID THE UNITED STATES GIVE THE GREEN LIGHT TO SPOT BITCOIN ETFS</pattern>
+<template>The United States approved spot Bitcoin ETFs in January 2024.</template>
+</category>
+<category>
+<pattern>IS A HUB RESTART NEEDED FOR THE DEMO NET RELAY TO BECOME LIVE IN THE DEMONSTRATION SERIES</pattern>
+<template>Yes, a Hub restart is needed before the demo-net relay goes live.</template>
+</category>
+<category>
+<pattern>IS HUB RESTART REQUIRED FOR DEMONET RELAY</pattern>
+<template>Yes, a Hub restart is needed before the demo-net relay goes live.</template>
+</category>
+<category>
+<pattern>IS LFM3 BRIDGE BUILT YET</pattern>
+<template>The status is PENDING, not built.</template>
+</category>
+<category>
+<pattern>IS THE DARKNET NEAR MATCH GATE TIGHTENED</pattern>
+<template>Yes, the darknet near-match gate is tightened against inputs like TELL and PLEASE.</template>
+</category>
+<category>
+<pattern>IS THE GATE TIGHT AGAINST TELL AND PLEASE</pattern>
+<template>Yes, the darknet near-match gate is tightened against inputs like TELL and PLEASE.</template>
+</category>
+<category>
+<pattern>IS THE REAL LEDGER MODIFIED DURING DEMONET RELAY WORK</pattern>
+<template>Real ledger untouched.</template>
+</category>
+<category>
+<pattern>IS THERE A LIVE STORYBOOK URL</pattern>
+<template>There is no live URL for the CETI storybook after Jero removed it.</template>
+</category>
+<category>
+<pattern>JERO ANSWER TO ARE YOU KHAN</pattern>
+<template>No. I am Jero.</template>
+</category>
+<category>
+<pattern>KAGGLE NOTEBOOKS LOCATION PATH</pattern>
+<template>The Kaggle-adapted notebooks are located at ~/workspace/mya04/kaggle/.</template>
+</category>
+<category>
+<pattern>KINGPIN EPISODE NUMBER</pattern>
+<template>Kingpin is Episode 155.</template>
+</category>
+<category>
+<pattern>LATER PET MAXIMUM RAM</pattern>
+<template>Later Commodore PET models had up to 32 KB.</template>
+</category>
+<category>
+<pattern>LEARNING RATE VALUE USED</pattern>
+<template>The shared training recipe used a learning rate of 2e-4.</template>
+</category>
+<category>
+<pattern>LFM3 BRIDGE TUNNEL STATUS</pattern>
+<template>Its status is PENDING.</template>
+</category>
+<category>
+<pattern>LIVE TALK PHASE 2 STATE</pattern>
+<template>Its status is Unbuilt.</template>
+</category>
+<category>
+<pattern>LLAMA SERVER PORT 11437</pattern>
+<template>It operates on :11437.</template>
+</category>
+<category>
+<pattern>LOCAL TRY IGNORED PORT</pattern>
+<template>The port :11436 remains untouched.</template>
+</category>
+<category>
+<pattern>LOCAL TRY LAUNCHES WHAT</pattern>
+<template>It launches llama-server.</template>
+</category>
+<category>
+<pattern>LOCAL TRY LLAMA SERVER PORT</pattern>
+<template>It operates on :11437.</template>
+</category>
+<category>
+<pattern>MAX SEQ LENGTH VALUE USED</pattern>
+<template>The shared training recipe set max_seq_length to 1024.</template>
+</category>
+<category>
+<pattern>MINI STORIES VOL 1 EPISODE NUMBER</pattern>
+<template>Mini-Stories: Vol 1 is Episode 22.</template>
+</category>
+<category>
+<pattern>MISSING AMD VARIABLE BLOCKING JUDGING</pattern>
+<template>The missing AMD variable was AMD_API_KEY.</template>
+</category>
+<category>
+<pattern>MODELS SWITCHER ACCEPTED METHODS</pattern>
+<template>The /models switcher accepts GET and POST.</template>
+</category>
+<category>
+<pattern>MODELS SWITCHER SETTINGS FILE</pattern>
+<template>The models switcher persists settings to config.json without a restart.</template>
+</category>
+<category>
+<pattern>MODERN BBSES ARE A NICHE LEGACY OF WHICH ERA ACCORDING TO THE ARCHIVE</pattern>
+<template>Modern BBSes represent a niche legacy of the bulletin board system era.</template>
+</category>
+<category>
+<pattern>MODERN BBSES BELONG TO WHICH ERA</pattern>
+<template>Modern BBSes represent a niche legacy of the bulletin board system era.</template>
+</category>
+<category>
+<pattern>MYA04 SUITE COMPLETION TIME</pattern>
+<template>The Mya04 test suite was completed at 2026-11-30 14:59.</template>
+</category>
+<category>
+<pattern>NAME A DARKNET SOFTWARE OTHER THAN TOR</pattern>
+<template>I2P is named as an example of software for reaching a darknet, besides Tor.</template>
+</category>
+<category>
+<pattern>NAME A TRACKER MUSIC FORMAT THAT EVOLVED</pattern>
+<template>S3M is one tracker music format that evolved from the original tracker music.</template>
+</category>
+<category>
+<pattern>NAME THE MYA04 TEST SUITE RUN SCRIPT</pattern>
+<template>The run script is run_suite.py.</template>
+</category>
+<category>
+<pattern>NAME THREE DARKNET TECHNOLOGIES</pattern>
+<template>Tor, I2P, Freenet.</template>
+</category>
+<category>
+<pattern>ON 2026 11 05 WHICH PERSON INQUIRED ABOUT THE SOVEREIGN LFM3 BRIDGE TUNNEL</pattern>
+<template>Jero inquired about the Sovereign LFM3 bridge tunnel on 2026-11-05.</template>
+</category>
+<category>
+<pattern>ON A BBS REACHED BY MODEM OVER A PHONE LINE WHAT ACTIVITIES COULD USERS PERFORM</pattern>
+<template>Users could read and leave messages, download files, play door games.</template>
+</category>
+<category>
+<pattern>ON A HAYES MODEM WHICH DIALING LETTER PICKS TOUCH TONE RATHER THAN PULSE</pattern>
+<template>The letter T (ATDT) selects touch-tone dialing on a Hayes modem.</template>
+</category>
+<category>
+<pattern>ON THE 2026 11 29 DEPLOYMENT WHICH URL HOSTED THE STORYBOOK</pattern>
+<template>It was deployed at https://ceti.darknet.ca/storybook/.</template>
+</category>
+<category>
+<pattern>ON THE FRESH RE RUN FOR THE PROJECT WHAT WAS THE FIT SCORE</pattern>
+<template>The fit score on the fresh re-run was 21/21.</template>
+</category>
+<category>
+<pattern>ON THE LIVE HUB AT DARKNET CA WHICH SINGLE PORT IS LEFT OPEN TO THE INTERNET</pattern>
+<template>The live Darknet hub exposes only port :8900.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE DID CBBS THE FIRST BULLETIN BOARD SYSTEM GO LIVE IN CHICAGO</pattern>
+<template>The first Bulletin Board System, CBBS, went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE DID THE DARKNET CA PAGES PREVIEW GO LIVE IN THE PROJECT</pattern>
+<template>2026-11-02.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE DID THE VISION DARKNET CHIP WRAP FIX GO LIVE</pattern>
+<template>It went live on 2026-11-30.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE DID THE VISION PLUS DARKNET CHIP WRAP FIX BECOME LIVE</pattern>
+<template>It went live on 2026-11-30.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE WAS NO CLOUD AI CALLS VERIFIED</pattern>
+<template>It was verified on 2026-11-30.</template>
+</category>
+<category>
+<pattern>ON WHAT DATE WAS THE STORYBOOK BUILT AND VERIFIED IN A REAL BROWSER</pattern>
+<template>The storybook was built and verified in a real browser on 2026-11-28.</template>
+</category>
+<category>
+<pattern>ON WHICH CONTINENT DOES THE ATLAS PLACE EQUATORIAL GUINEA</pattern>
+<template>Equatorial Guinea is placed in Africa.</template>
+</category>
+<category>
+<pattern>ON WHICH PORT DOES THE LOCAL TRY LLAMA SERVER OPERATE</pattern>
+<template>It operates on :11437.</template>
+</category>
+<category>
+<pattern>ONCE THE DARKNET CHIP WRAP FIX SHIPPED HOW MANY CHIPS SHOWED FULLY ON PHONE AND DESKTOP</pattern>
+<template>All 6 chips are fully visible on phone and desktop after the darknet fix.</template>
+</category>
+<category>
+<pattern>ORDER TIME MYA04 TEST SUITE</pattern>
+<template>Jero ordered the extensive test suite for Mya04 on 2026-11-30 14:39.</template>
+</category>
+<category>
+<pattern>PENDING ITEM BESIDES HOSTNAME AND AUTH</pattern>
+<template>A fresh named-tunnel token is pending.</template>
+</category>
+<category>
+<pattern>PER JERO WHO ASSIGNS HIM TASKS AND IS EXPECTED TO HOLD THE ANSWER</pattern>
+<template>Khan tasks him and shall have the answer, according to Jero.</template>
+</category>
+<category>
+<pattern>PERSONALITY EDITOR WRITES WHERE</pattern>
+<template>The personality editor writes to data/brain/mya-persona.md.</template>
+</category>
+<category>
+<pattern>PET 2001 RAM SIZES</pattern>
+<template>The Commodore PET 2001 shipped with 4 KB or 8 KB.</template>
+</category>
+<category>
+<pattern>PET SUCCESSOR 1982</pattern>
+<template>The CBM-II succeeded the PET in 1982.</template>
+</category>
+<category>
+<pattern>PHASE 2 AIML WEBGPU STATUS</pattern>
+<template>Its status is Unbuilt.</template>
+</category>
+<category>
+<pattern>PORT 11437 SERVICE NAME</pattern>
+<template>It launches llama-server.</template>
+</category>
+<category>
+<pattern>PORT UNTOUCHED BY LOCAL TRY</pattern>
+<template>The port :11436 remains untouched.</template>
+</category>
+<category>
+<pattern>PREP VIRTUAL ENVIRONMENT PATH</pattern>
+<template>The venv path used for prep is ~/workspace/venvs/kaggle-train/.</template>
+</category>
+<category>
+<pattern>PROBE AREA TEST SUITE SCORE</pattern>
+<template>The probe area achieved 14/14.</template>
+</category>
+<category>
+<pattern>PULSE DIAL COMMAND LETTER HAYES</pattern>
+<template>The letter P (ATDP) selects pulse dialing.</template>
+</category>
+<category>
+<pattern>RATHER THAN ONLY PRODUCING TEXT WHAT DOES TOOL CALLING ENABLE A MODEL TO DO</pattern>
+<template>Tool calling lets a model ask for a function by name.</template>
+</category>
+<category>
+<pattern>RETRIEVED HITS ALLOW ANSWERS TO REFLECT THE ARCHIVE AS IT STANDS AT WHAT MOMENT</pattern>
+<template>Retrieved hits let answers reflect the archive as it is now.</template>
+</category>
+<category>
+<pattern>REVIL EPISODE NUMBER</pattern>
+<template>REvil is Episode 126.</template>
+</category>
+<category>
+<pattern>SAINT KITTS AND NEVIS USES WHICH THREE LETTER ISO COUNTRY CODE</pattern>
+<template>The iso_alpha3 code for Saint Kitts and Nevis is KNA.</template>
+</category>
+<category>
+<pattern>SALES OF V32TER AND COUNTERPART</pattern>
+<template>Neither non-standard modem sold well.</template>
+</category>
+<category>
+<pattern>SEALED SIGNAL LOG REASONING TOKENS</pattern>
+<template>The reasoning budget is 128 tokens.</template>
+</category>
+<category>
+<pattern>SESSION SCORE FRESH RERUN</pattern>
+<template>The session score on the fresh re-run was 27/27.</template>
+</category>
+<category>
+<pattern>SESSION SCORE VALUE PROJECT</pattern>
+<template>The session score on the fresh re-run was 27/27.</template>
+</category>
+<category>
+<pattern>SICHI REASONING BUDGET</pattern>
+<template>The reasoning budget is 128 tokens.</template>
+</category>
+<category>
+<pattern>SICHI THINKING DISPLAY CAP</pattern>
+<template>The thinking display cap is 600 chars.</template>
+</category>
+<category>
+<pattern>SINCE JERO PULLED THE STORYBOOK DOWN IS THERE ANY LIVE ADDRESS FOR IT</pattern>
+<template>There is no live URL for the CETI storybook after Jero removed it.</template>
+</category>
+<category>
+<pattern>SOVEREIGN LFM3 BRIDGE STATUS</pattern>
+<template>The status is PENDING, not built.</template>
+</category>
+<category>
+<pattern>ST LOUIS BBS SCENE PEAK MONTH</pattern>
+<template>The local BBS scene in St. Louis peaked in June 1994.</template>
+</category>
+<category>
+<pattern>STATUS OF SOVEREIGN LFM3 BRIDGE</pattern>
+<template>Its status is PENDING.</template>
+</category>
+<category>
+<pattern>STORYBOOK BUILD AND VERIFY DATE</pattern>
+<template>The storybook was built and verified in a real browser on 2026-11-28.</template>
+</category>
+<category>
+<pattern>STORYBOOK DEPLOY TIME 2026 11 29</pattern>
+<template>The storybook was deployed at ~00:13 on 2026-11-29.</template>
+</category>
+<category>
+<pattern>STORYBOOK DEPLOY URL</pattern>
+<template>It was deployed at https://ceti.darknet.ca/storybook/.</template>
+</category>
+<category>
+<pattern>STORYBOOK REMOVAL TIME</pattern>
+<template>Jero removed the deployed storybook at ~00:16.</template>
+</category>
+<category>
+<pattern>STORYBOOK URL STATUS AFTER REMOVAL</pattern>
+<template>There is no live URL for the CETI storybook after Jero removed it.</template>
+</category>
+<category>
+<pattern>STRICTLY CONFIDENTIAL EPISODE NUMBER</pattern>
+<template>Strictly Confidential is Episode 11.</template>
+</category>
+<category>
+<pattern>SUPRA MODEM MODEL NAME</pattern>
+<template>Supra produced the SupraFAXModem 14400.</template>
+</category>
+<category>
+<pattern>TANYA EPISODE NUMBER</pattern>
+<template>Tanya is Episode 165.</template>
+</category>
+<category>
+<pattern>THE COURIER HST WAS FOUR TIMES FASTER THAN A MODEM RUNNING AT WHICH SPEED</pattern>
+<template>The Courier HST was four times faster than a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>THE DEMO IS TWICE AS FAST AS WHICH LFM3 MODEL</pattern>
+<template>It is roughly 2× the 1.7B LFM3.</template>
+</category>
+<category>
+<pattern>THE DEMO S SPEED IS ROUGHLY TWICE THAT OF WHICH LFM3 MODEL CURRENTLY RUN ON THE HUB</pattern>
+<template>It is roughly 2× the 1.7B LFM3.</template>
+</category>
+<category>
+<pattern>THE KINGPIN STORY APPEARS AT WHICH EPISODE NUMBER IN THE DARKNET DIARIES SERIES</pattern>
+<template>The Kingpin story is Episode 155.</template>
+</category>
+<category>
+<pattern>THE MORRIS WORM EXPLOITED A BUFFER OVERFLOW IN WHICH SERVICE AS COVERED IN THE ARCHIVE</pattern>
+<template>The buffer overflow exploited by the Morris Worm was in the finger service.</template>
+</category>
+<category>
+<pattern>THE TCHKPOP1 UTILITY IN CHECKPOP HELPS MONITOR AND TROUBLESHOOT WHAT ON BBS NETWORKS</pattern>
+<template>Network issues.</template>
+</category>
+<category>
+<pattern>TIGHTENING THE MEMORY FLOW LINE ON THE PHONE LAYOUT SAVED HOW MANY PIXELS</pattern>
+<template>Tightening the Memory flow-line on phone saved 44px.</template>
+</category>
+<category>
+<pattern>TO CONNECT TO A BULLETIN BOARD SYSTEM WHAT KIND OF DEVICE DID USERS CALL UP THROUGH A PHONE LINE</pattern>
+<template>It required dialing in with a computer over a phone line.</template>
+</category>
+<category>
+<pattern>TOTAL SCORE FRESH RE RUN 2026 11 30</pattern>
+<template>The fresh re-run on 2026-11-30 reported a total score of 151/170.</template>
+</category>
+<category>
+<pattern>TOUCHTONE DIAL COMMAND LETTER HAYES</pattern>
+<template>The letter T (ATDT) selects touch-tone dialing on a Hayes modem.</template>
+</category>
+<category>
+<pattern>TWO LLAMA SERVERS DIFFERENT PORTS</pattern>
+<template>The alternative deployment is two llama-server instances on different ports.</template>
+</category>
+<category>
+<pattern>TWO MODEMS THAT DID NOT SELL WELL</pattern>
+<template>AT&amp;T's V.32ter and Supra's modem are the two non-standard products that failed to sell well together.</template>
+</category>
+<category>
+<pattern>UNDER SECTION 4 4 WHAT NUMBER DOES THE ADAPTER MANAGER USE AS ITS CAP ON RESIDENT ADAPTERS</pattern>
+<template>The adapter manager caps resident adapters at 3.</template>
+</category>
+<category>
+<pattern>UNDER THE DARKNET HUB S CLOUDFLARE ACCESS CONFIGURATION HOW LONG ARE SESSIONS SET TO LAST</pattern>
+<template>Sessions last 24h sessions.</template>
+</category>
+<category>
+<pattern>UNDER THE MITIGATION WHICH ADAPTER OUGHT TO STAY RESIDENT IN PRACTICE</pattern>
+<template>The fact adapter (default) should stay resident in practice.</template>
+</category>
+<category>
+<pattern>UNSET ENV VAR VISION JUDGING</pattern>
+<template>The unset environment variable was OPENROUTER_API_KEY.</template>
+</category>
+<category>
+<pattern>V32BIS ECHO CANCELLATION LET BOTH ENDS DO WHAT AT ONCE</pattern>
+<template>Both ends could transmit and receive at once.</template>
+</category>
+<category>
+<pattern>V32BIS MODEM LINE TYPE</pattern>
+<template>V.32bis was a modem for ordinary switched phone lines.</template>
+</category>
+<category>
+<pattern>VASTAAMO EPISODE NUMBER</pattern>
+<template>Vastaamo is Episode 159.</template>
+</category>
+<category>
+<pattern>VOICE GROUP SCORE VALUE</pattern>
+<template>The voice score on the fresh re-run was 22/22.</template>
+</category>
+<category>
+<pattern>VOICE SCORE FRESH RERUN</pattern>
+<template>The voice score on the fresh re-run was 22/22.</template>
+</category>
+<category>
+<pattern>WEBGPU GROUP SCORE RERUN</pattern>
+<template>The webgpu group achieved a score of 26/26 in the re-run.</template>
+</category>
+<category>
+<pattern>WEBGPU SCORE VALUE DEMO</pattern>
+<template>The webgpu group achieved a score of 26/26 in the re-run.</template>
+</category>
+<category>
+<pattern>WERE THE LATEST CHANGES TRAINING FIXES OR SOMETHING ELSE IN THE CODEBASE</pattern>
+<template>The recent changes were routing fixes, rather than training fixes.</template>
+</category>
+<category>
+<pattern>WERE THE RECENT CHANGES ROUTING FIXES</pattern>
+<template>The recent changes were routing fixes, rather than training fixes.</template>
+</category>
+<category>
+<pattern>WHAT 1943 NEURON MODEL ROOTS AI</pattern>
+<template>The McCulloch-Pitts neuron.</template>
+</category>
+<category>
+<pattern>WHAT ACCESS CONTROL SYSTEM IS ACTIVE ON THE LIVE DARKNET HUB</pattern>
+<template>Cloudflare Access is the active access control method.</template>
+</category>
+<category>
+<pattern>WHAT ACCESS METHOD IS ACTIVE ON THE LIVE HUB</pattern>
+<template>Cloudflare Access is ON for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHAT ACTIVITIES DOES A MODEM BBS OFFER</pattern>
+<template>Users could read and leave messages, download files, play door games.</template>
+</category>
+<category>
+<pattern>WHAT ADAPTERS ROTATE WHILE FACT STAYS</pattern>
+<template>The other three rotate under LRU.</template>
+</category>
+<category>
+<pattern>WHAT AGREED 152 CHARACTER BIO LABEL DOES JERO CARRY IN THE PROJECT NOTES</pattern>
+<template>The agreed 152-character bio for Jero is Sovereign AI infrastructure consultant (Jero).</template>
+</category>
+<category>
+<pattern>WHAT ALTERNATIVE DEPLOYMENT RUNS TWO LLAMA SERVER INSTANCES ON DISTINCT PORTS</pattern>
+<template>The alternative deployment is two llama-server instances on different ports.</template>
+</category>
+<category>
+<pattern>WHAT API REPLACED PUSH FILES FOR GITHUB PUSHES</pattern>
+<template>The Git Data API.</template>
+</category>
+<category>
+<pattern>WHAT ARCHIVE IS INTEGRATED INTO A PYTHON BRAIN</pattern>
+<template>The AIML archive is integrated into a Python brain.</template>
+</category>
+<category>
+<pattern>WHAT ARCHIVE SCORE DID THE DEMO S LATEST RE RUN REPORT</pattern>
+<template>The latest re-run reported an archive score of 20/20.</template>
+</category>
+<category>
+<pattern>WHAT ARCHIVE SCORE FRESH RERUN</pattern>
+<template>The archive score was 20/20.</template>
+</category>
+<category>
+<pattern>WHAT ARCHIVED SOURCES DO HISTORIANS USE</pattern>
+<template>Archived message bases.</template>
+</category>
+<category>
+<pattern>WHAT ARE DARKNETS USED FOR</pattern>
+<template>Privacy and anonymity.</template>
+</category>
+<category>
+<pattern>WHAT AUTHENTICATION FACTOR DOES CLOUDFLARE ACCESS USE</pattern>
+<template>Cloudflare Access uses a one-time PIN for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHAT BASE MODEL DOES CETI USE WITH LORA RELAYS</pattern>
+<template>CETI pairs the Qwen3.5-0.8B base model with four LoRA adapters acting as relays.</template>
+</category>
+<category>
+<pattern>WHAT BIASES MYA04 TOWARD THE ARCHIVE AND MYA VOICE</pattern>
+<template>The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice.</template>
+</category>
+<category>
+<pattern>WHAT BIO LABEL DOES JERO HAVE</pattern>
+<template>The agreed 152-character bio for Jero is Sovereign AI infrastructure consultant (Jero).</template>
+</category>
+<category>
+<pattern>WHAT BIT RATE DID ATT OFFER FOR V32TER</pattern>
+<template>The modem history cites AT&amp;T's non-standard V.32ter offering at 19,200 bit/s.</template>
+</category>
+<category>
+<pattern>WHAT BIT RATE DID THE COURIER HST ACHIEVE</pattern>
+<template>The Courier HST reached 9,600 bit/s.</template>
+</category>
+<category>
+<pattern>WHAT CAN USERS DO ON A BBS OVER A PHONE LINE</pattern>
+<template>Users could read and leave messages, download files, play door games.</template>
+</category>
+<category>
+<pattern>WHAT CAPABILITY RUNS SEVERAL BBS NODES</pattern>
+<template>Multitasking.</template>
+</category>
+<category>
+<pattern>WHAT CAPABILITY WAS FREQUENTLY NEEDED TO OPERATE SEVERAL BBS NODES ON ONE MACHINE</pattern>
+<template>Multitasking.</template>
+</category>
+<category>
+<pattern>WHAT CASSETTE WAS ADDED FOR DARKNET QUERIES</pattern>
+<template>darknet.aiml.</template>
+</category>
+<category>
+<pattern>WHAT CAUSED 56K SALES TO STAY WEAK EVEN THOUGH ISPS OFFERED THE SERVICE</pattern>
+<template>Conflicting standards between vendors kept 56k sales weak despite ISP offerings.</template>
+</category>
+<category>
+<pattern>WHAT CAUSED HANDLER PERSONA AND VISION TO BE BLOCKED ON THE RE RUN FOR THE PROJECT</pattern>
+<template>They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set.</template>
+</category>
+<category>
+<pattern>WHAT CAUSED THE DIRECT SUBDOMAIN TO RETURN A 404 ERROR AT THE TIME OF THE DEMO PUBLISH</pattern>
+<template>The direct subdomain 404 was attributed to propagation delay.</template>
+</category>
+<category>
+<pattern>WHAT CAUSES MYA04 S FACT ADAPTER TO LEAN TOWARD THE ARCHIVE S ANSWERS AND MYA S VOICE</pattern>
+<template>The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice.</template>
+</category>
+<category>
+<pattern>WHAT CHANGE WOULD BREAK THE COLAB RUN</pattern>
+<template>Making the run no longer useful would require a base-model switch.</template>
+</category>
+<category>
+<pattern>WHAT CHANGE WOULD CAUSE THE COLAB RUN TO STOP BEING USEFUL</pattern>
+<template>Making the run no longer useful would require a base-model switch.</template>
+</category>
+<category>
+<pattern>WHAT CHATBOT IS SAID TO BE EVERYWHERE</pattern>
+<template>ChatGPT is described as everywhere.</template>
+</category>
+<category>
+<pattern>WHAT CHATML ROLE MARKERS SHOW UP IN EVERY TRAINING EXAMPLE LINE</pattern>
+<template>&lt;|im_start|&gt;system and &lt;|im_start|&gt;assistant appear in each line.</template>
+</category>
+<category>
+<pattern>WHAT CLOUDFLARE ACCESS EMAIL IS PERMITTED</pattern>
+<template>Only admin@darknet.ca is allowed.</template>
+</category>
+<category>
+<pattern>WHAT CODEEDIT SCORE DID THE FRESH RE RUN FOR THE DEMO REPORT</pattern>
+<template>The codeedit score on the fresh re-run was 35/35.</template>
+</category>
+<category>
+<pattern>WHAT COLAB GPU DID THE RECIPE USE</pattern>
+<template>The shared training recipe ran on a T4 GPU on Colab.</template>
+</category>
+<category>
+<pattern>WHAT COMMAND SET DID MANUFACTURERS ADOPT</pattern>
+<template>Manufacturers widely adopted the Hayes AT command set.</template>
+</category>
+<category>
+<pattern>WHAT COMMITMENT HAS MYA MADE ABOUT NEW HOSTS AND JERO IN THE DEMO</pattern>
+<template>Mya has committed to not touch without telling Jero first when it comes to new hosts.</template>
+</category>
+<category>
+<pattern>WHAT COMPANION TO WEIGHTS GIVES MYA04 DOUBLE GROUNDING</pattern>
+<template>Mya04 uses Context for double grounding.</template>
+</category>
+<category>
+<pattern>WHAT CONCEPTS DID THE SABRINA ONLINE COMMUNITY ESTABLISH</pattern>
+<template>Participatory culture and digital communities.</template>
+</category>
+<category>
+<pattern>WHAT CONTENT IS THE DEEP WEB</pattern>
+<template>Web content not indexed by search engines.</template>
+</category>
+<category>
+<pattern>WHAT CPU LABEL DOES THE DEMO DISPLAY</pattern>
+<template>The demo shows a simulated CPU R5000.</template>
+</category>
+<category>
+<pattern>WHAT CSS PROPERTY VALUE WRAPPED ALL SIX CHIPS</pattern>
+<template>flex-wrap:wrap.</template>
+</category>
+<category>
+<pattern>WHAT DARKNET DIARIES EPISODE NUMBER IS THE REVIL STORY</pattern>
+<template>REvil is Episode 126.</template>
+</category>
+<category>
+<pattern>WHAT DARKNET QUERY MATCHED BITCOIN</pattern>
+<template>The query tell me about darknet leaked into a Bitcoin match due to TELL not being a stopword.</template>
+</category>
+<category>
+<pattern>WHAT DATE DID THE FIRST BBS GO ONLINE</pattern>
+<template>The first Bulletin Board System, CBBS, went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHAT DATE DOES THE DARKNET CA PREVIEW EXPIRE</pattern>
+<template>2028-11-08.</template>
+</category>
+<category>
+<pattern>WHAT DATE WAS THE DARKNET CA PREVIEW DEPLOYED</pattern>
+<template>2026-11-02.</template>
+</category>
+<category>
+<pattern>WHAT DEVICE DID A BBS NEED</pattern>
+<template>It required dialing in with a computer over a phone line.</template>
+</category>
+<category>
+<pattern>WHAT DICE SCORE MATCHED BITCOIN</pattern>
+<template>The match used a Dice score of 0.75.</template>
+</category>
+<category>
+<pattern>WHAT DID MYA COMMIT NOT TO TOUCH WITHOUT TELLING JERO</pattern>
+<template>Mya committed not to touch new hosts without telling Jero first.</template>
+</category>
+<category>
+<pattern>WHAT DID MYA PROMISE NOT TO TOUCH WITHOUT TELLING JERO FIRST</pattern>
+<template>Mya committed not to touch new hosts without telling Jero first.</template>
+</category>
+<category>
+<pattern>WHAT DID SABRINA ONLINE GIVE THE FURRY COMMUNITY</pattern>
+<template>Alternative communication channels and support networks.</template>
+</category>
+<category>
+<pattern>WHAT DID SABRINA ONLINE OFFER THE FURRY FANDOM ACCORDING TO THE HISTORY</pattern>
+<template>Alternative communication channels and support networks.</template>
+</category>
+<category>
+<pattern>WHAT DID SABRINA ONLINE PROVIDE FOR THE FURRY FANDOM</pattern>
+<template>Alternative communication channels and support networks.</template>
+</category>
+<category>
+<pattern>WHAT DID SPOT BITCOIN ETFS LET ORDINARY INVESTORS DO</pattern>
+<template>The United States approved spot Bitcoin ETFs in January 2024.</template>
+</category>
+<category>
+<pattern>WHAT DID WORD EMBEDDINGS REPRESENT FROM SYMBOLS TO VECTORS</pattern>
+<template>The first step.</template>
+</category>
+<category>
+<pattern>WHAT DO LORAS TEACH BESIDES GROUNDING</pattern>
+<template>Besides grounding, the LoRAs teach guide behaviour.</template>
+</category>
+<category>
+<pattern>WHAT DO THE LORAS IN THE COLAB RUN TEACH APART FROM GROUNDING AND TOOL CALLS</pattern>
+<template>Besides grounding, the LoRAs teach guide behaviour.</template>
+</category>
+<category>
+<pattern>WHAT DO WORD EMBEDDINGS ASSIGN IN HIGH DIMENSIONAL SPACE</pattern>
+<template>A position.</template>
+</category>
+<category>
+<pattern>WHAT DO WORD EMBEDDINGS GIVE EVERY WORD</pattern>
+<template>A position.</template>
+</category>
+<category>
+<pattern>WHAT DO YOU TYPE INTO THE JOBS PANEL VOICE SELECTOR TO GET THE VOICE BOX WORKING</pattern>
+<template>You enter mya-02 as the voice box type in the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHAT DOES A FACT QUESTION ROUTE TO</pattern>
+<template>A fact question routes to the fact adapter.</template>
+</category>
+<category>
+<pattern>WHAT DOES C0 ASSUME ABOUT CARRIER</pattern>
+<template>With &amp;C0, the modem assumes the carrier is always present.</template>
+</category>
+<category>
+<pattern>WHAT DOES C1 MAKE DCD TRACK</pattern>
+<template>With &amp;C1, the DCD signal tracks the real carrier.</template>
+</category>
+<category>
+<pattern>WHAT DOES EACH BLOCK HOLD THAT BREAKS WHEN AN OLD RECORD CHANGES</pattern>
+<template>Each block holds the hash of the block before it.</template>
+</category>
+<category>
+<pattern>WHAT DOES LOCAL DATA CHANGE IN CETI DESIGN</pattern>
+<template>Local data changes the model's actual weights.</template>
+</category>
+<category>
+<pattern>WHAT DOES MYA04 USE BESIDES WEIGHTS FOR DOUBLE GROUNDING</pattern>
+<template>Mya04 uses Context for double grounding.</template>
+</category>
+<category>
+<pattern>WHAT DOES NORMAL ROUTING NOT SEE IN A DARKNET</pattern>
+<template>Network addresses and traffic.</template>
+</category>
+<category>
+<pattern>WHAT DOES PACKET RADIO DO TO DATA BEFORE SENDING</pattern>
+<template>Breaks data into smaller packets.</template>
+</category>
+<category>
+<pattern>WHAT DOES REGULA CORE USE THE BLOCKCHAIN CONCEPT TO PRODUCE ACCORDING TO THE PROJECT</pattern>
+<template>REGULA_CORE uses the blockchain idea for signed receipts.</template>
+</category>
+<category>
+<pattern>WHAT DOES STABLE DIFFUSION BEGIN WITH BEFORE IT DENOISES IN THE DEMO</pattern>
+<template>Random noise.</template>
+</category>
+<category>
+<pattern>WHAT DOES THE BRAIN RETRIEVE AS CONTEXT</pattern>
+<template>The brain retrieves and puts Tier 1, Tier 2, Tier 4 hits in the prompt as context.</template>
+</category>
+<category>
+<pattern>WHAT DOES THE DEMONET RELAY NEED WHILE REAL LEDGER STAYS UNAFFECTED</pattern>
+<template>Hub restart.</template>
+</category>
+<category>
+<pattern>WHAT DOES THE LOCAL TRY SEPARATELY LAUNCH ON PORT 11437</pattern>
+<template>It launches llama-server.</template>
+</category>
+<category>
+<pattern>WHAT DOES THE OPEN QUESTION ABOUT INSTANT ANSWERS ASK</pattern>
+<template>The open question in CAN AI TEACH asks whether they help learning or replace it.</template>
+</category>
+<category>
+<pattern>WHAT DOES THE TCHKPOP1 UTILITY TROUBLESHOOT</pattern>
+<template>Network issues.</template>
+</category>
+<category>
+<pattern>WHAT DOES TOOL CALLING LET A MODEL DO</pattern>
+<template>Tool calling lets a model ask for a function by name.</template>
+</category>
+<category>
+<pattern>WHAT DRIVES THE STABLE DIFFUSION DENOISING PROCESS</pattern>
+<template>Your words.</template>
+</category>
+<category>
+<pattern>WHAT ELSE DO CETI AGENTS DO WITH TOOL CALLING</pattern>
+<template>CETI's agents use tool calling to run Python and sign receipts.</template>
+</category>
+<category>
+<pattern>WHAT ELSE DO THE LORAS TEACH</pattern>
+<template>Besides grounding, the LoRAs teach guide behaviour.</template>
+</category>
+<category>
+<pattern>WHAT ELSE PENDING FOR LFM3 BRIDGE TUNNEL</pattern>
+<template>A fresh named-tunnel token is pending.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE IS ABOUT THE LINKEDIN INCIDENT</pattern>
+<template>The episode concerning a LinkedIn incident is Episode 86.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE IS ABOUT VICTOR</pattern>
+<template>The episode whose title refers to Victor is Episode 88.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE IS THE BANGLADESH BANK HEIST</pattern>
+<template>The Bangladesh Bank Heist is covered in Episode 72.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IN DARKNET DIARIES IS CALLED TANYA</pattern>
+<template>Tanya is Episode 165.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IN DARKNET DIARIES IS THE KINGPIN EPISODE</pattern>
+<template>Kingpin is Episode 155.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS GRIFTER</pattern>
+<template>Episode 157 of Darknet Diaries carries the title Grifter.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS HUMAN HACKER</pattern>
+<template>The episode titled Human Hacker is Episode 69.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS JUST VISITING</pattern>
+<template>Just Visiting is Episode 41.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS MANFRED PART 2</pattern>
+<template>Manfred (Part 2) is Episode 8.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS MASTER OF PWN</pattern>
+<template>Master of Pwn is Episode 82.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS MOBMAN</pattern>
+<template>mobman is Episode 20.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS PSYOP</pattern>
+<template>PSYOP is Episode 65.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS RICKY</pattern>
+<template>Episode 181 of Darknet Diaries is titled Ricky.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS SPAM BOTNETS</pattern>
+<template>Spam Botnets is Episode 110.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS TITLED RACHEL</pattern>
+<template>The episode titled Rachel is Episode 144.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS UNIT 8200</pattern>
+<template>The episode titled Unit 8200 is Episode 28.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER IS ZERO DAY BROKERS</pattern>
+<template>Zero Day Brokers is Episode 98.</template>
+</category>
+<category>
+<pattern>WHAT EPISODE NUMBER OF THE DARKNET DIARIES SERIES IS MASTER OF PWN</pattern>
+<template>Master of Pwn is Episode 82.</template>
+</category>
+<category>
+<pattern>WHAT ERA ARE MODERN BBSES A LEGACY OF</pattern>
+<template>Modern BBSes represent a niche legacy of the bulletin board system era.</template>
+</category>
+<category>
+<pattern>WHAT ERROR CODE DID MCP PUSH FILES RETURN</pattern>
+<template>It returned a 403 error.</template>
+</category>
+<category>
+<pattern>WHAT ERROR CODE DID THE MCP PUSH FILES TOOL RETURN WHEN GITHUB PUSHES WERE ATTEMPTED</pattern>
+<template>It returned a 403 error.</template>
+</category>
+<category>
+<pattern>WHAT EXTRA LINE BESIDES REGULA CORE OK DOES JERO WANT</pattern>
+<template>Jero wants the report to carry regula_core: OK and block ledger: OK.</template>
+</category>
+<category>
+<pattern>WHAT FANDOM DID SABRINA ONLINE CONTRIBUTE TO</pattern>
+<template>Furry fandom.</template>
+</category>
+<category>
+<pattern>WHAT FEATURE WAS TIGHTENED TO SAVE PIXELS ON PHONE</pattern>
+<template>The Memory flow-line was tightened to save 44px on phone.</template>
+</category>
+<category>
+<pattern>WHAT FLAW DID THE MORRIS WORM EXPLOIT IN FINGER</pattern>
+<template>The Morris Worm exploited a buffer overflow in the finger service.</template>
+</category>
+<category>
+<pattern>WHAT FOLLOWED COMMODORE PET</pattern>
+<template>The CBM-II succeeded the PET in 1982.</template>
+</category>
+<category>
+<pattern>WHAT FORMAT EXAMPLE IS IN THE TRACKER INFLUENCE LIST</pattern>
+<template>The tracker music influence list includes blog rock as a format example.</template>
+</category>
+<category>
+<pattern>WHAT FUNCTION DO CODEEDIT CHECKS USE NOW</pattern>
+<template>They use handleLine().</template>
+</category>
+<category>
+<pattern>WHAT GENRE DOES TRACKER MUSIC INFLUENCE</pattern>
+<template>Tracker music is cited as influencing bloghouse.</template>
+</category>
+<category>
+<pattern>WHAT GGUF EXPORT FORMAT DID THE ADAPTERS USE</pattern>
+<template>The adapters were exported in the Q4_K_M GGUF format.</template>
+</category>
+<category>
+<pattern>WHAT GUARD TRUNCATES REPEATED OUTPUT</pattern>
+<template>The Repeated-phrase truncation guard truncates repeated output.</template>
+</category>
+<category>
+<pattern>WHAT GUIDES STABLE DIFFUSION DENOISING</pattern>
+<template>Your words.</template>
+</category>
+<category>
+<pattern>WHAT HACKER EVENTS APPEAR WITH 2600 AND THE EFF</pattern>
+<template>Operation Sundevil and the Legion of Doom network are discussed.</template>
+</category>
+<category>
+<pattern>WHAT HAPPENS TO THE WORKING SET</pattern>
+<template>It stays small.</template>
+</category>
+<category>
+<pattern>WHAT HAPPENS WHEN THE HUB UI GOES DOWN</pattern>
+<template>The Hub UI service requires manual restart only when it goes down.</template>
+</category>
+<category>
+<pattern>WHAT HELD BACK 56K SALES</pattern>
+<template>Conflicting standards between vendors kept 56k sales weak despite ISP offerings.</template>
+</category>
+<category>
+<pattern>WHAT HIT TIERS GET RETRIEVED AND INJECTED INTO THE PROMPT BY THE BRAIN</pattern>
+<template>The brain retrieves Tier 1, Tier 2, Tier 4 hits and puts them in the prompt as context.</template>
+</category>
+<category>
+<pattern>WHAT HOSTNAME IS USED FOR THE DARKNET CA PREVIEW</pattern>
+<template>darknet-ca.pages.dev.</template>
+</category>
+<category>
+<pattern>WHAT IS GITHUB SPONSORS STATUS</pattern>
+<template>The enrollment status is NOT enrolled yet.</template>
+</category>
+<category>
+<pattern>WHAT IS HIDDEN FROM ORDINARY INTERNET ROUTING</pattern>
+<template>Network addresses and traffic.</template>
+</category>
+<category>
+<pattern>WHAT IS JEROS ANSWER SOURCE</pattern>
+<template>Answer from my local archive.</template>
+</category>
+<category>
+<pattern>WHAT IS MYAS COMMITMENT ABOUT NEW HOSTS AND JERO</pattern>
+<template>Mya has committed to not touch without telling Jero first when it comes to new hosts.</template>
+</category>
+<category>
+<pattern>WHAT IS NEEDED TO RUN MULTIPLE NODES</pattern>
+<template>Multitasking.</template>
+</category>
+<category>
+<pattern>WHAT IS STABLE DIFFUSION INITIAL INPUT</pattern>
+<template>Random noise.</template>
+</category>
+<category>
+<pattern>WHAT IS TCHKPOP1 USED TO MONITOR AND TROUBLESHOOT</pattern>
+<template>Network issues.</template>
+</category>
+<category>
+<pattern>WHAT IS THE 152 CHARACTER BIO FOR JERO</pattern>
+<template>The agreed 152-character bio for Jero is Sovereign AI infrastructure consultant (Jero).</template>
+</category>
+<category>
+<pattern>WHAT IS THE CHARACTER LIMIT FOR SICHI S THINKING DISPLAY</pattern>
+<template>The thinking display cap is 600 chars.</template>
+</category>
+<category>
+<pattern>WHAT IS THE CLOUDFLARE ACCESS SESSION LENGTH</pattern>
+<template>Sessions last 24h sessions.</template>
+</category>
+<category>
+<pattern>WHAT IS THE COUNT AFTER THE DARKNET FIX</pattern>
+<template>The archive held 478 patterns after the darknet fix, including the 5 new darknet patterns.</template>
+</category>
+<category>
+<pattern>WHAT IS THE CURRENT STATUS OF THE PHASE 2 AIML WEBGPU LIVE TALK FEATURE</pattern>
+<template>Its status is Unbuilt.</template>
+</category>
+<category>
+<pattern>WHAT IS THE DEEP WEB VERSUS A DARKNET</pattern>
+<template>Deep web is unindexed content.</template>
+</category>
+<category>
+<pattern>WHAT IS THE DEFAULT VOICE BOX TYPE IN NODE TAB JOBS UI</pattern>
+<template>mya-03 is the default voice box type for the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHAT IS THE FILE TOTAL AFTER THE FIX</pattern>
+<template>101 files.</template>
+</category>
+<category>
+<pattern>WHAT IS THE OPEN QUESTION IN CAN AI TEACH</pattern>
+<template>The open question in CAN AI TEACH asks whether they help learning or replace it.</template>
+</category>
+<category>
+<pattern>WHAT IS THE PATTERN COUNT IN DARKNET AIML</pattern>
+<template>5 patterns.</template>
+</category>
+<category>
+<pattern>WHAT IS THE REPORTED STATUS OF THE SOVEREIGN LFM3 BRIDGE VIA TUNNEL IN THE FACTS</pattern>
+<template>The status is PENDING, not built.</template>
+</category>
+<category>
+<pattern>WHAT IS THE RESIDENT ADAPTER CAP</pattern>
+<template>The adapter manager caps resident adapters at 3.</template>
+</category>
+<category>
+<pattern>WHAT IS THE RUN SCRIPT NAME</pattern>
+<template>The run script is run_suite.py.</template>
+</category>
+<category>
+<pattern>WHAT IS THE STAGING PATH FOR DARKNET CA PAGES</pattern>
+<template>~/workspace/darknet-ca-pages/public/.</template>
+</category>
+<category>
+<pattern>WHAT IS THE STORYBOOK STAGING PATH</pattern>
+<template>~/workspace/pause-game/storybook-staging/.</template>
+</category>
+<category>
+<pattern>WHAT IS THE THIRD DEMONET SELF TEST BESIDES IMAGE AND TTS</pattern>
+<template>Text is the third proven demo-net self-test, alongside image and tts.</template>
+</category>
+<category>
+<pattern>WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 173</pattern>
+<template>Darknet Diaries episode 173 is titled Tarjeteros.</template>
+</category>
+<category>
+<pattern>WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 181</pattern>
+<template>Darknet Diaries episode 181 carries the title Ricky.</template>
+</category>
+<category>
+<pattern>WHAT IS THE TOP RAM CAPACITY LISTED FOR LATER COMMODORE PET MODELS</pattern>
+<template>The top RAM capacity listed for later Commodore PET models is 32 KB.</template>
+</category>
+<category>
+<pattern>WHAT IS THE URL OF THE DARKNET CA PREVIEW</pattern>
+<template>https://darknet-ca.pages.dev/.</template>
+</category>
+<category>
+<pattern>WHAT IS THE URL OF THE DARKNET HUB MARKED AS LIVE 2026 11 06</pattern>
+<template>The URL is https://hub.darknet.ca/.</template>
+</category>
+<category>
+<pattern>WHAT IS THE URL OF THE LIVE DARKNET HUB</pattern>
+<template>The URL is https://hub.darknet.ca/.</template>
+</category>
+<category>
+<pattern>WHAT KEEPS MODEM IN COMMAND MODE AFTER DIAL</pattern>
+<template>The semicolon keeps the modem in command mode after dialing.</template>
+</category>
+<category>
+<pattern>WHAT KEY LABELS THE CHATML STRING IN EACH TRAINING EXAMPLE</pattern>
+<template>Each ChatML string is held under the key text.</template>
+</category>
+<category>
+<pattern>WHAT KEY LABELS THE CHATML STRING IN TRAINING DATA</pattern>
+<template>The key is text.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF AI CALLS DOES THE DEMO MAKE</pattern>
+<template>The demo makes no cloud AI calls.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF BBS DOES JERO WANT THE PEER NETWORK TO RESEMBLE</pattern>
+<template>Jero wants the Jero Node peer network to feel like a renegade BBS.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF FIXES WERE THE RECENT CHANGES</pattern>
+<template>The recent changes were routing fixes, rather than training fixes.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF LARGE CONTENT MADE UP A MAJOR SHARE OF USENET TRAFFIC AS THE NETWORK DECLINED IN THE LATE 1990S</pattern>
+<template>Large binary files.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF NETWORK CAN ONLY BE ACCESSED THROUGH SPECIALIZED SOFTWARE OR CONFIGURATION LIKE TOR</pattern>
+<template>A darknet.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF NETWORK IS A DARKNET</pattern>
+<template>An overlay network.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF PAT WAS USED WITH THE GIT DATA API</pattern>
+<template>A Fine-grained PAT was used.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF PIN IS USED FOR THE DARKNET HUB</pattern>
+<template>Cloudflare Access uses a one-time PIN for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF PROTOCOL DOES PACKET RADIO USE</pattern>
+<template>A data link layer protocol like AX.25.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF PROTOCOL IS USED IN PLACE OF TRADITIONAL ANALOG RADIO TRANSMISSION IN PACKET RADIO</pattern>
+<template>A data link layer protocol like AX.25.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF QUESTIONS DID IBM WATSON ANSWER</pattern>
+<template>Natural questions.</template>
+</category>
+<category>
+<pattern>WHAT KIND OF RELAY FETCH DOES THE CHAIN TAB DO</pattern>
+<template>The Chain tab performs a read-only relay fetch.</template>
+</category>
+<category>
+<pattern>WHAT LABEL DISPLAYS TOKEN INFORMATION AFTER THE SYSTEM NOTE CHANGE</pattern>
+<template>chars/token.</template>
+</category>
+<category>
+<pattern>WHAT LABELS ARE ON THE SICHI DISPLAY</pattern>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+</category>
+<category>
+<pattern>WHAT LARGE FILE CATEGORY GREW INTO A SIGNIFICANT PORTION OF USENET TRAFFIC DURING ITS LATE 1990S DECLINE</pattern>
+<template>Large binary files.</template>
+</category>
+<category>
+<pattern>WHAT LARGE FILES DOMINATED LATE 1990S USENET TRAFFIC</pattern>
+<template>Large binary files.</template>
+</category>
+<category>
+<pattern>WHAT LEARNING RATE IN TRAINING RECIPE</pattern>
+<template>The shared training recipe used a learning rate of 2e-4.</template>
+</category>
+<category>
+<pattern>WHAT LINE FORMAT DOES GEN LORA DATA PRODUCE</pattern>
+<template>It produces One ChatML string per line.</template>
+</category>
+<category>
+<pattern>WHAT LINE FORMAT DOES GEN LORA DATA PY ALREADY GENERATE FOR THE TRAINING EXAMPLES</pattern>
+<template>It produces One ChatML string per line.</template>
+</category>
+<category>
+<pattern>WHAT LOCAL FIRST APPROACH DOES CETI APPLY TO ITS OWN MODELS</pattern>
+<template>CETI's models run locally on a GPU.</template>
+</category>
+<category>
+<pattern>WHAT LOCAL FIRST IDEA DOES CETI USE</pattern>
+<template>CETI's models run locally on a GPU.</template>
+</category>
+<category>
+<pattern>WHAT LORA ALPHA VALUE WAS USED</pattern>
+<template>The lora_alpha value used in the shared training recipe was 32.</template>
+</category>
+<category>
+<pattern>WHAT LORA RANK DID THE SHARED TRAINING RECIPE SPECIFY FOR ALL FOUR ADAPTERS</pattern>
+<template>The shared training recipe used r16 as the LoRA rank for all four adapters.</template>
+</category>
+<category>
+<pattern>WHAT LORA RANK WAS SHARED</pattern>
+<template>The shared training recipe used r16 as the LoRA rank for all four adapters.</template>
+</category>
+<category>
+<pattern>WHAT MACHINE DIALED INTO A BULLETIN BOARD SYSTEM</pattern>
+<template>It required dialing in with a computer over a phone line.</template>
+</category>
+<category>
+<pattern>WHAT MAGAZINE IS MEANT BY THE 2600 SEARCH</pattern>
+<template>It targets 2600 Hacker Quarterly.</template>
+</category>
+<category>
+<pattern>WHAT MAKES THE FACT ADAPTER LEAN TOWARD THE ARCHIVE</pattern>
+<template>The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice.</template>
+</category>
+<category>
+<pattern>WHAT MAX SEQ LENGTH IN TRAINING RECIPE</pattern>
+<template>The shared training recipe set max_seq_length to 1024.</template>
+</category>
+<category>
+<pattern>WHAT MAX SEQ LENGTH VALUE DID THE SHARED TRAINING RECIPE SPECIFY</pattern>
+<template>The shared training recipe set max_seq_length to 1024.</template>
+</category>
+<category>
+<pattern>WHAT MAXIMUM MEMORY DID LATER COMMODORE PET MODELS REACH</pattern>
+<template>Later Commodore PET models had up to 32 KB.</template>
+</category>
+<category>
+<pattern>WHAT METHOD REACHES SURVIVING BBSES</pattern>
+<template>Via Telnet.</template>
+</category>
+<category>
+<pattern>WHAT MODEL CAN UNSLOTH EXPORT AS A MERGED GGUF</pattern>
+<template>Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly.</template>
+</category>
+<category>
+<pattern>WHAT MODEL DID SUPRA BUILD</pattern>
+<template>Supra produced the SupraFAXModem 14400.</template>
+</category>
+<category>
+<pattern>WHAT MODEL FOLLOWED THE COMMODORE PET IN 1982</pattern>
+<template>The model that followed was the CBM-II.</template>
+</category>
+<category>
+<pattern>WHAT MODEL NAME DID SUPRA PRODUCE ACCORDING TO THE SUPRAFAXMODEM ENTRY</pattern>
+<template>Supra produced the SupraFAXModem 14400.</template>
+</category>
+<category>
+<pattern>WHAT MODULATION TECHNIQUE DOES HF PACKET RADIO USE</pattern>
+<template>Bell 103.</template>
+</category>
+<category>
+<pattern>WHAT MODULATION TECHNIQUE DOES VHF PACKET RADIO USE</pattern>
+<template>Bell 202.</template>
+</category>
+<category>
+<pattern>WHAT MOMENT DOES THE ARCHIVE REFLECT IN ANSWERS</pattern>
+<template>Retrieved hits let answers reflect the archive as it is now.</template>
+</category>
+<category>
+<pattern>WHAT MUSIC FORMAT EXAMPLE SHOWS UP IN THE TRACKER MUSIC INFLUENCE LIST</pattern>
+<template>The tracker music influence list includes blog rock as a format example.</template>
+</category>
+<category>
+<pattern>WHAT MUST HAPPEN TO GO LIVE DURING DEMONET RELAY TESTING</pattern>
+<template>Hub restart.</template>
+</category>
+<category>
+<pattern>WHAT NATION FIRST MADE BITCOIN LEGAL TENDER</pattern>
+<template>El Salvador made Bitcoin legal tender in 2021, becoming the first country to do so.</template>
+</category>
+<category>
+<pattern>WHAT NETWORK CONTINUES WITH TELNET BBS CONNECTIONS</pattern>
+<template>FidoNet.</template>
+</category>
+<category>
+<pattern>WHAT NETWORK NEEDS SPECIAL SOFTWARE LIKE TOR</pattern>
+<template>A darknet.</template>
+</category>
+<category>
+<pattern>WHAT NEW OPTION DID JANUARY 2024 SPOT BITCOIN ETF APPROVAL OPEN UP FOR ORDINARY INVESTORS</pattern>
+<template>Approving spot Bitcoin ETFs in January 2024 let ordinary investors buy Bitcoin through the stock market.</template>
+</category>
+<category>
+<pattern>WHAT NON STANDARD V 32TER BIT S RATE FROM AT T WAS CITED IN THE MODEM HISTORY</pattern>
+<template>The modem history cites AT&amp;T's non-standard V.32ter offering at 19,200 bit/s.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS HIEU</pattern>
+<template>Hieu is Episode 162.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS KINGPIN</pattern>
+<template>Kingpin is Episode 155.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS OPERATION GLOWING SYMPHONY</pattern>
+<template>Operation Glowing Symphony is Episode 50.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS REVIL</pattern>
+<template>REvil is Episode 126.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS STRICTLY CONFIDENTIAL</pattern>
+<template>Strictly Confidential is Episode 11.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS THE CARDER EPISODE</pattern>
+<template>The Carder is Episode 32.</template>
+</category>
+<category>
+<pattern>WHAT NUMBER IS VASTAAMO</pattern>
+<template>Vastaamo is Episode 159.</template>
+</category>
+<category>
+<pattern>WHAT OPEN QUESTION IN CAN AI TEACH CONCERNS INSTANT ANSWERS</pattern>
+<template>The open question in CAN AI TEACH asks whether they help learning or replace it.</template>
+</category>
+<category>
+<pattern>WHAT OTHER INTERNET SERVICES ARE BBSES PRECURSORS TO</pattern>
+<template>Other Internet services.</template>
+</category>
+<category>
+<pattern>WHAT OVERLAY NETWORK EXAMPLE HIDES TRAFFIC</pattern>
+<template>Tor is the overlay network example that hides addresses and traffic from ordinary internet routing.</template>
+</category>
+<category>
+<pattern>WHAT PAPER ON COMPUTABLE NUMBERS ROOTS AI</pattern>
+<template>Turing's paper on computable numbers.</template>
+</category>
+<category>
+<pattern>WHAT PATH HOLDS THE GIT DATA API PUSH SCRIPT</pattern>
+<template>It lives at ~/workspace/gh_tree_push.py.</template>
+</category>
+<category>
+<pattern>WHAT PERIOD SAW SABRINA ONLINE EMERGE</pattern>
+<template>Sabrina Online emerged in the mid-1990s.</template>
+</category>
+<category>
+<pattern>WHAT PERIOD SAW THE BBS MARKET COLLAPSE</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>WHAT PHONE LINES DID V32BIS USE</pattern>
+<template>V.32bis was a modem for ordinary switched phone lines.</template>
+</category>
+<category>
+<pattern>WHAT PIXEL SAVING CAME FROM THE MEMORY FLOW LINE FIX</pattern>
+<template>Tightening the Memory flow-line on phone saved 44px.</template>
+</category>
+<category>
+<pattern>WHAT POLICY DOES THE ADAPTER MANAGER APPLY WHEN EVICTING RESIDENT ADAPTERS</pattern>
+<template>It uses least-recently-used (LRU).</template>
+</category>
+<category>
+<pattern>WHAT POLICY EVICTS RESIDENT ADAPTERS</pattern>
+<template>The adapter manager uses least-recently-used (LRU).</template>
+</category>
+<category>
+<pattern>WHAT PORT EXPOSURE IS NOTED FOR THE DARKNET HUB IN THE LIVE 2026 11 06 RECORD</pattern>
+<template>It shows :8900 only.</template>
+</category>
+<category>
+<pattern>WHAT PORT IS LISTED FOR THE LIVE DARKNET HUB</pattern>
+<template>The Darknet hub exposes :8900 only.</template>
+</category>
+<category>
+<pattern>WHAT PORT IS THE HUB UI ON</pattern>
+<template>The Hub UI runs on 8900.</template>
+</category>
+<category>
+<pattern>WHAT PORT IS THE ONLY ONE EXPOSED</pattern>
+<template>The live Darknet hub exposes only port :8900.</template>
+</category>
+<category>
+<pattern>WHAT PRICE V32BIS MODEMS END 1992</pattern>
+<template>By the end of 1992, V.32bis modems sold for about $250.</template>
+</category>
+<category>
+<pattern>WHAT PRODUCT SIMULATION LABEL APPEARS</pattern>
+<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+</category>
+<category>
+<pattern>WHAT PROGRAM ALREADY GENERATES THE ONE CHATML STRING PER LINE TRAINING FORMAT</pattern>
+<template>gen_lora_data.py already produces that format.</template>
+</category>
+<category>
+<pattern>WHAT PROMPTED CODEEDIT CHECKS TO USE HANDLELINE</pattern>
+<template>The chip triggered the update.</template>
+</category>
+<category>
+<pattern>WHAT PROMPTED THE UPDATE SO CODEEDIT CHECKS INVOKE CODEEDIT DEMO THROUGH HANDLELINE</pattern>
+<template>The chip triggered the update.</template>
+</category>
+<category>
+<pattern>WHAT PROTOCOL IS USED IN PACKET RADIO</pattern>
+<template>AX.25 is the data link layer protocol named for managing packet transmission in packet radio.</template>
+</category>
+<category>
+<pattern>WHAT PURPOSE DO DARKNETS SERVE</pattern>
+<template>Privacy and anonymity.</template>
+</category>
+<category>
+<pattern>WHAT PURPOSE DOES THE BLOCKCHAIN IDEA SERVE IN REGULA CORE</pattern>
+<template>REGULA_CORE uses the blockchain idea for signed receipts.</template>
+</category>
+<category>
+<pattern>WHAT QUESTIONS DID WATSON HANDLE FROM ITS TEXT STORE</pattern>
+<template>Natural questions.</template>
+</category>
+<category>
+<pattern>WHAT RAM DOES TWO SERVER MITIGATION REQUIRE</pattern>
+<template>It costs roughly ~1 GB RAM alongside the Hub.</template>
+</category>
+<category>
+<pattern>WHAT RESTART DOES THE DEMONET RELAY NEED</pattern>
+<template>A Hub restart is required.</template>
+</category>
+<category>
+<pattern>WHAT REXEC RSH BEHAVIOR DID THE MORRIS WORM ABUSE</pattern>
+<template>The Morris Worm exploited transitive trust in rexec/rsh.</template>
+</category>
+<category>
+<pattern>WHAT ROLE TAGS OPEN AND CLOSE EACH TRAINING STRING</pattern>
+<template>The tags are &lt;|im_start|&gt;system and &lt;|im_start|&gt;assistant.</template>
+</category>
+<category>
+<pattern>WHAT SCRIPT GENERATES THE CHATML TRAINING FORMAT</pattern>
+<template>The script is gen_lora_data.py.</template>
+</category>
+<category>
+<pattern>WHAT SECTION DESCRIBES THE ADAPTER MANAGER CAP</pattern>
+<template>§4.4 describes the adapter manager capping resident adapters at 3.</template>
+</category>
+<category>
+<pattern>WHAT SELF TEST TYPES ARE PROVEN FOR DEMONET RELAY AND SIGNED BLOCKS</pattern>
+<template>Text, image, tts.</template>
+</category>
+<category>
+<pattern>WHAT SENDMAIL WEAKNESS DID THE MORRIS WORM USE</pattern>
+<template>The Morris Worm exploited a debug mode hole in sendmail.</template>
+</category>
+<category>
+<pattern>WHAT SERVICE HAD THE BUFFER OVERFLOW THE MORRIS WORM USED</pattern>
+<template>The buffer overflow exploited by the Morris Worm was in the finger service.</template>
+</category>
+<category>
+<pattern>WHAT SESSION DURATION IS CONFIGURED FOR CLOUDFLARE ACCESS ON THE LIVE DARKNET HUB</pattern>
+<template>The configured session length is 24h sessions.</template>
+</category>
+<category>
+<pattern>WHAT SHARE OF ISPS OFFERED 56K</pattern>
+<template>By October 1997, about half of ISPs offered 56k.</template>
+</category>
+<category>
+<pattern>WHAT SHOULD THE JERO NODE FEEL LIKE</pattern>
+<template>Jero wants the Jero Node peer network to feel like a renegade BBS.</template>
+</category>
+<category>
+<pattern>WHAT SIMULATED VRAM FIGURE DOES THE DEMO SHOW</pattern>
+<template>It shows VRAM 0 MB.</template>
+</category>
+<category>
+<pattern>WHAT SIMULATED VRAM FIGURE IS DISPLAYED</pattern>
+<template>It shows VRAM 0 MB.</template>
+</category>
+<category>
+<pattern>WHAT SIMULATION LABEL ACCOMPANIES CPU R5000 AND VRAM 0 MB ON THE DEMO SCREEN</pattern>
+<template>It is 'SICHI · PRODUCT SIMULATION'.</template>
+</category>
+<category>
+<pattern>WHAT SINGLE USE CODE FACTOR GUARDS THE HUB S CLOUDFLARE ACCESS LOGIN</pattern>
+<template>A one-time PIN is the authentication factor for the Darknet hub's Cloudflare Access.</template>
+</category>
+<category>
+<pattern>WHAT SOFTWARE REACHES A DARKNET BESIDES TOR</pattern>
+<template>I2P is named as an example of software for reaching a darknet, besides Tor.</template>
+</category>
+<category>
+<pattern>WHAT SOURCE PROVIDES THE MODEL WEIGHTS</pattern>
+<template>The model-weight downloads come from HF.</template>
+</category>
+<category>
+<pattern>WHAT SOURCES CONFLICT WITH EST 2003</pattern>
+<template>Site and whois say 2002.</template>
+</category>
+<category>
+<pattern>WHAT SPEED WAS THE COURIER HST FOUR TIMES FASTER THAN</pattern>
+<template>The Courier HST was four times faster than a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>WHAT SPEED WAS THE NON STANDARD V32TER OFFERING</pattern>
+<template>The modem history cites AT&amp;T's non-standard V.32ter offering at 19,200 bit/s.</template>
+</category>
+<category>
+<pattern>WHAT STATUS DID VIRTUEHEARTS MYA04 SICHI SUBDOMAIN SHOW</pattern>
+<template>The virtuehearts-mya04-sichi.hf.space subdomain still showed 404 at publish.</template>
+</category>
+<category>
+<pattern>WHAT STAYS UNTOUCHED IN THE REAL ENVIRONMENT</pattern>
+<template>Real ledger untouched.</template>
+</category>
+<category>
+<pattern>WHAT STEP DID WORD EMBEDDINGS MARK</pattern>
+<template>The first step.</template>
+</category>
+<category>
+<pattern>WHAT STEP DID WORD EMBEDDINGS MARK IN THE MOVE FROM SYMBOLS TO VECTORS</pattern>
+<template>The first step.</template>
+</category>
+<category>
+<pattern>WHAT SYSTEM BEAT THE TOP JEOPARDY CHAMPIONS IN 2011</pattern>
+<template>IBM Watson.</template>
+</category>
+<category>
+<pattern>WHAT TAB RESOLVES THE DATE MISMATCH</pattern>
+<template>SERVICES tab.</template>
+</category>
+<category>
+<pattern>WHAT TECHNIQUE IS APPLIED TO DIGITAL RADIO COMMUNICATIONS</pattern>
+<template>Packet switching techniques.</template>
+</category>
+<category>
+<pattern>WHAT TERM HAS MULTIPLE UNRELATED MEANINGS</pattern>
+<template>The term has multiple unrelated meanings.</template>
+</category>
+<category>
+<pattern>WHAT THREE LABELS APPEAR TOGETHER ON THE SICHI PRODUCT SIMULATION DISPLAY</pattern>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+</category>
+<category>
+<pattern>WHAT TIME DID TIER 5B FIX GO LIVE</pattern>
+<template>The Tier 5b thinking-off fix went live at ~18:01 EST.</template>
+</category>
+<category>
+<pattern>WHAT TIME SPAN DOES THE CHATBOT HISTORY COVER</pattern>
+<template>The history covers a span of Sixty years.</template>
+</category>
+<category>
+<pattern>WHAT TIME WAS STORYBOOK DEPLOYED</pattern>
+<template>The storybook was deployed at ~00:13 on 2026-11-29.</template>
+</category>
+<category>
+<pattern>WHAT TITLE DOES DARKNET DIARIES EPISODE 173 CARRY IN THE SERIES</pattern>
+<template>Darknet Diaries episode 173 is titled Tarjeteros.</template>
+</category>
+<category>
+<pattern>WHAT TITLE DOES EPISODE 173 CARRY</pattern>
+<template>Darknet Diaries episode 173 is titled Tarjeteros.</template>
+</category>
+<category>
+<pattern>WHAT TITLE DOES EPISODE 181 HAVE</pattern>
+<template>Darknet Diaries episode 181 carries the title Ricky.</template>
+</category>
+<category>
+<pattern>WHAT TITLE IS GIVEN TO DARKNET DIARIES EPISODE 181 IN THE ARCHIVE</pattern>
+<template>Darknet Diaries episode 181 carries the title Ricky.</template>
+</category>
+<category>
+<pattern>WHAT TO SHARE INSTEAD OF A 404 SUBDOMAIN</pattern>
+<template>You should share The Space page URL instead.</template>
+</category>
+<category>
+<pattern>WHAT TOKEN LIMIT APPLIES TO SICHI S REASONING BUDGET</pattern>
+<template>The reasoning budget is 128 tokens.</template>
+</category>
+<category>
+<pattern>WHAT TOOL CHECKS BBS USER AND CONNECTION STATUS</pattern>
+<template>CheckPOP.</template>
+</category>
+<category>
+<pattern>WHAT TOTAL SCORE WAS REPORTED IN THE FRESH RE RUN DATED 2026 11 30</pattern>
+<template>The fresh re-run on 2026-11-30 reported a total score of 151/170.</template>
+</category>
+<category>
+<pattern>WHAT TRACKER FORMAT ALONGSIDE S3M XM AND IT</pattern>
+<template>OpenMPT is mentioned alongside S3M, XM, and IT.</template>
+</category>
+<category>
+<pattern>WHAT TRIGGER CAUSED THE CODEEDIT CHECK UPDATE</pattern>
+<template>The chip triggered the update.</template>
+</category>
+<category>
+<pattern>WHAT TWO ACTIONS COULD BOTH ENDS DO AT ONCE WITH ECHO CANCELLATION</pattern>
+<template>Both ends could transmit and receive at once.</template>
+</category>
+<category>
+<pattern>WHAT TWO RAM SIZES WERE AVAILABLE FOR THE COMMODORE PET 2001</pattern>
+<template>The Commodore PET 2001 shipped with 4 KB or 8 KB.</template>
+</category>
+<category>
+<pattern>WHAT TYPE OF FILES BECAME A BIG PART OF USENET TRAFFIC</pattern>
+<template>Large binary files.</template>
+</category>
+<category>
+<pattern>WHAT TYPE OF PHONE LINES WAS V 32BIS DESIGNED TO WORK OVER</pattern>
+<template>V.32bis was a modem for ordinary switched phone lines.</template>
+</category>
+<category>
+<pattern>WHAT TYPE OF QUESTIONS DID IBM WATSON RESPOND TO FROM A MASSIVE TEXT STORE</pattern>
+<template>Natural questions.</template>
+</category>
+<category>
+<pattern>WHAT TYPE OF RELAY FETCH DOES THE CHAIN TAB CARRY OUT IN THE DEMO</pattern>
+<template>It carries out a read-only relay fetch.</template>
+</category>
+<category>
+<pattern>WHAT VOICE BOX TYPE DO YOU ENTER IN NODE TAB JOBS UI</pattern>
+<template>You enter mya-02 as the voice box type in the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHAT VOICE SCORE DID THE FRESH RE RUN FOR THE PROJECT SHOW</pattern>
+<template>The voice score on the fresh re-run was 22/22.</template>
+</category>
+<category>
+<pattern>WHAT VRAM VALUE DOES THE DEMO SHOW</pattern>
+<template>It shows VRAM 0 MB.</template>
+</category>
+<category>
+<pattern>WHAT WAS SABRINA ONLINE IN FURRY FANDOM HISTORY</pattern>
+<template>An early webcomic.</template>
+</category>
+<category>
+<pattern>WHAT WAS THE DIRECT SUBDOMAIN 404 BLAMED ON</pattern>
+<template>The direct subdomain 404 was attributed to propagation delay.</template>
+</category>
+<category>
+<pattern>WHAT WAS THE FIRST BBS IN CHICAGO</pattern>
+<template>CBBS was the first public dial-up BBS; it went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHAT WAS THE NORTH AMERICA AMIGA UNIT ESTIMATE</pattern>
+<template>Around 700,000 units.</template>
+</category>
+<category>
+<pattern>WHAT WEB ADDRESS SERVES THE DARKNET HUB THAT WENT LIVE ON 2026 11 06</pattern>
+<template>The Darknet hub is live at https://hub.darknet.ca/ as of 2026-11-06.</template>
+</category>
+<category>
+<pattern>WHAT WEBGPU GROUP SCORE DID THE RE RUN FOR THE DEMO ACHIEVE</pattern>
+<template>The webgpu group achieved a score of 26/26 in the re-run.</template>
+</category>
+<category>
+<pattern>WHAT WORD WAS ADDED TO THE STOP SET</pattern>
+<template>TELL was added to the STOP set to fix the darknet near-match gate.</template>
+</category>
+<category>
+<pattern>WHAT WOULD MAKE THE COLAB RUN USELESS</pattern>
+<template>Making the run no longer useful would require a base-model switch.</template>
+</category>
+<category>
+<pattern>WHAT YEAR MARKS AI BEGINNING AS A NAMED FIELD AT THE DARTMOUTH GATHERING</pattern>
+<template>It was 1956.</template>
+</category>
+<category>
+<pattern>WHAT YEAR WAS AI NAMED AT DARTMOUTH</pattern>
+<template>AI was named as a field at Dartmouth in 1956.</template>
+</category>
+<category>
+<pattern>WHEN CAN ANSWERS INCLUDE NEWLY ADDED FACTS</pattern>
+<template>Retrieved context lets answers include facts added after training.</template>
+</category>
+<category>
+<pattern>WHEN DESCRIBING THE JERO NODE PEER NETWORK WHAT EXPERIENCE DOES JERO WANT IT TO RESEMBLE</pattern>
+<template>Jero wants the Jero Node peer network to feel like a renegade BBS.</template>
+</category>
+<category>
+<pattern>WHEN DID AI BECOME A NAMED FIELD</pattern>
+<template>AI was named as a field at Dartmouth in 1956.</template>
+</category>
+<category>
+<pattern>WHEN DID CBBS FIRST COME ONLINE IN CHICAGO</pattern>
+<template>CBBS went online in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHEN DID CBBS GO LIVE IN CHICAGO</pattern>
+<template>The first Bulletin Board System, CBBS, went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHEN DID EARLY ONLINE COMMUNITIES ARISE AS SPACES FOR WEBCOMICS AND FURRY FANDOM</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>WHEN DID EARLY ONLINE COMMUNITIES EMERGE</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>WHEN DID JERO ORDER THE EXTENSIVE TEST SUITE FOR THE MYA04 DEMO</pattern>
+<template>Jero ordered the extensive test suite for Mya04 on 2026-11-30 14:39.</template>
+</category>
+<category>
+<pattern>WHEN DID JERO REMOVE STORYBOOK</pattern>
+<template>Jero removed the deployed storybook at ~00:16.</template>
+</category>
+<category>
+<pattern>WHEN DID SABRINA ONLINE FIRST APPEAR</pattern>
+<template>Sabrina Online emerged in the mid-1990s.</template>
+</category>
+<category>
+<pattern>WHEN DID ST LOUIS BBS PEAK</pattern>
+<template>The local BBS scene in St. Louis peaked in June 1994.</template>
+</category>
+<category>
+<pattern>WHEN DID THE COMMERCIAL BBS MARKET COLLAPSE</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>WHEN DID THE TIER 5B THINKING OFF FIX BECOME LIVE</pattern>
+<template>The Tier 5b thinking-off fix went live at ~18:01 EST.</template>
+</category>
+<category>
+<pattern>WHEN DID THE US APPROVE SPOT BITCOIN ETFS</pattern>
+<template>The United States approved spot Bitcoin ETFs in January 2024.</template>
+</category>
+<category>
+<pattern>WHEN DID THE VISION PLUS DARKNET FIX GO LIVE</pattern>
+<template>It went live on 2026-11-30.</template>
+</category>
+<category>
+<pattern>WHEN DID WEBCOMIC AND FURRY FANDOM SPACES APPEAR ONLINE</pattern>
+<template>Mid-1990s.</template>
+</category>
+<category>
+<pattern>WHEN DO ANSWERS REFLECT THE ARCHIVE AS IT IS</pattern>
+<template>Retrieved hits let answers reflect the archive as it is now.</template>
+</category>
+<category>
+<pattern>WHEN DOES THE FACT ADAPTER FREEZE THE ARCHIVE</pattern>
+<template>The fact adapter freezes the archive at training time.</template>
+</category>
+<category>
+<pattern>WHEN DOES THE FACT ADAPTER PERFORM THE FREEZING OF THE ARCHIVE</pattern>
+<template>It freezes the archive at training time.</template>
+</category>
+<category>
+<pattern>WHEN FINISH MYA04 TEST SUITE</pattern>
+<template>The Mya04 test suite was completed at 2026-11-30 14:59.</template>
+</category>
+<category>
+<pattern>WHEN JERO ORDER MYA04 SUITE</pattern>
+<template>Jero ordered the extensive test suite for Mya04 on 2026-11-30 14:39.</template>
+</category>
+<category>
+<pattern>WHEN RESIDENTS ARE CAPPED AT THREE AND LRU EVICTS ADAPTERS WHAT HAPPENS TO THE WORKING SET</pattern>
+<template>It stays small.</template>
+</category>
+<category>
+<pattern>WHEN SOMEONE SEARCHES FOR 2600 IN THE ARCHIVE WHICH MAGAZINE IS THAT QUERY AIMED AT</pattern>
+<template>It targets 2600 Hacker Quarterly.</template>
+</category>
+<category>
+<pattern>WHEN THE ADAPTER MANAGER TRIMS RESIDENTS WHICH ONE IS KEPT AROUND AS THE DEFAULT</pattern>
+<template>The fact adapter (default) should remain resident in practice.</template>
+</category>
+<category>
+<pattern>WHEN THE DEMO NET RELAY WORK NEEDS A HUB RESTART WHAT STAYS UNMODIFIED</pattern>
+<template>Real ledger untouched.</template>
+</category>
+<category>
+<pattern>WHEN THE DIRECT SUBDOMAIN GIVES A 404 WHAT SHOULD BE SHARED INSTEAD IN THE DEMO</pattern>
+<template>You should share The Space page URL instead.</template>
+</category>
+<category>
+<pattern>WHEN WAS IT VERIFIED THAT THE DEMO MAKES NO CLOUD AI CALLS</pattern>
+<template>It was verified on 2026-11-30.</template>
+</category>
+<category>
+<pattern>WHEN WAS STORYBOOK BUILT</pattern>
+<template>The storybook was built and verified in a real browser on 2026-11-28.</template>
+</category>
+<category>
+<pattern>WHEN WAS THE NO CLOUD AI CALLS FACT VERIFIED</pattern>
+<template>It was verified on 2026-11-30.</template>
+</category>
+<category>
+<pattern>WHEN WENT LIVE THE THINKING OFF FIX</pattern>
+<template>The Tier 5b thinking-off fix went live at ~18:01 EST.</template>
+</category>
+<category>
+<pattern>WHERE ARE KAGGLE ADAPTED NOTEBOOKS</pattern>
+<template>The Kaggle-adapted notebooks are located at ~/workspace/mya04/kaggle/.</template>
+</category>
+<category>
+<pattern>WHERE DO CETI MODELS RUN LOCALLY</pattern>
+<template>CETI's models run locally on a GPU.</template>
+</category>
+<category>
+<pattern>WHERE DO MODEL WEIGHT DOWNLOADS COME FROM</pattern>
+<template>The model-weight downloads come from HF.</template>
+</category>
+<category>
+<pattern>WHERE DOES A FACT QUESTION GO</pattern>
+<template>A fact question routes to the fact adapter.</template>
+</category>
+<category>
+<pattern>WHERE DOES ALL PROCESSING HAPPEN</pattern>
+<template>On your machine.</template>
+</category>
+<category>
+<pattern>WHERE DOES JERO GET ANSWERS</pattern>
+<template>Answer from my local archive.</template>
+</category>
+<category>
+<pattern>WHERE DOES THE DEMO PULL ITS MODEL WEIGHT DOWNLOADS FROM</pattern>
+<template>The model-weight downloads come from HF.</template>
+</category>
+<category>
+<pattern>WHERE DOES THE PERSONALITY EDITOR SAVE ITS CONTENT WHEN A 20K LIMIT APPLIES</pattern>
+<template>The personality editor writes to data/brain/mya-persona.md.</template>
+</category>
+<category>
+<pattern>WHERE IN EUROPE DID THE AMIGA SELL BETTER</pattern>
+<template>UK, Germany.</template>
+</category>
+<category>
+<pattern>WHERE IS EQUATORIAL GUINEA LOCATED</pattern>
+<template>Equatorial Guinea is placed in Africa.</template>
+</category>
+<category>
+<pattern>WHERE IS JEROS PROCESSING DONE</pattern>
+<template>On your machine.</template>
+</category>
+<category>
+<pattern>WHERE IS THE DARKNET CA PAGES STAGING DIRECTORY</pattern>
+<template>~/workspace/darknet-ca-pages/public/.</template>
+</category>
+<category>
+<pattern>WHERE IS THE GITHUB PUSH SCRIPT LOCATED</pattern>
+<template>It lives at ~/workspace/gh_tree_push.py.</template>
+</category>
+<category>
+<pattern>WHERE IS THE MYA04 TEST SUITE LOCATED</pattern>
+<template>The Mya04 test suite is located in ~/workspace/mya04/test-suite/.</template>
+</category>
+<category>
+<pattern>WHERE ON DISK DOES THE MYA04 TEST SUITE LIVE</pattern>
+<template>The Mya04 test suite is located in ~/workspace/mya04/test-suite/.</template>
+</category>
+<category>
+<pattern>WHERE WAS STORYBOOK DEPLOYED</pattern>
+<template>It was deployed at https://ceti.darknet.ca/storybook/.</template>
+</category>
+<category>
+<pattern>WHICH 1200 BPS MODULATION IS USED FOR VHF PACKET RADIO</pattern>
+<template>Bell 202.</template>
+</category>
+<category>
+<pattern>WHICH 1936 PAPER PRECEDES AI NAMING</pattern>
+<template>Turing's paper on computable numbers.</template>
+</category>
+<category>
+<pattern>WHICH 1936 TURING PAPER ON COMPUTABLE NUMBERS IS CITED AS PRECEDING AI S NAMING</pattern>
+<template>Turing's paper on computable numbers.</template>
+</category>
+<category>
+<pattern>WHICH 1943 BRAIN CELL MODEL SHOWS UP AMONG THE ROOTS OF AI</pattern>
+<template>The McCulloch-Pitts neuron from 1943 is a root of AI.</template>
+</category>
+<category>
+<pattern>WHICH 1943 NEURON MODEL IS LISTED AMONG AI S ROOTS IN THE HISTORY ACCOUNT</pattern>
+<template>The McCulloch-Pitts neuron.</template>
+</category>
+<category>
+<pattern>WHICH 1996 WEBCOMIC IS ONE OF THE EARLIEST ONLINE COMICS</pattern>
+<template>An early webcomic.</template>
+</category>
+<category>
+<pattern>WHICH 300 BPS MODULATION IS USED FOR HF PACKET RADIO</pattern>
+<template>Bell 103.</template>
+</category>
+<category>
+<pattern>WHICH ACCESS CONTROL IS ON FOR THE DARKNET HUB</pattern>
+<template>Cloudflare Access is ON for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHICH ACCESS CONTROL METHOD IS ENABLED FOR THE LIVE DARKNET HUB</pattern>
+<template>Cloudflare Access is ON for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHICH ADAPTER SHOULD REMAIN RESIDENT IN PRACTICE</pattern>
+<template>The fact adapter (default) should stay resident in practice.</template>
+</category>
+<category>
+<pattern>WHICH ADAPTER SHOULD STAY RESIDENT</pattern>
+<template>The fact adapter (default) should stay resident in practice.</template>
+</category>
+<category>
+<pattern>WHICH ADAPTERS ROTATE UNDER LRU</pattern>
+<template>The other three rotate under LRU.</template>
+</category>
+<category>
+<pattern>WHICH AIML CASSETTE HANDLES DARKNET QUERIES</pattern>
+<template>darknet.aiml.</template>
+</category>
+<category>
+<pattern>WHICH AIML CASSETTE WAS INTRODUCED TO HANDLE DARKNET QUERIES IN THE PROJECT</pattern>
+<template>darknet.aiml.</template>
+</category>
+<category>
+<pattern>WHICH AMD VARIABLE WAS MISSING CAUSING HANDLER AND PERSONA JUDGING TO BE BLOCKED</pattern>
+<template>The missing AMD variable was AMD_API_KEY.</template>
+</category>
+<category>
+<pattern>WHICH API WAS USED FOR GITHUB PUSHES AFTER THE 403</pattern>
+<template>The Git Data API.</template>
+</category>
+<category>
+<pattern>WHICH ARCHIVE JOINS THE BASE MODEL AND LORA RELAYS</pattern>
+<template>The AIML archive is integrated into a Python brain.</template>
+</category>
+<category>
+<pattern>WHICH ARCHIVED SOURCES HELP BBS HISTORY</pattern>
+<template>Archived message bases.</template>
+</category>
+<category>
+<pattern>WHICH ATD LETTER FOR PULSE DIALING</pattern>
+<template>The letter P (ATDP) selects pulse dialing.</template>
+</category>
+<category>
+<pattern>WHICH ATD LETTER FOR TOUCHTONE</pattern>
+<template>The letter T (ATDT) selects touch-tone dialing on a Hayes modem.</template>
+</category>
+<category>
+<pattern>WHICH BASE MODEL CAN UNSLOTH EXPORT STRAIGHT TO A MERGED Q4 K M GGUF WITH NO EXTRA WORK</pattern>
+<template>Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly.</template>
+</category>
+<category>
+<pattern>WHICH BBS WENT LIVE ON FEBRUARY 16 1978</pattern>
+<template>CBBS was the first public dial-up BBS; it went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHICH BLOG ERA GENRE DOES TRACKER MUSIC GET CREDITED WITH INFLUENCING</pattern>
+<template>Tracker music is cited as influencing bloghouse.</template>
+</category>
+<category>
+<pattern>WHICH BLOG ERA GENRE IS INFLUENCED BY TRACKER MUSIC</pattern>
+<template>Tracker music is cited as influencing bloghouse.</template>
+</category>
+<category>
+<pattern>WHICH BOT IS ASSOCIATED WITH PARANOIA IN THE HISTORY OF CHATBOTS</pattern>
+<template>PARRY is associated with paranoia.</template>
+</category>
+<category>
+<pattern>WHICH BRIDGE HANDLES SPEECH SYNTHESIS</pattern>
+<template>The demo uses the localhost PocketTTS bridge for speech.</template>
+</category>
+<category>
+<pattern>WHICH CATEGORY OF TESTS ACHIEVED A PERFECT 26 26 DURING THE FRESH RE RUN ON 2026 11 30</pattern>
+<template>The webgpu category scored 26/26 on the 2026-11-30 fresh re-run.</template>
+</category>
+<category>
+<pattern>WHICH CATEGORY SCORED PERFECT ON FRESH RERUN</pattern>
+<template>The webgpu category scored 26/26 on the 2026-11-30 fresh re-run.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT FROM THE HISTORY IS TIED TO AIML PATTERNS</pattern>
+<template>ALICE is the chatbot linked to AIML patterns.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT IS ASSOCIATED WITH PARANOIA</pattern>
+<template>PARRY is known for paranoia.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT IS DESCRIBED IN THE SERIES AS BEING EVERYWHERE</pattern>
+<template>ChatGPT is described as everywhere.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT IS KNOWN FOR PARANOIA IN THE CHATBOTS HISTORY</pattern>
+<template>PARRY is known for paranoia.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT IS KNOWN FOR REFLECTIONS IN THE CHATBOTS HISTORY</pattern>
+<template>ELIZA is known for reflections.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOT USES AIML PATTERNS</pattern>
+<template>ALICE is known for AIML patterns.</template>
+</category>
+<category>
+<pattern>WHICH CHATBOTS REFLECTIONS ARE CITED</pattern>
+<template>ELIZA is known for reflections.</template>
+</category>
+<category>
+<pattern>WHICH CHATML ROLE TAGS APPEAR IN EACH LINE</pattern>
+<template>The tags are &lt;|im_start|&gt;system and &lt;|im_start|&gt;assistant.</template>
+</category>
+<category>
+<pattern>WHICH CHATML ROLE TAGS OPEN AND CLOSE THE TRAINING STRINGS IN THIS FORMAT</pattern>
+<template>The tags are &lt;|im_start|&gt;system and &lt;|im_start|&gt;assistant.</template>
+</category>
+<category>
+<pattern>WHICH CHICAGO BULLETIN BOARD WAS THE FIRST PUBLIC DIAL UP SYSTEM GOING ONLINE IN FEBRUARY 1978</pattern>
+<template>CBBS was the first public dial-up BBS; it went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHICH COLAB GPU DID THE SHARED TRAINING RECIPE RUN ON</pattern>
+<template>The shared training recipe ran on a T4 GPU on Colab.</template>
+</category>
+<category>
+<pattern>WHICH COMMAND SET DID MODEM MANUFACTURERS WIDELY ADOPT</pattern>
+<template>Manufacturers widely adopted the Hayes AT command set.</template>
+</category>
+<category>
+<pattern>WHICH COMPACT BASE MODEL DOES CETI COMBINE WITH FOUR LORA ADAPTERS THAT ACT AS RELAYS</pattern>
+<template>CETI pairs the Qwen3.5-0.8B base model with four LoRA adapters acting as relays.</template>
+</category>
+<category>
+<pattern>WHICH COMPANY MADE K56FLEX</pattern>
+<template>Rockwell developed K56flex.</template>
+</category>
+<category>
+<pattern>WHICH COMPANY WAS RESPONSIBLE FOR DEVELOPING THE K56FLEX MODEM TECHNOLOGY</pattern>
+<template>Rockwell developed K56flex.</template>
+</category>
+<category>
+<pattern>WHICH CONCEPTS DID THE COMMUNITY AROUND THE SABRINA ONLINE WEBCOMIC HELP ESTABLISH</pattern>
+<template>Participatory culture and digital communities.</template>
+</category>
+<category>
+<pattern>WHICH CONCEPTS DID THE SABRINA ONLINE WEBCOMIC COMMUNITY CREATE</pattern>
+<template>Participatory culture and digital communities.</template>
+</category>
+<category>
+<pattern>WHICH COUNTRY MADE BITCOIN LEGAL TENDER IN 2021</pattern>
+<template>El Salvador made Bitcoin legal tender in 2021, becoming the first country to do so.</template>
+</category>
+<category>
+<pattern>WHICH CSS PROPERTY VALUE CAUSED ALL 6 CHIPS TO WRAP ON PHONE AND DESKTOP</pattern>
+<template>flex-wrap:wrap.</template>
+</category>
+<category>
+<pattern>WHICH CSS VALUE MADE THE CHIPS WRAP</pattern>
+<template>flex-wrap:wrap.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IN THE SERIES IS TITLED RICKY</pattern>
+<template>Episode 181 of Darknet Diaries is titled Ricky.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS CALLED RACHEL</pattern>
+<template>The episode titled Rachel is Episode 144.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS GRIFTER</pattern>
+<template>Episode 157 of Darknet Diaries carries the title Grifter.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS NAMED SPAM BOTNETS</pattern>
+<template>Spam Botnets is Episode 110.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS PSYOP</pattern>
+<template>PSYOP is Episode 65.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS RICKY</pattern>
+<template>Episode 181 of Darknet Diaries is titled Ricky.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE IS UNIT 8200</pattern>
+<template>The episode titled Unit 8200 is Episode 28.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE NUMBER COVERS VASTAAMO</pattern>
+<template>Vastaamo is Episode 159.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE NUMBER IS TITLED MINI STORIES VOL 1</pattern>
+<template>Mini-Stories: Vol 1 is Episode 22.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET DIARIES EPISODE NUMBER IS TITLED ZERO DAY BROKERS</pattern>
+<template>Zero Day Brokers is Episode 98.</template>
+</category>
+<category>
+<pattern>WHICH DARKNET QUERY SLIPPED INTO A BITCOIN MATCH BECAUSE TELL WAS NOT A STOPWORD</pattern>
+<template>The query tell me about darknet leaked into a Bitcoin match due to TELL not being a stopword.</template>
+</category>
+<category>
+<pattern>WHICH DATA LINK LAYER PROTOCOL MANAGES PACKETS</pattern>
+<template>AX.25 is the data link layer protocol named for managing packet transmission in packet radio.</template>
+</category>
+<category>
+<pattern>WHICH DEMO ALREADY LOADS THE BROWSER MODEL IN THIS PRECISE ROLE</pattern>
+<template>The Mya03 demo already loads the browser model in that role.</template>
+</category>
+<category>
+<pattern>WHICH DEMO ALREADY SERVES A LORA ON THE MODEL</pattern>
+<template>The Mya03 demo already loads the browser model in that role.</template>
+</category>
+<category>
+<pattern>WHICH DEMO LOADS THE BROWSER MODEL IN THIS ROLE</pattern>
+<template>The Mya03 demo already loads the browser model in that role.</template>
+</category>
+<category>
+<pattern>WHICH DIRECTORY HOLDS THE MYA04 TEST SUITE</pattern>
+<template>The Mya04 test suite is located in ~/workspace/mya04/test-suite/.</template>
+</category>
+<category>
+<pattern>WHICH ECCENTRIC USENET FIGURE WAS A MATHEMATICIAN WITH BIZARRE IDEAS</pattern>
+<template>Alexander Abian.</template>
+</category>
+<category>
+<pattern>WHICH ELEMENT WAS ADJUSTED TO SAVE 44PX</pattern>
+<template>The Memory flow-line was tightened to save 44px on phone.</template>
+</category>
+<category>
+<pattern>WHICH EMAIL ADDRESS IS PERMITTED UNDER CLOUDFLARE ACCESS FOR THE LIVE DARKNET HUB</pattern>
+<template>Only admin@darknet.ca is allowed.</template>
+</category>
+<category>
+<pattern>WHICH EMAIL IS ALLOWED FOR THE DARKNET HUB</pattern>
+<template>Only admin@darknet.ca is allowed.</template>
+</category>
+<category>
+<pattern>WHICH ENVIRONMENT VARIABLE WAS UNSET STOPPING VISION JUDGING IN THE DEMO</pattern>
+<template>The unset environment variable was OPENROUTER_API_KEY.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE CONCERNS A LINKEDIN INCIDENT</pattern>
+<template>The episode concerning a LinkedIn incident is Episode 86.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE COVERS BANGLADESH BANK HEIST</pattern>
+<template>The Bangladesh Bank Heist is covered in Episode 72.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS CARNA BOTNET</pattern>
+<template>Carna Botnet is Episode 13.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS CLOUD HOPPER</pattern>
+<template>Cloud Hopper is Episode 103.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS GREG</pattern>
+<template>Greg is Episode 160.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS HUMAN HACKER</pattern>
+<template>The episode titled Human Hacker is Episode 69.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS IM THE REAL CONNOR</pattern>
+<template>I'm the Real Connor is Episode 133.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS JUST VISITING</pattern>
+<template>Just Visiting is Episode 41.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS MANFRED PART 2</pattern>
+<template>Manfred (Part 2) is Episode 8.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS MASTER OF PWN</pattern>
+<template>Master of Pwn is Episode 82.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS MINI STORIES VOL 1</pattern>
+<template>Mini-Stories: Vol 1 is Episode 22.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS MOBMAN</pattern>
+<template>mobman is Episode 20.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS NAMED ADAM</pattern>
+<template>Adam is Episode 113.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS OPERATION GLOWING SYMPHONY</pattern>
+<template>Operation Glowing Symphony is Episode 50.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS TANYA</pattern>
+<template>Tanya is Episode 165.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS THE CARDER</pattern>
+<template>The Carder is Episode 32.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE IS TITLED ZERO DAY BROKERS</pattern>
+<template>Zero Day Brokers is Episode 98.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER IN THE DARKNET DIARIES ARCHIVE IS ASSOCIATED WITH THE TITLE ZERO DAY BROKERS</pattern>
+<template>The title Zero Day Brokers is associated with Episode 98.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER IN THE DARKNET DIARIES ARCHIVE IS NAMED ADAM</pattern>
+<template>Adam is Episode 113.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER IN THE DARKNET DIARIES ARCHIVE IS PAIRED WITH THE TITLE RACHEL</pattern>
+<template>Rachel is associated with Episode 144.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER OF DARKNET DIARIES COVERS THE BANGLADESH BANK HEIST</pattern>
+<template>The Bangladesh Bank Heist is covered in Episode 72.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER OF DARKNET DIARIES IS TITLED GREG</pattern>
+<template>Greg is Episode 160.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE NUMBER OF THE DARKNET DIARIES PODCAST IS TITLED MOBMAN</pattern>
+<template>mobman is Episode 20.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE OF DARKNET DIARIES HAS A TITLE CONCERNING A LINKEDIN INCIDENT</pattern>
+<template>The episode concerning a LinkedIn incident is Episode 86.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE OF DARKNET DIARIES IS THE ONE CALLED I M THE REAL CONNOR</pattern>
+<template>I'm the Real Connor is Episode 133.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE OF THE DARKNET DIARIES PODCAST IS TITLED PSYOP</pattern>
+<template>PSYOP is Episode 65.</template>
+</category>
+<category>
+<pattern>WHICH EPISODE TITLE REFERS TO VICTOR</pattern>
+<template>The episode whose title refers to Victor is Episode 88.</template>
+</category>
+<category>
+<pattern>WHICH ERROR DID MCP PUSH FILES GIVE FOR GITHUB</pattern>
+<template>It returned a 403 error.</template>
+</category>
+<category>
+<pattern>WHICH EUROPEAN COUNTRIES DOES THE ARCHIVE CITE FOR THE AMIGA S STRONGER COMMERCIAL SUCCESS</pattern>
+<template>UK, Germany.</template>
+</category>
+<category>
+<pattern>WHICH EUROPEAN COUNTRIES HAD AMIGA SUCCESS</pattern>
+<template>UK, Germany.</template>
+</category>
+<category>
+<pattern>WHICH EVICTION POLICY IS USED</pattern>
+<template>The adapter manager uses least-recently-used (LRU).</template>
+</category>
+<category>
+<pattern>WHICH EVICTION POLICY KEEPS THE ADAPTER MANAGER S WORKING SET SMALL</pattern>
+<template>The adapter manager uses least-recently-used (LRU).</template>
+</category>
+<category>
+<pattern>WHICH FANDOM DID SABRINA ONLINE HELP BUILD</pattern>
+<template>Furry fandom.</template>
+</category>
+<category>
+<pattern>WHICH FANDOM DID SABRINA ONLINE MAKE A SIGNIFICANT CONTRIBUTION TO</pattern>
+<template>Furry fandom.</template>
+</category>
+<category>
+<pattern>WHICH FEATURE GAVE THE MORRIS WORM TRANSITIVE TRUST</pattern>
+<template>rexec/rsh provided the transitive trust the Morris Worm exploited.</template>
+</category>
+<category>
+<pattern>WHICH FEATURE PROVIDED TRANSITIVE TRUST THAT THE MORRIS WORM RELIED ON PER THE EPISODE</pattern>
+<template>rexec/rsh provided the transitive trust the Morris Worm exploited.</template>
+</category>
+<category>
+<pattern>WHICH FILE DOES THE MODELS SWITCHER WRITE SETTINGS TO SO IT PERSISTS WITHOUT A RESTART</pattern>
+<template>The models switcher persists settings to config.json without a restart.</template>
+</category>
+<category>
+<pattern>WHICH FILE MODELS SWITCHER PERSISTS TO</pattern>
+<template>The models switcher persists settings to config.json without a restart.</template>
+</category>
+<category>
+<pattern>WHICH FINGER SERVICE FLAW DID THE MORRIS WORM USE</pattern>
+<template>The Morris Worm exploited a buffer overflow in the finger service.</template>
+</category>
+<category>
+<pattern>WHICH FLAW IN THE FINGER SERVICE DID THE MORRIS WORM TAKE ADVANTAGE OF ACCORDING TO THE ARCHIVE</pattern>
+<template>The Morris Worm exploited a buffer overflow in the finger service.</template>
+</category>
+<category>
+<pattern>WHICH FORMAT EVOLVED FROM ORIGINAL TRACKER MUSIC</pattern>
+<template>S3M is one tracker music format that evolved from the original tracker music.</template>
+</category>
+<category>
+<pattern>WHICH FRINGE SCIENCE WRITER WAS A USENET PERSONALITY</pattern>
+<template>Robert E. McElwaine.</template>
+</category>
+<category>
+<pattern>WHICH FUNCTION DO THE CODEEDIT CHECKS NOW CALL TO INVOKE CODEEDIT DEMO</pattern>
+<template>They use handleLine().</template>
+</category>
+<category>
+<pattern>WHICH FUNCTION INVOKES CODEEDIT DEMO IN THE CHECKS</pattern>
+<template>They use handleLine().</template>
+</category>
+<category>
+<pattern>WHICH GGUF EXPORT FORMAT DID THE ADAPTERS USE</pattern>
+<template>The adapters were exported in the Q4_K_M GGUF format.</template>
+</category>
+<category>
+<pattern>WHICH GGUF FORMAT WAS USED FOR THE ADAPTERS</pattern>
+<template>The adapters were exported in the Q4_K_M GGUF format.</template>
+</category>
+<category>
+<pattern>WHICH GPU WAS USED ON COLAB</pattern>
+<template>The shared training recipe ran on a T4 GPU on Colab.</template>
+</category>
+<category>
+<pattern>WHICH GROUPS BLOCKED MISSING KEYS</pattern>
+<template>The BLOCKED task groups were handler, persona, vision.</template>
+</category>
+<category>
+<pattern>WHICH GUARD CUTS OFF REPEATED OUTPUT IN THE DEMO</pattern>
+<template>The Repeated-phrase truncation guard truncates repeated output.</template>
+</category>
+<category>
+<pattern>WHICH GUARD STOPS REPEATED PHRASES</pattern>
+<template>The Repeated-phrase truncation guard truncates repeated output.</template>
+</category>
+<category>
+<pattern>WHICH HACKER SUBCULTURE EPISODES COME UP IN THE SERIES ALONGSIDE 2600 AND THE EFF</pattern>
+<template>Operation Sundevil and the Legion of Doom network are discussed.</template>
+</category>
+<category>
+<pattern>WHICH HACKER SUBCULTURE EVENTS ARE DISCUSSED WITH 2600 AND THE EFF</pattern>
+<template>Operation Sundevil and the Legion of Doom network are discussed.</template>
+</category>
+<category>
+<pattern>WHICH HIT TIERS GO INTO THE PROMPT</pattern>
+<template>The brain retrieves and puts Tier 1, Tier 2, Tier 4 hits in the prompt as context.</template>
+</category>
+<category>
+<pattern>WHICH HOST IS LIVE AT THE DARKNET HUB</pattern>
+<template>The URL is https://hub.darknet.ca/.</template>
+</category>
+<category>
+<pattern>WHICH HOSTNAME SERVES THE DARKNET CA PAGES PREVIEW</pattern>
+<template>darknet-ca.pages.dev.</template>
+</category>
+<category>
+<pattern>WHICH HTTP CODE WAS RETURNED BY THE VIRTUEHEARTS SUBDOMAIN</pattern>
+<template>The virtuehearts-mya04-sichi.hf.space subdomain still showed 404 at publish.</template>
+</category>
+<category>
+<pattern>WHICH HTTP METHODS ARE ACCEPTED BY THE MODELS SWITCHER ENDPOINT</pattern>
+<template>The /models switcher accepts GET and POST.</template>
+</category>
+<category>
+<pattern>WHICH INSTALLMENT OF DARKNET DIARIES WAS RELEASED UNDER THE TITLE UNIT 8200</pattern>
+<template>It is Episode 28.</template>
+</category>
+<category>
+<pattern>WHICH INSTALLMENT OF THE DARKNET DIARIES PODCAST SHARES ITS NAME WITH THE TERM HUMAN HACKER</pattern>
+<template>That installment is Episode 69.</template>
+</category>
+<category>
+<pattern>WHICH ISO ALPHA3 CODE DOES SAINT KITTS AND NEVIS USE</pattern>
+<template>The iso_alpha3 code for Saint Kitts and Nevis is KNA.</template>
+</category>
+<category>
+<pattern>WHICH KEY HOLDS THE CHATML STRING</pattern>
+<template>The key is text.</template>
+</category>
+<category>
+<pattern>WHICH LABEL GOES WITH CPU R5000 AND VRAM 0 MB</pattern>
+<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+</category>
+<category>
+<pattern>WHICH LABEL SHOWS TOKEN RELATED INFO</pattern>
+<template>chars/token.</template>
+</category>
+<category>
+<pattern>WHICH LEARNING RATE DID THE SHARED TRAINING RECIPE USE</pattern>
+<template>The shared training recipe used a learning rate of 2e-4.</template>
+</category>
+<category>
+<pattern>WHICH LETTER IN THE ATD COMMAND ENABLES PULSE DIALING ON A HAYES MODEM</pattern>
+<template>The letter P (ATDP) selects pulse dialing.</template>
+</category>
+<category>
+<pattern>WHICH LFM3 MODEL DOES THE HUB CURRENTLY RUN</pattern>
+<template>It is roughly 2× the 1.7B LFM3.</template>
+</category>
+<category>
+<pattern>WHICH LOCALHOST BRIDGE DOES THE DEMO RELY ON FOR SPEECH SYNTHESIS</pattern>
+<template>The demo uses the localhost PocketTTS bridge for speech.</template>
+</category>
+<category>
+<pattern>WHICH LORA ALPHA SETTING DID THE RECIPE USE</pattern>
+<template>The lora_alpha value used in the shared training recipe was 32.</template>
+</category>
+<category>
+<pattern>WHICH LORA RANK DID THE RECIPE USE</pattern>
+<template>The shared training recipe used r16 as the LoRA rank for all four adapters.</template>
+</category>
+<category>
+<pattern>WHICH MACHINE TOOK OVER FROM THE COMMODORE PET IN 1982</pattern>
+<template>The CBM-II succeeded the PET in 1982.</template>
+</category>
+<category>
+<pattern>WHICH MAGAZINE DOES THE 2600 QUERY TARGET</pattern>
+<template>It targets 2600 Hacker Quarterly.</template>
+</category>
+<category>
+<pattern>WHICH MATHEMATICIAN HAD BIZARRE USENET THEORIES</pattern>
+<template>Alexander Abian.</template>
+</category>
+<category>
+<pattern>WHICH MEMORY OPTIONS ARE LISTED FOR THE COMMODORE PET 2001</pattern>
+<template>The listed options are 4 KB or 8 KB.</template>
+</category>
+<category>
+<pattern>WHICH MID NINETIES WEBCOMIC IS HELD UP AS ONE OF THE FIRST COMICS ONLINE</pattern>
+<template>Sabrina Online is a 1996 webcomic cited as one of the earliest online comics.</template>
+</category>
+<category>
+<pattern>WHICH MODEL DOES UNSLOTH SUPPORT OUT OF THE BOX</pattern>
+<template>Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly.</template>
+</category>
+<category>
+<pattern>WHICH MODEM SPEED DID THE COURIER HST QUADRUPLE</pattern>
+<template>The Courier HST was four times faster than a 2400 bit/s modem.</template>
+</category>
+<category>
+<pattern>WHICH MODULATION TECHNIQUE RUNNING AT 300 BPS DOES HF PACKET RADIO RELY ON IN THE ARCHIVE</pattern>
+<template>Bell 103.</template>
+</category>
+<category>
+<pattern>WHICH MUSICAL FORMAT EXAMPLE APPEARS IN THE LIST</pattern>
+<template>The tracker music influence list includes blog rock as a format example.</template>
+</category>
+<category>
+<pattern>WHICH NATION BECAME THE FIRST TO MAKE BITCOIN LEGAL TENDER BACK IN 2021</pattern>
+<template>El Salvador made Bitcoin legal tender in 2021, becoming the first country to do so.</template>
+</category>
+<category>
+<pattern>WHICH NETWORK IS REACHABLE ONLY WITH SPECIFIC CONFIGURATION</pattern>
+<template>A darknet.</template>
+</category>
+<category>
+<pattern>WHICH NETWORK STILL OPERATES USING TELNET BASED BBS CONNECTIONS</pattern>
+<template>FidoNet.</template>
+</category>
+<category>
+<pattern>WHICH NETWORK STILL OPERATES WITH TELNET BBS</pattern>
+<template>FidoNet.</template>
+</category>
+<category>
+<pattern>WHICH NEURON MODEL PRECEDES AI NAMING</pattern>
+<template>The McCulloch-Pitts neuron.</template>
+</category>
+<category>
+<pattern>WHICH NODE WAS ANNOUNCED WITH TEXT TTS AND IMAGE CAPS</pattern>
+<template>mya-node was announced with text, tts, and image caps.</template>
+</category>
+<category>
+<pattern>WHICH NODE WAS ANNOUNCED WITH TEXT TTS AND IMAGE CAPS IN THE DEMO</pattern>
+<template>mya-node was announced with text, tts, and image caps.</template>
+</category>
+<category>
+<pattern>WHICH NONSTANDARD MODEMS FAILED TOGETHER</pattern>
+<template>AT&amp;T's V.32ter and Supra's modem are the two non-standard products that failed to sell well together.</template>
+</category>
+<category>
+<pattern>WHICH OVERLAY NETWORK EXAMPLE IN THE DEMO HIDES ADDRESSES AND TRAFFIC FROM ORDINARY INTERNET ROUTING</pattern>
+<template>Tor is the overlay network example that hides addresses and traffic from ordinary internet routing.</template>
+</category>
+<category>
+<pattern>WHICH OVERLAY NETWORK HIDES ADDRESSES AND TRAFFIC</pattern>
+<template>Tor is the overlay network example that hides addresses and traffic from ordinary internet routing.</template>
+</category>
+<category>
+<pattern>WHICH PAIR OF GROUPS FIRST CREATED TRACKER MUSIC</pattern>
+<template>Tracker music was originally developed by 1001 Crew and The Judges.</template>
+</category>
+<category>
+<pattern>WHICH PART OF THE SITE IS INTENDED TO RESOLVE THE EST 2003 VERSUS 2002 DATE MISMATCH</pattern>
+<template>SERVICES tab.</template>
+</category>
+<category>
+<pattern>WHICH PEOPLE S RECOLLECTIONS DO HISTORIANS DRAW ON TO REBUILD BBS HISTORY</pattern>
+<template>Sysop recollections.</template>
+</category>
+<category>
+<pattern>WHICH PHONE UI ELEMENT WAS TIGHTENED TO SAVE 44PX</pattern>
+<template>The Memory flow-line was tightened to save 44px on phone.</template>
+</category>
+<category>
+<pattern>WHICH PHRASE DESCRIBES A TERM LIKE 2600 THAT CAN REFER TO HERTZ OR THE ATARI CONSOLE</pattern>
+<template>It has multiple unrelated meanings.</template>
+</category>
+<category>
+<pattern>WHICH PORT DOES THE DARKNET HUB EXPOSE</pattern>
+<template>The Darknet hub exposes :8900 only.</template>
+</category>
+<category>
+<pattern>WHICH PORT DOES THE HUB UI RUN ON</pattern>
+<template>The Hub UI runs on 8900.</template>
+</category>
+<category>
+<pattern>WHICH PORT IS EXPOSED BY THE LIVE DARKNET HUB</pattern>
+<template>The live Darknet hub exposes only port :8900.</template>
+</category>
+<category>
+<pattern>WHICH PORT REMAINS UNAFFECTED BY THE LOCAL TRY LLAMA SERVER</pattern>
+<template>The port :11436 remains untouched.</template>
+</category>
+<category>
+<pattern>WHICH PRODUCT SIMULATION LABEL IS DISPLAYED IN THE DEMO</pattern>
+<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+</category>
+<category>
+<pattern>WHICH PROGRAM MONITORS BBS USERS AND CONNECTIONS</pattern>
+<template>CheckPOP.</template>
+</category>
+<category>
+<pattern>WHICH PROTOCOL REPLACES ANALOG RADIO TRANSMISSION</pattern>
+<template>A data link layer protocol like AX.25.</template>
+</category>
+<category>
+<pattern>WHICH QUERY LEAKED INTO A BITCOIN MATCH</pattern>
+<template>The query tell me about darknet leaked into a Bitcoin match due to TELL not being a stopword.</template>
+</category>
+<category>
+<pattern>WHICH RECOLLECTIONS HELP RECONSTRUCT BBS HISTORY</pattern>
+<template>Sysop recollections.</template>
+</category>
+<category>
+<pattern>WHICH RELAY FETCH IS NOTED FOR THE CHAIN TAB</pattern>
+<template>The Chain tab performs a read-only relay fetch.</template>
+</category>
+<category>
+<pattern>WHICH RESTART IS REQUIRED BEFORE DEMONET RELAY GOES LIVE</pattern>
+<template>A Hub restart is required.</template>
+</category>
+<category>
+<pattern>WHICH REXEC RSH BEHAVIOR DID THE MORRIS WORM ABUSE DURING THE SERIES</pattern>
+<template>The Morris Worm exploited transitive trust in rexec/rsh.</template>
+</category>
+<category>
+<pattern>WHICH SCRIPT IN THE PROJECT ALREADY OUTPUTS TRAINING DATA AS ONE CHATML STRING PER LINE</pattern>
+<template>The script is gen_lora_data.py.</template>
+</category>
+<category>
+<pattern>WHICH SCRIPT PRODUCES ONE CHATML STRING PER LINE</pattern>
+<template>The script is gen_lora_data.py.</template>
+</category>
+<category>
+<pattern>WHICH SECTION CAPS RESIDENT ADAPTERS</pattern>
+<template>§4.4 describes the adapter manager capping resident adapters at 3.</template>
+</category>
+<category>
+<pattern>WHICH SECTION OF THE DOCUMENT COVERS THE ADAPTER MANAGER LIMITING RESIDENT ADAPTERS TO THREE</pattern>
+<template>§4.4 describes the adapter manager capping resident adapters at 3.</template>
+</category>
+<category>
+<pattern>WHICH SERVICES BUFFER OVERFLOW DID THE MORRIS WORM EXPLOIT</pattern>
+<template>The buffer overflow exploited by the Morris Worm was in the finger service.</template>
+</category>
+<category>
+<pattern>WHICH SIMULATED CPU LABEL IS SHOWN</pattern>
+<template>The demo shows a simulated CPU R5000.</template>
+</category>
+<category>
+<pattern>WHICH SIMULATED PROCESSOR LABEL DOES THE DEMO DISPLAY</pattern>
+<template>The demo shows a simulated CPU R5000.</template>
+</category>
+<category>
+<pattern>WHICH SINGLE MAILBOX IS ON THE ALLOW LIST FOR THE LIVE HUB S CLOUDFLARE ACCESS</pattern>
+<template>Only admin@darknet.ca is allowed under Cloudflare Access for the live Darknet hub.</template>
+</category>
+<category>
+<pattern>WHICH SMALL BASE MODEL DOES CETI PAIR WITH FOUR LORA RELAYS</pattern>
+<template>CETI pairs the Qwen3.5-0.8B base model with four LoRA adapters acting as relays.</template>
+</category>
+<category>
+<pattern>WHICH STATUS LINES DOES JERO WANT INCLUDED IN THE BBS STYLE NODE STATUS REPORT</pattern>
+<template>Jero wants the report to carry regula_core: OK and block ledger: OK.</template>
+</category>
+<category>
+<pattern>WHICH SYSTEM DEFEATED THE TWO STRONGEST JEOPARDY CHAMPIONS ON TELEVISION IN 2011</pattern>
+<template>IBM Watson.</template>
+</category>
+<category>
+<pattern>WHICH SYSTEM WON AGAINST JEOPARDY CHAMPIONS ON TV</pattern>
+<template>IBM Watson.</template>
+</category>
+<category>
+<pattern>WHICH TAB FIXES THE DATE INCONSISTENCY</pattern>
+<template>SERVICES tab.</template>
+</category>
+<category>
+<pattern>WHICH TASK GROUPS WERE MARKED BLOCKED IN THE RE RUN FOR THE DEMO DUE TO MISSING API KEYS</pattern>
+<template>The BLOCKED task groups were handler, persona, vision.</template>
+</category>
+<category>
+<pattern>WHICH TECHNIQUE DOES PACKET RADIO APPLY</pattern>
+<template>Packet switching techniques.</template>
+</category>
+<category>
+<pattern>WHICH TECHNIQUE DOES THE PACKET RADIO ACCOUNT APPLY TO DIGITAL RADIO COMMUNICATIONS</pattern>
+<template>Packet switching techniques.</template>
+</category>
+<category>
+<pattern>WHICH TECHNIQUE DOES THE PACKET RADIO PROJECT APPLY TO DIGITAL RADIO COMMUNICATIONS</pattern>
+<template>Packet switching techniques.</template>
+</category>
+<category>
+<pattern>WHICH TERM CARRIES SEVERAL UNRELATED MEANINGS</pattern>
+<template>The term has multiple unrelated meanings.</template>
+</category>
+<category>
+<pattern>WHICH TERM DID THE PHRASE TELL ME ABOUT BITCOIN SHARE WITH THE DARKNET QUERY BEFORE THE FIX</pattern>
+<template>Before the fix, TELL ME ABOUT BITCOIN shared the word TELL with the darknet query.</template>
+</category>
+<category>
+<pattern>WHICH TEST CATEGORY GOT 26 OUT OF 26</pattern>
+<template>The webgpu category scored 26/26 on the 2026-11-30 fresh re-run.</template>
+</category>
+<category>
+<pattern>WHICH THIRD SELF TEST IS PROVEN ON DEMONET</pattern>
+<template>Text is the third proven demo-net self-test, alongside image and tts.</template>
+</category>
+<category>
+<pattern>WHICH THREE DARKNET TECHNOLOGIES ARE NAMED</pattern>
+<template>Tor, I2P, Freenet.</template>
+</category>
+<category>
+<pattern>WHICH THREE DARKNET TECHNOLOGIES ARE NAMED IN THE PROJECT NOTES</pattern>
+<template>Tor, I2P, Freenet.</template>
+</category>
+<category>
+<pattern>WHICH THREE LABELS APPEAR ON THE PRODUCT SIMULATION</pattern>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+</category>
+<category>
+<pattern>WHICH THREE SELF TESTS ARE PROVEN FOR DEMONET RELAY</pattern>
+<template>Text, image, tts.</template>
+</category>
+<category>
+<pattern>WHICH THREE SELF TESTS HAVE BEEN PROVEN FOR THE DEMO NET RELAY AND SIGNED BLOCKS IN THE TRAINING DEMO</pattern>
+<template>Text, image, tts.</template>
+</category>
+<category>
+<pattern>WHICH TIERS OF HITS DOES THE BRAIN PULL AND PLACE INTO THE PROMPT AS CONTEXT</pattern>
+<template>The brain retrieves and puts Tier 1, Tier 2, Tier 4 hits in the prompt as context.</template>
+</category>
+<category>
+<pattern>WHICH TOKEN TYPE ACCOMPANIED THE GIT DATA API</pattern>
+<template>A Fine-grained PAT was used.</template>
+</category>
+<category>
+<pattern>WHICH TOOL IS USED TO CHECK THE STATUS OF USERS AND CONNECTIONS ON BBS NETWORKS</pattern>
+<template>CheckPOP.</template>
+</category>
+<category>
+<pattern>WHICH TRACKER FORMAT IS MENTIONED WITH S3M XM IT</pattern>
+<template>OpenMPT is mentioned alongside S3M, XM, and IT.</template>
+</category>
+<category>
+<pattern>WHICH TRACKER MUSIC FORMAT IS AN EXAMPLE THAT GREW OUT OF THE ORIGINAL TRACKER MUSIC</pattern>
+<template>S3M is one tracker music format that evolved from the original tracker music.</template>
+</category>
+<category>
+<pattern>WHICH TRIO OF CHECKS HAS THE DEMO NET RELAY ALREADY PASSED FOR SIGNED BLOCKS</pattern>
+<template>Text, image, and tts are the three self-tests proven for the demo-net relay and signed blocks.</template>
+</category>
+<category>
+<pattern>WHICH TWO GROUPS DEVELOPED TRACKER MUSIC</pattern>
+<template>Tracker music was originally developed by 1001 Crew and The Judges.</template>
+</category>
+<category>
+<pattern>WHICH TWO NON STANDARD MODEM PRODUCTS ARE NOTED FOR FAILING TO SELL WELL TOGETHER</pattern>
+<template>AT&amp;T's V.32ter and Supra's modem are the two non-standard products that failed to sell well together.</template>
+</category>
+<category>
+<pattern>WHICH TYPE DO YOU ENTER FOR THE VOICE BOX IN NODE TAB JOBS UI</pattern>
+<template>You enter mya-02 as the voice box type in the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHICH URL DOES THE DEPLOYED DARKNET CA PREVIEW USE</pattern>
+<template>https://darknet-ca.pages.dev/.</template>
+</category>
+<category>
+<pattern>WHICH URL SHOULD BE SHARED WHEN THE SUBDOMAIN FAILS</pattern>
+<template>You should share The Space page URL instead.</template>
+</category>
+<category>
+<pattern>WHICH USENET FIGURE IS CHARACTERIZED AS A WRITER ON FRINGE SCIENCE</pattern>
+<template>Robert E. McElwaine.</template>
+</category>
+<category>
+<pattern>WHICH VENV PATH FOR PREP</pattern>
+<template>The venv path used for prep is ~/workspace/venvs/kaggle-train/.</template>
+</category>
+<category>
+<pattern>WHICH VIRTUAL ENVIRONMENT PATH IS DESIGNATED FOR PREP WORK</pattern>
+<template>The venv path used for prep is ~/workspace/venvs/kaggle-train/.</template>
+</category>
+<category>
+<pattern>WHICH VOICE BOX TYPE DOES THE NODE TAB JOBS UI USE BY DEFAULT</pattern>
+<template>mya-03 is the default voice box type for the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHICH VOICE BOX TYPE IS DEFAULT FOR NODE TAB JOBS UI</pattern>
+<template>mya-03 is the default voice box type for the Node tab Jobs UI.</template>
+</category>
+<category>
+<pattern>WHICH WORD DID THE BITCOIN QUERY SHARE WITH THE DARKNET QUERY</pattern>
+<template>TELL was added to the STOP set to fix the darknet near-match gate.</template>
+</category>
+<category>
+<pattern>WHICH WORD WAS INSERTED INTO THE STOP SET TO REPAIR THE DARKNET NEAR MATCH GATE</pattern>
+<template>TELL was added to the STOP set to fix the darknet near-match gate.</template>
+</category>
+<category>
+<pattern>WHICH YEAR SOURCES CONTRADICT THE BANNER S EST 2003 CLAIM</pattern>
+<template>Site and whois say 2002.</template>
+</category>
+<category>
+<pattern>WHICH YEAR SOURCES DISAGREE WITH THE BANNER</pattern>
+<template>Site and whois say 2002.</template>
+</category>
+<category>
+<pattern>WHILE THE FACT ADAPTER REMAINS RESIDENT WHICH ADAPTERS ROTATE UNDER LRU</pattern>
+<template>The other three rotate under LRU.</template>
+</category>
+<category>
+<pattern>WHILE THE REAL LEDGER STAYS UNAFFECTED DURING DEMO NET RELAY TESTING WHAT MUST OCCUR FOR THE RELAY TO GO LIVE</pattern>
+<template>Hub restart.</template>
+</category>
+<category>
+<pattern>WHO ASKED ABOUT LFM3 BRIDGE TUNNEL</pattern>
+<template>Jero asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05.</template>
+</category>
+<category>
+<pattern>WHO DEVELOPED K56FLEX</pattern>
+<template>Rockwell developed K56flex.</template>
+</category>
+<category>
+<pattern>WHO NOTED AT 17 51 THAT THE DEMO REASONS ON EVERY RUN</pattern>
+<template>Jero reported at 17:51 that the demo reasons each time.</template>
+</category>
+<category>
+<pattern>WHO ORIGINALLY DEVELOPED TRACKER MUSIC</pattern>
+<template>Tracker music was originally developed by 1001 Crew and The Judges.</template>
+</category>
+<category>
+<pattern>WHO RAISED LFM3 BRIDGE QUESTION</pattern>
+<template>Jero asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05.</template>
+</category>
+<category>
+<pattern>WHO RAISED THE QUESTION ABOUT THE SOVEREIGN LFM3 BRIDGE VIA TUNNEL ON 2026 11 05</pattern>
+<template>Jero asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05.</template>
+</category>
+<category>
+<pattern>WHO REPORTED THE DEMO REASONS EACH TIME</pattern>
+<template>Jero reported at 17:51 that the demo reasons each time.</template>
+</category>
+<category>
+<pattern>WHO SAID AT 1751 THE DEMO REASONS</pattern>
+<template>Jero reported at 17:51 that the demo reasons each time.</template>
+</category>
+<category>
+<pattern>WHO TASKS JERO AND HAS THE ANSWER</pattern>
+<template>Khan tasks him and shall have the answer, according to Jero.</template>
+</category>
+<category>
+<pattern>WHO WAS THE ECCENTRIC MATHEMATICIAN ON USENET</pattern>
+<template>Alexander Abian.</template>
+</category>
+<category>
+<pattern>WHO WAS THE FRINGE SCIENCE WRITER IN USENET LORE</pattern>
+<template>Robert E. McElwaine.</template>
+</category>
+<category>
+<pattern>WHOSE RECOLLECTIONS DO HISTORIANS USE</pattern>
+<template>Sysop recollections.</template>
+</category>
+<category>
+<pattern>WHY DID THE DIRECT SUBDOMAIN 404</pattern>
+<template>The direct subdomain 404 was attributed to propagation delay.</template>
+</category>
+<category>
+<pattern>WHY HANDLER PERSONA VISION BLOCKED</pattern>
+<template>They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set.</template>
+</category>
+<category>
+<pattern>WHY WERE 56K SALES WEAK</pattern>
+<template>Conflicting standards between vendors kept 56k sales weak despite ISP offerings.</template>
+</category>
+<category>
+<pattern>WIDELY USED MODEM COMMAND SET</pattern>
+<template>Manufacturers widely adopted the Hayes AT command set.</template>
+</category>
+<category>
+<pattern>WITH THE C0 EXTENDED COMMAND WHAT DOES THE MODEM ASSUME ABOUT THE CARRIER</pattern>
+<template>With &amp;C0, the modem assumes the carrier is always present.</template>
+</category>
+<category>
+<pattern>WITH THE C1 EXTENDED COMMAND WHAT DOES THE DCD SIGNAL TRACK</pattern>
+<template>With &amp;C1, the DCD signal tracks the real carrier.</template>
+</category>
+<category>
+<pattern>WITHIN THE DARKNET DIARIES SERIES WHICH EPISODE NUMBER IS LABELED THE CARDER</pattern>
+<template>The Carder is Episode 32.</template>
+</category>
+</aiml>

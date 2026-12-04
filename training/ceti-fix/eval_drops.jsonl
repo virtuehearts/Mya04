@@ -1,0 +1,23 @@
+{"question": "What neuron model from 1943 precedes the naming of AI?", "answer": "The McCulloch-Pitts neuron.", "unit": "mcculloch-pitts-neuron", "reason": "eval_content_key"}
+{"question": "Which first BBS went live in Chicago on February 16, 1978?", "answer": "CBBS was the first BBS and went live in Chicago on February 16, 1978.", "unit": "cbbs", "reason": "eval_content_key"}
+{"question": "Which feature was tightened to save 44px on phone?", "answer": "Memory flow-line.", "unit": "memory-flow-line", "reason": "eval_content_key"}
+{"question": "Besides text and image, which self-test category is proven on the demo-net relay setup?", "answer": "Text, image, tts.", "unit": "text-image-tts", "reason": "eval_content_key"}
+{"question": "According to the mitigations, which adapter should remain resident in practice?", "answer": "The fact adapter (default) should remain resident in practice.", "unit": "the-fact-adapter-default", "reason": "eval_content_key"}
+{"question": "What kind of fixes were the recent changes, rather than training fixes?", "answer": "The recent changes were routing fixes, rather than training fixes.", "unit": "routing", "reason": "eval_exact"}
+{"question": "In which region is Equatorial Guinea placed?", "answer": "Equatorial Guinea is placed in Africa.", "unit": "africa", "reason": "eval_content_key"}
+{"question": "What is the iso_alpha3 code for Saint Kitts and Nevis?", "answer": "The iso_alpha3 code for Saint Kitts and Nevis is KNA.", "unit": "kna", "reason": "eval_exact"}
+{"question": "What Cloudflare Access email is allowed for the live darknet hub?", "answer": "The allowed email is admin@darknet.ca only.", "unit": "admin-darknet-ca-only", "reason": "eval_content_key"}
+{"question": "Which host is live at the Darknet hub as of 2026-11-06?", "answer": "https://hub.darknet.ca/ is live as of 2026-11-06.", "unit": "https-hub-darknet-ca", "reason": "eval_content_key"}
+{"question": "Which port is the only one exposed by the live darknet hub?", "answer": "The only exposed port is :8900.", "unit": "hub-port", "reason": "eval_exact"}
+{"question": "What authentication factor does the Darknet hub's Cloudflare Access use?", "answer": "It uses a One-time PIN.", "unit": "one-time-pin", "reason": "eval_content_key"}
+{"question": "What kind of PIN does Cloudflare Access use for the live darknet hub?", "answer": "Cloudflare Access uses a One-time PIN.", "unit": "one-time-pin", "reason": "eval_exact"}
+{"question": "In ceti_project, what happens to the Hub UI service when it goes down since it is not automatically covered?", "answer": "It requires manual restart only.", "unit": "requires-manual-restart-only", "reason": "eval_exact"}
+{"question": "Which model does Unsloth support out of the box and export a merged Q4_K_M GGUF directly?", "answer": "Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly.", "unit": "qwen3-5", "reason": "eval_exact"}
+{"question": "According to the modem history, what bit/s rate did AT&T offer for a V.32ter modem?", "answer": "AT&T's V.32ter modem offering ran at 19,200 bit/s.", "unit": "19-200-bit-s", "reason": "eval_content_key"}
+{"question": "What dial modifier keeps a modem in command mode after dialing?", "answer": "The semicolon keeps the modem in command mode after dialing.", "unit": "semicolon", "reason": "eval_content_key"}
+{"question": "Which letter in the ATD command selects touch-tone dialing on a Hayes modem?", "answer": "The letter T (ATDT) selects touch-tone dialing.", "unit": "t-atdt", "reason": "eval_content_key"}
+{"question": "What reasoning budget was specified for the sealed signal log demo?", "answer": "The specified reasoning budget was 128 tokens.", "unit": "128-tokens", "reason": "eval_content_key"}
+{"question": "What thinking display cap value is listed in the demo facts?", "answer": "The listed value is 600 chars.", "unit": "600-chars", "reason": "eval_content_key"}
+{"question": "According to the verified facts, what kind of AI calls does the demo make?", "answer": "The demo makes no cloud AI calls.", "unit": "no-cloud-ai-calls", "reason": "eval_content_key"}
+{"question": "After Jero removed the CETI storybook, what is its URL status?", "answer": "The status is No live URL.", "unit": "no-live-url", "reason": "eval_content_key"}
+{"question": "Which 1996 webcomic is cited as one of the earliest online comics?", "answer": "An early webcomic.", "unit": "sabrina-online", "reason": "eval_exact"}

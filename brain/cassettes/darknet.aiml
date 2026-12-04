@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- darknet.aiml — definition of a darknet (the network concept), distinct
+     from Darknet Diaries (the podcast) and darknet.ca (the domain), which
+     live in night-shift-2026-11-08.aiml. Added 2026-11-30 after the demo
+     answered "what is a darknet" with Bitcoin (near-match on phrasing). -->
+<aiml version="1.0">
+<category>
+<pattern>WHAT IS A DARKNET</pattern>
+<template>A darknet is an overlay network reachable only with specific software or configuration — for example Tor, I2P, or Freenet — where network addresses and traffic are hidden from ordinary internet routing. It is distinct from the deep web, which is simply web content not indexed by search engines. Darknets are used for privacy and anonymity.</template>
+</category>
+<category>
+<pattern>WHAT IS DARKNET</pattern>
+<template>A darknet is an overlay network reachable only with specific software or configuration — for example Tor, I2P, or Freenet — where network addresses and traffic are hidden from ordinary internet routing. It is distinct from the deep web, which is simply web content not indexed by search engines. Darknets are used for privacy and anonymity.</template>
+</category>
+<category>
+<pattern>WHAT IS THE DARKNET</pattern>
+<template>A darknet is an overlay network reachable only with specific software or configuration — for example Tor, I2P, or Freenet — where network addresses and traffic are hidden from ordinary internet routing. It is distinct from the deep web, which is simply web content not indexed by search engines. Darknets are used for privacy and anonymity.</template>
+</category>
+<category>
+<pattern>TELL ME ABOUT DARKNET</pattern>
+<template>A darknet is an overlay network reachable only with specific software or configuration — for example Tor, I2P, or Freenet — where network addresses and traffic are hidden from ordinary internet routing. It is distinct from the deep web, which is simply web content not indexed by search engines. Darknets are used for privacy and anonymity.</template>
+</category>
+<category>
+<pattern>DEFINE DARKNET</pattern>
+<template>A darknet is an overlay network reachable only with specific software or configuration — for example Tor, I2P, or Freenet — where network addresses and traffic are hidden from ordinary internet routing. It is distinct from the deep web, which is simply web content not indexed by search engines. Darknets are used for privacy and anonymity.</template>
+</category>
+</aiml>

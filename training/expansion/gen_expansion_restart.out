@@ -1,0 +1,1768 @@
+2026-12-02 09:30:36 loaded seen_q=115109 seen_cw=88163
+2026-12-02 09:30:36 system prompt len=524 chars; starts: "You are Mya, the intellect of Jero's node — Jero himself, in"
+2026-12-02 09:30:36 resumed: counts={'science': 817, 'history': 812, 'geography': 752, 'literature': 703, 'technology': 744, 'everyday': 0, 'ceti': 0} total=3828
+2026-12-02 09:30:36 bank facts loaded: 317
+2026-12-02 09:30:36 [science] DONE: 817/800 after 0 calls
+2026-12-02 09:30:36 [history] DONE: 812/800 after 0 calls
+2026-12-02 09:30:36 [geography] DONE: 752/750 after 0 calls
+2026-12-02 09:30:36 [literature] DONE: 703/700 after 0 calls
+2026-12-02 09:31:00 [technology] call 1: got 19, added 13, total 757/800
+2026-12-02 09:31:14 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:32:35 [technology] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:34:41 [technology] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:34:41 [technology] batch aborted after retries; moving on
+2026-12-02 09:35:41 [technology] call 3: got 25, added 15, total 772/800
+2026-12-02 09:36:42 [technology] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:38:02 [technology] call 4: got 25, added 16, total 788/800
+2026-12-02 09:38:39 [technology] call 5: got 25, added 17, total 805/800
+2026-12-02 09:38:39 [technology] DONE: 805/800 after 5 calls
+2026-12-02 09:39:27 [everyday] call 1: got 25, added 23, total 23/700
+2026-12-02 09:40:03 [everyday] call 2: got 25, added 21, total 44/700
+2026-12-02 09:40:47 [everyday] call 3: got 23, added 22, total 66/700
+2026-12-02 09:41:41 [everyday] call 4: got 25, added 24, total 90/700
+2026-12-02 09:44:43 [everyday] call 5: got 25, added 22, total 112/700
+2026-12-02 09:45:31 [everyday] call 6: got 25, added 21, total 133/700
+2026-12-02 09:45:54 [everyday] call 7: got 25, added 17, total 150/700
+2026-12-02 09:46:55 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:48:10 [everyday] call 8: got 25, added 23, total 173/700
+2026-12-02 09:49:11 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:50:53 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:53:20 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:53:20 [everyday] batch aborted after retries; moving on
+2026-12-02 09:54:21 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:56:47 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 429: {"error":{"message":"Model 'DeepSeek-V4.1-Flash' is at capacity; please retry later or use another model","type":"rate_limit_error","code":"model_concurrency_rate_limit_exceeded"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 429: {"error":{"message":"Model 'DeepSeek-V4.1-Flash' is at capacity; please retry later or use another model","type":"rate_limit_error","code":"model_concurrency_rate_limit_exceeded"}}
+2026-12-02 09:59:14 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 09:59:14 [everyday] batch aborted after retries; moving on
+2026-12-02 09:59:37 [everyday] call 11: got 25, added 18, total 191/700
+2026-12-02 09:59:54 [everyday] call 12: got 25, added 15, total 206/700
+2026-12-02 10:00:43 [everyday] call 13: got 25, added 21, total 227/700
+2026-12-02 10:01:43 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:03:03 [everyday] call 14: got 26, added 23, total 250/700
+2026-12-02 10:03:43 [everyday] call 15: got 25, added 25, total 275/700
+2026-12-02 10:04:41 [everyday] call 16: got 25, added 13, total 288/700
+2026-12-02 10:05:32 [everyday] call 17: got 25, added 14, total 302/700
+2026-12-02 10:06:33 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:07:53 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:09:59 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:09:59 [everyday] batch aborted after retries; moving on
+2026-12-02 10:10:59 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:12:10 [everyday] call 19: got 25, added 22, total 324/700
+2026-12-02 10:13:03 [everyday] call 20: got 24, added 23, total 347/700
+2026-12-02 10:14:01 [everyday] call 21: got 25, added 15, total 362/700
+2026-12-02 10:15:02 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:16:41 [everyday] call 22: got 25, added 11, total 373/700
+2026-12-02 10:17:15 [everyday] call 23: got 25, added 10, total 383/700
+2026-12-02 10:17:46 [everyday] call 24: got 25, added 17, total 400/700
+2026-12-02 10:17:57 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:19:18 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:21:23 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:21:23 [everyday] batch aborted after retries; moving on
+2026-12-02 10:22:24 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:23:38 [everyday] call 26: got 27, added 25, total 425/700
+2026-12-02 10:24:38 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:25:25 [everyday] call 27: got 25, added 6, total 431/700
+2026-12-02 10:26:25 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:27:46 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:29:51 [everyday] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:29:51 [everyday] batch aborted after retries; moving on
+2026-12-02 10:30:21 [everyday] call 29: got 25, added 20, total 451/700
+2026-12-02 10:31:06 [everyday] call 30: got 25, added 19, total 470/700
+2026-12-02 10:31:55 [everyday] call 31: got 25, added 17, total 487/700
+2026-12-02 10:32:23 [everyday] call 32: got 25, added 9, total 496/700
+2026-12-02 10:32:39 [everyday] call 33: got 25, added 10, total 506/700
+2026-12-02 10:33:22 [everyday] call 34: got 25, added 18, total 524/700
+2026-12-02 10:34:22 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:35:44 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:37:40 [everyday] call 35: got 25, added 19, total 543/700
+2026-12-02 10:38:17 [everyday] call 36: got 25, added 22, total 565/700
+2026-12-02 10:39:17 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:40:12 [everyday] call 37: got 25, added 10, total 575/700
+2026-12-02 10:40:28 [everyday] call 38: got 25, added 11, total 586/700
+2026-12-02 10:40:58 [everyday] call 39: got 25, added 11, total 597/700
+2026-12-02 10:41:59 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:42:46 [everyday] call 40: got 25, added 8, total 605/700
+2026-12-02 10:43:19 [everyday] call 41: got 25, added 19, total 624/700
+2026-12-02 10:44:20 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:45:40 [everyday] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:47:16 [everyday] call 42: got 25, added 21, total 645/700
+2026-12-02 10:48:16 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:49:18 [everyday] call 43: got 25, added 8, total 653/700
+2026-12-02 10:49:36 [everyday] call 44: got 25, added 15, total 668/700
+2026-12-02 10:50:36 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:51:49 [everyday] call 45: got 25, added 13, total 681/700
+2026-12-02 10:52:12 [everyday] call 46: got 25, added 17, total 698/700
+2026-12-02 10:53:13 [everyday] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:54:04 [everyday] call 47: got 25, added 15, total 713/700
+2026-12-02 10:54:04 [everyday] DONE: 713/700 after 47 calls
+2026-12-02 10:54:51 [ceti] call 1: got 25, added 16, total 16/450
+2026-12-02 10:55:14 [ceti] call 2: got 25, added 15, total 31/450
+2026-12-02 10:55:46 [ceti] call 3: got 25, added 17, total 48/450
+2026-12-02 10:56:26 [ceti] call 4: got 25, added 25, total 73/450
+2026-12-02 10:56:59 [ceti] call 5: got 25, added 20, total 93/450
+2026-12-02 10:57:10 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 10:57:59 [ceti] call 6: got 25, added 21, total 114/450
+2026-12-02 10:58:45 [ceti] call 7: got 25, added 21, total 135/450
+2026-12-02 10:59:45 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:01:06 [ceti] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:02:42 [ceti] call 8: got 25, added 18, total 153/450
+2026-12-02 11:03:06 [ceti] call 9: got 25, added 19, total 172/450
+2026-12-02 11:03:34 [ceti] call 10: got 25, added 12, total 184/450
+2026-12-02 11:04:57 [ceti] call 11: got 25, added 15, total 199/450
+2026-12-02 11:05:23 [ceti] call 12: got 25, added 16, total 215/450
+2026-12-02 11:05:57 [ceti] call 13: got 25, added 15, total 230/450
+2026-12-02 11:06:34 [ceti] call 14: got 25, added 18, total 248/450
+2026-12-02 11:07:35 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:09:16 [ceti] attempt 2/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:11:22 [ceti] attempt 3/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:11:22 [ceti] batch aborted after retries; moving on
+2026-12-02 11:12:16 [ceti] call 16: got 25, added 10, total 258/450
+2026-12-02 11:12:58 [ceti] call 17: got 25, added 14, total 272/450
+2026-12-02 11:13:38 [ceti] call 18: got 25, added 22, total 294/450
+2026-12-02 11:14:04 [ceti] call 19: got 25, added 15, total 309/450
+2026-12-02 11:14:12 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:15:03 [ceti] call 20: got 25, added 14, total 323/450
+2026-12-02 11:15:53 [ceti] call 21: got 25, added 16, total 339/450
+2026-12-02 11:16:38 [ceti] call 22: got 25, added 19, total 358/450
+2026-12-02 11:17:38 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:18:25 [ceti] call 23: got 25, added 17, total 375/450
+2026-12-02 11:19:02 [ceti] call 24: got 25, added 15, total 390/450
+2026-12-02 11:20:03 [ceti] attempt 1/3 FAILED: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+Traceback (most recent call last):
+  File "/home/hatch/workspace/amd_api.py", line 123, in _request
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Temporarily Unavailable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 260, in main
+    raw = call_model(prompt)
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/mya04/training/expansion/gen_expansion.py", line 211, in call_model
+    return amd_api.chat(prompt, model=MODEL, max_tokens=MAX_TOKENS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 163, in chat
+    res = _request(BASE, "/chat/completions", payload, _key("AMD_API_KEY"))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/amd_api.py", line 131, in _request
+    raise RuntimeError(f"{base}{path} HTTP {e.code}: {body}")
+RuntimeError: https://api.tokenlab.amd.com/v1/chat/completions HTTP 503: {"error":{"message":"The model service is temporarily unavailable. Please retry shortly.","type":"server_error","code":"service_unavailable"}}
+2026-12-02 11:20:57 [ceti] call 25: got 26, added 23, total 413/450
+2026-12-02 11:21:23 [ceti] call 26: got 24, added 15, total 428/450
+2026-12-02 11:21:50 [ceti] call 27: got 25, added 22, total 450/450
+2026-12-02 11:21:50 [ceti] DONE: 450/450 after 27 calls
+2026-12-02 11:21:50 ALL DONE: total=5052 counts={'science': 817, 'history': 812, 'geography': 752, 'literature': 703, 'technology': 805, 'everyday': 713, 'ceti': 450} rej={'seen_q': 192, 'seen_cw': 108, 'internal_q': 1481, 'internal_cw': 241, 'pattern_dup': 0, 'few_content_words': 142, 'too_short': 13, 'bad_format': 0, 'ceti_ungrounded': 0}

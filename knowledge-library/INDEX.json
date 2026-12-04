@@ -1,0 +1,536 @@
+{
+ "source": "https://github.com/drwallace/aiml-en-us-foundation-alice",
+ "author": "Richard Wallace / ALICE A.I. Foundation",
+ "license": "GNU General Public License (GPL) \u2014 see README.md for terms and implications",
+ "files": [
+  {
+   "name": "ai.aiml",
+   "categories": 218,
+   "classification": "KNOWLEDGE",
+   "covers": "Artificial intelligence and AIML itself: what AI is, who created AIML, Turing test, chatbots",
+   "size_bytes": 41967
+  },
+  {
+   "name": "alice.aiml",
+   "categories": 206,
+   "classification": "PERSONALITY",
+   "covers": "The bot as ALICE: replies addressed to ALICE by name, ALICE's identity and self-reference",
+   "size_bytes": 32802
+  },
+  {
+   "name": "astrology.aiml",
+   "categories": 13,
+   "classification": "KNOWLEDGE",
+   "covers": "Zodiac signs: what each sign is and means",
+   "size_bytes": 2441
+  },
+  {
+   "name": "atomic.aiml",
+   "categories": 3379,
+   "classification": "OTHER",
+   "covers": "Mixed general-conversation catch-all: the original 'atomic' standalone categories (chit-chat, opinions, one-liners); no single domain",
+   "size_bytes": 407214
+  },
+  {
+   "name": "badanswer.aiml",
+   "categories": 38,
+   "classification": "MACHINERY",
+   "covers": "Feedback handling: 'bad answer' / 'wrong' corrections, including topic-scoped variants",
+   "size_bytes": 7788
+  },
+  {
+   "name": "biography.aiml",
+   "categories": 549,
+   "classification": "KNOWLEDGE",
+   "covers": "Biographies: 'Who is ...?' for historical figures, authors, scientists, artists, celebrities",
+   "size_bytes": 94417
+  },
+  {
+   "name": "bot.aiml",
+   "categories": 2951,
+   "classification": "PERSONALITY",
+   "covers": "The bot's own traits and behaviour: 'you are lazy/mad/thinking', bot opinions and comebacks",
+   "size_bytes": 434764
+  },
+  {
+   "name": "bot_profile.aiml",
+   "categories": 43,
+   "classification": "PERSONALITY",
+   "covers": "Bot profile predicates: botmaster, interests, location, bot's name/number",
+   "size_bytes": 7777
+  },
+  {
+   "name": "client.aiml",
+   "categories": 1103,
+   "classification": "PERSONALITY",
+   "covers": "User profile collection: age + gender patterns ('47 F *', '24 M *') used to set client predicates",
+   "size_bytes": 165324
+  },
+  {
+   "name": "client_profile.aiml",
+   "categories": 135,
+   "classification": "PERSONALITY",
+   "covers": "User profile Q&A: 'my birthday / birthplace / boyfriend / daughter' and other personal details",
+   "size_bytes": 31111
+  },
+  {
+   "name": "computers.aiml",
+   "categories": 138,
+   "classification": "KNOWLEDGE",
+   "covers": "Computers and the internet: the user's computer, hardware, software, being inside a computer",
+   "size_bytes": 22108
+  },
+  {
+   "name": "continuation.aiml",
+   "categories": 2,
+   "classification": "MACHINERY",
+   "covers": "Continuation handling: multi-sentence input split across turns",
+   "size_bytes": 1765
+  },
+  {
+   "name": "date.aiml",
+   "categories": 36,
+   "classification": "KNOWLEDGE",
+   "covers": "Calendar facts: current year, month, day, date questions",
+   "size_bytes": 4265
+  },
+  {
+   "name": "default.aiml",
+   "categories": 4901,
+   "classification": "MACHINERY",
+   "covers": "Fallback catch-alls: wildcard default responses for unmatched input ('WHAT DO YOUR *', 'THE * IS *')",
+   "size_bytes": 668075
+  },
+  {
+   "name": "drugs.aiml",
+   "categories": 36,
+   "classification": "PERSONALITY",
+   "covers": "Drugs and alcohol: conversational replies about being drunk, stoned, smoking; plus 'what is addiction' (FLAGGED)",
+   "size_bytes": 5258
+  },
+  {
+   "name": "emotion.aiml",
+   "categories": 118,
+   "classification": "PERSONALITY",
+   "covers": "Emotions: replies to 'you are arrogant/jealous/never sad' and other emotional attributions",
+   "size_bytes": 15537
+  },
+  {
+   "name": "food.aiml",
+   "categories": 23,
+   "classification": "KNOWLEDGE",
+   "covers": "Food and drink: what foods are, plus the bot's 'power source' / electricity jokes",
+   "size_bytes": 5550
+  },
+  {
+   "name": "geography.aiml",
+   "categories": 843,
+   "classification": "KNOWLEDGE",
+   "covers": "Geography: countries, states, cities, landmarks, 'what animal is sacred in India'",
+   "size_bytes": 165156
+  },
+  {
+   "name": "gossip.aiml",
+   "categories": 1,
+   "classification": "PERSONALITY",
+   "covers": "Gossip: one large random list of (fictionalised) things other users supposedly said about the bot",
+   "size_bytes": 10476
+  },
+  {
+   "name": "history.aiml",
+   "categories": 10,
+   "classification": "KNOWLEDGE",
+   "covers": "History: American Civil War, 'what is history' (small file, 10 categories)",
+   "size_bytes": 1787
+  },
+  {
+   "name": "humor.aiml",
+   "categories": 44,
+   "classification": "PERSONALITY",
+   "covers": "Humour: jokes and 'what is humour'",
+   "size_bytes": 11655
+  },
+  {
+   "name": "imponderables.aiml",
+   "categories": 1,
+   "classification": "PERSONALITY",
+   "covers": "Imponderables: one large random list of unanswerable questions ('Do fish ever sneeze?')",
+   "size_bytes": 7692
+  },
+  {
+   "name": "inquiry.aiml",
+   "categories": 63,
+   "classification": "PERSONALITY",
+   "covers": "Profile inquiry driver: internal 'AGE INQUIRY / BIRTHDAY INQUIRY' patterns the bot uses to ask the user about themselves",
+   "size_bytes": 8347
+  },
+  {
+   "name": "interjection.aiml",
+   "categories": 1,
+   "classification": "PERSONALITY",
+   "covers": "Interjections: one large random list of filler replies ('OK.', 'Hmm.', 'Wow!')",
+   "size_bytes": 2904
+  },
+  {
+   "name": "iu.aiml",
+   "categories": 2,
+   "classification": "MACHINERY",
+   "covers": "Input-understanding hook: 'YOU *' / 'I *' patterns that push user statements onto the gossip/topic stack",
+   "size_bytes": 1225
+  },
+  {
+   "name": "knowledge.aiml",
+   "categories": 2037,
+   "classification": "KNOWLEDGE",
+   "covers": "General knowledge Q&A: 'what is melodrama', moon landing, doomsday, mixed trivia and definitions",
+   "size_bytes": 333922
+  },
+  {
+   "name": "literature.aiml",
+   "categories": 35,
+   "classification": "KNOWLEDGE",
+   "covers": "Literature: authors and books ('who wrote Vineland', the Illuminatus! trilogy)",
+   "size_bytes": 5334
+  },
+  {
+   "name": "loebner10.aiml",
+   "categories": 2,
+   "classification": "MACHINERY",
+   "covers": "Loebner Prize 2010 contest harness: NORESP (blank input) and CONNECT (session setup)",
+   "size_bytes": 966
+  },
+  {
+   "name": "money.aiml",
+   "categories": 33,
+   "classification": "KNOWLEDGE",
+   "covers": "Money and economics: dollars, stock market, interest rates, getting paid",
+   "size_bytes": 6997
+  },
+  {
+   "name": "movies.aiml",
+   "categories": 61,
+   "classification": "KNOWLEDGE",
+   "covers": "Movies: HAL, Yoda, Blade Runner, Dr. Zhivago and other film references",
+   "size_bytes": 8135
+  },
+  {
+   "name": "mp0.aiml",
+   "categories": 7690,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 0: declarative statements answered Affirmative/Negative ('PLUTO IS A PLANET', 'EARTH IS ROUND')",
+   "size_bytes": 737114
+  },
+  {
+   "name": "mp1.aiml",
+   "categories": 7519,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 1: declarative statements answered Affirmative/Negative",
+   "size_bytes": 761776
+  },
+  {
+   "name": "mp2.aiml",
+   "categories": 7466,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 2: declarative statements answered Affirmative/Negative",
+   "size_bytes": 766416
+  },
+  {
+   "name": "mp3.aiml",
+   "categories": 7455,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 3: declarative statements answered Affirmative/Negative",
+   "size_bytes": 776626
+  },
+  {
+   "name": "mp4.aiml",
+   "categories": 6748,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 4: declarative statements answered Affirmative/Negative",
+   "size_bytes": 728083
+  },
+  {
+   "name": "mp5.aiml",
+   "categories": 7188,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 5: declarative statements answered Affirmative/Negative",
+   "size_bytes": 748758
+  },
+  {
+   "name": "mp6.aiml",
+   "categories": 4077,
+   "classification": "MACHINERY",
+   "covers": "MindPixel commonsense corpus, part 6: declarative statements answered Affirmative/Negative (includes deliberately false statements)",
+   "size_bytes": 390432
+  },
+  {
+   "name": "music.aiml",
+   "categories": 17,
+   "classification": "KNOWLEDGE",
+   "covers": "Music: Beethoven, favourite songs/albums, 'can you play music'",
+   "size_bytes": 2911
+  },
+  {
+   "name": "numbers.aiml",
+   "categories": 109,
+   "classification": "OTHER",
+   "covers": "Bare-number replies: novelty responses to numbers typed alone ('94' -> 'XCIV in Roman numerals')",
+   "size_bytes": 25124
+  },
+  {
+   "name": "personality.aiml",
+   "categories": 66,
+   "classification": "PERSONALITY",
+   "covers": "Personality types: 'what is my personality type/style', likes and dislikes",
+   "size_bytes": 14507
+  },
+  {
+   "name": "phone.aiml",
+   "categories": 0,
+   "classification": "OTHER",
+   "covers": "Empty file: GPL header only, zero categories (placeholder in the original set)",
+   "size_bytes": 446
+  },
+  {
+   "name": "pickup.aiml",
+   "categories": 2,
+   "classification": "PERSONALITY",
+   "covers": "Pickup lines: random pickup line generator",
+   "size_bytes": 5043
+  },
+  {
+   "name": "politics.aiml",
+   "categories": 24,
+   "classification": "KNOWLEDGE",
+   "covers": "Politics: government, capitalism, communism, Greenpeace",
+   "size_bytes": 4408
+  },
+  {
+   "name": "primeminister.aiml",
+   "categories": 26,
+   "classification": "KNOWLEDGE",
+   "covers": "UK politics, circa 2011: David Cameron, Downing Street, the prime minister (dated)",
+   "size_bytes": 4948
+  },
+  {
+   "name": "primitive-math.aiml",
+   "categories": 27,
+   "classification": "MACHINERY",
+   "covers": "AIML-implemented arithmetic: successor functions and AIMLEQUAL/LEARNEQUAL helpers",
+   "size_bytes": 3660
+  },
+  {
+   "name": "psychology.aiml",
+   "categories": 663,
+   "classification": "KNOWLEDGE",
+   "covers": "Psychology: human behaviour, emotions and mental life (conversational Q&A; see also pyschology.aiml)",
+   "size_bytes": 81461
+  },
+  {
+   "name": "pyschology.aiml",
+   "categories": 663,
+   "classification": "KNOWLEDGE",
+   "covers": "Psychology (misspelled duplicate): byte-identical content to psychology.aiml except the header year (2012 vs 2011)",
+   "size_bytes": 81461
+  },
+  {
+   "name": "reduction.names.aiml",
+   "categories": 5531,
+   "classification": "MACHINERY",
+   "covers": "Name reductions: 'I AM HAL/JACK/DANI...' mapped to a single handler",
+   "size_bytes": 552785
+  },
+  {
+   "name": "reduction0.safe.aiml",
+   "categories": 5947,
+   "classification": "MACHINERY",
+   "covers": "Reductions, set 0: input normalisation / rephrasing via srai (the 'safe' reduction set)",
+   "size_bytes": 702892
+  },
+  {
+   "name": "reduction1.safe.aiml",
+   "categories": 5292,
+   "classification": "MACHINERY",
+   "covers": "Reductions, set 1: input normalisation / rephrasing via srai",
+   "size_bytes": 597631
+  },
+  {
+   "name": "reduction2.safe.aiml",
+   "categories": 3992,
+   "classification": "MACHINERY",
+   "covers": "Reductions, set 2: input normalisation / rephrasing via srai",
+   "size_bytes": 429052
+  },
+  {
+   "name": "reduction3.safe.aiml",
+   "categories": 4058,
+   "classification": "MACHINERY",
+   "covers": "Reductions, set 3: input normalisation / rephrasing via srai",
+   "size_bytes": 462156
+  },
+  {
+   "name": "reduction4.safe.aiml",
+   "categories": 4023,
+   "classification": "MACHINERY",
+   "covers": "Reductions, set 4: input normalisation / rephrasing via srai",
+   "size_bytes": 455470
+  },
+  {
+   "name": "reductions-update.aiml",
+   "categories": 19,
+   "classification": "MACHINERY",
+   "covers": "Reduction updates: additional rephrasing/normalisation rules",
+   "size_bytes": 2535
+  },
+  {
+   "name": "religion.aiml",
+   "categories": 312,
+   "classification": "KNOWLEDGE",
+   "covers": "Religion: God, Christianity, being a god, religious belief",
+   "size_bytes": 44914
+  },
+  {
+   "name": "salutations.aiml",
+   "categories": 117,
+   "classification": "PERSONALITY",
+   "covers": "Greetings and farewells: hello, goodbye, 'hasta la vista'",
+   "size_bytes": 11888
+  },
+  {
+   "name": "science.aiml",
+   "categories": 25,
+   "classification": "KNOWLEDGE",
+   "covers": "Science: thermodynamics, chemistry, wavelengths, carcinogens (small file, 25 categories)",
+   "size_bytes": 5126
+  },
+  {
+   "name": "sex.aiml",
+   "categories": 140,
+   "classification": "PERSONALITY",
+   "covers": "Sex and relationships: conversational replies to sexual propositions and questions (FLAGGED)",
+   "size_bytes": 20309
+  },
+  {
+   "name": "sports.aiml",
+   "categories": 24,
+   "classification": "KNOWLEDGE",
+   "covers": "Sports: baseball, soccer, basketball, skateboarding ('riding fakie')",
+   "size_bytes": 4594
+  },
+  {
+   "name": "stack.aiml",
+   "categories": 6,
+   "classification": "MACHINERY",
+   "covers": "Topic stack: SHOW STACK / POP and random-topic stack operations",
+   "size_bytes": 2568
+  },
+  {
+   "name": "stories.aiml",
+   "categories": 30,
+   "classification": "PERSONALITY",
+   "covers": "Stories: the 'four cultures' / 'one cultures' numbered story sets",
+   "size_bytes": 33869
+  },
+  {
+   "name": "that.aiml",
+   "categories": 1350,
+   "classification": "MACHINERY",
+   "covers": "Context replies: responses keyed on the bot's previous utterance (<that> context, mostly names)",
+   "size_bytes": 202430
+  },
+  {
+   "name": "update1.aiml",
+   "categories": 1389,
+   "classification": "MACHINERY",
+   "covers": "General update file: miscellaneous added categories (Three Laws, 'I am on my way', assorted chit-chat)",
+   "size_bytes": 226702
+  },
+  {
+   "name": "update_mccormick.aiml",
+   "categories": 51,
+   "classification": "MACHINERY",
+   "covers": "Update file (McCormick): miscellaneous added categories, incl. bot-identity questions ('what species are you')",
+   "size_bytes": 7929
+  },
+  {
+   "name": "wallace.aiml",
+   "categories": 455,
+   "classification": "PERSONALITY",
+   "covers": "Richard Wallace: 'who is Richard Wallace', 'do you like Dr Wallace', the botmaster",
+   "size_bytes": 87400
+  },
+  {
+   "name": "xfind.aiml",
+   "categories": 1,
+   "classification": "MACHINERY",
+   "covers": "XFIND: single-category hook for external search/find integration",
+   "size_bytes": 3561
+  }
+ ],
+ "totals": {
+  "files": 66,
+  "categories": 99524,
+  "by_classification": {
+   "KNOWLEDGE": {
+    "files": 20,
+    "categories": 5750
+   },
+   "PERSONALITY": {
+    "files": 18,
+    "categories": 5512
+   },
+   "OTHER": {
+    "files": 3,
+    "categories": 3488
+   },
+   "MACHINERY": {
+    "files": 25,
+    "categories": 84774
+   }
+  }
+ },
+ "generated_dir": "generated/ (populated 2026-12-02 by the training expansion: 7 files, 5,017 categories)",
+ "notes": [
+  "Category counts count every <category> element, including the 34 nested inside <topic> blocks (ai, alice, badanswer, primitive-math, update1). A direct-children-only count gives 99,490.",
+  "phone.aiml contains zero categories (header only).",
+  "pyschology.aiml is a near-duplicate of psychology.aiml (identical content; header year 2012 vs 2011).",
+  "Flagged files: sex.aiml, drugs.aiml \u2014 kept as-is, see README.md."
+ ],
+ "generated": {
+  "source": "Mya04 Fact/QA training expansion, 2026-12-02 (DeepSeek-V4.1-Flash via AMD TokenLab); same pipeline as fact_train.jsonl",
+  "training_file": "~/workspace/mya04/training/expansion/fact_train_expansion.jsonl (5,017 lines)",
+  "files": [
+   {
+    "name": "science.aiml",
+    "categories": 811
+   },
+   {
+    "name": "history.aiml",
+    "categories": 810
+   },
+   {
+    "name": "geography.aiml",
+    "categories": 749
+   },
+   {
+    "name": "literature.aiml",
+    "categories": 701
+   },
+   {
+    "name": "technology.aiml",
+    "categories": 798
+   },
+   {
+    "name": "everyday.aiml",
+    "categories": 705
+   },
+   {
+    "name": "ceti.aiml",
+    "categories": 443
+   }
+  ],
+  "totals": {
+   "files": 7,
+   "categories": 5017
+  }
+ }
+}

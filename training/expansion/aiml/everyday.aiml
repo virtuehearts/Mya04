@@ -1,0 +1,2824 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0">
+  <!-- Generated training AIML — Mya04 Fact/QA expansion, domain everyday. 705 categories. Generated 2026-12-02 by DeepSeek-V4.1-Flash via AMD TokenLab; cross-checked against the held-out eval (no overlap) and the seen set. NOT part of the AliceBot set; not loaded by the live demo.-->
+  <category>
+    <pattern>HOW MANY HEARTS DOES AN OCTOPUS HAVE</pattern>
+    <template>An octopus has three hearts: two pump blood through the gills and one pumps it to the rest of the body.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY MAMMAL CAPABLE OF TRUE SUSTAINED FLIGHT</pattern>
+    <template>The bat is the only mammal capable of true sustained flight.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LIVING SPECIES OF BIRD BY HEIGHT</pattern>
+    <template>The ostrich is the largest living bird by height, standing up to about 2.7 meters tall.</template>
+  </category>
+  <category>
+    <pattern>WHAT COLOR IS THE MILK PRODUCED BY A HIPPOPOTAMUS</pattern>
+    <template>Hippopotamus milk is pinkish, a color that comes from reddish pigments secreted in the milk rather than from blood.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CHAMBERS DOES A COW S STOMACH HAVE</pattern>
+    <template>A cow's stomach has four compartments: the rumen, reticulum, omasum, and abomasum.</template>
+  </category>
+  <category>
+    <pattern>WHICH BIRD IS KNOWN FOR BEING ABLE TO FLY BACKWARDS</pattern>
+    <template>Hummingbirds can fly backwards, a rare ability among birds.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A GROUP OF LIONS CALLED</pattern>
+    <template>A group of lions is called a pride.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LEGS DOES AN INSECT HAVE</pattern>
+    <template>Insects have six legs.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FASTEST LAND ANIMAL</pattern>
+    <template>The cheetah is the fastest land animal, capable of reaching speeds around 100-120 km/h over short distances.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MINUTES ARE IN A FULL DAY</pattern>
+    <template>A full day has 1,440 minutes.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CENTIMETERS ARE IN A METER</pattern>
+    <template>One meter equals 100 centimeters.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY GRAMS ARE IN A KILOGRAM</pattern>
+    <template>One kilogram equals 1,000 grams.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MILLILITERS ARE IN A LITER</pattern>
+    <template>One liter contains 1,000 milliliters.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DEGREES ARE IN A RIGHT ANGLE</pattern>
+    <template>A right angle measures 90 degrees.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY YARDS ARE IN A FURLONG</pattern>
+    <template>One furlong equals 220 yards.</template>
+  </category>
+  <category>
+    <pattern>IN A MARATHON HOW MANY KILOMETERS DO RUNNERS COVER</pattern>
+    <template>A marathon is 42.195 kilometers long.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON A STANDARD BASKETBALL TEAM ON THE COURT AT ONE TIME</pattern>
+    <template>Each basketball team has five players on the court at one time.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PERIODS ARE PLAYED IN A REGULATION ICE HOCKEY GAME</pattern>
+    <template>A regulation ice hockey game consists of three periods.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM BREAK POSSIBLE IN A SINGLE FRAME OF SNOOKER</pattern>
+    <template>The maximum break in a standard frame of snooker is 147 points.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON EACH SIDE OF A STANDARD VOLLEYBALL TEAM ON THE COURT</pattern>
+    <template>Each volleyball team has six players on the court.</template>
+  </category>
+  <category>
+    <pattern>IN TENNIS WHAT IS THE TERM FOR A SCORE OF ZERO</pattern>
+    <template>In tennis, a score of zero is called love.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES A RAINBOW TO APPEAR IN THE SKY</pattern>
+    <template>Sunlight refracts and reflects inside raindrops, which separates the light into its component colors and bends them at different angles.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A METAL SPOON FEEL COLDER THAN A WOODEN ONE AT ROOM TEMPERATURE</pattern>
+    <template>Metal conducts heat away from your skin much faster than wood, so your skin cools quickly and registers the sensation as cold.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES THE SKY BLUE DURING THE DAY</pattern>
+    <template>Air molecules scatter short-wavelength blue light from the sun far more strongly than longer red wavelengths, a process called Rayleigh scattering.</template>
+  </category>
+  <category>
+    <pattern>WHY DO WE SEE LIGHTNING BEFORE WE HEAR THUNDER</pattern>
+    <template>Light travels through air at about 300,000 kilometers per second, while sound travels at only about 343 meters per second.</template>
+  </category>
+  <category>
+    <pattern>WHAT GIVES A BOILING POT ITS RATTLING LID SOUND</pattern>
+    <template>Escaping steam makes the lid vibrate against the pot rim, and the rattling stops once the pressure equalizes.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A REFRIGERATOR KEEP FOOD COLD</pattern>
+    <template>It pumps a refrigerant through a cycle of compression and expansion, absorbing heat from inside the cabinet and releasing it to the room behind.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES SALT MELT ICE ON A ROAD</pattern>
+    <template>Salt lowers the freezing point of water by dissolving into it, so ice turns to liquid at temperatures where pure water would stay frozen.</template>
+  </category>
+  <category>
+    <pattern>WHY DO WE SHIVER WHEN WE ARE COLD</pattern>
+    <template>Shivering is rapid muscle contraction that generates heat as a byproduct to help raise core body temperature.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES THE BODY NEED IRON</pattern>
+    <template>Iron is a core component of hemoglobin, the protein in red blood cells that carries oxygen from the lungs to tissues.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FUNCTION OF VITAMIN D IN THE BODY</pattern>
+    <template>Vitamin D helps the intestines absorb calcium and phosphate, which are needed to build and maintain strong bones.</template>
+  </category>
+  <category>
+    <pattern>WHY DO WE GET A SORE THROAT WHEN WE HAVE A COLD</pattern>
+    <template>Inflammation from the infection swells the throat tissues应交 and irritates nerve endings, producing pain and rawness.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES SUNSCREEN PROTECT THE SKIN</pattern>
+    <template>It absorbs or reflects ultraviolet radiation before it can reach and damage skin cells and their DNA.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES BREAD DOUGH RISE</pattern>
+    <template>Yeast consumes sugars and releases carbon dioxide gas, which gets trapped in the gluten network and expands the dough.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES PASTA WATER NEED SALT</pattern>
+    <template>Salting the water seasons the pasta itself as it cooks and can slightly improve its texture and flavor.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES ONIONS TO MAKE YOU CRY WHEN CHOPPED</pattern>
+    <template>Cutting ruptures onion cells, releasing enzymes that produce a volatile sulfur compound which irritates the eyes and triggers tears.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES SEARING MEAT BROWN IT</pattern>
+    <template>High heat triggers the Maillard reaction between amino acids and sugars, creating brown pigments and complex savory flavors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF BAKING SODA IN COOKIES</pattern>
+    <template>Baking soda reacts with acids and heat to release carbon dioxide, which makes the dough rise and become tender.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES FOOD COOK FASTER IN A PRESSURE COOKER</pattern>
+    <template>Trapped steam raises the internal pressure, which increases the boiling point of water and lets food cook at a higher temperature.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES HONEY NEVER SPOIL EASILY</pattern>
+    <template>Honey has very low water content and is acidic, so most bacteria and mold cannot grow in it.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES CHILI PEPPERS TASTE HOT</pattern>
+    <template>Capsaicin binds to heat-sensing receptors on the tongue, making the brain perceive a burning sensation.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES COFFEE SOMETIMES TASTE BITTER WHEN IT IS BREWED TOO LONG</pattern>
+    <template>Prolonged extraction pulls out more bitter compounds from the grounds, including caffeine and certain acids, which can dominate the flavor.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU REPLACE A KITCHEN SPONGE TO REDUCE BACTERIA BUILDUP</pattern>
+    <template>Replace kitchen sponges about once a week, or sooner if they develop an odor. Microwaving a damp sponge for one minute can reduce bacteria between replacements.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE HARD WATER STAINS FROM GLASS SHOWER DOORS</pattern>
+    <template>Wipe the glass with a cloth soaked in white vinegar, then rinse and dry. For stubborn stains, make a paste of baking soda and water and scrub gently.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A LEAP YEAR AND A COMMON YEAR IN THE GREGORIAN CALENDAR</pattern>
+    <template>A common year has 365 days; a leap year adds an extra day, February 29, making 366. Leap years occur every four years, except century years not divisible by 400.</template>
+  </category>
+  <category>
+    <pattern>WHAT HOUSEHOLD ITEM CAN REMOVE LINT FROM CLOTHING</pattern>
+    <template>A lint roller or a piece of packing tape can lift lint from clothing. A damp rubber glove or a slightly damp sponge also works for gathering lint.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES DOES THE CONTIGUOUS UNITED STATES USE</pattern>
+    <template>The contiguous United States uses four time zones: Eastern, Central, Mountain, and Pacific. Alaska and Hawaii add two more, and territories use additional zones.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE A RED WINE STAIN FROM A CARPET</pattern>
+    <template>Blot the stain immediately with a clean cloth, then apply a mixture of dish soap and cold water. For older stains, a solution of one part white vinegar to two parts water can help.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A MICROWAVE USING STEAM</pattern>
+    <template>Microwave a bowl of water with a splash of vinegar or lemon juice for about five minutes. Let it sit, then wipe the interior with a damp cloth.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES SPRING FORWARD FALL BACK REFER TO</pattern>
+    <template>It refers to daylight saving time: clocks move forward one hour in spring and back one hour in fall. Not all regions observe daylight saving time.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE ODORS FROM A REFRIGERATOR</pattern>
+    <template>Place an open box of baking soda or a bowl of activated charcoal inside and replace it every few weeks. Wipe down shelves with a vinegar-water solution.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A WOODEN CUTTING BOARD</pattern>
+    <template>Wash it with hot soapy water, rinse, and dry it thoroughly. Periodically rub it with food-grade mineral oil to prevent cracking.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY WEEKS ARE IN A STANDARD YEAR</pattern>
+    <template>A standard year has 52 weeks plus one day, or 52 weeks plus two days in a leap year.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A MATTRESS TO REMOVE DUST MITES</pattern>
+    <template>Vacuum the mattress surface and wash bedding in hot water weekly. Encasing the mattress in a dust-mite-proof cover also helps.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO TO REMOVE A STAIN FROM A GARMENT BEFORE WASHING IT</pattern>
+    <template>Blot the stain with a clean cloth, then apply a small amount of stain remover or dish soap and let it sit. Check the care label before treating.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A LEAP SECOND</pattern>
+    <template>A leap second is added to Coordinated Universal Time to keep atomic clocks aligned with Earth's slightly irregular rotation.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU CLEAN A COFFEE MAKER TO REMOVE MINERAL BUILDUP</pattern>
+    <template>Run a mixture of equal parts white vinegar and water through the brew cycle, then run two cycles of plain water. Repeat every month or two.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE PET HAIR FROM UPHOLSTERY</pattern>
+    <template>Use a rubber glove, a lint roller, or a damp sponge to lift the hair. Vacuuming with a pet-hair attachment also helps.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MONTHS HAVE 31 DAYS</pattern>
+    <template>Seven months have 31 days: January, March, May, July, August, October, and December.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A DISHWASHER TO KEEP IT SMELLING FRESH</pattern>
+    <template>Run an empty cycle with a cup of white vinegar in the top rack and baking soda on the bottom, then wipe the door seal. Do this monthly.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN CLEANING SANITIZING AND DISINFECTING</pattern>
+    <template>Cleaning removes dirt and debris; sanitizing reduces bacteria to safe levels; disinfecting kills most germs on a surface. Cleaning should come before sanitizing or disinfecting.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE A GREASE STAIN FROM A STOVETOP</pattern>
+    <template>Sprinkle baking soda on the stain, add a little water to make a paste, and scrub gently with a sponge. Wipe clean with a damp cloth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A BATHROOM EXHAUST FAN</pattern>
+    <template>Turn off the power, remove the cover, and wash it in warm soapy water. Vacuum the fan blades and housing, then dry and reattach the cover.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A CLOGGED SHOWERHEAD</pattern>
+    <template>Remove the showerhead advice</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CARE LABEL SYMBOL OF A TRIANGLE WITH A CROSS THROUGH IT MEAN</pattern>
+    <template>It means the item should not be bleached. Only non-chlorine bleach may be used if the symbol has diagonal lines inside the triangle.</template>
+  </category>
+  <category>
+    <pattern>IS COTTON A NATURAL OR SYNTHETIC FIBER</pattern>
+    <template>Cotton is a natural fiber. It comes from the seed hairs of the cotton plant.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A WOVEN AND A KNITTED FABRIC</pattern>
+    <template>Woven fabrics are made by interlacing two sets of yarns at right angles. Knitted fabrics are made by interlocking loops of a single yarn, which makes them stretchier.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES WOOL SHRINK WHEN WASHED IN HOT WATER</pattern>
+    <template>Wool fibers have overlapping scales that lock together under heat and agitation. This felting causes the fabric to shrink and thicken.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TUMBLE DRY LOW SETTING ON A DRYER DO</pattern>
+    <template>It dries clothes at a reduced heat level, usually around 125°F or lower. This is gentler on fabrics that might shrink or be damaged by high heat.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A THREAD COUNT MEASURE ON A BEDSHEET</pattern>
+    <template>Thread count measures the number of horizontal and vertical threads woven into one square inch of fabric. Higher counts generally indicate a finer weave, though quality also depends on the yarn itself.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU STORE A WOOL SWEATER TO PREVENT MOTHS</pattern>
+    <template>Store it clean and folded in an airtight container or bag. Moths are attracted to soiled wool and can be deterred with cedar or lavender.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A FABRIC S SELVAGE EDGE</pattern>
+    <template>The selvage is the tightly woven edge of a fabric running parallel to the warp. It is finished by the manufacturer and does not fray.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE LAUNDRY SYMBOL OF A SQUARE WITH A CIRCLE INSIDE MEAN</pattern>
+    <template>It means the item may be tumble dried. A single dot inside indicates low heat, and two dots indicate medium heat.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN DRY CLEANING AND WET CLEANING</pattern>
+    <template>Dry cleaning uses non-water solvents to clean fabrics. Wet cleaning uses water-based solutions in controlled machines and is gentler than traditional washing.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH SUNLIGHT PER DAY DO MOST VEGETABLES NEED TO GROW WELL</pattern>
+    <template>Most vegetables need at least six to eight hours of direct sunlight per day. Fruiting vegetables like tomatoes and peppers often need eight or more.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES NPK STAND FOR ON A FERTILIZER LABEL</pattern>
+    <template>NPK stands for nitrogen, phosphorus, and potassium Dawn. These are the three primary nutrients plants need, listed as percentages.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN AN ANNUAL AND A PERENNIAL PLANT</pattern>
+    <template>An annual completes its life cycle in one growing season and dies. A perennial lives for more than two years and regrows each season.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU WATER A NEWLY PLANTED TREE</pattern>
+    <template>A newly planted tree typically needs deep watering about once a week during the first growing season. Water when the soil is dry a few inches below the surface.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES FULL SUN MEAN ON A PLANT TAG</pattern>
+    <template>Full sun means the plant needs at least six hours of direct sunlight per day. This is usually measured during the growing season.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF MULCH IN A GARDEN</pattern>
+    <template>Mulch helps retain soil moisture Density and suppress weeds. It also moderates soil temperature and can improve soil as it decomposes.</template>
+  </category>
+  <category>
+    <pattern>WHEN IS THE BEST TIME TO PRUNE MOST DECIDUOUS SHRUBS</pattern>
+    <template>Most deciduous shrubs are best pruned in late winter or early spring while dormant. Pruning then encourages vigorous new growth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS COMPANION PLANTING IN A GARDEN</pattern>
+    <template>Companion planting is growing certain plants together to benefit one or both. Benefits can include pest deterrence, pollination, or improved growth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST STEP IN TREATING A MINOR CUT</pattern>
+    <template>Wash your hands, then rinse the cut under clean running water. Apply gentle pressure with a clean cloth to stop any bleeding.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG SHOULD YOU FLUSH A CHEMICAL BURN TO THE EYE WITH WATER</pattern>
+    <template>Flush the eye with clean, cool water for at least 15 to 20 minutes. Seek emergency medical help immediately afterward.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FOR A MINOR FIRST DEGREE BURN</pattern>
+    <template>Cool the burn under cool running water for about 10 to 20 minutes. Do not apply ice, butter, or ointments.</template>
+  </category>
+  <category>
+    <pattern>WHEN SHOULD YOU USE THE HEIMLICH MANEUVER</pattern>
+    <template>Use it on a conscious person over one year old who is choking and cannot cough, speak, or breathe. It is not for infants; use back blows and chest thrusts instead.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A BEE STING</pattern>
+    <template>Remove the stinger by scraping it with a fingernail or card, then wash the area with soap and water. Apply a cold pack to reduce swelling.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOVERY POSITION USED FOR IN FIRST AID</pattern>
+    <template>It is used for an unconscious person who is breathing normally but at risk of choking on vomit or their tongue. Lying on the side keeps the airway clear.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A RED TRAFFIC LIGHT MEAN</pattern>
+    <template>A red traffic light means you must come to a complete stop before the intersection or crosswalk.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A CATALYTIC CONVERTER IN A CAR</pattern>
+    <template>A catalytic converter reduces harmful emissions by converting toxic gases in exhaust into less harmful substances.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU CHECK YOUR CAR S ENGINE OIL LEVEL</pattern>
+    <template>Check the engine oil level at least once a month and before long trips, with the engine off and the car on a level surface.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES ABS STAND FOR IN CARS</pattern>
+    <template>ABS stands for Anti-lock Braking System, which prevents wheels from locking during hard braking to help maintain steering control.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A HIGHWAY AND A FREEWAY</pattern>
+    <template>A freeway is a divided highway with no tolls and no at-grade intersections, while a highway may have intersections, traffic signals, or tolls.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A YELLOW DIAMOND SHAPED ROAD SIGN INDICATE</pattern>
+    <template>A yellow diamond-shaped sign warns of a potential hazard or change in road conditions ahead.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TYPICAL SPEED LIMIT IN A RESIDENTIAL AREA IN THE UNITED STATES</pattern>
+    <template>Residential speed limits in the U.S. are usually 25 to 30 mph unless otherwise posted.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A VEHICLE S ALTERNATOR</pattern>
+    <template>The alternator charges the battery and powers the electrical system while the engine is running.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LEGAL BLOOD ALCOHOL CONCENTRATION BAC LIMIT FOR DRIVING IN THE UNITED STATES FOR ADULTS 21 AND OVER</pattern>
+    <template>The legal BAC limit for driving in the U.S. for adults 21 and over is 0.08%.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN FOG AND MIST</pattern>
+    <template>Fog reduces visibility to less than 1 kilometer (0.62 miles), while mist reduces visibility to between 1 and 2 kilometers.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THUNDER</pattern>
+    <template>Thunder is caused by the rapid expansion of air heated by lightning, which creates a shock wave.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SAFEST PLACE TO BE DURING A THUNDERSTORM</pattern>
+    <template>The safest place is indoors, away from windows and electrical appliances, or inside a hard-topped vehicle.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TORNADO WATCH</pattern>
+    <template>A tornado watch means conditions are favorable for tornadoes to develop in the area.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DEW POINT</pattern>
+    <template>The dew point is the temperature to which air must be cooled to become saturated with water vapor, causing condensation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A HURRICANE AND A TYPHOON</pattern>
+    <template>Hurricanes and typhoons are the same weather phenomenon; they are called hurricanes in the North Atlantic and Northeast Pacific, and typhoons in the Northwest Pacific.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEAUFORT SCALE USED FOR</pattern>
+    <template>The Beaufort scale measures wind speed based on observed conditions at sea or on land, ranging from 0 (calm) to 12 (hurricane).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A HEAT INDEX</pattern>
+    <template>The heat index combines air temperature and relative humidity to indicate how hot it feels to the human body.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS COMPOUND INTEREST</pattern>
+    <template>Compound interest is interest calculated on both the initial principal and the accumulated interest from previous periods.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A DEBIT CARD AND A CREDIT CARD</pattern>
+    <template>A debit card deducts money directly from your checking account, while a credit card allows you to borrow money up to a limit and pay it back later.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES APR STAND FOR</pattern>
+    <template>APR stands for Annual Percentage Rate, which represents the yearly cost of borrowing, including interest and fees.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF AN EMERGENCY FUND</pattern>
+    <template>An emergency fund provides money set aside to cover unexpected expenses or financial shocks, typically three to six months of living expenses.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CREDIT SCORE</pattern>
+    <template>A credit score is a numerical rating based on your credit history that lenders use to assess your creditworthiness, typically ranging from 300 to 850 in the U.S.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY STRINGS DOES A STANDARD VIOLIN HAVE</pattern>
+    <template>A standard violin has four strings, tuned in fifths to G, D, A, and E.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT IS KNOWN AS THE KING OF INSTRUMENTS</pattern>
+    <template>The pipe organ is traditionally called the 'king of instruments' because of its size, power, and tonal range.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY KEYS DOES A STANDARD FULL SIZE PIANO HAVE</pattern>
+    <template>A standard full-size piano has 88 keys: 52 white and 36 black.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES FORTE MEAN IN MUSIC NOTATION</pattern>
+    <template>Forte is an Italian dynamic marking meaning to play loudly or with strong volume.</template>
+  </category>
+  <category>
+    <pattern>IN WHAT UNIT IS THE PITCH OF A MUSICAL NOTE MEASURED</pattern>
+    <template>Pitch is measured in hertz (Hz), representing the number of sound wave cycles per second.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NORMAL HUMAN RANGE OF HEARING IN HERTZ</pattern>
+    <template>Human hearing typically spans about 20 Hz to 20,000 Hz, though the upper limit declines with age.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY BEATS DOES A WHOLE NOTE GET IN 4 4 TIME</pattern>
+    <template>A whole note gets four beats in 4/4 time.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST STANDARD STRING ON A GUITAR IN STANDARD TUNING</pattern>
+    <template>In standard tuning the lowest string is the low E, tuned to about 82.4 Hz.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY STRINGS DOES A STANDARD CELLO HAVE</pattern>
+    <template>A standard cello has four strings, tuned to C, G, D, and A.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM A CAPPELLA MEAN IN MUSIC</pattern>
+    <template>A cappella means singing without instrumental accompaniment.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS THE LARGEST LIVING MAMMAL</pattern>
+    <template>The blue whale is the largest living mammal, reaching lengths of about 30 meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A GROUP OF CROWS CALLED</pattern>
+    <template>A group of crows is called a murder.</template>
+  </category>
+  <category>
+    <pattern>WHICH BIRD IS KNOWN FOR BEING UNABLE TO FLY BUT IS THE FASTEST SWIMMER AMONG BIRDS</pattern>
+    <template>The penguin is a flightless bird and the fastest swimming bird, with some species reaching about 35 km/h.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CHAMBERS DOES A MAMMALIAN HEART HAVE</pattern>
+    <template>A mammalian heart has four chambers: two atria and two ventricles.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SPECIES OF SHARK</pattern>
+    <template>The whale shark is the largest shark species, growing to about 18 meters in length.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS KNOWN TO SLEEP STANDING UP FOR MOST OF ITS REST</pattern>
+    <template>Horses can sleep standing up because of a locking mechanism in their leg joints, though they need lying down for deep sleep.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MILLIMETERS ARE IN ONE CENTIMETER</pattern>
+    <template>There are 10 millimeters in one centimeter.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY GRAMS ARE IN ONE KILOGRAM</pattern>
+    <template>There are 1,000 grams in one kilogram.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY FEET ARE IN ONE MILE</pattern>
+    <template>There are 5,280 feet in one mile.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY OUNCES ARE IN ONE POUND</pattern>
+    <template>There are 16 ounces in one pound.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS 0 DEGREES CELSIUS EQUAL TO IN FAHRENHEIT</pattern>
+    <template>0 degrees Celsius equals 32 degrees Fahrenheit.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON THE FIELD FOR EACH TEAM IN A STANDARD SOCCER MATCH</pattern>
+    <template>Each team fields 11 players, including one goalkeeper.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM BREAK POSSIBLE IN A SINGLE FRAME OF PROFESSIONAL SNOOKER</pattern>
+    <template>The maximum break is 147 points, achieved by potting 15 reds with 15 blacks followed by all the colours.</template>
+  </category>
+  <category>
+    <pattern>IN TENNIS WHAT IS THE SCORE CALLED WHEN BOTH PLAYERS HAVE WON THREE POINTS IN A GAME</pattern>
+    <template>It is called deuce.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG IS AN OLYMPIC SWIMMING POOL</pattern>
+    <template>An Olympic swimming pool is 50 metres long.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIAMETER OF A BASKETBALL HOOP</pattern>
+    <template>The rim of a basketball hoop is 18 inches (45.7 centimetres) in diameter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FASTEST RECORDED SPEED OF A HUMAN IN SPRINTING IN METRES PER SECOND</pattern>
+    <template>Usain Bolt reached a top speed of about 12.4 metres per second during his 2009 world-record 100-metre run.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES THE SKY APPEAR BLUE DURING THE DAY</pattern>
+    <template>Molecules in the atmosphere scatter shorter blue wavelengths of sunlight more strongly than longer red wavelengths, a process called Rayleigh scattering.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT TEMPERATURE DOES WATER BOIL AT SEA LEVEL</pattern>
+    <template>Water boils at 100 degrees Celsius (212 degrees Fahrenheit) at standard sea-level atmospheric pressure.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A METAL SPOON FEEL COLDER THAN A WOODEN SPOON AT ROOM TEMPERATURE</pattern>
+    <template>Metal conducts heat away from your hand much faster than wood, so it draws warmth from your skin more quickly and feels colder.</template>
+  </category>
+  <category>
+    <pattern>WHAT GAS DO PLANTS ABSORB FROM THE AIR FOR PHOTOSYNTHESIS</pattern>
+    <template>Plants absorb carbon dioxide and release oxygen during photosynthesis.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NORMAL RESTING HEART RATE FOR MOST ADULTS</pattern>
+    <template>A normal resting heart rate for adults is about 60 to 100 beats per minute.</template>
+  </category>
+  <category>
+    <pattern>WHICH VITAMIN DOES THE BODY PRODUCE WHEN SKIN IS EXPOSED TO SUNLIGHT</pattern>
+    <template>The skin produces vitamin D when exposed to ultraviolet B sunlight.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MEDICAL TERM FOR THE KNEECAP</pattern>
+    <template>The kneecap is called the patella.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE UNIVERSAL BLOOD TYPE FOR RED BLOOD CELL DONATION</pattern>
+    <template>O negative blood is the universal donor type for red blood cells.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED AMOUNT OF SLEEP FOR MOST ADULTS PER NIGHT</pattern>
+    <template>Most adults are advised to get seven to nine hours of sleep per night.</template>
+  </category>
+  <category>
+    <pattern>WHAT MINERAL IS ESSENTIAL FOR CARRYING OXYGEN IN RED BLOOD CELLS</pattern>
+    <template>Iron is essential because it is part of haemoglobin, which carries oxygen in red blood cells.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES BLANCHING VEGETABLES MEAN</pattern>
+    <template>Blanching means briefly boiling food and then plunging it into ice water to stop cooking. It preserves color and texture and loosens skins on items like tomatoes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN BAKING SODA AND BAKING POWDER</pattern>
+    <template>Baking soda is pure sodium bicarbonate and needs an acid to activate. Baking powder already contains an acid and activates with liquid and heat.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT INTERNAL TEMPERATURE IS POULTRY SAFE TO EAT</pattern>
+    <template>Poultry should reach a safe minimum internal temperature of 165°F (74°C).</template>
+  </category>
+  <category>
+    <pattern>WHY DO YOU REST MEAT AFTER COOKING IT</pattern>
+    <template>Resting allows juices to redistribute through the meat so they don't run out when sliced. A few minutes is usually enough for steaks and longer for large roasts.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES MISE EN PLACE MEAN IN COOKING</pattern>
+    <template>Mise en place is French for 'everything in its place.' It means measuring and preparing all ingredients before you start cooking.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU TELL WHEN COOKING OIL IS HOT ENOUGH FOR FRYING</pattern>
+    <template>For deep frying, oil is typically ready around 350–375°F (175–190°C). A wooden chopstick or a small piece of bread will sizzle actively at the right temperature.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMOKE POINT OF OLIVE OIL</pattern>
+    <template>Extra-virgin olive oil has a smoke point of roughly 350–410°F (175–210°C), depending on quality. It is fine for sautéing but less suited to high-heat frying.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU KEEP CUT AVOCADOS FROM BROWNING</pattern>
+    <template>Coat the exposed flesh with lemon or lime juice or press plastic wrap directly onto it and refrigerate. Limiting oxygen exposure slows the browning.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A SIMMER AND A BOIL</pattern>
+    <template>A boil has large, vigorous bubbles at about 212°F (100°C) at sea level. A simmer has small, gentle bubbles just below the boiling point, around 185–205°F (85–96°C).</template>
+  </category>
+  <category>
+    <pattern>WHY DOES SALT MAKE PASTA WATER BOIL FASTER</pattern>
+    <template>Salt actually raises the boiling point slightly, so it makes water boil marginally slower, not faster. It is added mainly for flavor.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG CAN COOKED RICE BE SAFELY STORED IN THE REFRIGERATOR</pattern>
+    <template>Cooked rice should be refrigerated within 1 hour and kept no longer than 3 to 4 days. Reheat it thoroughly before eating.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A ROUX MADE OF</pattern>
+    <template>A roux is equal parts flour and fat, usually butter, cooked together. It is used to thicken sauces, gravies, and soups.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU NOT OVERCROWD A PAN WHEN SEARING FOOD</pattern>
+    <template>Overcrowding lowers the pan temperature and traps steam, so food steams instead of browning. Cook in batches to get a proper sear.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO STORE FRESH HERBS</pattern>
+    <template>Leafy herbs like parsley and cilantro keep well with stems in water, loosely covered, in the refrigerator. Hardy herbs like rosemary can be wrapped in a damp paper towel and bagged.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE A BURNT SMELL FROM A KITCHEN</pattern>
+    <template>Simmer a pot of water with vinegar or lemon slices and open windows for ventilation. Cleaning surfaces and running a fan also helps clear lingering odors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN KOSHER SALT AND TABLE SALT</pattern>
+    <template>Kosher salt has larger, coarser crystals and no iodine, making it easier to pinch and less salty by volume. Table salt has fine grains and often contains iodine and anti-caking agents.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN DOES A LEAP YEAR OCCUR</pattern>
+    <template>Leap years generally occur every 4 years. Years divisible by 100 are skipped unless they are also divisible by 400.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A FISCAL YEAR AND A CALENDAR YEAR</pattern>
+    <template>A calendar year runs January 1 to December 31. A fiscal year is any 12-month period a business or government uses for accounting, which can start in any month.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CONVERT CELSIUS TO FAHRENHEIT</pattern>
+    <template>Multiply the Celsius temperature by 9/5 and add 32. For example, 100°C becomes 212°F.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE TIME ZONES BASED ON</pattern>
+    <template>Time zones are roughly based on 24 meridians of 15 degrees of longitude each. Local zones may be offset for political or geographic reasons.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS DAYLIGHT SAVING TIME</pattern>
+    <template>Daylight saving time is the practice of advancing clocks by one hour in warmer months to make better use of evening daylight. Many regions observe it, while others do not.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SECONDS ARE IN A DAY</pattern>
+    <template>There are 86,400 seconds in a standard 24-hour day.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES APR STAND FOR ON A LOAN</pattern>
+    <template>APR stands for annual percentage rate, which expresses the yearly cost of borrowing, including interest and certain fees.</template>
+  </category>
+  <category>
+    <pattern>WHY IS IT IMPORTANT TO HAVE AN EMERGENCY FUND</pattern>
+    <template>An emergency fund covers unexpected expenses such as job loss or medical bills without forcing you into high-interest debt.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CREDIT SCORE USED FOR</pattern>
+    <template>A credit score helps lenders estimate how likely you are to repay borrowed money, influencing loan approval and interest rates.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A STOCK AND A BOND</pattern>
+    <template>A stock is an ownership share in a company, while a bond is a loan to a company or government that pays interest and returns principal.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES IT MEAN TO DIVERSIFY AN INVESTMENT PORTFOLIO</pattern>
+    <template>Diversifying means spreading money across different assets to reduce the risk that one poor investment will seriously hurt your overall savings.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A WANT AND A NEED IN BUDGETING</pattern>
+    <template>A need is something essential such as housing or food, while a want is a discretionary expense like entertainment that can be reduced if money is tight.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY STRINGS DOES A STANDARD GUITAR HAVE</pattern>
+    <template>A standard guitar has six strings.</template>
+  </category>
+  <category>
+    <pattern>WHAT FAMILY OF INSTRUMENTS DOES THE TRUMPET BELONG TO</pattern>
+    <template>The trumpet belongs to the brass family, because its sound is produced by buzzing lips into a mouthpiece.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A CONDUCTOR DO FOR AN ORCHESTRA</pattern>
+    <template>A conductor guides the orchestra's tempo, dynamics, and interpretation, keeping musicians together and shaping the performance.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A MAJOR AND A MINOR SCALE</pattern>
+    <template>A major scale has a brighter sound built on a specific pattern of whole and half steps, while a minor scale has a darker sound built on a different interval pattern.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY BEATS DOES A WHOLE NOTE RECEIVE IN 4 4 TIME</pattern>
+    <template>A whole note receives four beats in 4/4 time.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN OCTAVE IN MUSIC</pattern>
+    <template>An octave is the interval between one musical pitch and another with double or half its frequency, and the two notes share the same letter name.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT DOES A JAZZ DRUMMER TYPICALLY USE TO KEEP TIME</pattern>
+    <template>A jazz drummer typically uses the ride cymbal to keep time, often playing a steady swing pattern.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A VIOLIN AND A VIOLA</pattern>
+    <template>A viola is slightly larger and tuned a perfect fifth lower than a violin, giving it a deeper sound and different repertoire.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS THE FASTEST LAND MAMMAL</pattern>
+    <template>The cheetah is the fastest land mammal, capable of short bursts of about 60 to 70 miles per hour.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST ANIMAL ON EARTH</pattern>
+    <template>The blue whale is the largest animal on Earth, growing up to about 100 feet long and weighing roughly 200 tons.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO BEES PRODUCE FROM FLOWER NECTAR</pattern>
+    <template>Bees produce honey from flower nectar, which they use as food and store in the hive.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS KNOWN FOR CHANGING COLOR TO BLEND INTO ITS SURROUNDINGS</pattern>
+    <template>The chameleon is well known for changing skin color, which helps with camouflage outweighed by temperature control and communication.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MILLILITERS ARE IN A STANDARD LITER</pattern>
+    <template>One liter contains 1,000 milliliters.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BOILING POINT OF WATER IN DEGREES FAHRENHEIT AT SEA LEVEL</pattern>
+    <template>Water boils at 212 degrees Fahrenheit at sea level.</template>
+  </category>
+  <category>
+    <pattern>WHAT UNIT IS USED TO MEASURE ELECTRIC CURRENT</pattern>
+    <template>Electric current is measured in amperes, commonly called amps.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SQUARE METERS ARE IN ONE HECTARE</pattern>
+    <template>One hectare equals 10,000 square meters.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE ABBREVIATION KM STAND FOR IN MEASUREMENT</pattern>
+    <template>The abbreviation 'km' stands for kilometer.</template>
+  </category>
+  <category>
+    <pattern>IN TENNIS WHAT IS A SCORE OF ZERO CALLED</pattern>
+    <template>A score of zero in tennis is called love.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON A STANDARD SOCCER TEAM ON THE FIELD AT ONCE</pattern>
+    <template>A standard soccer team fields 11 players at a time.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG IS AN OLYMPIC SIZE SWIMMING POOL</pattern>
+    <template>An Olympic-size swimming pool is 50 meters long.</template>
+  </category>
+  <category>
+    <pattern>IN GOLF WHAT IS A SCORE OF ONE UNDER PAR ON A HOLE CALLED</pattern>
+    <template>A score of one under par is called a birdie.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DISTANCE OF A MARATHON RACE IN MILES</pattern>
+    <template>A marathon is 26.2 miles long.</template>
+  </category>
+  <category>
+    <pattern>WHAT GAS DO PLANTS ABSORB FROM THE AIR DURING PHOTOSYNTHESIS</pattern>
+    <template>Plants absorb carbon dioxide during photosynthesis.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A METAL SPOON FEEL COLDER THAN A WOODEN SPOON AT THE SAME ROOM TEMPERATURE</pattern>
+    <template>Metal conducts heat away from your hand faster than wood, making it feel colder.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT TEMPERATURE DOES PURE WATER FREEZE IN DEGREES CELSIUS</pattern>
+    <template>Pure water freezes at 0 degrees Celsius.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH WATER SHOULD AN AVERAGE ADULT DRINK PER DAY</pattern>
+    <template>An average adult should drink about 2 to 3 liters (8 to 12 cups) of water daily, depending on activity and climate.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE PANCREAS PRODUCE</pattern>
+    <template>The pancreas produces digestive enzymes and hormones such as insulin and glucagon, which regulate blood sugar.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG DOES IT TAKE FOR FOOD TO PASS THROUGH THE DIGESTIVE SYSTEM</pattern>
+    <template>Food typically takes 24 to 72 hours to pass through the entire digestive system.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE NORMAL BODY TEMPERATURE IN CELSIUS</pattern>
+    <template>Normal body temperature is about 37°C (98.6°F), though it can vary slightly between individuals.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE SYMPTOMS OF DEHYDRATION</pattern>
+    <template>Symptoms of dehydration include thirst, dark urine, fatigue, dizziness, and dry mouth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED DAILY INTAKE OF FIBER FOR ADULTS</pattern>
+    <template>Adults should aim for 25 to 30 grams of fiber per day from foods like fruits, vegetables, and whole grains.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU STOP A NOSEBLEED QUICKLY</pattern>
+    <template>Sit upright, lean forward, and pinch the soft part of the nose for 10 to 15 minutes while breathing through the mouth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SAFEST WAY TO THAW FROZEN MEAT</pattern>
+    <template>The safest way is to thaw meat in the refrigerator, allowing about 24 hours for every 2 kilograms.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT INTERNAL TEMPERATURE IS COOKED CHICKEN SAFE TO EAT</pattern>
+    <template>Cooked chicken is safe when its internal temperature reaches at least 74°C (165°F).</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU PREVENT CUT APPLES FROM BROWNING</pattern>
+    <template>Toss cut apples with lemon juice or salt water to slow oxidation and prevent browning.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD FRESH HERBS BE STORED TO KEEP THEM FRESH LONGER</pattern>
+    <template>Store soft herbs like parsley and cilantro in a glass of water in the refrigerator, covered with a plastic bag.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES SEARING MEAT DO</pattern>
+    <template>Searing meat creates browning through the Maillard reaction, adding flavor and texture, but it does not seal in juices.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU TELL IF AN EGG IS FRESH</pattern>
+    <template>Place the egg in a bowl of water: a fresh egg sinks and lies flat, while an older egg floats or stands upright.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO COOK RICE SO IT DOESN T STICK</pattern>
+    <template>Rinse rice before cooking and use a 1:2 ratio of rice to water, then let it rest covered after cooking.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE BURNED FOOD FROM A PAN</pattern>
+    <template>Simmer water and baking soda in the pan for 15 minutes, then scrub gently.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SIMPLE WAY TO CLEAN A MICROWAVE</pattern>
+    <template>Microwave a bowl of water with lemon slices for 3 minutes, then wipe the interior with a damp cloth.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE RED WINE STAINS FROM FABRIC</pattern>
+    <template>Blot the stain, cover with salt to absorb liquid, then wash with cold water and detergent.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO STORE COFFEE BEANS TO KEEP THEM FRESH</pattern>
+    <template>Store coffee beans in an airtight container away from light, heat, and moisture, ideally whole rather than ground.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PREVENT MOLD GROWTH IN BATHROOMS</pattern>
+    <template>Run the exhaust fan during and after showers, wipe down wet surfaces, and fix leaks promptly.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU UNCLOG A DRAIN WITHOUT HARSH CHEMICALS</pattern>
+    <template>Pour half a cup of baking soda down the drain, follow with half a cup of vinegar, let it sit for 15 minutes, then flush with hot water.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE PET HAIR FROM FURNITURE</pattern>
+    <template>Use a damp rubber glove or a lint roller to collect pet hair from upholstery.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES DOES THE CONTIGUOUS UNITED STATES SPAN</pattern>
+    <template>The contiguous United States spans four time zones: Eastern, Central, Mountain, and Pacific. Including Alaska and Hawaii brings the total to six across all 50 states.</template>
+  </category>
+  <category>
+    <pattern>WHY DO MOST YEARS HAVE 365 DAYS BUT SOME HAVE 366</pattern>
+    <template>A tropical year is about 365.24 days long, so a leap day is added to February roughly every four years to keep the calendar aligned with Earth's orbit. Years divisible by 100 skip the leap day unless they are also divisible by 400.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY WEEKS ARE IN A STANDARD CALENDAR YEAR</pattern>
+    <template>A standard 365-day year contains 52 full weeks plus one extra day. A leap year has 52 full weeks plus two extra days.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN UTC AND GMT</pattern>
+    <template>GMT is a time zone based on mean solar time at the Royal Observatory in Greenwich, while UTC is a coordinated atomic time standard that does not change with daylight saving. For everyday purposes the two usually show the same clock time.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES ISO 8601 DEFINE</pattern>
+    <template>ISO 8601 is an international standard for representing dates and times in a machine-readable format. It uses the year-month-day order, such as 2024-05-03, and allows time zone offsets like +02:00.</template>
+  </category>
+  <category>
+    <pattern>WHY IS A DAY DIVIDED INTO 24 HOURS INSTEAD OF SOME OTHER NUMBER</pattern>
+    <template>The 24-hour division comes from ancient Egyptian and Babylonian astronomy, which split the day into 12 daytime and 12 nighttime hours. The 12-hour pattern was convenient because it divides evenly into factors like 2, 3, 4, and 6.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DAYS DOES FEBRUARY HAVE IN A LEAP YEAR</pattern>
+    <template>February has 29 days in a leap year. In common years it has 28 days.</template>
+  </category>
+  <category>
+    <pattern>WHY DO DAYLIGHT SAVING TIME TRANSITIONS USUALLY HAPPEN AT 2 A M LOCAL TIME</pattern>
+    <template>The 2 a.m. choice minimizes disruption because most businesses and public services are closed at that hour. It also avoids the date changing during the transition on Sunday morning.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A TIME ZONE OFFSET</pattern>
+    <template>A time zone offset shows how many hours a local clock is ahead of or behind Coordinated Universal Time (UTC). It allows different regions to keep a clock time that roughly matches the sun's position.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A LEAP SECOND DIFFER FROM A LEAP DAY</pattern>
+    <template>A leap second is a one-second adjustment sometimes added to UTC to keep atomic time aligned with Earth's rotation. A leap day is a whole extra day added to the calendar in February in leap years.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN DOES A FULL MOON OCCUR ON AVERAGE</pattern>
+    <template>The Moon reaches its full phase roughly once every 29.5 days, following the synodic month. During a calendar year this usually produces about 12 or 13 full moons.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A CALENDAR S WEEK STARTING DAY</pattern>
+    <template>The starting day of a week is a convention, not an astronomical fact, and varies by country. Many countries begin on Monday for business and cultural reasons, while others, including the United Statesgrams, start on Sunday.</template>
+  </category>
+  <category>
+    <pattern>CAN A CALENDAR YEAR CONTAIN 53 NUMBERED WEEKS</pattern>
+    <template>Yes. In ISO week-date systems, a year can have 53 weeks if it starts on a Thursday or is a leap year that starts on a Wednesday. These years are called long years.</template>
+  </category>
+  <category>
+    <pattern>WHY DO SOME COUNTRIES OBSERVE DAYLIGHT SAVING TIME AND OTHERS DO NOT</pattern>
+    <template>Daylight saving time is a policy choice influenced by energy use, latitude, agriculture, and culture Wi-Fi. Equatorial regions and countries like Japan have less seasonal variation in daylight or have chosen not to adopt it.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SECONDS ARE IN A STANDARD HOUR</pattern>
+    <template>A standard hour contains 3,600 seconds because it has 60 minutes and each minute has 60 seconds. In leap-second adjustments, that value can momentarily differ for coordinat UTC.</template>
+  </category>
+  <category>
+    <pattern>WHICH DAY OF THE WEEK IS FEBRUARY 29 2024</pattern>
+    <template>February 29, 2024 falls on a Thursday. Leap days shift the weekday of March 1 by two days in the following year.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE TIME ZONE ABBREVIATIONS LIKE EST AND EDT BASED ON</pattern>
+    <template>EST and EDT are abbreviations for Eastern Standard Time and Eastern Daylight Time in the Eastern Time Zone. They indicate whether a region is in standard time or daylight saving time.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES THE INTERNATIONAL DATE LINE WORK</pattern>
+    <template>The International Date Line is an imaginary line roughly following 180 degrees longitude where the calendar date changes by one day. Crossing it westward adds a day, and crossing it eastward subtracts a day.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN OVERTIME AND A TIME AND A HALF PAY RATE</pattern>
+    <template>A time and a half pay rate is a wage of 1.5 times the normal hourly rate. Overtime is any work beyond standard hours that may be paid at a premium such as time and a half.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CONVERT MINUTES TO HOURS AND MINUTES</pattern>
+    <template>Divide the total minutes by 60 to get the number of whole hours Wi-Fi. The remainder is the number of minutes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT WAY TO WRITE A DATE IN U S BUSINESS CORRESPONDENCE</pattern>
+    <template>Common U.S. business style writes the month, day, and year as May 3, 2024. International style often writes the day first, as 3 May 2024, or uses ISO 8601 as 2024-05-03.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A LEAP YEAR HAVE TO DO WITH THE CALENDAR AND EARTH S ORBIT</pattern>
+    <template>Earth takes about 365.24 days to orbit the Sun, so the calendar cannot fit whole days into each year. Leap years add a day to keep the calendar aligned with the seasons.</template>
+  </category>
+  <category>
+    <pattern>WHICH TIME ZONE IS CHINA IN AND WHY</pattern>
+    <template>China uses a single standard time, called China Standard Time Column or UTC+8, across the whole country. That is why western regions such as Xinjiang have local solar time much earlier than the official clock.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU WATER A NEWLY PLANTED INDOOR SUCCULENT</pattern>
+    <template>Water a newly planted succulent only when the soil is completely dry, typically every 1 to 2 weeks. Overwatering causes root rot.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES IT MEAN WHEN A PLANT S LEAVES TURN YELLOW AND DROP OFF</pattern>
+    <template>Yellowing and dropping leaves often indicate overwatering, poor drainage, or insufficient light. Check soil moisture and adjust watering before changing other conditions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST TIME OF DAY TO WATER A GARDEN</pattern>
+    <template>Water early in the morning so leaves dry before evening, reducing fungal disease risk. Evening watering is acceptable if foliage stays dry.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TELL IF A HOUSEPLANT NEEDS REPOTTING</pattern>
+    <template>Signs include roots growing out of drainage holes, water running straight through the pot, and stunted growth. Repot into a container one size larger in spring.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SIMPLE WAY TO TEST SOIL PH AT HOME</pattern>
+    <template>Use a soil pH test kit or meter from a garden center, mixing soil with distilled water per the instructions. Results guide whether to add lime or sulfur.</template>
+  </category>
+  <category>
+    <pattern>WHICH COMMON HOUSEPLANT IS TOXIC TO CATS</pattern>
+    <template>Lilies, sago palms, and pothos are toxic to cats. Keep them out of reach or choose pet-safe plants like spider plants.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF MULCH IN A GARDEN BED</pattern>
+    <template>Mulch retains soil moisture, suppresses weeds, and moderates soil temperature. Apply a 2- to 4-inch layer, keeping it away from plant stems.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU PRUNE A ROSE BUSH</pattern>
+    <template>Cut back to a healthy outward-facing bud at a 45-degree angle, removing dead or crossing canes. Prune in late winter or early spring.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES BLOSSOM END ROT ON TOMATOES</pattern>
+    <template>Blossom end rot is caused by calcium deficiency, usually triggered by uneven watering. Keep soil consistently moist and avoid excessive nitrogen.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN ANNUAL AND PERENNIAL PLANTS</pattern>
+    <template>Annuals complete their life cycle in one growing season, while perennials live for more than two years. Biennials take two years to complete their cycle.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FIRST FOR A MINOR CUT</pattern>
+    <template>Wash the cut with clean running water and mild soap, then apply gentle pressure with a clean cloth to stop bleeding. Cover with a sterile bandage.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A FIRST DEGREE BURN</pattern>
+    <template>Cool the burn under cool running water for about 10 to 20 minutes, then cover loosely with a sterile nonstick dressing. Do not apply ice or butter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOVERY POSITION USED FOR</pattern>
+    <template>The recovery position keeps an unconscious but breathing person's airway open and clear. Place them on their side with the head tilted slightly back.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CHEST COMPRESSIONS PER MINUTE SHOULD ADULT CPR USE</pattern>
+    <template>Adult CPR uses 100 to 120 chest compressions per minute, at a depth of at least 2 inches. Push hard and fast in the center of the chest.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE A TICK SAFELY</pattern>
+    <template>Use fine-tipped tweezers to grasp the tick close to the skin and pull straight up with steady pressure. Clean the area afterward and save the tick for identification.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF SOMEONE IS CHOKING AND CANNOT SPEAK</pattern>
+    <template>Give five back blows between the shoulder blades, then five abdominal thrusts, and repeat until the object is expelled or help arrives. Call emergency services immediately.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A SPRAINED ANKLE AT HOME</pattern>
+    <template>Follow rest, ice, compression, and elevation: avoid weight-bearing, apply ice for 15 to 20 minutes several times daily, wrap with an elastic bandage, and elevate the ankle.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE SIGNS OF HEAT EXHAUSTION</pattern>
+    <template>Signs include heavy sweating, weakness, dizziness, nausea, and cool clammy skin. Move the person to a cool place, loosen clothing, and give water if fully conscious.</template>
+  </category>
+  <category>
+    <pattern>WHEN SHOULD YOU SEEK EMERGENCY CARE FOR A NOSEBLEED</pattern>
+    <template>Seek care if bleeding lasts more than 20 minutes, is very heavy, or follows a head injury. Otherwise, sit upright and pinch the soft part of the nose for 10 to 15 minutes.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT FOLLOWING DISTANCE IN NORMAL DRIVING CONDITIONS</pattern>
+    <template>Use the three-second rule: pick a fixed point and ensure at least three seconds pass before you reach it after the car ahead. Increase the gap in rain or darkness.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF YOUR CAR STARTS TO HYDROPLANE</pattern>
+    <template>Ease off the accelerator and steer straight without sudden braking or turning until the tires regain traction. Avoid slamming the brakes.</template>
+  </category>
+  <category>
+    <pattern>WHEN MUST YOU USE HEADLIGHTS WHILE DRIVING</pattern>
+    <template>Use headlights from sunset to sunrise and whenever visibility is reduced, such as in rain, fog, or snow. Many places also require them when windshield wipers are in use.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD ENGINE OIL BE CHANGED IN A TYPICAL MODERN CAR</pattern>
+    <template>Most modern cars need an oil and filter change every 5,000 to 7,500 miles, or per the owner's manual. Follow the manufacturer's interval for your model.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF YOUR BRAKES FEEL SPONGY OR THE PEDAL SINKS</pattern>
+    <template>Spongy brakes often indicate air in the brake lines or a fluid leak; stop driving and have the system inspected immediately. Check brake fluid level before moving the vehicle.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT DOES A METEOROLOGIST USE TO MEASURE AIR PRESSURE</pattern>
+    <template>A barometer measures atmospheric air pressure. Falling pressure often signals approaching stormy weather.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT TEMPERATURE DOES WATER FREEZE ON THE FAHRENHEIT SCALE</pattern>
+    <template>Water freezes at 32 degrees Fahrenheit at standard atmospheric pressure. It boils at 212 degrees Fahrenheit.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES LIGHTNING DURING A THUNDERSTORM</pattern>
+    <template>Lightning is an electrical discharge caused by the buildup of positive and negative charges within clouds and between clouds and the ground. The rapid heating of air along the channel produces thunder.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT MEASURES WIND SPEED</pattern>
+    <template>An anemometer measures wind speed. The most common type uses rotating cups that spin faster as wind increases.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A HYGROMETER MEASURE</pattern>
+    <template>A hygrometer measures humidity, the amount of water vapor in the air. Relative humidity is often expressed as a percentage.</template>
+  </category>
+  <category>
+    <pattern>WHICH SCALE IS USED TO MEASURE TORNADO INTENSITY</pattern>
+    <template>The Enhanced Fujita scale rates tornadoes from EF0 to EF5 based on estimated wind speed and damage. EF5 is the most violent category.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES FDIC INSURANCE PROTECT</pattern>
+    <template>FDIC insurance protects depositors' money in U.S. banks up to $250,000 per depositor, per bank, per ownership category if the bank fails. It covers deposits such as savings and checking accounts, not investments.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A CREDIT SCORE BASED ON</pattern>
+    <template>Credit scores are calculated mainly from payment history, amounts owed, length of credit history, new credit, and credit mix. Payment history is usually the largest factor.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY KEYS DOES A STANDARD MODERN PIANO HAVE</pattern>
+    <template>A standard modern piano has 88 keys: 52 white and 36 black. The keys span just over seven octaves.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STANDARD TUNING FOR A GUITAR S SIX STRINGS</pattern>
+    <template>A standard guitar is tuned E, A, D, G, B, and E from lowest to highest string. This tuning is used widely in Western music.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A CONDUCTOR IN AN ORCHESTRA</pattern>
+    <template>A conductor leads the ensemble by setting tempo, shaping dynamics, and cueing musicians. The conductor communicates interpretation through gestures rather than playing an instrument.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT DOES A PERCUSSIONIST TYPICALLY PLAY</pattern>
+    <template>A percussionist plays instruments that produce sound by being struck, shaken, or scraped, such as drums, cymbals, and xylophones. Percussion instruments are grouped into pitched and unpitched types.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME SIGNATURE 3 4 COMMONLY ASSOCIATED WITH</pattern>
+    <template>A 3/4 time signature means three beats per measure, with the quarter note getting one beat. It is common in waltzes and minuets.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LIVING ANIMAL SPECIES ON EARTH</pattern>
+    <template>The blue whale is the largest living animal, reaching up to about 30 meters in length.</template>
+  </category>
+  <category>
+    <pattern>WHICH MAMMAL IS CAPABLE OF TRUE SUSTAINED FLIGHT</pattern>
+    <template>Bats are the only mammals capable of true sustained flight.</template>
+  </category>
+  <category>
+    <pattern>DO ALL SNAKES LAY EGGS</pattern>
+    <template>No, some snakes give birth to live young, though most species lay eggs.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SPECIES OF BIRD ALIVE TODAY</pattern>
+    <template>The ostrich is the largest living bird species, standing up to about 2.7 meters tall.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS KNOWN FOR CHANGING THE COLOR OF ITS SKIN</pattern>
+    <template>Chameleons are known for changing skin color, mainly for communication and temperature regulation.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY METERS ARE IN ONE KILOMETER</pattern>
+    <template>There are 1,000 meters in one kilometer.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY MILLILITERS ARE IN ONE LITER</pattern>
+    <template>There are 1,000 milliliters in one liter.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CENTIMETERS ARE IN ONE INCH</pattern>
+    <template>One inch equals exactly 2.54 centimeters.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SECONDS ARE IN ONE HOUR</pattern>
+    <template>There are 3,600 seconds in one hour.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE PREFIX KILO MEAN IN THE METRIC SYSTEM</pattern>
+    <template>The prefix 'kilo' means one thousand (10³).</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON A STANDARD SOCCER TEAM ON THE FIELD AT ONE TIME</pattern>
+    <template>A standard soccer team has 11 players on the field at one time.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN ARE THE SUMMER OLYMPIC GAMES NORMALLY HELD</pattern>
+    <template>The Summer Olympic Games are normally held every four years.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM SCORE POSSIBLE IN A SINGLE BOWLING FRAME</pattern>
+    <template>The maximum score in a single bowling frame is 30, achieved by a strike followed by two more strikes.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY HOLES ARE PLAYED IN A STANDARD ROUND OF GOLF</pattern>
+    <template>A standard round of golf consists of 18 holes.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU REPLACE A KITCHEN SPONGE TO AVOID SPREADING BACTERIA</pattern>
+    <template>Replace kitchen sponges every one to two weeks, or sooner if they develop a persistent odor. You can also sanitize them daily in the dishwasher or microwave.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM SPRING CLEANING TRADITIONALLY REFER TO</pattern>
+    <template>Spring cleaning is a deep, thorough cleaning of a home done at the start of spring, often involving tasks like washing windows, airing out rooms, and decluttering.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU QUICKLY CLEAN A MICROWAVE WITHOUT SCRUBBING</pattern>
+    <template>Microwave a bowl of water mixed with lemon juice or vinegar for a few minutes until it steams. The steam loosens food residue, making it easy to wipe down.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A CALENDAR S LEAP DAY</pattern>
+    <template>Leap day, February 29, is added to the calendar almost every four years to keep the calendar year synchronized with the astronomical year.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A CAST IRON SKILLET</pattern>
+    <template>Clean a cast iron skillet with hot water and a stiff brush without soap, then dry it thoroughly and rub it with a light coat of oil.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE IN THE UNITED STATES</pattern>
+    <template>The United States has nine standard time zones, including those in its territories.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE HARD WATER STAINS FROM A GLASS SHOWER DOOR</pattern>
+    <template>Mix equal parts white vinegar and water, spray the door, and let it sit for 15 minutes. Wipe with a sponge and rinse; for tougher stains, use a paste of baking soda and vinegar.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A WASHING MACHINE</pattern>
+    <template>Run an empty hot water cycle with two cups of white vinegar or a washing machine cleaner, then scrub the door seal and detergent dispenser with a vinegar solution.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY WEEKS ARE IN A YEAR</pattern>
+    <template>A standard year has 52 weeks plus one day, or 52 weeks plus two days in a leap year.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A DAYLIGHT SAVING TIME CHANGE</pattern>
+    <template>Daylight saving time shifts clocks forward by one hour in spring to extend evening daylight and is set back in autumn, primarily to conserve energy and make better use of daylight.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE PET HAIR FROM UPHOLSTERY EFFECTIVELY</pattern>
+    <template>Use a rubber glove or a damp sponge to brush pet hair into a pile, then vacuum it up. Lint rollers also work well for quick touch-ups.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A MATTRESS</pattern>
+    <template>Vacuum the mattress surface, spot-clean stains with a mild detergent solution, and sprinkle baking soda to absorb odors before vacuuming it off. Air it out regularly.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DAYS ARE IN A STANDARD YEAR</pattern>
+    <template>A standard year has 365 days.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A SOLSTICE AND AN EQUINOX</pattern>
+    <template>A solstice occurs when the sun is at its highest or lowest point in the sky, marking the longest and shortest days; an equinox occurs when day and night are approximately equal in length.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A DISHWASHER TO KEEP IT RUNNING EFFICIENTLY</pattern>
+    <template>Run a cycle with a cup of white vinegar placed on the top rack, then sprinkle baking soda on the bottom and run a short hot cycle. Clean the filter and door seals regularly.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE MOLD FROM BATHROOM GROUT</pattern>
+    <template>Apply a mixture of baking soda and water or a diluted bleach solution to the grout, scrub with a brush, and rinse. Ensure good ventilation while cleaning.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU MAKE A HOMEMADE ALL PURPOSE CLEANER</pattern>
+    <template>Mix one part white vinegar with one part water in a spray bottle. For a pleasant scent, add a few drops of essential oil like lemon or tea tree.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A TIME ZONE</pattern>
+    <template>Time zones divide the world into regions with the same standard time, primarily to facilitate trade, communication, and travel by aligning daylight hours with local clocks.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DAYS ARE IN A LUNAR CALENDAR MONTH</pattern>
+    <template>A lunar calendar month is typically 29 or 30 days long, based on the phases of the moon.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A GARBAGE DISPOSAL</pattern>
+    <template>Grind ice cubes and a handful of rock salt in the disposal to clean the blades, then flush with cold water. For odor, grind citrus peels.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE LINT FROM A DRYER S LINT TRAP IF IT S CLOGGED WITH FABRIC SOFTENER RESIDUE</pattern>
+    <template>Scrub the lint trap screen with a stiff brush and warm, soapy water, then rinse and dry completely. This removes the waxy buildup that blocks airflow.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A COFFEE MAKER</pattern>
+    <template>Run a cycle of equal parts white vinegar and water through the coffee maker, then run two cycles of plain water to rinse. Clean the carafe and filter basket with soapy water.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE THREAD COUNT NUMBER ON A BEDSHEET LABEL MEASURE</pattern>
+    <template>Thread count measures the number of horizontal and vertical threads woven into one square inch of fabric. Higher counts generally indicate a denser, smoother weave, though counts above roughly 400 offer little added benefit.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN WOOL AND CASHMERE IN TERMS OF SOURCE</pattern>
+    <template>Wool comes from the fleece of sheep, while cashmere comes from the soft undercoat of cashmere goats. Cashmere fibers are finer and softer than most sheep wool.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CARE SYMBOL SHOWING A BUCKET WITH WATER INSIDE A GARMENT LABEL MEAN</pattern>
+    <template>It indicates the item may be washed, and the number or dots inside specify the maximum water temperature. A hand in the bucket means hand wash only.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES COTTON SHRINK AFTER THE FIRST WASH</pattern>
+    <template>Cotton fibers are stretched during weaving and finishing and relax when exposed to heat and water, causing shrinkage. Pre-shrunk cotton has been treated to reduce this.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A TRIANGLE SYMBOL WITH AN X THROUGH IT ON A CLOTHING LABEL MEAN</pattern>
+    <template>It means the item should not be bleached. A plain triangle allows any bleach, while a triangle with diagonal lines permits only non-chlorine bleach.</template>
+  </category>
+  <category>
+    <pattern>WHICH NATURAL FIBER IS THE STRONGEST AND MOST RESISTANT TO TEARING</pattern>
+    <template>Among common natural fibers, linen is the strongest and most resistant to tearing. Silk is strong for its weight but less durable than linen in repeated use.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A SELVAGE ON WOVEN FABRIC</pattern>
+    <template>The selvage is the finished edge of woven fabric that prevents the weave from unraveling. It is usually cut off or hidden in a seam because it shrinks differently than the main cloth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SLUB IN FABRIC</pattern>
+    <template>A slub is a thicker-than-normal spot in a yarn that creates a raised texture in the woven cloth. Slubs are often used intentionally in linen and silk for a rustic look.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A FELTING NEEDLE WORK TO MAKE FELT</pattern>
+    <template>A felting needle has tiny barbs that catch and tangle fibers as it is pushed in and out. Repeated needling interlaces the wool fibers so they lock into a solid felt.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A BOBBIN AND A SPOOL IN SEWING</pattern>
+    <template>A spool holds the upper thread for the machine or hand sewing, while a bobbin holds the lower thread inside a sewing machine. Bobbins are wound to match the upper thread.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A FABRIC CALLED JERSEY MEAN</pattern>
+    <template>Jersey is a single-knit fabric with a smooth face and a purled back, known for stretch and drape. It is used for T-shirts and other knit garments.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A WARP AND WEFT IN WOVEN CLOTH</pattern>
+    <template>Warp threads run lengthwise on the loom and are held under tension, while weft threads run crosswise and are woven over and under them. Together they form the woven fabric.</template>
+  </category>
+  <category>
+    <pattern>WHICH PLANT IS BEST KNOWN FOR REPELLING MOSQUITOES WHEN ITS LEAVES ARE CRUSHED</pattern>
+    <template>The lemon-scented geranium, often sold as the mosquito plant, is commonly used for its citronella-like scent. No crushed-leaf plant reliably repels mosquitoes on its own.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A PH TEST TELL A GARDENER ABOUT SOIL</pattern>
+    <template>It tells whether the soil is acidic, neutral, or alkaline on a scale of 0 to 14. Soil pH affects which nutrients plants can absorb.</template>
+  </category>
+  <category>
+    <pattern>WHY DO GARDENERS ROTATE CROPS</pattern>
+    <template>Crop rotation helps prevent soil-borne pests and diseases from building up and balances nutrient use. It also reduces the chance of depleting specific nutrients.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SEED S SCAR CALLED WHERE IT WAS ATTACHED TO THE FRUIT</pattern>
+    <template>The scar is called the hilum. It is often visible as a small mark on beans and other seeds.</template>
+  </category>
+  <category>
+    <pattern>HOW DO PLANTS MAKE USE OF NITROGEN FROM THE SOIL</pattern>
+    <template>Plants absorb nitrogen mainly as nitrate or ammonium and use it to build proteins, chlorophyll, and nucleic acids. Nitrogen is a key nutrient for leafy green growth.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A TRELLIS IN GARDENING</pattern>
+    <template>A trellis provides a support structure for climbing plants, keeping fruit and foliage off the ground and improving air circulation. It also saves space in small gardens.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED FIRST STEP WHEN SOMEONE HAS A SMALL CUT THAT IS BLEEDING</pattern>
+    <template>Wash your hands, then apply gentle pressure with a clean cloth or bandage to stop the bleeding. Once bleeding stops, rinse the cut with clean water and cover it.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IMMEDIATELY IF SOMEONE GETS A CHEMICAL SPLASH IN THEIR EYE</pattern>
+    <template>Flush the eye with clean, lukewarm water for at least 15 to 20 minutes, holding the eyelid open. Seek medical help right away, even if the eye feels better.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG SHOULD YOU FLUSH A MINOR BURN WITH COOL WATER</pattern>
+    <template>Cool a minor burn with cool running water for about 10 to 20 minutes. Do not apply ice, butter, or ointments to the burn.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT WAY TO REMOVE A TICK FROM THE SKIN</pattern>
+    <template>Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull straight up with steady pressure. Then clean the bite area and your hands with rubbing alcohol or soap and water.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF SOMEONE IS CHOKING AND CANNOT COUGH OR SPEAK</pattern>
+    <template>Give five back blows between the shoulder blades, then five abdominal thrusts, and repeat until the object comes out or the person can breathe. Call emergency services immediately if the choking does not clear.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A RED OCTAGONAL TRAFFIC SIGN MEAN</pattern>
+    <template>A red octagonal sign means Stop. Come to a complete halt before the line or crosswalk and proceed only when it is safe.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY POINTS DOES A STANDARD DRIVER S LICENSE HAVE IN THE UK</pattern>
+    <template>A UK driving licence starts with zero penalty points. Points are added only for traffic offences, and 12 points within three years typically leads to disqualification.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES ABS STAND FOR IN A VEHICLE</pattern>
+    <template>ABS stands for Anti-lock Braking System. It prevents wheels from locking during hard braking so the driver can keep steering control.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT BLOOD ALCOHOL CONCENTRATION IS IT GENERALLY ILLEGAL TO DRIVE IN MOST US STATES</pattern>
+    <template>Most US states set the legal limit at 0.08% blood alcohol concentration for drivers aged 21 and over. Lower limits or zero tolerance apply to commercial drivers and under-21 drivers.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A HYBRID CAR AND A PLUG IN HYBRID</pattern>
+    <template>A standard hybrid recharges its battery from the engine and regenerative braking and cannot be plugged in. A plug-in hybrid has a larger battery that can be charged from an external power source and can drive on electricity alone for a limited range.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MINIMUM TYRE TREAD DEPTH LEGALLY REQUIRED IN THE UK</pattern>
+    <template>UK law requires at least 1.6 mm of tread across the central three-quarters of the tyre around its entire circumference. The penalty for illegal tyres can include fines and points on the licence.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD ENGINE OIL GENERALLY BE CHANGED IN A MODERN CAR</pattern>
+    <template>Many modern cars recommend an oil change every 7,500 to 10,000 miles or every 6 to 12 months, whichever comes first. The owner's manual gives the exact interval for a specific model.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM RIGHT OF WAY MEAN AT AN INTERSECTION</pattern>
+    <template>Right of way describes who may proceed first through an intersection. It is usually set by signs, signals, or rules such as yielding to traffic already in the intersection.</template>
+  </category>
+  <category>
+    <pattern>HOW IS A HURRICANE DIFFERENT FROM A TORNADO</pattern>
+    <template>A hurricane is a large tropical cyclone that forms over warm ocean water and can span hundreds of miles. A tornado is a much smaller, short-lived rotating funnel of air that forms over land.</template>
+  </category>
+  <category>
+    <pattern>WHAT SCALE IS USED TO MEASURE WIND SPEED</pattern>
+    <template>Wind speed is commonly described using the Beaufort scale, which ranges from 0 (calm) to 12 (hurricane). Meteorologists also report wind speed in kilometres or miles per hour.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN SLEET AND FREEZING RAIN</pattern>
+    <template>Sleet is frozen precipitation that bounces when it hits the ground, while freezing rain falls as liquid and freezes on contact with cold surfaces. Both can create slippery conditions.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A BAROMETER MEASURE</pattern>
+    <template>A barometer measures atmospheric pressure. Falling pressure often signals approaching unsettled weather, while rising pressure generally indicates improving conditions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A TORNADO WATCH AND A TORNADO WARNING</pattern>
+    <template>A tornado watch means conditions are favourable for tornadoes in the area. A tornado warning means a tornado has been detected or sighted and people should take shelter immediately.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN EMERGENCY FUND</pattern>
+    <template>An emergency fund is money set aside to cover unexpected expenses such as car repairs or medical bills. Financial advisers often suggest saving three to six months of living expenses.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES INFLATION AFFECT THE PURCHASING POWER OF MONEY</pattern>
+    <template>Inflation reduces purchasing power because the same amount of money buys fewer goods and services over time. Central banks often aim to keep inflation low and stable, around 2% in many economies.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT FAMILY DOES THE CLARINET BELONG TO</pattern>
+    <template>The clarinet is a woodwind instrument.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY KEYS DOES A STANDARD PIANO HAVE</pattern>
+    <template>A standard modern piano has 88 keys, comprising 52 white and 36 black keys.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE ITALIAN TERM FORTE MEAN IN MUSIC</pattern>
+    <template>Forte means to play loudly or with strong emphasis.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LINES ARE IN A STANDARD MUSICAL STAFF</pattern>
+    <template>A standard musical staff has five horizontal lines.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST FEMALE SINGING VOICE TYPE</pattern>
+    <template>Soprano is the highest female singing voice type.</template>
+  </category>
+  <category>
+    <pattern>WHICH INSTRUMENT HAS 47 STRINGS AND IS PLAYED WITH PEDALS</pattern>
+    <template>The concert pedal harp typically has 47 strings and seven pedals.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STANDARD TUNING OF THE FOUR STRINGS OF A BASS GUITAR FROM LOWEST TO HIGHEST</pattern>
+    <template>A bass guitar is typically tuned E, A, D, and G from lowest to highest.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LEGS DOES AN ADULT SPIDER HAVE</pattern>
+    <template>An adult spider has eight legs.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO YOU CALL A GROUP OF LIONS</pattern>
+    <template>A group of lions is called a pride.</template>
+  </category>
+  <category>
+    <pattern>WHICH BIRD IS KNOWN FOR BEING UNABLE TO FLY AND LIVING IN ANTARCTICA</pattern>
+    <template>The penguin is a flightless bird found in Antarctica.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY YARDS ARE IN ONE MILE</pattern>
+    <template>There are 1,760 yards in one mile.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM BREAK POSSIBLE IN A STANDARD GAME OF SNOOKER</pattern>
+    <template>The maximum break is 147 points.</template>
+  </category>
+  <category>
+    <pattern>IN OLYMPIC SWIMMING HOW LONG IS A STANDARD LONG COURSE POOL</pattern>
+    <template>A long course pool is 50 meters in length.</template>
+  </category>
+  <category>
+    <pattern>WHAT COLOR IS THE MIDDLE RING OF THE OLYMPIC FLAG</pattern>
+    <template>The middle ring is black.</template>
+  </category>
+  <category>
+    <pattern>IN BASEBALL HOW MANY STRIKES MAKE AN OUT</pattern>
+    <template>Three strikes make an out.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FASTEST RECORDED SERVE SPEED IN PROFESSIONAL TENNIS</pattern>
+    <template>The fastest serve recorded is 263.4 km/h (163.7 mph) by Sam Groth.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE SOUND OF THUNDER</pattern>
+    <template>Thunder is caused by the rapid expansion of air heated by lightning, creating a shock wave.</template>
+  </category>
+  <category>
+    <pattern>WHY DO WE SEE A RAINBOW AFTER RAIN</pattern>
+    <template>A rainbow forms when sunlight is refracted and reflected by water droplets in the air, separating light into its component colors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HARDEST NATURAL SUBSTANCE ON EARTH</pattern>
+    <template>Diamond is the hardest natural substance known.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE AVERAGE BODY TEMPERATURE FOR A HEALTHY ADULT IN DEGREES CELSIUS</pattern>
+    <template>The average body temperature is about 37 degrees Celsius (98.6 degrees Fahrenheit).</template>
+  </category>
+  <category>
+    <pattern>WHICH MINERAL IS ESSENTIAL FOR HEALTHY TEETH AND BONES AND IS COMMONLY ADDED TO DRINKING WATER</pattern>
+    <template>Calcium is essential for healthy teeth and bones; fluoride is also added to water to help prevent tooth decay.</template>
+  </category>
+  <category>
+    <pattern>WHAT TEMPERATURE SHOULD WATER BE AT FOR BREWING GREEN TEA</pattern>
+    <template>Green tea is best brewed with water around 175°F (80°C). Boiling water can make it bitter.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TABLESPOONS ARE IN ONE CUP</pattern>
+    <template>There are 16 tablespoons in one US cup.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMOKE POINT OF EXTRA VIRGIN OLIVE OIL</pattern>
+    <template>Extra-virgin olive oil has a smoke point of roughly 350–410°F (175–210°C). It is fine for most sautéing but not high-heat frying.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU KEEP CUT AVOCADO FROM TURNING BROWN</pattern>
+    <template>Lemon or lime juice on the surface slows oxidation. Tight plastic wrap pressed against the flesh also limits browning.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A PINCH OF SALT APPROXIMATE IN VOLUME</pattern>
+    <template>A pinch is roughly 1/16 teaspoon. A dash is closer to 1/8 teaspoon.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE BURNT FOOD FROM THE BOTTOM OF A POT</pattern>
+    <template>Simmer water with a few tablespoons of baking soda in the pot for 10–15 minutes. The burnt residue loosens and can be scraped away.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO STORE FRESH BASIL</pattern>
+    <template>Store basil at room temperature with stems in water, loosely covered. Refrigeration causes it to wilt and darken.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU SHARPEN A DULL KITCHEN KNIFE WITHOUT A WHETSTONE</pattern>
+    <template>A ceramic mug's unglazed ring or a honing steel can restore an edge temporarily. For a real edge, a sharpener or whetstone is needed.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PREVENT PASTA FROM STICKING TOGETHER</pattern>
+    <template>Stir the pasta during the first minute of boiling and use a large pot with plenty of water. A little oil in the water is not necessary.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES IT MEAN TO DEGLAZE A PAN</pattern>
+    <template>Deglazing means adding liquid to a hot pan to dissolve browned bits. Wine, broth, or water are common choices.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU REPLACE A KITCHEN SPONGE</pattern>
+    <template>Replace sponges about once a week, or sooner if they smell. Sanitize them by microwaving a damp sponge for one minute.</template>
+  </category>
+  <category>
+    <pattern>WHY DO RECIPES CALL FOR ROOM TEMPERATURE EGGS IN BAKING</pattern>
+    <template>Room-temperature eggs blend more easily with batter and trap air better. They also promote even mixing in cakes and cookies.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG SHOULD YOU BOIL AN EGG FOR A FIRM YOLK</pattern>
+    <template>A hard-cooked egg needs about 9 to 12 minutes in boiling water. Then cool it in ice water to stop cooking.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A DOUBLE BOILER</pattern>
+    <template>A double boiler gently heats ingredients over indirect steam. It is used for melting chocolate and making delicate sauces.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DAYS DOES A STANDARD CALENDAR YEAR HAVE AND HOW DOES A LEAP YEAR DIFFER</pattern>
+    <template>A standard year has 365 days; a leap year has 366. Leap years add February 29 and occur almost every four years.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CONVERT 24 HOUR TIME TO 12 HOUR TIME</pattern>
+    <template>For hours 13 through 23, subtract 12 and add p.m. For example, 18:00 becomes 6:00 p.m.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RULE FOR WHEN DAYLIGHT SAVING TIME STARTS IN THE UNITED STATES</pattern>
+    <template>Since 2007, daylight saving time begins on the second Sunday in March. It ends on the first Sunday in November.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FIRST IF SOMEONE IS BLEEDING HEAVILY FROM A CUT ON THEIR ARM</pattern>
+    <template>Apply firm, direct pressure to the wound with a clean cloth or bandage. Keep pressing until the bleeding stops and seek medical help if it is severe.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PERFORM CHEST COMPRESSIONS ON AN ADULT DURING CPR</pattern>
+    <template>Push hard and fast in the center of the chest at a depth of about 5 to 6 cm (2 inches) and a rate of 100 to 120 compressions per minute. Let the chest recoil fully between compressions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT TREATMENT FOR A MINOR BURN</pattern>
+    <template>Cool the burn under cool running water for about 20 minutes, then cover it with a sterile, non-stick dressing. Do not apply ice, butter, or ointments.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF SOMEONE IS CHOKING AND CANNOT BREATHE OR SPEAK</pattern>
+    <template>Give up to five back blows between the shoulder blades, then up to five abdominal thrusts if the obstruction remains. Alternate until the object is cleared or the person becomes unresponsive.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU HELP A PERSON WHO HAS FAINTED AND IS NOW LYING ON THE GROUND</pattern>
+    <template>Lay them flat on their back and raise their legs about 30 cm to improve blood flow to the brain. Loosen tight clothing and check that they are breathing.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A SPRAINED ANKLE IN THE FIRST HOURS AFTER INJURY</pattern>
+    <template>Follow rest, ice, compression, and elevation. Apply ice for 15 to 20 minutes at a time and keep the ankle elevated above heart level.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FOR SOMEONE SHOWING SIGNS OF HEATSTROKE</pattern>
+    <template>Move them to a cool place, remove excess clothing, and cool them rapidly with water or ice packs while calling emergency services. Heatstroke is a medical emergency.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST STEP WHEN YOU FIND AN UNRESPONSIVE PERSON</pattern>
+    <template>Check for a response and shout for help, then open the airway and check whether they are breathing normally. Call emergency services immediately if they are not.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE A TICK SAFELY FROM THE SKIN</pattern>
+    <template>Use fine-tipped tweezers to grasp the tick as close to the skin as possible and pull upward with steady pressure. Do not twist or jerk, and clean the area afterwards.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT WAY TO TREAT A MINOR CUT TO REDUCE INFECTION</pattern>
+    <template>Clean the wound with clean running water or saline, then apply a sterile dressing or adhesive plaster. Wash your hands before and after handling the wound.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU SAFELY APPROACH A PERSON WHO HAS BEEN IN CONTACT WITH A LIVE ELECTRICAL SOURCE</pattern>
+    <template>Switch off the power at the source before touching the person. If that is not possible, use a dry, non-conducting object to separate them from the current.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD A DRIVER DO WHEN A TRAFFIC LIGHT TURNS YELLOW AS THEY APPROACH AN INTERSECTION</pattern>
+    <template>Stop if it is safe to do so, because yellow indicates the light is about to turn red. Proceed only if stopping could cause a collision.</template>
+  </category>
+  <category>
+    <pattern>HOW FAR SHOULD YOU STAY BEHIND A VEHICLE WHEN USING THE TWO SECOND RULE</pattern>
+    <template>Stay at least two seconds behind the vehicle in front in good conditions. Increase the gap in rain, darkness, or heavy traffic.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED TYRE TREAD DEPTH FOR A CAR IN WET CONDITIONS</pattern>
+    <template>At least 1.6 mm across the central three-quarters of the tyre is the legal minimum in many places. More tread is safer for wet weather grip.</template>
+  </category>
+  <category>
+    <pattern>WHEN SHOULD YOU USE YOUR CAR S HAZARD WARNING LIGHTS</pattern>
+    <template>Use them to warn other drivers that your vehicle is stopped and causing a potential hazard, such as after a breakdown. They should not be used as a substitute for turn signals or while driving normally.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO YOU DO AT A ROUNDABOUT WHEN YOU WANT TO TAKE THE THIRD EXIT</pattern>
+    <template>Approach in the right-hand lane if there is one, signal right, and signal left after passing the exit before the one you want. Give way to traffic already on the roundabout.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES FOG AFFECT YOUR DRIVING AND HOW SHOULD YOU ADJUST</pattern>
+    <template>Fog reduces visibility, so slow down and use dipped headlights or fog lights. Keep a larger following distance and avoid using high beams, which reflect back off the fog.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AQUAPLANING AND WHAT SHOULD A DRIVER DO WHEN IT HAPPENS</pattern>
+    <template>Aquaplaning is when tyres lose contact with the road because of water on the surface COD. Ease off the accelerator and avoid braking or steering sharply until grip returns.</template>
+  </category>
+  <category>
+    <pattern>WHEN MUST YOU GIVE WAY TO PEDESTRIANS AT A ZEBRA CROSSING</pattern>
+    <template>You must give way once a pedestrian has stepped onto the crossing. Approach slowly and be ready to stop if someone is waiting.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CORRECT TYRE PRESSURE CHECK PROCEDURE</pattern>
+    <template>Check pressures when the tyres are cold, using a reliable gauge, and compare them with the vehicle manufacturer's recommended values. Recheck monthly and before long journeys.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES A RAIN SHADOW ON THE LEEWARD SIDE OF A MOUNTAIN RANGE</pattern>
+    <template>Moist air rises on the windward side, cools, and loses precipitation, leaving drier air to descend on the leeward side. That descending air warms and stays dry, producing a rain shadow.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A TORNADO TYPICALLY FORM</pattern>
+    <template>A tornado forms when strong rotating updrafts develop within a thunderstorm, often from wind shear that tilts and stretches horizontal rotation. The rotating funnel tightens and extends toward the ground.</template>
+  </category>
+  <category>
+    <pattern>WHAT WEATHER CONDITIONS PRODUCE FREEZING RAIN</pattern>
+    <template>Freezing rain forms when snow falls through a warm layer aloft, melts into rain, then passes through a shallow sub-freezing layer near the ground. The droplets stay liquid until they freeze on contact with cold surfaces.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF YOU ARE CAUGHT OUTDOORS WHEN LIGHTNING BEGINS</pattern>
+    <template>Move to a substantial building or a hard-topped vehicle as quickly as possible. If none is available, avoid open ground, tall trees, and metal objects, and crouch low with your feet close together.</template>
+  </category>
+  <category>
+    <pattern>HOW IS A HURRICANE S STRENGTH CATEGORIZED ON THE SAFFIR SIMPSON SCALE</pattern>
+    <template>The Saffir-Simpson scale ranks hurricanes from Category 1 to 5 by sustained wind speed. Higher categories indicate stronger winds and generally greater potential for damage.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A CHECKING ACCOUNT AND A SAVINGS ACCOUNT</pattern>
+    <template>A checking account is designed for frequent transactions like paying bills and using a debit card, while a savings account is meant for storing money and typically earns interest. Savings accounts often have limits on withdrawals.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE TIME SIGNATURE 4 4 COMMONLY CALLED</pattern>
+    <template>The 4/4 time signature is commonly called common time. It means there are four quarter-note beats per measure.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A METRONOME USED FOR</pattern>
+    <template>A metronome produces a steady click or pulse at a chosen tempo. Musicians use it to practice keeping consistent time.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LIVING ANIMAL ON EARTH</pattern>
+    <template>The blue whale is the largest living animal. It can grow to about 30 meters (100 feet) long and weigh over 150 tons.</template>
+  </category>
+  <category>
+    <pattern>DO ALL BIRDS MIGRATE</pattern>
+    <template>No, not all birds migrate. Many species stay in the same region year-round, while others travel long distances seasonally.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO PANDAS MAINLY EAT</pattern>
+    <template>Giant pandas mainly eat bamboo. Bamboo makes up the vast majority of their diet, though they occasionally eat small animals or other plants.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY BONES DOES AN ADULT HUMAN BODY HAVE</pattern>
+    <template>An adult human body typically has 206 bones. Babies are born with about 270, some of which fuse during growth.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG DOES A TYPICAL HUMAN RED BLOOD CELL LIVE</pattern>
+    <template>Red blood cells survive about 120 days before being broken down. The body continuously replaces them in the bone marrow.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE BODY S FIGHT OR FLIGHT RESPONSE DO</pattern>
+    <template>It prepares the body to respond to danger by raising heart rate, releasing adrenaline, and diverting blood to muscles. It is triggered by the sympathetic nervous system.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FUNCTION OF THE SMALL INTESTINE</pattern>
+    <template>The small intestine absorbs most nutrients from digested food. It receives bile and pancreatic enzymes that break food down further.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT INTERNAL TEMPERATURE SHOULD MOST POULTRY BE COOKED TO BE SAFE</pattern>
+    <template>Poultry should reach an internal temperature of 165°F (74°C). This kills harmful bacteria such as Salmonella.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF RESTING MEAT AFTER COOKING</pattern>
+    <template>Resting allows juices to redistribute through the meat so they do not run out when sliced. A 5- to 20-minute rest suits most cuts.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES ADDING SALT TO PASTA WATER MATTER</pattern>
+    <template>Salt seasons the pasta as it absorbs water. It does not significantly raise the water's boiling point at typical amounts.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES BAKING SODA DO WHEN USED AS A LEAVENING AGENT</pattern>
+    <template>Baking soda reacts with acid to release carbon dioxide, which lifts batters and doughs. It is used in recipes containing buttermilk, yogurt, or vinegar.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD RAW CHICKEN BE STORED TO PREVENT CROSS CONTAMINATION</pattern>
+    <template>Store raw chicken on the bottom shelf of the refrigerator in a sealed container. This keeps drips from touching ready-to-eat foods.</template>
+  </category>
+  <category>
+    <pattern>WHY DO ONIONS MAKE PEOPLE CRY WHEN CHOPPED</pattern>
+    <template>Cutting onions releases enzymes that produce a volatile sulfur compound. It irritates the eyes, triggering tears to wash it away.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SMOKE POINT OF BUTTER</pattern>
+    <template>Butter begins to smoke at about 300°F (150°C). Clarified butter or ghee has a higher smoke point of about 450°F (230°C).</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU QUICKLY SOFTEN BROWN SUGAR THAT HAS HARDENED</pattern>
+    <template>Place the sugar with a slice of bread or a damp paper towel in a sealed bag for a few hours. A microwave burst on low power also softens it.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE WHITE BLOOM ON OLD CHOCOLATE</pattern>
+    <template>Fat bloom occurs when cocoa butter migrates to the surface and solidifies. The chocolate is still safe to eat though texture may be affected.</template>
+  </category>
+  <category>
+    <pattern>WHY IS IT BEST TO WASH PRODUCE BEFORE CUTTING IT</pattern>
+    <template>Washing removes dirt and surface bacteria before the knife can carry them into the flesh. Cut surfaces offer a route for pathogens to enter.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO CLEAN A WOODEN CUTTING BOARD</pattern>
+    <template>Wash wood boards with hot soapy water and dry them thoroughly. Occasionally disinfect with a diluted vinegar solution and oil to prevent cracking.</template>
+  </category>
+  <category>
+    <pattern>WHICH WAY SHOULD A PAN HANDLE BE TURNED ON A STOVETOP</pattern>
+    <template>Turn pan handles toward the back or side of the stove, not outward. This reduces the risk of accidental bumps and burns.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE IDEAL TEMPERATURE RANGE FOR A REFRIGERATOR</pattern>
+    <template>Refrigerators should be set between 35°F and 38°F (2°C to 3°C). Keeping food below 40°F (4°C) slows bacterial growth.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD BED LINENS BE WASHED</pattern>
+    <template>Washing sheets and pillowcases once a week is generally recommended. More frequent washing helps if you have allergies or sweat heavily.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST EFFECTIVE WAY TO REMOVE PET HAIR FROM FURNITURE</pattern>
+    <template>A damp rubber glove or a lint roller lifts pet hair from fabric surfaces. Vacuuming with a brush attachment also helps.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU PREVENT A GARBAGE DISPOSAL FROM DEVELOPING ODORS</pattern>
+    <template>Grind citrus peels and ice in the disposal periodically, and flush with hot water. Avoid pouring grease down the drain, which clings and decays.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE ON EARTH</pattern>
+    <template>There are 24 standard time zones, each generally one hour apart.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES UTC STAND FOR</pattern>
+    <template>UTC stands for Coordinated Universal Time, the primary time standard by which the world regulates clocks.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE GREGORIAN CALENDAR</pattern>
+    <template>The Gregorian calendar is the internationally used solar calendar introduced by Pope Gregory XIII in 1582. It has 12 months and 365 days, with leap years every four years except most century years.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG IS A DECADE</pattern>
+    <template>A decade is a period of 10 years.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SECONDS ARE IN AN HOUR</pattern>
+    <template>There are 3,600 seconds in one hour.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE A FRESH RED WINE STAIN FROM FABRIC</pattern>
+    <template>Blot the stain with a clean cloth, then apply a mixture of dish soap and cold water. Avoid rubbing, and launder according to the garment's care label.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD BED SHEETS BE WASHED</pattern>
+    <template>Bed sheets should typically be washed once a week to reduce dust mites, sweat, and oils.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CARE SYMBOL OF A TRIANGLE WITH A CROSS THROUGH IT MEAN</pattern>
+    <template>It means the item should not be bleached.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU NOT MIX BLEACH AND AMMONIA BASED CLEANERS</pattern>
+    <template>Mixing bleach and ammonia produces toxic chloramine gas, which can cause serious respiratory harm.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A DRYER SHEET</pattern>
+    <template>A dryer sheet reduces static cling and adds a light fragrance to laundry during tumble drying.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD A WOOL SWEATER BE DRIED TO PREVENT SHRINKING</pattern>
+    <template>Wool sweaters should be laid flat on a towel to air-dry, away from direct heat or sunlight.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN WASHING SODA AND BAKING SODA</pattern>
+    <template>Washing soda (sodium carbonate) is more alkaline and a stronger cleaner than baking soda (sodium bicarbonate), which is milder and often used for deodorizing.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE HARD WATER STAINS FROM A SHOWER DOOR</pattern>
+    <template>White vinegar or a mild acid cleaner dissolves mineral deposits; apply, let sit, then scrub and rinse.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A DOT INSIDE A CIRCLE ON A CARE LABEL INDICATE</pattern>
+    <template>A dot inside a circle or square indicates the appropriate drying temperature setting, with more dots meaning higher heat.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN COTTON AND LINEN FABRICS</pattern>
+    <template>Cotton comes from cotton plant bolls, while linen comes from flax plant fibers. Linen is generally stronger and crisper, while cotton is softer and more elastic.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A NATURAL WAY TO REMOVE ODORS FROM CLOTHING</pattern>
+    <template>Air-drying garments outdoors or sprinkling baking soda on them before washing helps neutralize odors.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A FABRIC S THREAD COUNT</pattern>
+    <template>Thread count measures the number of horizontal and vertical threads per square inch of fabric, often used to describe bedding quality.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD SILK CLOTHING TYPICALLY BE CLEANED</pattern>
+    <template>Silk is usually hand-washed in cool water with a mild detergent or dry-cleaned, depending on the care label.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES IT MEAN IF A GARMENT IS LABELED DRY CLEAN ONLY</pattern>
+    <template>It means the manufacturer recommends professional dry cleaning rather than water washing to avoid damage such as shrinking or distortion.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PRIMARY PURPOSE OF MULCH IN A GARDEN BED</pattern>
+    <template>Mulch suppresses weeds, conserves soil moisture, and moderates soil temperature. Organic mulches also add nutrients as they decompose.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD MOST ESTABLISHED HOUSEPLANTS BE WATERED</pattern>
+    <template>Water when the top inch or two of soil feels dry, typically every one to three weeks depending on species and season. Overwatering causes more houseplant deaths than underwatering.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A WILTING PLANT WITH YELLOW LOWER LEAVES USUALLY INDICATE</pattern>
+    <template>It often signals overwatering or poor drainage causing root stress. Check soil moisture before adding more water.</template>
+  </category>
+  <category>
+    <pattern>WHICH NUTRIENT PROMOTES STRONG ROOT DEVELOPMENT IN PLANTS</pattern>
+    <template>Phosphorus, the middle number in fertilizer ratios like N-P-K, supports root growth and flowering.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF DEADHEADING FLOWERS</pattern>
+    <template>Removing spent blooms prevents seed formation and encourages the plant to produce more flowers. It also keeps plants looking tidy.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU TREAT A MINOR FIRST DEGREE BURN</pattern>
+    <template>Cool the burn under cool running water for about 10 to 20 minutes, then cover it loosely with a sterile bandage. Do not apply ice directly to the skin.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED COMPRESSION TO BREATH RATIO FOR ADULT CPR</pattern>
+    <template>Use 30 chest compressions followed by 2 rescue breaths, repeated in cycles. Compressions should be at least 2 inches deep at 100 to 120 per minute.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU STOP A MINOR CUT FROM BLEEDING</pattern>
+    <template>Apply firm, direct pressure with a clean cloth or bandage for several minutes. Elevate the area if possible and clean the wound afterward.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A SPRAINED ANKLE IN THE FIRST 24 HOURS</pattern>
+    <template>Follow RICE: rest, ice for 15 to 20 minutes at a time, compression with an elastic bandage, and elevation. Avoid heat and strenuous activity initially.</template>
+  </category>
+  <category>
+    <pattern>WHAT ARE THE SIGNS OF ANAPHYLAXIS DURING AN ALLERGIC REACTION</pattern>
+    <template>Signs include difficulty breathing, swelling of the throat or face, a rapid weak pulse, and a drop in blood pressure. Use an epinephrine auto-injector and call emergency services immediately.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU CARE FOR A BLISTER FROM A BURN OR FRICTION</pattern>
+    <template>Keep the blister intact if possible, cover it loosely with a sterile bandage, and avoid popping it. Popping increases infection risk.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT BLOOD ALCOHOL CONCENTRATION IS IT ILLEGAL TO DRIVE IN ALL US STATES</pattern>
+    <template>A BAC of 0.08 percent or higher is illegal for drivers 21 and older in all US states. Lower limits apply to commercial drivers and those under 21.</template>
+  </category>
+  <category>
+    <pattern>HOW FAR BEFORE A TURN SHOULD YOU SIGNAL IN NORMAL CITY DRIVING</pattern>
+    <template>Signal at least 100 feet before a turn in urban areas, and further at higher speeds. Signaling early gives other drivers time to react.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF YOUR BRAKES FAIL WHILE DRIVING</pattern>
+    <template>Pump the brake pedal firmly, downshift to a lower gear, and use the parking brake gradually. Steer toward a safe area and avoid turning off the engine until stopped.</template>
+  </category>
+  <category>
+    <pattern>WHEN MUST YOU YIELD TO A SCHOOL BUS WITH FLASHING RED LIGHTS</pattern>
+    <template>You must stop in both directions when a school bus has its red lights flashing and stop arm extended, unless on a divided highway with a median separating directions. Remain stopped until the lights stop flashing.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES HYDROPLANING MEAN AND HOW DO YOU RESPOND</pattern>
+    <template>Hydroplaning is when tires lose contact with the road on a wet surface and slide on water. Ease off the accelerator, avoid hard braking, and steer straight until traction returns.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LEGAL MINIMUM TIRE TREAD DEPTH IN MOST US STATES</pattern>
+    <template>Most states require at least 2/32 of an inch of tread depth. Replace tires before reaching this minimum for safe wet-road traction.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THUNDER DURING A STORM</pattern>
+    <template>Thunder is caused by the rapid expansion of air heated by a lightning bolt. The sudden heating creates a shock wave that we hear as thunder.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT TEMPERATURE DOES WATER FREEZE IN DEGREES FAHRENHEIT</pattern>
+    <template>Water freezes at 32 degrees Fahrenheit at standard atmospheric pressure.</template>
+  </category>
+  <category>
+    <pattern>WHAT INSTRUMENT MEASURES AIR PRESSURE</pattern>
+    <template>A barometer measures atmospheric pressure. Falling pressure often signals approaching storms.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A TORNADO WATCH VERSUS A TORNADO WARNING</pattern>
+    <template>A watch means conditions are favorable for tornadoes. A warning means a tornado has been sighted or indicated by radar.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES APR STAND FOR IN LENDING</pattern>
+    <template>APR stands for annual percentage rate. It expresses the yearly cost of borrowing, including interest and certain fees.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN SAVING AND INVESTING</pattern>
+    <template>Saving means setting aside money, usually in low-risk accounts for short-term needs. Investing means putting money into assets like stocks or bonds for potentially higher long-term returns, with more risk.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TREBLE CLEF INDICATE</pattern>
+    <template>The treble clef indicates that notes on the staff are in the upper register. It is also called the G clef because it circles the line for G above middle C.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A MAJOR AND A MINOR CHORD</pattern>
+    <template>A major chord has a major third between its root and middle note. A minor chord lowers that third by a semitone, giving a darker sound.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF THE SOUND HOLE ON AN ACOUSTIC GUITAR</pattern>
+    <template>The sound hole lets air escape and helps project the instrument's sound. It also allows the vibrating top to resonate more freely.</template>
+  </category>
+  <category>
+    <pattern>DO ALL SPECIES OF SHARKS NEED TO SWIM CONSTANTLY TO BREATHE</pattern>
+    <template>No. Many shark species, such as nurse sharks and bull sharks, can pump water over their gills while stationary; only some, like great whites, must keep swimming to breathe.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE ONLY MAMMAL CAPABLE OF TRUE FLIGHT</pattern>
+    <template>The bat is the only mammal capable of true flight.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG CAN A COCKROACH SURVIVE WITHOUT ITS HEAD</pattern>
+    <template>A cockroach can survive for about a week without its head before dying, typically from dehydration or starvation.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST SPECIES OF BIG CAT</pattern>
+    <template>The tiger is the largest species of big cat; the Siberian tiger is the largest subspecies.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SQUARE FEET ARE IN ONE ACRE</pattern>
+    <template>There are 43,560 square feet in one acre.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FREEZING POINT OF WATER IN DEGREES FAHRENHEIT</pattern>
+    <template>The freezing point of water is 32 degrees Fahrenheit.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY CUPS ARE IN ONE PINT</pattern>
+    <template>There are 2 cups in one pint.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON EACH TEAM IN A STANDARD SOCCER MATCH</pattern>
+    <template>Each soccer team fields 11 players, including the goalkeeper.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY RINGS DOES THE OLYMPIC FLAG HAVE</pattern>
+    <template>The Olympic flag has five interlocking rings.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM BREAK IN A STANDARD GAME OF SNOOKER</pattern>
+    <template>The maximum break in snooker is 147 points.</template>
+  </category>
+  <category>
+    <pattern>WHAT MAKES A RAINBOW APPEAR IN THE SKY</pattern>
+    <template>Sunlight entering raindrops is refracted, reflected inside the drop, and refracted again as it exits British. The water disperses the white light into its component colors, which is why you see the arc.</template>
+  </category>
+  <category>
+    <pattern>WHY DO METAL OBJECTS FEEL COLDER THAN WOOD AT THE SAME ROOM TEMPERATURE</pattern>
+    <template>Metal conducts heat away from your skin much faster than wood does, so your fingers lose heat quickly and register coldness. Both objects are actually at the same temperature.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES A MICROWAVE OVEN HEAT FOOD</pattern>
+    <template>It emits microwaves that make polar molecules, especially water, rotate rapidly. The molecular friction generates heat throughout the food.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A CAR S FUEL EFFICIENCY DROP IN COLD WEATHER</pattern>
+    <template>Cold air is denser, increasing aerodynamic drag, and engines take longer to reach efficient operating temperature. Cold tires also have higher rolling resistance and winter fuel blends can contain more volatile components.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE CRACKLING SOUND OF A FIRE</pattern>
+    <template>Moisture and resins trapped inside burning wood expand into steam and gases, which burst out through the wood's structure. Each tiny pop is a pocket of material rupturing.</template>
+  </category>
+  <category>
+    <pattern>WHY DO WE GET A RUNNY NOSE IN COLD WEATHER</pattern>
+    <template>Cold air cools the nasal lining, and the warmed, humidified air you exhale condenses on it as droplets. The body also increases mucus production to warm and moisten incoming air.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH OF THE HUMAN BODY IS WATER</pattern>
+    <template>Roughly 60 percent of an adult's body weight is water, though the exact share varies with age, sex, and body composition. Infants have a higher proportion, and fat tissue holds less water than muscle.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES A SUNBURN</pattern>
+    <template>Ultraviolet radiation damages DNA in skin cells285, triggering inflammation and the death of some damaged cells. The resulting redness743 and pain are part of the body's repair and defense response.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG DOES IT TYPICALLY TAKE FOR A BROKEN BONE TO HEAL</pattern>
+    <template>Most simple fractures heal in about six to eight weeks in children and somewhat longer in adultsuce, often eight to twelve weeks. Healing time depends on the bone, the type of fracture, and a person's age and health.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF THE BODY S LYMPHATIC SYSTEM</pattern>
+    <template>It returns excess fluid from tissues to the bloodstream and carries immune cells that help fight infection. It also transports absorbed fats from the digestive system.</template>
+  </category>
+  <category>
+    <pattern>WHY IS IT IMPORTANT TO CHEW FOOD WELL</pattern>
+    <template>Chewing breaks food into smaller pieces and mixes it with saliva, increasing the surface area for enzymes to act. This makes swallowing safer and aids digestion and nutrient absorption.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES VITAMIN C DO IN THE BODY</pattern>
+    <template>Vitamin C is needed for the production of collagen, a protein in skin, blood vessels, and connective tissue. It also acts as an antioxidant and helps the body absorb iron from plant foods.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES PASTA WATER NEED TO BE SALTED</pattern>
+    <template>Salt seasons the pasta as it absorbs water and can slightly strengthen gluten, affecting texture. It does little to raise the boiling point unless very large amounts are used.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAILLARD REACTION IN COOKING</pattern>
+    <template>It is a chemical reaction between amino acids and sugars that occurs when food is heated, producing brown color and complex savory flavors. It is what browns seared meat, toasted bread, and roasted coffee.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU NOT PUT HOT FOOD DIRECTLY INTO THE REFRIGERATOR</pattern>
+    <template>Hot food raises the fridge's internal temperature and can warm nearby food, slowing cooling for everything. It is generally safer to cool hot food somewhat first, then refrigerate it promptly.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES BAKING SODA DO WHEN USED IN BAKING</pattern>
+    <template>Baking soda is sodium bicarbonate and releases carbon dioxide when it reacts with an acid and heat. The gas bubbles make the batter or dough rise.</template>
+  </category>
+  <category>
+    <pattern>HOW DOES DIETARY FIBER AFFECT DIGESTION</pattern>
+    <template>Fiber adds bulk to stool and can help keep waste moving through the intestines. Soluble fiber also slows some digestion and can soften stool by holding water.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU KEEP A GARBAGE DISPOSAL SMELLING FRESH</pattern>
+    <template>Grind ice cubes and citrus peels in the disposal weekly. You can also pour a half cup of baking soda followed by vinegar down the drain.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE HARD WATER STAINS FROM A SHOWERHEAD</pattern>
+    <template>Soak the showerhead in a mixture of equal parts white vinegar and water for a few hours, then scrub and rinse. Vinegar dissolves the mineral deposits.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO STORE COFFEE BEANS TO KEEP THEM FRESH</pattern>
+    <template>Store them in an airtight container in a cool, dark place away from moisture and heat. Do not refrigerate them, as condensation damages the beans.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU MAKE A ROOM FEEL WARMER WITHOUT TURNING UP THE THERMOSTAT</pattern>
+    <template>Seal drafts around windows and doors, use heavier curtains, and layer rugs on bare floors. Using a humidifier also helps because moist air feels warmer.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A QUARTER AND A FISCAL QUARTER</pattern>
+    <template>A quarter is one of four three-month periods in a calendar year. A fiscal quarter is a three-month period on a company's or government's financial reporting calendar, which may not align with the calendar year.</template>
+  </category>
+  <category>
+    <pattern>WHEN DOES A LEAP YEAR OCCUR</pattern>
+    <template>A leap year occurs in years divisible by four, except for century years that are not divisible by 400. For example, 2000 was a leap year but 1900 was not.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE IN THE WORLD</pattern>
+    <template>There are 24 standard time zones based on the 24 hours in a day acquiring 15-degree longitude segments. Actual time zone boundaries vary widely for political and geographic reasons.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU TELL WHETHER A STANDARD WALL CALENDAR IS FOR A LEAP YEAR</pattern>
+    <template>Check whether the calendar includes February 29. A leap year calendar will show that date as the 29th day of February.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO CLEAN A MICROWAVE OVEN</pattern>
+    <template>Microwave a bowl of water and vinegar or lemon juice for several minutes until it steams, then wipe the inside with a cloth. This loosens food residue and removes odors.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU KEEP SILVERWARE FROM TARNISHING</pattern>
+    <template>Store silver in a cool, dry place away from moisture and chemicals, and use airtight containers or anti-tarnish strips. Keeping it in a tarnish-resistant bag or cloth also slows tarnishing.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST EFFECTIVE WAY TO CLEAN A GLASS WINDOW WITHOUT STREAKS</pattern>
+    <template>Use a mixture of water and a small amount of dish soap or white vinegar, then wipe with a squeegee or microfiber cloth. Avoid cleaning in direct sunlight, which dries the cleaner too fast and causes streaks.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU STOP A MIRROR FROM FOGGING IN THE BATHROOM</pattern>
+    <template>Apply a thin layer of shaving cream or a few drops of glycerin to the mirror even and buff it clean. The residue reduces condensation, though it needs to be reapplied occasionally.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO REMOVE PET HAIR FROM FURNITURE</pattern>
+    <template>Use a rubber glove or a slightly damp cloth and rub the surface in one direction to gather the hair. A lint roller or vacuum with a rubber pet attachment also works well.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU CHANGE THE FILTER IN A STANDARD FURNACE</pattern>
+    <template>Most furnace filters should be changed every three months. Homes with pets or high dust levels may need a change every one to two months.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO KEEP A GARBAGE CAN FROM LEAKING ODORS</pattern>
+    <template>Line the bin with a fitted plastic bag, wash it regularly with soap and water, and place a small amount of baking soda or a few drops of essential oil at the bottom. Keeping the lid on also helps.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE A LABEL OR PRICE STICKER FROM A GLASS JAR USING COMMON HOUSEHOLD ITEMS</pattern>
+    <template>Soak the jar in warm water with a little dish soap, or apply a small amount of olive oil or rubbing alcohol to the adhesive. Both methods soften the glue so it can be wiped off.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO CLEAN A STAINLESS STEEL SINK WITHOUT SCRATCHING IT</pattern>
+    <template>Scrub with a mixture of baking soda and water using a soft cloth, then rinse and dry. Avoid abrasive pads and bleach, which can scratch or stain the surface.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU CLEAN A DRYER S LINT FILTER AFTER EVERY LOAD</pattern>
+    <template>A clogged lint filter restricts airflow, which makes the dryer work harder and can overheat. It also increases the risk of a lint fire.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE WATER RINGS FROM A WOODEN FURNITURE SURFACE</pattern>
+    <template>Apply a small amount of mayonnaise or petroleum jelly to the ring and let it sit overnight, then wipe it off. Gentle rubbing with a cloth dampened in vinegar can also help.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CARE SYMBOL OF A SQUARE WITH A CIRCLE INSIDE MEAN ON A CLOTHING LABEL</pattern>
+    <template>It means the item can be tumble dried. The dots inside the circle indicate the heat setting.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DOTS INSIDE A TUMBLE DRY SYMBOL INDICATE LOW HEAT</pattern>
+    <template>One dot indicates low heat. Two dots mean medium heat dollars and three dots mean high heat.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A TRIANGLE WITH SOLID LINES AND ONE WITH DASHED LINES ON A CARE LABEL</pattern>
+    <template>A solid-line triangle permits bleach, while a dashed-line triangle permits only non-chlorine bleach. A triangle with an X means no bleach.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MOST COMMON NATURAL FIBER USED TO MAKE DENIM</pattern>
+    <template>Denim is usually made from cotton. The twill weave gives it its diagonal ribbed texture and strength.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES MERCERIZED MEAN ON A COTTON GARMENT LABEL</pattern>
+    <template>Mercerized cotton has been treated with sodium hydroxide to increase its strength, luster, and dye uptake. The treatment also makes the fibers swell and appear smoother.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD WOOL CLOTHING TYPICALLY BE DRIED AFTER WASHING</pattern>
+    <template>Wool should be dried flat in its natural shape, away from direct heat and sunlight. Laying it flat prevents stretching and distortion.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A FABRIC S WARP AND WEFT THREADS</pattern>
+    <template>Warp threads run lengthwise and form the loom's foundation; weft threads run crosswise and are woven through the warp. Together they create the basic structure of woven fabric.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES GSM STAND FOR WHEN DESCRIBING TEXTILES</pattern>
+    <template>GSM stands for grams per square meter. It measures fabric weight and helps indicate thickness and quality.</template>
+  </category>
+  <category>
+    <pattern>WHICH FIBER IS KNOWN FOR BEING THE STRONGEST NATURAL FIBER</pattern>
+    <template>Silk is often cited as the strongest natural fiber for its weight. Its tensile strength comes from its continuous filament structure.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU NOT STORE CLOTHES IN DRY CLEANING PLASTIC BAGS LONG TERM</pattern>
+    <template>The plastic traps solvents and moisture, which can yellow fabric and cause odors or mildew. Clothes should be aired and stored in breathable garment bags instead.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE IDEAL SOIL PH RANGE FOR MOST GARDEN VEGETABLES</pattern>
+    <template>Most garden vegetables grow best in slightly acidic soil with a pH of about 6.0 to 6.8. Individual crops vary, so checking the specific range is wise.</template>
+  </category>
+  <category>
+    <pattern>HOW DEEP SHOULD MOST VEGETABLE SEEDS BE PLANTED</pattern>
+    <template>A general rule is to plant seeds at a depth of two to four times their diameter. Tiny seeds are often just pressed into the soil surface.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES HARDENING OFF MEAN FOR SEEDLINGS</pattern>
+    <template>Hardening off gradually acclimates indoor-grown seedlings to outdoor sun, wind, and temperature. It usually involves increasing outdoor exposure over a week or two before transplanting.</template>
+  </category>
+  <category>
+    <pattern>WHICH NUTRIENTS ARE REPRESENTED BY THE N P K NUMBERS ON FERTILIZER PACKAGING</pattern>
+    <template>N is nitrogen, P is phosphorus, and K is potassium. The numbers give the percentage of each nutrient by weight.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAIN PURPOSE OF MULCH IN A GARDEN BED</pattern>
+    <template>Mulch suppresses weeds USD retains soil moisture and moderates soil temperature. Organic mulches also break down and add nutrients over time.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES YELLOWING LEAVES ON A PLANT THAT RECEIVES TOO MUCH WATER</pattern>
+    <template>Overwatering deprives roots of oxygen and can lead to root rot, which shows as yellow, drooping leaves. The soil typically stays wet for long periods and may smell sour.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BENEFIT OF CROP ROTATION IN A VEGETABLE GARDEN</pattern>
+    <template>Crop rotation helps prevent soil-borne pests and diseases from building up. It also balances nutrient use by alternating different plant families.</template>
+  </category>
+  <category>
+    <pattern>WHICH FIRST AID ACTION IS RECOMMENDED FOR A MINOR BURN</pattern>
+    <template>Cool the burn under running cool water for about 10 to 20 minutes and cover it with a sterile, non-stick dressing. Do not apply ice or butter.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FIRST IF SOMEONE IS BLEEDING FROM A SMALL CUT</pattern>
+    <template>Apply firm direct pressure to the wound with a clean cloth or dressing. Elevate the area if possible and keep pressure on until bleeding stops.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU TREAT A NOSEBLEED</pattern>
+    <template>Sit upright and lean slightly forward, then pinch the soft part of the nose for about 10 minutes. Leaning forward prevents blood from running down the throat.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SIGN THAT SOMEONE IS EXPERIENCING ANAPHYLAXIS AND NEEDS AN EPINEPHRINE AUTO INJECTOR</pattern>
+    <template>Severe allergic symptoms such as throat swelling, difficulty breathing, widespread hives, or a sudden drop in blood pressure suggest anaphylaxis. Epinephrine should be given immediately and emergency help called.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FOR A PERSON SHOWING SIGNS OF HEAT EXHAUSTION</pattern>
+    <template>Move the person to a cool place, loosen clothing, and give cool water to sip if they are alert. If symptoms worsen or they become confused, seek emergency care.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU TYPICALLY CHECK YOUR CAR S ENGINE OIL</pattern>
+    <template>Engine oil is commonly checked at least once a month and before long trips, with the car on level ground and the engine off.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A MANUAL AND AN AUTOMATIC TRANSMISSION</pattern>
+    <template>A manual transmission requires the driver to shift gears using a clutch pedal and gear lever, while an automatic transmission changes gears on its own without a clutch pedal.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LEGAL BLOOD ALCOHOL CONCENTRATION LIMIT FOR DRIVING IN MOST U S STATES</pattern>
+    <template>The legal limit for drivers aged 21 and older is 0.08% blood alcohol concentration in all U.S. states.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A ROUNDABOUT AND HOW DO YOU ENTER ONE</pattern>
+    <template>A roundabout is a circular intersection where traffic flows counterclockwise in the U.S.; you enter by yielding to vehicles already in the circle and then proceed when clear.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED FOLLOWING DISTANCE IN NORMAL DRIVING CONDITIONS</pattern>
+    <template>A common guideline is the three-second rule: stay at least three seconds behind the vehicle ahead, increasing the gap in poor weather or at higher speeds.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS HYDROPLANING AND HOW CAN YOU RECOVER FROM IT</pattern>
+    <template>Hydroplaning occurs when water causes tires to lose contact with the road; to recover, ease off the accelerator, avoid sudden braking, and steer straight until traction returns.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BOILING POINT OF WATER IN FAHRENHEIT AT SEA LEVEL</pattern>
+    <template>Water boils at 212 degrees Fahrenheit (100 degrees Celsius) at standard sea-level atmospheric pressure.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A WATCH AND A WARNING IN SEVERE WEATHER</pattern>
+    <template>A watch means conditions are favorable for severe weather, while a warning means severe weather is occurring or imminent and you should take action.</template>
+  </category>
+  <category>
+    <pattern>WHAT DIRECTION DO WINDS BLOW IN A HIGH PRESSURE SYSTEM IN THE NORTHERN HEMISPHERE</pattern>
+    <template>Winds blow outward from the center of a high-pressure system and spiral clockwise in the Northern Hemisphere.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS AN EMERGENCY FUND AND HOW MUCH SHOULD IT TYPICALLY HOLD</pattern>
+    <template>An emergency fund is money set aside for unexpected expenses or income loss; a common recommendation is three to six months of essential living expenses.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST PITCHED WOODWIND INSTRUMENT IN A STANDARD ORCHESTRA</pattern>
+    <template>The contrabassoon is the lowest-pitched woodwind instrument in a standard orchestra.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE MUSICAL TERM FORTISSIMO MEAN</pattern>
+    <template>Fortissimo means to play very loudly.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE HIGHEST FEMALE SINGING VOICE TYPE CALLED</pattern>
+    <template>The highest female singing voice type is the soprano.</template>
+  </category>
+  <category>
+    <pattern>WHICH BRASS INSTRUMENT USES A SLIDE INSTEAD OF VALVES TO CHANGE PITCH</pattern>
+    <template>The trombone uses a slide instead of valves to change pitch.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY STRINGS DOES A STANDARD SIX STRING GUITAR HAVE</pattern>
+    <template>A standard guitar has six strings.</template>
+  </category>
+  <category>
+    <pattern>WHAT ANIMAL IS KNOWN AS THE FASTEST LAND ANIMAL</pattern>
+    <template>The cheetah is the fastest land animal, reaching speeds around 70 mph (112 km/h).</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LARGEST LIVING SPECIES OF BIRD</pattern>
+    <template>The ostrich is the largest living bird species.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO YOU CALL A GROUP OF LIONS LIVING TOGETHER</pattern>
+    <template>A group of lions is called a pride.</template>
+  </category>
+  <category>
+    <pattern>WHICH ANIMAL IS KNOWN FOR CHANGING COLOR TO BLEND INTO ITS SURROUNDINGS AND IS A REPTILE</pattern>
+    <template>The chameleon is a reptile known for changing color, largely for communication and temperature control.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY INCHES ARE IN ONE FOOT</pattern>
+    <template>There are 12 inches in one foot.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BOILING POINT OF WATER IN DEGREES CELSIUS AT STANDARD ATMOSPHERIC PRESSURE</pattern>
+    <template>Water boils at 100 degrees Celsius at standard atmospheric pressure.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON THE FIELD FOR ONE SOCCER TEAM DURING A MATCH</pattern>
+    <template>A soccer team fields 11 players, including the goalkeeper. Substitutions are made from the bench during the match.</template>
+  </category>
+  <category>
+    <pattern>IN WHICH SPORT WOULD YOU PERFORM A SLAM DUNK</pattern>
+    <template>A slam dunk is a basketball shot in which a player jumps and forces the ball through the hoop from above. It is worth two points in regulation play.</template>
+  </category>
+  <category>
+    <pattern>WHAT COLOR CARD DOES A REFEREE SHOW TO SEND A SOCCER PLAYER OFF THE FIELD</pattern>
+    <template>A red card sends a player off the field. A yellow card is a warning.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG IS AN OLYMPIC SIZED SWIMMING POOL</pattern>
+    <template>An Olympic-sized swimming pool is 50 meters long. It is divided into lanes for racing.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAXIMUM NUMBER OF PLAYERS ON A VOLLEYBALL TEAM ON THE COURT AT ONCE</pattern>
+    <template>Indoor volleyball has six players per team on the court. Players rotate positions after winning the serve.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FASTEST STROKE IN COMPETITIVE SWIMMING</pattern>
+    <template>The freestyle, usually swum as the front crawl, is the fastest competitive stroke. Swimmers can choose any style in freestyle events.</template>
+  </category>
+  <category>
+    <pattern>WHAT GAS DO PLANTS TAKE IN DURING PHOTOSYNTHESIS</pattern>
+    <template>Plants take in carbon dioxide during photosynthesis. They release oxygen as a byproduct.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES THE SKY TO APPEAR BLUE DURING THE DAY</pattern>
+    <template>Molecules in the atmosphere scatter blue light from the sun more than other colors. This scattered blue light reaches our eyes from all directions.</template>
+  </category>
+  <category>
+    <pattern>WHAT VITAMIN DOES THE BODY PRODUCE WHEN EXPOSED TO SUNLIGHT</pattern>
+    <template>The body produces vitamin D when skin is exposed to sunlight. It helps the body absorb calcium.</template>
+  </category>
+  <category>
+    <pattern>WHAT TYPE OF BLOOD CELLS CARRY OXYGEN THROUGH THE BODY</pattern>
+    <template>Red blood cells carry oxygen. They contain hemoglobin, which binds to oxygen in the lungs.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG DOES THE AVERAGE ADULT NEED TO SLEEP EACH NIGHT FOR GOOD HEALTH</pattern>
+    <template>Most adults need 7 to 9 hours of sleep per night. Sleep supports memory, mood, and physical health.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT INTERNAL TEMPERATURE SHOULD POULTRY BE COOKED TO BE SAFE TO EAT</pattern>
+    <template>Poultry should reach an internal temperature of 165°F (74°C). Measure at the thickest part of the meat, avoiding bone.</template>
+  </category>
+  <category>
+    <pattern>WHICH KITCHEN FAT HAS THE HIGHEST SMOKE POINT AMONG COMMON COOKING OILS</pattern>
+    <template>Refined avocado oil and other refined oils have high smoke points around 500°F (260°C). Smoke point varies by refinement, so check the label.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD FRESH HERBS LIKE BASIL BE STORED</pattern>
+    <template>Store basil at room temperature with stems in water, loosely covered. Refrigeration can blacken basil leaves.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SAFE WAY TO THAW FROZEN MEAT</pattern>
+    <template>Thaw meat in the refrigerator, in cold water changed every 30 minutes, or in the microwave if cooking immediately. Never thaw on the counter.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH DOES ONE CUP OF WATER WEIGH IN GRAMS</pattern>
+    <template>One cup of water weighs about 237 grams. This is because 1 milliliter of water weighs 1 gram.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY DAYS DOES A TYPICAL LEAP YEAR HAVE</pattern>
+    <template>A leap year has 366 days. February has 29 days instead of 28.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TIME ZONES ARE THERE IN THE CONTIGUOUS UNITED STATES</pattern>
+    <template>The contiguous United States spans four time zones: Eastern, Central, Mountain, and Pacific.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST DAY OF THE WEEK IN THE ISO 8601 STANDARD</pattern>
+    <template>In ISO 8601, the week starts on Monday. Sunday is the seventh day of the week.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO REMOVE RED WINE STAINS FROM A CARPET</pattern>
+    <template>Blot the stain immediately with a clean cloth, then apply a mixture of dish soap and hydrogen peroxide. Rinse with water and blot dry.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU CLEAN A DISHWASHER FILTER</pattern>
+    <template>The filter should be removed and rinsed every one to three months to prevent clogs and odors.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A CAST IRON SKILLET WITHOUT RUINING THE SEASONING</pattern>
+    <template>Scrub it with a stiff brush and hot water, avoiding harsh soap, then dry it thoroughly and rub on a thin layer of oil.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT TEMPERATURE SHOULD DELICATES BE WASHED</pattern>
+    <template>Delicates should be washed in cold water, typically 30°C (86°F) or lower, on a gentle cycle.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF A FABRIC SOFTENER SHEET</pattern>
+    <template>It reduces static cling and adds a light scent to laundry. It also can soften fabrics slightly.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE SWEAT STAINS FROM WHITE SHIRTS</pattern>
+    <template>Soak the shirt in a solution of water and white vinegar, then wash with oxygen bleach. Alternatively, make a paste of baking soda and water and scrub the stain.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES MERINO WOOL REFER TO</pattern>
+    <template>Merino wool comes from the Merino sheep breed and is known for being soft, breathable, and less itchy than other wools.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU TELL IF A FABRIC IS 100 COTTON</pattern>
+    <template>Check the care label; it will state the fiber content. Cotton burns with a paper-like smell and leaves a soft ash when tested with a flame.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO STORE WOOL SWEATERS TO PREVENT MOTH DAMAGE</pattern>
+    <template>Clean them before storage, fold them in a sealed container, and add cedar blocks or lavender sachets as a deterrent.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A DETERGENT AND A SOAP</pattern>
+    <template>Detergents are synthetic surfactants that work well in hard water, while soaps are made from natural fats and oils and can form scum in hard water.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE HARD WATER STAINS FROM GLASS SHOWER DOORS</pattern>
+    <template>Apply a mixture of equal parts white vinegar and water, let it sit for several minutes, then scrub with a sponge and rinse.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO CLEAN A MICROFIBER CLOTH</pattern>
+    <template>Wash microfiber cloths without fabric softener in warm water, then air dry or tumble dry on low; softener clogs the fibers.</template>
+  </category>
+  <category>
+    <pattern>HOW DEEP SHOULD YOU PLANT TOMATO SEEDLINGS</pattern>
+    <template>Plant tomato seedlings deeply, burying the stem up to the first set of true leaves. This encourages additional roots to grow along the buried stem.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD HOUSEPLANTS BE WATERED IN WINTER</pattern>
+    <template>Water less often in winter, typically every one to two weeks, allowing the top inch of soil to dry out first.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU MAKE COMPOST AT HOME</pattern>
+    <template>Alternate layers of 'green' materials like vegetable scraps and grass clippings with 'brown' materials like dry leaves and cardboard, keep it moist, and turn it regularly.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES YELLOW LEAVES ON A HOUSEPLANT</pattern>
+    <template>Yellow leaves can be caused by overwatering, underwatering, nutrient deficiency, or insufficient light. Check soil moisture and light conditions first.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF MULCHING A GARDEN BED</pattern>
+    <template>Mulch suppresses weeds, retains soil moisture, and moderates soil temperature. Organic mulches also add nutrients as they decompose.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PROPAGATE A POTHOS PLANT IN WATER</pattern>
+    <template>Cut a stem just below a node, remove the lower leaves, and place the cutting in water. Change the water weekly and roots will form in a few weeks.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PREVENT DAMPING OFF IN SEEDLINGS</pattern>
+    <template>Use sterilized potting mix, avoid overwatering, provide good air circulation, and ensure adequate light to keep seedlings strong.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED COMPRESSION RATE FOR ADULT CPR CHEST COMPRESSIONS</pattern>
+    <template>Push at a rate of 100 to 120 compressions per minute, about the tempo of the song "Stayin' Alive."</template>
+  </category>
+  <category>
+    <pattern>HOW DEEP SHOULD CHEST COMPRESSIONS BE FOR AN ADULT DURING CPR</pattern>
+    <template>Compress the chest at least 2 inches (5 cm) but no more than 2.4 inches (6 cm).</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FIRST WHEN SOMEONE IS CHOKING AND CANNOT BREATHE OR COUGH</pattern>
+    <template>Give five back blows between the shoulder blades, then five abdominal thrusts (Heimlich maneuver), and repeat until the object is expelled.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU TREAT A MINOR FIRST DEGREE BURN AT HOME</pattern>
+    <template>Cool the burn under cool running water for about 10 to 20 minutes, then cover it loosely with a sterile non-stick dressing.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU CONTROL SEVERE BLEEDING FROM A LIMB WOUND</pattern>
+    <template>Apply firm direct pressure with a clean cloth or dressing and keep pressing until bleeding stops or emergency help arrives.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST STEP IN HELPING SOMEONE WHO HAS FAINTED</pattern>
+    <template>Lay the person flat on their back and raise their legs about 12 inches to restore blood flow to the brain.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG SHOULD YOU FLUSH A CHEMICAL SPLASH IN THE EYE</pattern>
+    <template>Rinse the eye with clean, lukewarm water for at least 15 to 20 minutes and seek medical care.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE ACRONYM RICE STAND FOR IN TREATING A SPRAIN</pattern>
+    <template>Rest, Ice, Compression, and Elevation.</template>
+  </category>
+  <category>
+    <pattern>IN THE UK WHAT IS THE NATIONAL SPEED LIMIT ON A SINGLE CARRIAGEWAY ROAD FOR CARS</pattern>
+    <template>60 mph unless signs indicate otherwise.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A SOLID WHITE LINE DOWN THE MIDDLE OF A ROAD MEAN IN THE UK</pattern>
+    <template>It marks the center of the road and must not be crossed except in limited circumstances such as passing a stationary vehicle.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LEGAL BLOOD ALCOHOL LIMIT FOR DRIVERS IN ENGLAND AND WALES</pattern>
+    <template>80 milligrams of alcohol per 100 milliliters of blood, or 35 micrograms per 100 milliliters of breath.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A FLASHING AMBER LIGHT AT A UK PELICAN CROSSING MEAN FOR DRIVERS</pattern>
+    <template>Give way to pedestrians still on the crossing, but you may proceed if the crossing is clear.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT AGE CAN YOU APPLY FOR A PROVISIONAL DRIVING LICENCE IN THE UK</pattern>
+    <template>You can apply from 15 years and 9 months, and you can drive a car from age 17.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MINIMUM LEGAL TREAD DEPTH FOR CAR TYRES IN THE UK</pattern>
+    <template>1.6 mm across the central three-quarters of the tyre around its entire circumference.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF YOUR VEHICLE STARTS AQUAPLANING IN HEAVY RAIN</pattern>
+    <template>Ease off the accelerator and avoid braking or steering sharply until the tyres regain contact with the road.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A RED TRAFFIC LIGHT WITH A GREEN FILTER ARROW MEAN</pattern>
+    <template>You may proceed only in the direction shown by the green arrow, provided that direction is clear.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO FOG LIGHTS ON A CAR LOOK LIKE AND WHEN SHOULD THEY BE USED</pattern>
+    <template>They are bright red rear or white front lights; use them only when visibility is seriously reduced, generally below 100 meters, and switch them off when visibility improves.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A WEATHER WATCH AND A WEATHER WARNING</pattern>
+    <template>A watch means conditions are favorable for dangerous weather, while a warning means severe weather is occurring or imminent.</template>
+  </category>
+  <category>
+    <pattern>AT WHAT WIND SPEED DOES A TROPICAL STORM BECOME A HURRICANE</pattern>
+    <template>Sustained winds of 74 mph (119 km/h) or higher.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SAFEST PLACE TO BE DURING A THUNDERSTORM OUTDOORS</pattern>
+    <template>Inside a substantial building or a hard-topped vehicle, away from trees, water, and open ground.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES FOG TO FORM</pattern>
+    <template>Air near the ground cools to its dew point, causing water vapor to condense into tiny droplets suspended near the surface.</template>
+  </category>
+  <category>
+    <pattern>WHY IS COMPOUND INTEREST POWERFUL FOR SAVERS</pattern>
+    <template>Compound interest earns returns on both your original money and previously earned interest, so savings grow faster over time.</template>
+  </category>
+  <category>
+    <pattern>WHAT FAMILY OF INSTRUMENTS DOES THE VIOLIN BELONG TO</pattern>
+    <template>The violin belongs to the string family and is played with a bow or by plucking the strings.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE TERM FORTE MEAN IN MUSIC</pattern>
+    <template>Forte is a dynamic marking meaning to play loudly.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY LINES MAKE UP A STANDARD MUSICAL STAFF</pattern>
+    <template>A standard musical staff has five horizontal lines on which notes are placed.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE LOWEST PITCHED INSTRUMENT IN A STANDARD STRING QUARTET</pattern>
+    <template>The cello is the lowest-pitched instrument in a standard string quartet, which also includes two violins and a viola.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STANDARD TUNING OF A UKULELE</pattern>
+    <template>A standard soprano ukulele is tuned G-C-E-A.</template>
+  </category>
+  <category>
+    <pattern>WHICH INSTRUMENT FAMILY INCLUDES THE TRUMPET AND TROMBONE</pattern>
+    <template>The trumpet and trombone belong to the brass family, played by buzzing lips into a mouthpiece.</template>
+  </category>
+  <category>
+    <pattern>WHAT DO BEES COLLECT FROM FLOWERS TO MAKE HONEY</pattern>
+    <template>Bees collect nectar from flowers and convert it into honey.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY METERS ARE IN A KILOMETER</pattern>
+    <template>There are 1,000 meters in a kilometer.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SQUARE FEET ARE IN AN ACRE</pattern>
+    <template>An acre is 43,560 square feet.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY OUNCES ARE IN A POUND</pattern>
+    <template>There are 16 ounces in a pound.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY TEAMS COMPETE IN THE NFL</pattern>
+    <template>The NFL has 32 teams.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY POINTS IS A TOUCHDOWN IN AMERICAN FOOTBALL</pattern>
+    <template>A touchdown is worth 6 points.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON A STANDARD BASKETBALL TEAM S COURT FROM ONE SQUAD</pattern>
+    <template>Five players from each team are on the court at once.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG IS A MARATHON IN MILES</pattern>
+    <template>A marathon is 26.2 miles long.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY PLAYERS ARE ON A SOCCER TEAM ON THE FIELD</pattern>
+    <template>Each soccer team has 11 players on the field.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE STANDARD DIAMETER OF A BASKETBALL HOOP</pattern>
+    <template>A basketball hoop has an inner diameter of 18 inches.</template>
+  </category>
+  <category>
+    <pattern>HOW MANY SETS ARE NEEDED TO WIN A STANDARD BEST OF FIVE TENNIS MATCH</pattern>
+    <template>A player must win 3 sets to win a best-of-five match.</template>
+  </category>
+  <category>
+    <pattern>WHAT GAS DO PLANTS TAKE IN FOR PHOTOSYNTHESIS</pattern>
+    <template>Plants take in carbon dioxide for photosynthesis.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FREEZING POINT OF WATER IN CELSIUS</pattern>
+    <template>Water freezes at 0 degrees Celsius at standard pressure.</template>
+  </category>
+  <category>
+    <pattern>WHAT ELEMENT DOES A DIAMOND CONSIST OF</pattern>
+    <template>A diamond is made of carbon atoms arranged in a crystal lattice.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE CHEMICAL FORMULA FOR TABLE SALT</pattern>
+    <template>Table salt is sodium chloride, with the formula NaCl.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A MIRROR APPEAR TO REVERSE LEFT AND RIGHT</pattern>
+    <template>A mirror reverses front and back, not left and right; the apparent left-right swap comes from how the viewer interprets the image.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE BODY USE VITAMIN C FOR</pattern>
+    <template>Vitamin C is needed for collagen production, wound healing, and immune function. It also helps the body absorb iron from plant foods.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG DOES IT TAKE FOR A CUT TO HEAL</pattern>
+    <template>Minor cuts typically heal within about one to two weeks. Deeper wounds can take several weeks or longer.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES A FEVER</pattern>
+    <template>Fever is usually caused by infection, as the immune system raises body temperature to fight pathogens. Other causes include inflammation and some medications.</template>
+  </category>
+  <category>
+    <pattern>HOW MUCH SLEEP DO ADULTS NEED EACH NIGHT</pattern>
+    <template>Most adults need seven to nine hours of sleep per night. Children and teenagers need more.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS A SAFE INTERNAL TEMPERATURE FOR COOKED CHICKEN</pattern>
+    <template>Cooked chicken should reach an internal temperature of 74°C (165°F). This kills harmful bacteria such as Salmonella.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD RAW MEAT BE STORED IN THE REFRIGERATOR</pattern>
+    <template>Store raw meat on the bottom shelf of the refrigerator, wrapped or in a container. This prevents juices from dripping onto other foods.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES BAKING SODA DO IN BAKING</pattern>
+    <template>Baking soda is a chemical leavener that reacts with acid to produce carbon dioxide, making baked goods rise. It needs an acidic ingredient like buttermilk or vinegar.</template>
+  </category>
+  <category>
+    <pattern>HOW LONG CAN COOKED RICE BE KEPT IN THE REFRIGERATOR</pattern>
+    <template>Cooked rice can be refrigerated for up to one day, ideally eaten within 24 hours. It should be cooled quickly and reheated thoroughly.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE MAILLARD REACTION</pattern>
+    <template>The Maillard reaction is a chemical reaction between amino acids and sugars that browns food when heated. It gives cooked meat, bread, and roasted coffee their flavor and color.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU STOP CUT APPLES FROM BROWNING</pattern>
+    <template>Toss cut apple slices with lemon juice or salt water to slow browning. The acid or salt inhibits the enzyme that causes oxidation.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU REMOVE A RED WINE STAIN FROM FABRIC</pattern>
+    <template>Blot the stain, then soak it in cold water with a little dish soap or white vinegar. Avoid hot water, which can set the stain.</template>
+  </category>
+  <category>
+    <pattern>WHY DOES A TOILET SOMETIMES SWEAT IN SUMMER</pattern>
+    <template>Toilet tanks sweat when humid air meets the cold tank surface and condenses. Insulating the tank or reducing humidity helps.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE SAFEST WAY TO THAW FROZEN FOOD</pattern>
+    <template>Thaw frozen food in the refrigerator, in cold water in a sealed bag, or in the microwave. Never thaw meat on the counter at room temperature.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PURPOSE OF DAYLIGHT SAVING TIME</pattern>
+    <template>Daylight saving time shifts clocks forward by one hour in spring to make better use of natural daylight, and back in autumn.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES AM AND PM STAND FOR</pattern>
+    <template>AM stands for ante meridiem (before midday) and PM stands for post meridiem (after midday).</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN DOES A FULL MOON OCCUR</pattern>
+    <template>A full moon occurs approximately every 29.5 days, completing one lunar cycle.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN A SOLAR AND A LUNAR CALENDAR</pattern>
+    <template>A solar calendar is based on Earth's orbit around the Sun, while a lunar calendar is based on the Moon's phases.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED DILUTION RATIO FOR WHITE VINEGAR WHEN CLEANING</pattern>
+    <template>A common all-purpose cleaning solution uses equal parts white vinegar and water.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU CLEAN A MICROWAVE OVEN EFFECTIVELY</pattern>
+    <template>Heat a bowl of water with lemon juice for a few minutes, then wipe the interior with a damp cloth.</template>
+  </category>
+  <category>
+    <pattern>WHY SHOULD YOU AVOID MIXING BLEACH AND AMMONIA</pattern>
+    <template>Mixing bleach and ammonia produces toxic chloramine gas, which can cause severe respiratory harm.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD YOU WASH BED SHEETS</pattern>
+    <template>Bed sheets should typically be washed once a week to reduce allergens and bacteria.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PROPER WAY TO CLEAN A WOODEN CUTTING BOARD</pattern>
+    <template>Wash it with hot soapy water, rinse, and dry immediately; occasionally treat it with food-grade mineral oil.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES THE CARE LABEL SYMBOL OF A TRIANGLE WITH AN X MEAN</pattern>
+    <template>A triangle with an X means the item should not be bleached.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU PREVENT STATIC CLING IN CLOTHES</pattern>
+    <template>Add a dryer sheet or a ball of aluminum foil to the dryer, or use a humidifier in dry conditions.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE DIFFERENCE BETWEEN DRY CLEANING AND REGULAR LAUNDRY</pattern>
+    <template>Dry cleaning uses chemical solvents instead of water, while regular laundry uses water and detergent.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU STORE WOOL SWEATERS TO PREVENT MOTHS</pattern>
+    <template>Store clean wool sweaters in airtight containers with cedar blocks or lavender sachets.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU REMOVE WRINKLES FROM CLOTHES WITHOUT AN IRON</pattern>
+    <template>Hang the garment in a steamy bathroom or spritz it with water and smooth it by hand.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A SQUARE WITH A CIRCLE INSIDE ON A CARE LABEL INDICATE</pattern>
+    <template>A square with a circle inside means the item can be tumble dried.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE BEST WAY TO WASH A DOWN JACKET</pattern>
+    <template>Use a front-loading washer on a gentle cycle with a down-specific detergent, then tumble dry on low with dryer balls.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE RECOMMENDED WAY TO FOLD A FITTED SHEET</pattern>
+    <template>Tuck the corners of one end into the other, fold the sheet in half lengthwise, then fold into a rectangle.</template>
+  </category>
+  <category>
+    <pattern>HOW OFTEN SHOULD MOST INDOOR HOUSEPLANTS BE WATERED</pattern>
+    <template>Most indoor houseplants should be watered when the top inch of soil feels dry, typically every 1 to 2 weeks depending on the species and conditions.</template>
+  </category>
+  <category>
+    <pattern>WHY DO PLANT LEAVES TURN YELLOW</pattern>
+    <template>Yellow leaves commonly result from overwatering, poor drainage, nutrient deficiency, or insufficient light.</template>
+  </category>
+  <category>
+    <pattern>HOW CAN YOU TELL IF A PLANT NEEDS REPOTTING</pattern>
+    <template>Signs include roots growing out of drainage holes, water running straight through the pot, and stunted growth.</template>
+  </category>
+  <category>
+    <pattern>WHAT CAUSES ROOT ROT IN POTTED PLANTS</pattern>
+    <template>Root rot is usually caused by overwatering and poor drainage that deprive roots of oxygen.</template>
+  </category>
+  <category>
+    <pattern>WHY IS CROP ROTATION USEFUL IN A VEGETABLE GARDEN</pattern>
+    <template>Crop rotation helps prevent soil-borne diseases and pest buildup and balances soil nutrients.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU TREAT A MINOR CUT</pattern>
+    <template>Clean the cut with water, apply pressure to stop bleeding, and cover it with a sterile bandage.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO FIRST FOR A MINOR BURN</pattern>
+    <template>Cool the burn under cool running water for about 10 to 20 minutes, then cover it loosely.</template>
+  </category>
+  <category>
+    <pattern>HOW DO YOU PERFORM THE HEIMLICH MANEUVER ON A CONSCIOUS CHOKING ADULT</pattern>
+    <template>Stand behind the person, place a fist above the navel, and give quick inward and upward abdominal thrusts.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE FIRST STEP WHEN SOMEONE IS HAVING A SEIZURE</pattern>
+    <template>Keep the person safe by clearing nearby objects, cushion the head, and do not restrain them or put anything in their mouth.</template>
+  </category>
+  <category>
+    <pattern>WHAT SHOULD YOU DO IF SOMEONE IS UNRESPONSIVE AND NOT BREATHING</pattern>
+    <template>Call emergency services and begin CPR with chest compressions at a rate of about 100 to 120 per minute.</template>
+  </category>
+  <category>
+    <pattern>WHAT IS THE PROPER WAY TO CHECK IF A PERSON IS BREATHING</pattern>
+    <template>Look for chest movement, listen for breath sounds, and feel for air on your cheek for up to 10 seconds.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES A YELLOW TRAFFIC LIGHT MEAN</pattern>
+    <template>A yellow light warns that the signal is about to turn red; stop if it is safe to do so.</template>
+  </category>
+  <category>
+    <pattern>WHEN SHOULD YOU USE YOUR HEADLIGHTS</pattern>
+    <template>Use headlights from dusk to dawn and in poor visibility such as rain, fog, or snow.</template>
+  </category>
+  <category>
+    <pattern>WHAT DOES AQUAPLANING MEAN WHILE DRIVING</pattern>
+    <template>Aquaplaning happens when water lifts the tires off the road surface, causing loss of steering and traction; ease off the accelerator and avoid sudden braking.</template>
+  </category>
+  <category>
+    <pattern>HOW SHOULD YOU ADJUST YOUR SEAT TO SIT CORRECTLY WHILE DRIVING</pattern>
+    <template>Set the seat so your knees are slightly bent, your back is supported, and you can fully press the pedals comfortably.</template>
+  </category>
+</aiml>

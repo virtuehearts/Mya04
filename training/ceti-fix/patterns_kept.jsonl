@@ -1,0 +1,536 @@
+{"unit": "1-gb", "pattern": "HOW MUCH RAM DOES THE MITIGATION COST"}
+{"unit": "1-gb", "pattern": "WHAT RAM DOES TWO SERVER MITIGATION REQUIRE"}
+{"unit": "3", "pattern": "HOW MANY RESIDENT ADAPTERS ARE CAPPED"}
+{"unit": "3", "pattern": "WHAT IS THE RESIDENT ADAPTER CAP"}
+{"unit": "4-4", "pattern": "WHICH SECTION CAPS RESIDENT ADAPTERS"}
+{"unit": "4-4", "pattern": "WHAT SECTION DESCRIBES THE ADAPTER MANAGER CAP"}
+{"unit": "it-stays-small", "pattern": "WHAT HAPPENS TO THE WORKING SET"}
+{"unit": "it-stays-small", "pattern": "HOW LARGE DOES THE WORKING SET STAY"}
+{"unit": "least-recently-used", "pattern": "WHICH EVICTION POLICY IS USED"}
+{"unit": "least-recently-used", "pattern": "WHAT POLICY EVICTS RESIDENT ADAPTERS"}
+{"unit": "the-other-three", "pattern": "WHICH ADAPTERS ROTATE UNDER LRU"}
+{"unit": "the-other-three", "pattern": "WHAT ADAPTERS ROTATE WHILE FACT STAYS"}
+{"unit": "1936-paper", "pattern": "WHICH 1936 PAPER PRECEDES AI NAMING"}
+{"unit": "1936-paper", "pattern": "WHAT PAPER ON COMPUTABLE NUMBERS ROOTS AI"}
+{"unit": "1956", "pattern": "WHAT YEAR WAS AI NAMED AT DARTMOUTH"}
+{"unit": "1956", "pattern": "WHEN DID AI BECOME A NAMED FIELD"}
+{"unit": "mcculloch-pitts-neuron", "pattern": "WHAT 1943 NEURON MODEL ROOTS AI"}
+{"unit": "mcculloch-pitts-neuron", "pattern": "WHICH NEURON MODEL PRECEDES AI NAMING"}
+{"unit": "around-700-000-units", "pattern": "HOW MANY AMIGA UNITS SOLD IN NORTH AMERICA"}
+{"unit": "around-700-000-units", "pattern": "WHAT WAS THE NORTH AMERICA AMIGA UNIT ESTIMATE"}
+{"unit": "uk-germany", "pattern": "WHICH EUROPEAN COUNTRIES HAD AMIGA SUCCESS"}
+{"unit": "uk-germany", "pattern": "WHERE IN EUROPE DID THE AMIGA SELL BETTER"}
+{"unit": "101-files", "pattern": "WHAT IS THE FILE TOTAL AFTER THE FIX"}
+{"unit": "101-files", "pattern": "HOW MANY FILES AFTER DARKNET FIX"}
+{"unit": "478", "pattern": "WHAT IS THE COUNT AFTER THE DARKNET FIX"}
+{"unit": "478", "pattern": "HOW MANY DARKNET PATTERNS AFTER THE FIX"}
+{"unit": "answer-from-my-local-archive", "pattern": "WHERE DOES JERO GET ANSWERS"}
+{"unit": "answer-from-my-local-archive", "pattern": "WHAT IS JEROS ANSWER SOURCE"}
+{"unit": "on-your-machine", "pattern": "WHERE DOES ALL PROCESSING HAPPEN"}
+{"unit": "on-your-machine", "pattern": "WHERE IS JEROS PROCESSING DONE"}
+{"unit": "services-tab", "pattern": "WHICH TAB FIXES THE DATE INCONSISTENCY"}
+{"unit": "services-tab", "pattern": "WHAT TAB RESOLVES THE DATE MISMATCH"}
+{"unit": "site-and-whois-say-2002", "pattern": "WHAT SOURCES CONFLICT WITH EST 2003"}
+{"unit": "site-and-whois-say-2002", "pattern": "WHICH YEAR SOURCES DISAGREE WITH THE BANNER"}
+{"unit": "archived-message-bases", "pattern": "WHAT ARCHIVED SOURCES DO HISTORIANS USE"}
+{"unit": "archived-message-bases", "pattern": "WHICH ARCHIVED SOURCES HELP BBS HISTORY"}
+{"unit": "multitasking", "pattern": "WHAT IS NEEDED TO RUN MULTIPLE NODES"}
+{"unit": "multitasking", "pattern": "WHAT CAPABILITY RUNS SEVERAL BBS NODES"}
+{"unit": "sysop-recollections", "pattern": "WHOSE RECOLLECTIONS DO HISTORIANS USE"}
+{"unit": "sysop-recollections", "pattern": "WHICH RECOLLECTIONS HELP RECONSTRUCT BBS HISTORY"}
+{"unit": "bbs-collapse", "pattern": "WHEN DID THE COMMERCIAL BBS MARKET COLLAPSE"}
+{"unit": "bbs-collapse", "pattern": "WHAT PERIOD SAW THE BBS MARKET COLLAPSE"}
+{"unit": "fidonet", "pattern": "WHICH NETWORK STILL OPERATES WITH TELNET BBS"}
+{"unit": "fidonet", "pattern": "WHAT NETWORK CONTINUES WITH TELNET BBS CONNECTIONS"}
+{"unit": "other-internet-services", "pattern": "WHAT OTHER INTERNET SERVICES ARE BBSES PRECURSORS TO"}
+{"unit": "other-internet-services", "pattern": "BESIDES SOCIAL NETWORKS WHAT ARE BBSES PRECURSORS TO"}
+{"unit": "via-telnet", "pattern": "HOW ARE SURVIVING BBSES ACCESSED"}
+{"unit": "via-telnet", "pattern": "WHAT METHOD REACHES SURVIVING BBSES"}
+{"unit": "sovereign-ai-infrastructure-consultant-jero", "pattern": "WHAT IS THE 152 CHARACTER BIO FOR JERO"}
+{"unit": "sovereign-ai-infrastructure-consultant-jero", "pattern": "WHAT BIO LABEL DOES JERO HAVE"}
+{"unit": "el-salvador", "pattern": "WHICH COUNTRY MADE BITCOIN LEGAL TENDER IN 2021"}
+{"unit": "el-salvador", "pattern": "WHAT NATION FIRST MADE BITCOIN LEGAL TENDER"}
+{"unit": "january-2024", "pattern": "WHEN DID THE US APPROVE SPOT BITCOIN ETFS"}
+{"unit": "january-2024", "pattern": "WHAT DID SPOT BITCOIN ETFS LET ORDINARY INVESTORS DO"}
+{"unit": "tell", "pattern": "WHAT WORD WAS ADDED TO THE STOP SET"}
+{"unit": "tell", "pattern": "WHICH WORD DID THE BITCOIN QUERY SHARE WITH THE DARKNET QUERY"}
+{"unit": "tell-me-about-darknet", "pattern": "WHICH QUERY LEAKED INTO A BITCOIN MATCH"}
+{"unit": "tell-me-about-darknet", "pattern": "WHAT DARKNET QUERY MATCHED BITCOIN"}
+{"unit": "after-training", "pattern": "WHEN CAN ANSWERS INCLUDE NEWLY ADDED FACTS"}
+{"unit": "after-training", "pattern": "AT WHAT STAGE DO RETRIEVED FACTS ENTER ANSWERS"}
+{"unit": "now", "pattern": "WHEN DO ANSWERS REFLECT THE ARCHIVE AS IT IS"}
+{"unit": "now", "pattern": "WHAT MOMENT DOES THE ARCHIVE REFLECT IN ANSWERS"}
+{"unit": "tier-1-tier-2-tier-4-hits", "pattern": "WHAT DOES THE BRAIN RETRIEVE AS CONTEXT"}
+{"unit": "tier-1-tier-2-tier-4-hits", "pattern": "WHICH HIT TIERS GO INTO THE PROMPT"}
+{"unit": "whether-they-help-learning-or-replace-it", "pattern": "WHAT DOES THE OPEN QUESTION ABOUT INSTANT ANSWERS ASK"}
+{"unit": "whether-they-help-learning-or-replace-it", "pattern": "WHAT IS THE OPEN QUESTION IN CAN AI TEACH"}
+{"unit": "16-february-1978", "pattern": "WHEN DID CBBS GO LIVE IN CHICAGO"}
+{"unit": "16-february-1978", "pattern": "WHAT DATE DID THE FIRST BBS GO ONLINE"}
+{"unit": "bulletin-board-system-era", "pattern": "WHAT ERA ARE MODERN BBSES A LEGACY OF"}
+{"unit": "bulletin-board-system-era", "pattern": "MODERN BBSES BELONG TO WHICH ERA"}
+{"unit": "cbbs", "pattern": "WHAT WAS THE FIRST BBS IN CHICAGO"}
+{"unit": "cbbs", "pattern": "WHICH BBS WENT LIVE ON FEBRUARY 16 1978"}
+{"unit": "computer", "pattern": "WHAT DEVICE DID A BBS NEED"}
+{"unit": "computer", "pattern": "WHAT MACHINE DIALED INTO A BULLETIN BOARD SYSTEM"}
+{"unit": "read-and-leave-messages-download-files-play-door", "pattern": "WHAT CAN USERS DO ON A BBS OVER A PHONE LINE"}
+{"unit": "read-and-leave-messages-download-files-play-door", "pattern": "WHAT ACTIVITIES DOES A MODEM BBS OFFER"}
+{"unit": "a-renegade-bbs", "pattern": "WHAT SHOULD THE JERO NODE FEEL LIKE"}
+{"unit": "a-renegade-bbs", "pattern": "WHAT KIND OF BBS DOES JERO WANT THE PEER NETWORK TO RESEMBLE"}
+{"unit": "four", "pattern": "HOW MANY LORA ADAPTERS ARE RELAYS IN CETI"}
+{"unit": "four", "pattern": "HOW MANY RELAY ADAPTERS DOES CETI USE"}
+{"unit": "mya03", "pattern": "WHICH DEMO LOADS THE BROWSER MODEL IN THIS ROLE"}
+{"unit": "mya03", "pattern": "WHICH DEMO ALREADY SERVES A LORA ON THE MODEL"}
+{"unit": "qwen3-5-0-8b", "pattern": "WHICH SMALL BASE MODEL DOES CETI PAIR WITH FOUR LORA RELAYS"}
+{"unit": "qwen3-5-0-8b", "pattern": "WHAT BASE MODEL DOES CETI USE WITH LORA RELAYS"}
+{"unit": "runs-locally-on-a-gpu", "pattern": "WHAT LOCAL FIRST IDEA DOES CETI USE"}
+{"unit": "runs-locally-on-a-gpu", "pattern": "WHERE DO CETI MODELS RUN LOCALLY"}
+{"unit": "the-aiml-archive", "pattern": "WHAT ARCHIVE IS INTEGRATED INTO A PYTHON BRAIN"}
+{"unit": "the-aiml-archive", "pattern": "WHICH ARCHIVE JOINS THE BASE MODEL AND LORA RELAYS"}
+{"unit": "alice", "pattern": "WHICH CHATBOT USES AIML PATTERNS"}
+{"unit": "chatgpt", "pattern": "WHAT CHATBOT IS SAID TO BE EVERYWHERE"}
+{"unit": "eliza", "pattern": "WHICH CHATBOTS REFLECTIONS ARE CITED"}
+{"unit": "parry", "pattern": "WHICH CHATBOT IS ASSOCIATED WITH PARANOIA"}
+{"unit": "sixty-years", "pattern": "HOW MANY YEARS OF CHATBOT HISTORY"}
+{"unit": "sixty-years", "pattern": "WHAT TIME SPAN DOES THE CHATBOT HISTORY COVER"}
+{"unit": "chatml-key", "pattern": "WHICH KEY HOLDS THE CHATML STRING"}
+{"unit": "chatml-key", "pattern": "WHAT KEY LABELS THE CHATML STRING IN TRAINING DATA"}
+{"unit": "gen-lora-data-py", "pattern": "WHICH SCRIPT PRODUCES ONE CHATML STRING PER LINE"}
+{"unit": "gen-lora-data-py", "pattern": "WHAT SCRIPT GENERATES THE CHATML TRAINING FORMAT"}
+{"unit": "im-start-system-and-im-start-assistant", "pattern": "WHICH CHATML ROLE TAGS APPEAR IN EACH LINE"}
+{"unit": "im-start-system-and-im-start-assistant", "pattern": "WHAT ROLE TAGS OPEN AND CLOSE EACH TRAINING STRING"}
+{"unit": "one-chatml-string-per-line", "pattern": "WHAT LINE FORMAT DOES GEN LORA DATA PRODUCE"}
+{"unit": "one-chatml-string-per-line", "pattern": "HOW ARE TRAINING EXAMPLES LAID OUT PER LINE"}
+{"unit": "checkpop", "pattern": "WHAT TOOL CHECKS BBS USER AND CONNECTION STATUS"}
+{"unit": "checkpop", "pattern": "WHICH PROGRAM MONITORS BBS USERS AND CONNECTIONS"}
+{"unit": "network-issues", "pattern": "WHAT DOES THE TCHKPOP1 UTILITY TROUBLESHOOT"}
+{"unit": "network-issues", "pattern": "WHAT IS TCHKPOP1 USED TO MONITOR AND TROUBLESHOOT"}
+{"unit": "44px", "pattern": "HOW MANY PIXELS DID TIGHTENING THE MEMORY FLOW LINE SAVE"}
+{"unit": "44px", "pattern": "WHAT PIXEL SAVING CAME FROM THE MEMORY FLOW LINE FIX"}
+{"unit": "all-6", "pattern": "HOW MANY CHIPS ARE VISIBLE AFTER THE DARKNET FIX"}
+{"unit": "all-6", "pattern": "HOW MANY CHIPS SHOW ON PHONE AND DESKTOP"}
+{"unit": "chars-token", "pattern": "WHICH LABEL SHOWS TOKEN RELATED INFO"}
+{"unit": "chars-token", "pattern": "WHAT LABEL DISPLAYS TOKEN INFORMATION AFTER THE SYSTEM NOTE CHANGE"}
+{"unit": "flex-wrap-wrap", "pattern": "WHICH CSS VALUE MADE THE CHIPS WRAP"}
+{"unit": "flex-wrap-wrap", "pattern": "WHAT CSS PROPERTY VALUE WRAPPED ALL SIX CHIPS"}
+{"unit": "memory-flow-line", "pattern": "WHAT FEATURE WAS TIGHTENED TO SAVE PIXELS ON PHONE"}
+{"unit": "memory-flow-line", "pattern": "WHICH ELEMENT WAS ADJUSTED TO SAVE 44PX"}
+{"unit": "a-darknet", "pattern": "WHAT NETWORK NEEDS SPECIAL SOFTWARE LIKE TOR"}
+{"unit": "a-darknet", "pattern": "WHICH NETWORK IS REACHABLE ONLY WITH SPECIFIC CONFIGURATION"}
+{"unit": "an-overlay-network", "pattern": "HOW IS A DARKNET DEFINED"}
+{"unit": "an-overlay-network", "pattern": "WHAT KIND OF NETWORK IS A DARKNET"}
+{"unit": "deep-web-is-unindexed-content", "pattern": "HOW DOES DEEP WEB DIFFER FROM DARKNET"}
+{"unit": "deep-web-is-unindexed-content", "pattern": "WHAT IS THE DEEP WEB VERSUS A DARKNET"}
+{"unit": "i2p", "pattern": "WHAT SOFTWARE REACHES A DARKNET BESIDES TOR"}
+{"unit": "i2p", "pattern": "NAME A DARKNET SOFTWARE OTHER THAN TOR"}
+{"unit": "network-addresses-and-traffic", "pattern": "WHAT IS HIDDEN FROM ORDINARY INTERNET ROUTING"}
+{"unit": "network-addresses-and-traffic", "pattern": "WHAT DOES NORMAL ROUTING NOT SEE IN A DARKNET"}
+{"unit": "privacy-and-anonymity", "pattern": "WHAT ARE DARKNETS USED FOR"}
+{"unit": "privacy-and-anonymity", "pattern": "WHAT PURPOSE DO DARKNETS SERVE"}
+{"unit": "tor", "pattern": "WHICH OVERLAY NETWORK HIDES ADDRESSES AND TRAFFIC"}
+{"unit": "tor", "pattern": "WHAT OVERLAY NETWORK EXAMPLE HIDES TRAFFIC"}
+{"unit": "tor-i2p-freenet", "pattern": "WHICH THREE DARKNET TECHNOLOGIES ARE NAMED"}
+{"unit": "tor-i2p-freenet", "pattern": "NAME THREE DARKNET TECHNOLOGIES"}
+{"unit": "web-content-not-indexed-by-search-engines", "pattern": "WHAT CONTENT IS THE DEEP WEB"}
+{"unit": "5-patterns", "pattern": "HOW MANY PATTERNS DOES DARKNET AIML USE"}
+{"unit": "5-patterns", "pattern": "WHAT IS THE PATTERN COUNT IN DARKNET AIML"}
+{"unit": "darknet-aiml", "pattern": "WHICH AIML CASSETTE HANDLES DARKNET QUERIES"}
+{"unit": "darknet-aiml", "pattern": "WHAT CASSETTE WAS ADDED FOR DARKNET QUERIES"}
+{"unit": "gate-tight", "pattern": "IS THE DARKNET NEAR MATCH GATE TIGHTENED"}
+{"unit": "gate-tight", "pattern": "IS THE GATE TIGHT AGAINST TELL AND PLEASE"}
+{"unit": "a-hub-restart", "pattern": "WHAT RESTART DOES THE DEMONET RELAY NEED"}
+{"unit": "a-hub-restart", "pattern": "WHICH RESTART IS REQUIRED BEFORE DEMONET RELAY GOES LIVE"}
+{"unit": "demonet-restart-yes", "pattern": "DOES DEMONET RELAY NEED A HUB RESTART"}
+{"unit": "demonet-restart-yes", "pattern": "IS HUB RESTART REQUIRED FOR DEMONET RELAY"}
+{"unit": "demonet-third", "pattern": "WHAT IS THE THIRD DEMONET SELF TEST BESIDES IMAGE AND TTS"}
+{"unit": "demonet-third", "pattern": "WHICH THIRD SELF TEST IS PROVEN ON DEMONET"}
+{"unit": "hub-restart", "pattern": "WHAT MUST HAPPEN TO GO LIVE DURING DEMONET RELAY TESTING"}
+{"unit": "hub-restart", "pattern": "WHAT DOES THE DEMONET RELAY NEED WHILE REAL LEDGER STAYS UNAFFECTED"}
+{"unit": "real-ledger-untouched", "pattern": "WHAT STAYS UNTOUCHED IN THE REAL ENVIRONMENT"}
+{"unit": "real-ledger-untouched", "pattern": "IS THE REAL LEDGER MODIFIED DURING DEMONET RELAY WORK"}
+{"unit": "text-image-tts", "pattern": "WHICH THREE SELF TESTS ARE PROVEN FOR DEMONET RELAY"}
+{"unit": "text-image-tts", "pattern": "WHAT SELF TEST TYPES ARE PROVEN FOR DEMONET RELAY AND SIGNED BLOCKS"}
+{"unit": "random-noise", "pattern": "WHAT IS STABLE DIFFUSION INITIAL INPUT"}
+{"unit": "your-words", "pattern": "WHAT GUIDES STABLE DIFFUSION DENOISING"}
+{"unit": "your-words", "pattern": "WHAT DRIVES THE STABLE DIFFUSION DENOISING PROCESS"}
+{"unit": "a-position", "pattern": "WHAT DO WORD EMBEDDINGS GIVE EVERY WORD"}
+{"unit": "a-position", "pattern": "WHAT DO WORD EMBEDDINGS ASSIGN IN HIGH DIMENSIONAL SPACE"}
+{"unit": "the-first-step", "pattern": "WHAT STEP DID WORD EMBEDDINGS MARK"}
+{"unit": "the-first-step", "pattern": "WHAT DID WORD EMBEDDINGS REPRESENT FROM SYMBOLS TO VECTORS"}
+{"unit": "157", "pattern": "WHICH DARKNET DIARIES EPISODE IS GRIFTER"}
+{"unit": "157", "pattern": "WHAT EPISODE NUMBER IS GRIFTER"}
+{"unit": "181", "pattern": "WHICH DARKNET DIARIES EPISODE IS RICKY"}
+{"unit": "181", "pattern": "WHAT EPISODE NUMBER IS RICKY"}
+{"unit": "episode-103", "pattern": "WHICH EPISODE IS CLOUD HOPPER"}
+{"unit": "episode-103", "pattern": "CLOUD HOPPER EPISODE NUMBER"}
+{"unit": "episode-11", "pattern": "STRICTLY CONFIDENTIAL EPISODE NUMBER"}
+{"unit": "episode-11", "pattern": "WHAT NUMBER IS STRICTLY CONFIDENTIAL"}
+{"unit": "episode-113", "pattern": "ADAM EPISODE NUMBER"}
+{"unit": "episode-113", "pattern": "WHICH EPISODE IS NAMED ADAM"}
+{"unit": "episode-126", "pattern": "REVIL EPISODE NUMBER"}
+{"unit": "episode-126", "pattern": "WHAT NUMBER IS REVIL"}
+{"unit": "episode-13", "pattern": "CARNA BOTNET EPISODE NUMBER"}
+{"unit": "episode-13", "pattern": "WHICH EPISODE IS CARNA BOTNET"}
+{"unit": "episode-133", "pattern": "IM THE REAL CONNOR EPISODE NUMBER"}
+{"unit": "episode-133", "pattern": "WHICH EPISODE IS IM THE REAL CONNOR"}
+{"unit": "episode-155", "pattern": "KINGPIN EPISODE NUMBER"}
+{"unit": "episode-155", "pattern": "WHAT NUMBER IS KINGPIN"}
+{"unit": "episode-159", "pattern": "VASTAAMO EPISODE NUMBER"}
+{"unit": "episode-159", "pattern": "WHAT NUMBER IS VASTAAMO"}
+{"unit": "episode-160", "pattern": "GREG EPISODE NUMBER"}
+{"unit": "episode-160", "pattern": "WHICH EPISODE IS GREG"}
+{"unit": "episode-162", "pattern": "HIEU EPISODE NUMBER"}
+{"unit": "episode-162", "pattern": "WHAT NUMBER IS HIEU"}
+{"unit": "episode-165", "pattern": "TANYA EPISODE NUMBER"}
+{"unit": "episode-165", "pattern": "WHICH EPISODE IS TANYA"}
+{"unit": "episode-22", "pattern": "MINI STORIES VOL 1 EPISODE NUMBER"}
+{"unit": "episode-22", "pattern": "WHICH EPISODE IS MINI STORIES VOL 1"}
+{"unit": "episode-28", "pattern": "WHICH DARKNET DIARIES EPISODE IS UNIT 8200"}
+{"unit": "episode-28", "pattern": "WHAT EPISODE NUMBER IS UNIT 8200"}
+{"unit": "episode-32", "pattern": "WHICH EPISODE IS THE CARDER"}
+{"unit": "episode-32", "pattern": "WHAT NUMBER IS THE CARDER EPISODE"}
+{"unit": "episode-41", "pattern": "WHICH EPISODE IS JUST VISITING"}
+{"unit": "episode-41", "pattern": "WHAT EPISODE NUMBER IS JUST VISITING"}
+{"unit": "episode-50", "pattern": "WHICH EPISODE IS OPERATION GLOWING SYMPHONY"}
+{"unit": "episode-50", "pattern": "WHAT NUMBER IS OPERATION GLOWING SYMPHONY"}
+{"unit": "episode-65", "pattern": "WHICH DARKNET DIARIES EPISODE IS PSYOP"}
+{"unit": "episode-65", "pattern": "WHAT EPISODE NUMBER IS PSYOP"}
+{"unit": "episode-69", "pattern": "WHICH EPISODE IS HUMAN HACKER"}
+{"unit": "episode-69", "pattern": "WHAT EPISODE NUMBER IS HUMAN HACKER"}
+{"unit": "episode-72", "pattern": "WHICH EPISODE COVERS BANGLADESH BANK HEIST"}
+{"unit": "episode-72", "pattern": "WHAT EPISODE IS THE BANGLADESH BANK HEIST"}
+{"unit": "episode-8", "pattern": "WHICH EPISODE IS MANFRED PART 2"}
+{"unit": "episode-8", "pattern": "WHAT EPISODE NUMBER IS MANFRED PART 2"}
+{"unit": "episode-82", "pattern": "WHAT EPISODE NUMBER IS MASTER OF PWN"}
+{"unit": "episode-82", "pattern": "WHICH EPISODE IS MASTER OF PWN"}
+{"unit": "episode-86", "pattern": "WHICH EPISODE CONCERNS A LINKEDIN INCIDENT"}
+{"unit": "episode-86", "pattern": "WHAT EPISODE IS ABOUT THE LINKEDIN INCIDENT"}
+{"unit": "episode-88", "pattern": "WHICH EPISODE TITLE REFERS TO VICTOR"}
+{"unit": "episode-88", "pattern": "WHAT EPISODE IS ABOUT VICTOR"}
+{"unit": "mobman-ep20", "pattern": "WHICH EPISODE IS MOBMAN"}
+{"unit": "mobman-ep20", "pattern": "WHAT EPISODE NUMBER IS MOBMAN"}
+{"unit": "rachel", "pattern": "WHICH DARKNET DIARIES EPISODE IS CALLED RACHEL"}
+{"unit": "rachel", "pattern": "WHAT EPISODE NUMBER IS TITLED RACHEL"}
+{"unit": "ricky", "pattern": "WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 181"}
+{"unit": "ricky", "pattern": "WHAT TITLE DOES EPISODE 181 HAVE"}
+{"unit": "spam-ep110", "pattern": "WHAT EPISODE NUMBER IS SPAM BOTNETS"}
+{"unit": "spam-ep110", "pattern": "WHICH DARKNET DIARIES EPISODE IS NAMED SPAM BOTNETS"}
+{"unit": "tarjeteros", "pattern": "WHAT IS THE TITLE OF DARKNET DIARIES EPISODE 173"}
+{"unit": "tarjeteros", "pattern": "WHAT TITLE DOES EPISODE 173 CARRY"}
+{"unit": "zero-day-brokers", "pattern": "WHICH EPISODE IS TITLED ZERO DAY BROKERS"}
+{"unit": "zero-day-brokers", "pattern": "WHAT EPISODE NUMBER IS ZERO DAY BROKERS"}
+{"unit": "at-training-time", "pattern": "WHEN DOES THE FACT ADAPTER FREEZE THE ARCHIVE"}
+{"unit": "at-training-time", "pattern": "AT WHAT POINT IS THE ARCHIVE FROZEN"}
+{"unit": "fact-adapter", "pattern": "WHAT DOES A FACT QUESTION ROUTE TO"}
+{"unit": "fact-adapter", "pattern": "WHERE DOES A FACT QUESTION GO"}
+{"unit": "the-fact-adapter-default", "pattern": "WHICH ADAPTER SHOULD REMAIN RESIDENT IN PRACTICE"}
+{"unit": "the-fact-adapter-default", "pattern": "WHICH ADAPTER SHOULD STAY RESIDENT"}
+{"unit": "the-fact-adapter-s-weights", "pattern": "WHAT BIASES MYA04 TOWARD THE ARCHIVE AND MYA VOICE"}
+{"unit": "the-fact-adapter-s-weights", "pattern": "WHAT MAKES THE FACT ADAPTER LEAN TOWARD THE ARCHIVE"}
+{"unit": "routing", "pattern": "WHAT KIND OF FIXES WERE THE RECENT CHANGES"}
+{"unit": "routing", "pattern": "WERE THE RECENT CHANGES ROUTING FIXES"}
+{"unit": "africa", "pattern": "WHERE IS EQUATORIAL GUINEA LOCATED"}
+{"unit": "kna", "pattern": "WHICH ISO ALPHA3 CODE DOES SAINT KITTS AND NEVIS USE"}
+{"unit": "403", "pattern": "WHAT ERROR CODE DID MCP PUSH FILES RETURN"}
+{"unit": "403", "pattern": "WHICH ERROR DID MCP PUSH FILES GIVE FOR GITHUB"}
+{"unit": "fine-grained-pat", "pattern": "WHICH TOKEN TYPE ACCOMPANIED THE GIT DATA API"}
+{"unit": "fine-grained-pat", "pattern": "WHAT KIND OF PAT WAS USED WITH THE GIT DATA API"}
+{"unit": "git-data-api", "pattern": "WHICH API WAS USED FOR GITHUB PUSHES AFTER THE 403"}
+{"unit": "git-data-api", "pattern": "WHAT API REPLACED PUSH FILES FOR GITHUB PUSHES"}
+{"unit": "workspace-gh-tree-push-py", "pattern": "WHERE IS THE GITHUB PUSH SCRIPT LOCATED"}
+{"unit": "workspace-gh-tree-push-py", "pattern": "WHAT PATH HOLDS THE GIT DATA API PUSH SCRIPT"}
+{"unit": "context", "pattern": "WHAT DOES MYA04 USE BESIDES WEIGHTS FOR DOUBLE GROUNDING"}
+{"unit": "context", "pattern": "WHAT COMPANION TO WEIGHTS GIVES MYA04 DOUBLE GROUNDING"}
+{"unit": "the-model-s-actual-weights", "pattern": "WHAT DOES LOCAL DATA CHANGE IN CETI DESIGN"}
+{"unit": "the-model-s-actual-weights", "pattern": "DOES LOCAL DATA CHANGE CONTEXT OR THE MODELS ACTUAL WEIGHTS"}
+{"unit": "2600-hacker-quarterly", "pattern": "WHICH MAGAZINE DOES THE 2600 QUERY TARGET"}
+{"unit": "2600-hacker-quarterly", "pattern": "WHAT MAGAZINE IS MEANT BY THE 2600 SEARCH"}
+{"unit": "multiple-unrelated-meanings", "pattern": "HOW DOES 2600 RELATE TO THE MAGAZINE QUERY"}
+{"unit": "multiple-unrelated-meanings", "pattern": "WHAT TERM HAS MULTIPLE UNRELATED MEANINGS"}
+{"unit": "multiple-unrelated-meanings", "pattern": "WHICH TERM CARRIES SEVERAL UNRELATED MEANINGS"}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "pattern": "WHICH HACKER SUBCULTURE EVENTS ARE DISCUSSED WITH 2600 AND THE EFF"}
+{"unit": "operation-sundevil-and-the-legion-of-doom-networ", "pattern": "WHAT HACKER EVENTS APPEAR WITH 2600 AND THE EFF"}
+{"unit": "handleline", "pattern": "WHAT FUNCTION DO CODEEDIT CHECKS USE NOW"}
+{"unit": "handleline", "pattern": "WHICH FUNCTION INVOKES CODEEDIT DEMO IN THE CHECKS"}
+{"unit": "the-chip", "pattern": "WHAT TRIGGER CAUSED THE CODEEDIT CHECK UPDATE"}
+{"unit": "the-chip", "pattern": "WHAT PROMPTED CODEEDIT CHECKS TO USE HANDLELINE"}
+{"unit": "vision-fix", "pattern": "ON WHAT DATE DID THE VISION DARKNET CHIP WRAP FIX GO LIVE"}
+{"unit": "vision-fix", "pattern": "WHEN DID THE VISION PLUS DARKNET FIX GO LIVE"}
+{"unit": "404", "pattern": "WHAT STATUS DID VIRTUEHEARTS MYA04 SICHI SUBDOMAIN SHOW"}
+{"unit": "404", "pattern": "WHICH HTTP CODE WAS RETURNED BY THE VIRTUEHEARTS SUBDOMAIN"}
+{"unit": "propagation-delay", "pattern": "WHY DID THE DIRECT SUBDOMAIN 404"}
+{"unit": "propagation-delay", "pattern": "WHAT WAS THE DIRECT SUBDOMAIN 404 BLAMED ON"}
+{"unit": "the-space-page-url", "pattern": "WHAT TO SHARE INSTEAD OF A 404 SUBDOMAIN"}
+{"unit": "the-space-page-url", "pattern": "WHICH URL SHOULD BE SHARED WHEN THE SUBDOMAIN FAILS"}
+{"unit": "24h-sessions", "pattern": "HOW LONG DO SESSIONS LAST ON THE DARKNET HUB"}
+{"unit": "24h-sessions", "pattern": "WHAT IS THE CLOUDFLARE ACCESS SESSION LENGTH"}
+{"unit": "8900-only", "pattern": "WHICH PORT DOES THE DARKNET HUB EXPOSE"}
+{"unit": "8900-only", "pattern": "WHAT PORT IS LISTED FOR THE LIVE DARKNET HUB"}
+{"unit": "admin-darknet-ca-only", "pattern": "WHICH EMAIL IS ALLOWED FOR THE DARKNET HUB"}
+{"unit": "admin-darknet-ca-only", "pattern": "WHAT CLOUDFLARE ACCESS EMAIL IS PERMITTED"}
+{"unit": "cloudflare-access", "pattern": "WHICH ACCESS CONTROL IS ON FOR THE DARKNET HUB"}
+{"unit": "cloudflare-access", "pattern": "WHAT ACCESS METHOD IS ACTIVE ON THE LIVE HUB"}
+{"unit": "https-hub-darknet-ca", "pattern": "WHAT IS THE URL OF THE LIVE DARKNET HUB"}
+{"unit": "https-hub-darknet-ca", "pattern": "WHICH HOST IS LIVE AT THE DARKNET HUB"}
+{"unit": "hub-port", "pattern": "WHICH PORT IS EXPOSED BY THE LIVE DARKNET HUB"}
+{"unit": "hub-port", "pattern": "WHAT PORT IS THE ONLY ONE EXPOSED"}
+{"unit": "one-time-pin", "pattern": "WHAT AUTHENTICATION FACTOR DOES CLOUDFLARE ACCESS USE"}
+{"unit": "one-time-pin", "pattern": "WHAT KIND OF PIN IS USED FOR THE DARKNET HUB"}
+{"unit": "hubui-port", "pattern": "WHICH PORT DOES THE HUB UI RUN ON"}
+{"unit": "hubui-port", "pattern": "WHAT PORT IS THE HUB UI ON"}
+{"unit": "requires-manual-restart-only", "pattern": "WHAT HAPPENS WHEN THE HUB UI GOES DOWN"}
+{"unit": "requires-manual-restart-only", "pattern": "HOW IS THE HUB UI RESTARTED WHEN IT FAILS"}
+{"unit": "k56flex-rockwell", "pattern": "WHO DEVELOPED K56FLEX"}
+{"unit": "k56flex-rockwell", "pattern": "WHICH COMPANY MADE K56FLEX"}
+{"unit": "workspace-mya04-kaggle", "pattern": "WHERE ARE KAGGLE ADAPTED NOTEBOOKS"}
+{"unit": "workspace-mya04-kaggle", "pattern": "KAGGLE NOTEBOOKS LOCATION PATH"}
+{"unit": "workspace-venvs-kaggle-train", "pattern": "WHICH VENV PATH FOR PREP"}
+{"unit": "workspace-venvs-kaggle-train", "pattern": "PREP VIRTUAL ENVIRONMENT PATH"}
+{"unit": "khan", "pattern": "WHO TASKS JERO AND HAS THE ANSWER"}
+{"unit": "khan", "pattern": "ACCORDING TO JERO WHO HAS THE ANSWER"}
+{"unit": "no-i-am-jero", "pattern": "ARE YOU KHAN REPLY"}
+{"unit": "no-i-am-jero", "pattern": "JERO ANSWER TO ARE YOU KHAN"}
+{"unit": "fresh-named-tunnel-token", "pattern": "WHAT ELSE PENDING FOR LFM3 BRIDGE TUNNEL"}
+{"unit": "fresh-named-tunnel-token", "pattern": "PENDING ITEM BESIDES HOSTNAME AND AUTH"}
+{"unit": "jero-lfm3", "pattern": "WHO ASKED ABOUT LFM3 BRIDGE TUNNEL"}
+{"unit": "jero-lfm3", "pattern": "WHO RAISED LFM3 BRIDGE QUESTION"}
+{"unit": "pending", "pattern": "LFM3 BRIDGE TUNNEL STATUS"}
+{"unit": "pending", "pattern": "STATUS OF SOVEREIGN LFM3 BRIDGE"}
+{"unit": "pending-not-built", "pattern": "SOVEREIGN LFM3 BRIDGE STATUS"}
+{"unit": "pending-not-built", "pattern": "IS LFM3 BRIDGE BUILT YET"}
+{"unit": "1024", "pattern": "WHAT MAX SEQ LENGTH IN TRAINING RECIPE"}
+{"unit": "1024", "pattern": "MAX SEQ LENGTH VALUE USED"}
+{"unit": "2e-4", "pattern": "WHAT LEARNING RATE IN TRAINING RECIPE"}
+{"unit": "2e-4", "pattern": "LEARNING RATE VALUE USED"}
+{"unit": "3-epochs", "pattern": "HOW MANY EPOCHS FOR FOUR ADAPTERS"}
+{"unit": "3-epochs", "pattern": "EPOCH COUNT IN SHARED RECIPE"}
+{"unit": "32", "pattern": "WHAT LORA ALPHA VALUE WAS USED"}
+{"unit": "32", "pattern": "WHICH LORA ALPHA SETTING DID THE RECIPE USE"}
+{"unit": "a-base-model-switch", "pattern": "WHAT WOULD MAKE THE COLAB RUN USELESS"}
+{"unit": "a-base-model-switch", "pattern": "WHAT CHANGE WOULD BREAK THE COLAB RUN"}
+{"unit": "guide-behaviour", "pattern": "WHAT ELSE DO THE LORAS TEACH"}
+{"unit": "guide-behaviour", "pattern": "WHAT DO LORAS TEACH BESIDES GROUNDING"}
+{"unit": "q4-k-m", "pattern": "WHICH GGUF FORMAT WAS USED FOR THE ADAPTERS"}
+{"unit": "q4-k-m", "pattern": "WHAT GGUF EXPORT FORMAT DID THE ADAPTERS USE"}
+{"unit": "qwen3-5", "pattern": "WHICH MODEL DOES UNSLOTH SUPPORT OUT OF THE BOX"}
+{"unit": "qwen3-5", "pattern": "WHAT MODEL CAN UNSLOTH EXPORT AS A MERGED GGUF"}
+{"unit": "r16", "pattern": "WHAT LORA RANK WAS SHARED"}
+{"unit": "r16", "pattern": "WHICH LORA RANK DID THE RECIPE USE"}
+{"unit": "t4", "pattern": "WHICH GPU WAS USED ON COLAB"}
+{"unit": "t4", "pattern": "WHAT COLAB GPU DID THE RECIPE USE"}
+{"unit": "about-half", "pattern": "WHAT SHARE OF ISPS OFFERED 56K"}
+{"unit": "about-half", "pattern": "HOW MANY ISPS OFFERED 56K BY OCTOBER 1997"}
+{"unit": "conflicting-standards-between-vendors", "pattern": "WHY WERE 56K SALES WEAK"}
+{"unit": "conflicting-standards-between-vendors", "pattern": "WHAT HELD BACK 56K SALES"}
+{"unit": "19-200-bit-s", "pattern": "WHAT BIT RATE DID ATT OFFER FOR V32TER"}
+{"unit": "19-200-bit-s", "pattern": "WHAT SPEED WAS THE NON STANDARD V32TER OFFERING"}
+{"unit": "2400-bit-s", "pattern": "WHAT SPEED WAS THE COURIER HST FOUR TIMES FASTER THAN"}
+{"unit": "2400-bit-s", "pattern": "WHICH MODEM SPEED DID THE COURIER HST QUADRUPLE"}
+{"unit": "9-600-bit-s", "pattern": "HOW FAST WAS THE COURIER HST"}
+{"unit": "about-250", "pattern": "WHAT PRICE V32BIS MODEMS END 1992"}
+{"unit": "about-250", "pattern": "COST OF V32BIS MODEM LATE 1992"}
+{"unit": "about-twice-the-price", "pattern": "COURIER HST PRICE VS 2400 MODEM"}
+{"unit": "about-twice-the-price", "pattern": "HOW MUCH MORE DID COURIER HST COST"}
+{"unit": "always-present", "pattern": "WHAT DOES C0 ASSUME ABOUT CARRIER"}
+{"unit": "always-present", "pattern": "C0 COMMAND CARRIER ASSUMPTION"}
+{"unit": "at-t-s-v-32ter-and-supra-s-modem", "pattern": "WHICH NONSTANDARD MODEMS FAILED TOGETHER"}
+{"unit": "at-t-s-v-32ter-and-supra-s-modem", "pattern": "TWO MODEMS THAT DID NOT SELL WELL"}
+{"unit": "neither-non-standard-modem-sold-well", "pattern": "SALES OF V32TER AND COUNTERPART"}
+{"unit": "neither-non-standard-modem-sold-well", "pattern": "HOW WELL DID NONSTANDARD MODEMS SELL"}
+{"unit": "ordinary-switched-phone-lines", "pattern": "WHAT PHONE LINES DID V32BIS USE"}
+{"unit": "ordinary-switched-phone-lines", "pattern": "V32BIS MODEM LINE TYPE"}
+{"unit": "p-atdp", "pattern": "WHICH ATD LETTER FOR PULSE DIALING"}
+{"unit": "p-atdp", "pattern": "PULSE DIAL COMMAND LETTER HAYES"}
+{"unit": "semicolon", "pattern": "DIAL MODIFIER FOR COMMAND MODE"}
+{"unit": "semicolon", "pattern": "WHAT KEEPS MODEM IN COMMAND MODE AFTER DIAL"}
+{"unit": "suprafaxmodem-14400", "pattern": "SUPRA MODEM MODEL NAME"}
+{"unit": "suprafaxmodem-14400", "pattern": "WHAT MODEL DID SUPRA BUILD"}
+{"unit": "t-atdt", "pattern": "WHICH ATD LETTER FOR TOUCHTONE"}
+{"unit": "t-atdt", "pattern": "TOUCHTONE DIAL COMMAND LETTER HAYES"}
+{"unit": "the-hayes-at-command-set", "pattern": "WHAT COMMAND SET DID MANUFACTURERS ADOPT"}
+{"unit": "the-hayes-at-command-set", "pattern": "WIDELY USED MODEM COMMAND SET"}
+{"unit": "the-real-carrier", "pattern": "WHAT DOES C1 MAKE DCD TRACK"}
+{"unit": "the-real-carrier", "pattern": "DCD SIGNAL TRACKING WITH C1"}
+{"unit": "transmit-and-receive", "pattern": "V32BIS ECHO CANCELLATION LET BOTH ENDS DO WHAT AT ONCE"}
+{"unit": "transmit-and-receive", "pattern": "WHAT TWO ACTIONS COULD BOTH ENDS DO AT ONCE WITH ECHO CANCELLATION"}
+{"unit": "buffer-overflow", "pattern": "WHAT FLAW DID THE MORRIS WORM EXPLOIT IN FINGER"}
+{"unit": "buffer-overflow", "pattern": "WHICH FINGER SERVICE FLAW DID THE MORRIS WORM USE"}
+{"unit": "debug-mode-hole", "pattern": "WHAT SENDMAIL WEAKNESS DID THE MORRIS WORM USE"}
+{"unit": "finger-service", "pattern": "WHICH SERVICES BUFFER OVERFLOW DID THE MORRIS WORM EXPLOIT"}
+{"unit": "finger-service", "pattern": "WHAT SERVICE HAD THE BUFFER OVERFLOW THE MORRIS WORM USED"}
+{"unit": "rexec-rsh", "pattern": "WHICH FEATURE GAVE THE MORRIS WORM TRANSITIVE TRUST"}
+{"unit": "transitive-trust", "pattern": "WHAT REXEC RSH BEHAVIOR DID THE MORRIS WORM ABUSE"}
+{"unit": "new-hosts", "pattern": "WHAT DID MYA COMMIT NOT TO TOUCH WITHOUT TELLING JERO"}
+{"unit": "new-hosts", "pattern": "WHAT DID MYA PROMISE NOT TO TOUCH WITHOUT TELLING JERO FIRST"}
+{"unit": "not-touch-without-telling-jero-first", "pattern": "WHAT IS MYAS COMMITMENT ABOUT NEW HOSTS AND JERO"}
+{"unit": "mya-node", "pattern": "WHICH NODE WAS ANNOUNCED WITH TEXT TTS AND IMAGE CAPS"}
+{"unit": "regula-core-ok-and-block-ledger-ok", "pattern": "WHAT EXTRA LINE BESIDES REGULA CORE OK DOES JERO WANT"}
+{"unit": "signed-receipts", "pattern": "WHAT PURPOSE DOES THE BLOCKCHAIN IDEA SERVE IN REGULA CORE"}
+{"unit": "the-hash-of-the-block-before-it", "pattern": "WHAT DOES EACH BLOCK HOLD THAT BREAKS WHEN AN OLD RECORD CHANGES"}
+{"unit": "the-hash-of-the-block-before-it", "pattern": "IN REGULA CORE WHAT DOES EACH BLOCK CONTAIN FROM THE PREVIOUS BLOCK"}
+{"unit": "a-data-link-layer-protocol-like-ax-25", "pattern": "WHAT KIND OF PROTOCOL DOES PACKET RADIO USE"}
+{"unit": "a-data-link-layer-protocol-like-ax-25", "pattern": "WHICH PROTOCOL REPLACES ANALOG RADIO TRANSMISSION"}
+{"unit": "ax-25", "pattern": "WHICH DATA LINK LAYER PROTOCOL MANAGES PACKETS"}
+{"unit": "ax-25", "pattern": "WHAT PROTOCOL IS USED IN PACKET RADIO"}
+{"unit": "bell-103", "pattern": "WHAT MODULATION TECHNIQUE DOES HF PACKET RADIO USE"}
+{"unit": "bell-103", "pattern": "WHICH 300 BPS MODULATION IS USED FOR HF PACKET RADIO"}
+{"unit": "bell-202", "pattern": "WHAT MODULATION TECHNIQUE DOES VHF PACKET RADIO USE"}
+{"unit": "bell-202", "pattern": "WHICH 1200 BPS MODULATION IS USED FOR VHF PACKET RADIO"}
+{"unit": "breaks-data-into-smaller-packets", "pattern": "HOW DOES PACKET RADIO PREPARE DATA FOR TRANSMISSION"}
+{"unit": "breaks-data-into-smaller-packets", "pattern": "WHAT DOES PACKET RADIO DO TO DATA BEFORE SENDING"}
+{"unit": "packet-switching-techniques", "pattern": "WHAT TECHNIQUE IS APPLIED TO DIGITAL RADIO COMMUNICATIONS"}
+{"unit": "packet-switching-techniques", "pattern": "WHICH TECHNIQUE DOES PACKET RADIO APPLY"}
+{"unit": "2026-11-02", "pattern": "WHAT DATE WAS THE DARKNET CA PREVIEW DEPLOYED"}
+{"unit": "2028-11-08", "pattern": "WHAT DATE DOES THE DARKNET CA PREVIEW EXPIRE"}
+{"unit": "darknet-ca-pages-dev", "pattern": "WHAT HOSTNAME IS USED FOR THE DARKNET CA PREVIEW"}
+{"unit": "darknet-ca-pages-dev", "pattern": "WHICH HOSTNAME SERVES THE DARKNET CA PAGES PREVIEW"}
+{"unit": "https-darknet-ca-pages-dev", "pattern": "WHAT IS THE URL OF THE DARKNET CA PREVIEW"}
+{"unit": "https-darknet-ca-pages-dev", "pattern": "WHICH URL DOES THE DEPLOYED DARKNET CA PREVIEW USE"}
+{"unit": "workspace-darknet-ca-pages-public", "pattern": "WHERE IS THE DARKNET CA PAGES STAGING DIRECTORY"}
+{"unit": "workspace-darknet-ca-pages-public", "pattern": "WHAT IS THE STAGING PATH FOR DARKNET CA PAGES"}
+{"unit": "workspace-pause-game-storybook-staging", "pattern": "WHAT IS THE STORYBOOK STAGING PATH"}
+{"unit": "data-brain-mya-persona-md", "pattern": "PERSONALITY EDITOR WRITES WHERE"}
+{"unit": "data-brain-mya-persona-md", "pattern": "20K CAP FILE PATH"}
+{"unit": "32-kb", "pattern": "LATER PET MAXIMUM RAM"}
+{"unit": "32-kb", "pattern": "COMMODORE PET LATER RAM CAPACITY"}
+{"unit": "4-kb-or-8-kb", "pattern": "PET 2001 RAM SIZES"}
+{"unit": "4-kb-or-8-kb", "pattern": "COMMODORE PET 2001 MEMORY OPTIONS"}
+{"unit": "cbm-ii", "pattern": "PET SUCCESSOR 1982"}
+{"unit": "cbm-ii", "pattern": "WHAT FOLLOWED COMMODORE PET"}
+{"unit": "unbuilt", "pattern": "PHASE 2 AIML WEBGPU STATUS"}
+{"unit": "unbuilt", "pattern": "LIVE TALK PHASE 2 STATE"}
+{"unit": "11436", "pattern": "PORT UNTOUCHED BY LOCAL TRY"}
+{"unit": "11436", "pattern": "LOCAL TRY IGNORED PORT"}
+{"unit": "11437", "pattern": "LOCAL TRY LLAMA SERVER PORT"}
+{"unit": "11437", "pattern": "LLAMA SERVER PORT 11437"}
+{"unit": "llama-server", "pattern": "LOCAL TRY LAUNCHES WHAT"}
+{"unit": "llama-server", "pattern": "PORT 11437 SERVICE NAME"}
+{"unit": "two-llama-server-instances-on-different-ports", "pattern": "ALTERNATIVE DEPLOYMENT TWO INSTANCES"}
+{"unit": "two-llama-server-instances-on-different-ports", "pattern": "TWO LLAMA SERVERS DIFFERENT PORTS"}
+{"unit": "every-hash-after-it", "pattern": "CHANGING OLD RECORD BREAKS WHAT"}
+{"unit": "every-hash-after-it", "pattern": "BLOCKCHAIN ANALOGY OLD RECORD EFFECT"}
+{"unit": "128-tokens", "pattern": "SICHI REASONING BUDGET"}
+{"unit": "128-tokens", "pattern": "SEALED SIGNAL LOG REASONING TOKENS"}
+{"unit": "600-chars", "pattern": "SICHI THINKING DISPLAY CAP"}
+{"unit": "600-chars", "pattern": "DEMO THINKING CHARACTER LIMIT"}
+{"unit": "cpu-r5000", "pattern": "WHICH SIMULATED CPU LABEL IS SHOWN"}
+{"unit": "cpu-r5000", "pattern": "WHAT CPU LABEL DOES THE DEMO DISPLAY"}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "pattern": "WHAT LABELS ARE ON THE SICHI DISPLAY"}
+{"unit": "cpu-r5000-vram-0-mb-sichi-product-simulation", "pattern": "WHICH THREE LABELS APPEAR ON THE PRODUCT SIMULATION"}
+{"unit": "hf", "pattern": "WHERE DO MODEL WEIGHT DOWNLOADS COME FROM"}
+{"unit": "hf", "pattern": "WHAT SOURCE PROVIDES THE MODEL WEIGHTS"}
+{"unit": "localhost-pockettts-bridge", "pattern": "WHICH BRIDGE HANDLES SPEECH SYNTHESIS"}
+{"unit": "no-cloud-ai-calls", "pattern": "WHAT KIND OF AI CALLS DOES THE DEMO MAKE"}
+{"unit": "no-cloud-ai-calls", "pattern": "DOES THE DEMO MAKE CLOUD AI CALLS"}
+{"unit": "nocloud-date", "pattern": "ON WHAT DATE WAS NO CLOUD AI CALLS VERIFIED"}
+{"unit": "nocloud-date", "pattern": "WHEN WAS THE NO CLOUD AI CALLS FACT VERIFIED"}
+{"unit": "read-only-relay-fetch", "pattern": "WHAT KIND OF RELAY FETCH DOES THE CHAIN TAB DO"}
+{"unit": "read-only-relay-fetch", "pattern": "WHICH RELAY FETCH IS NOTED FOR THE CHAIN TAB"}
+{"unit": "repeated-phrase-truncation-guard", "pattern": "WHAT GUARD TRUNCATES REPEATED OUTPUT"}
+{"unit": "repeated-phrase-truncation-guard", "pattern": "WHICH GUARD STOPS REPEATED PHRASES"}
+{"unit": "sichi-product-simulation", "pattern": "WHAT PRODUCT SIMULATION LABEL APPEARS"}
+{"unit": "sichi-product-simulation", "pattern": "WHICH LABEL GOES WITH CPU R5000 AND VRAM 0 MB"}
+{"unit": "the-1-7b-lfm3", "pattern": "THE DEMO IS TWICE AS FAST AS WHICH LFM3 MODEL"}
+{"unit": "the-1-7b-lfm3", "pattern": "WHICH LFM3 MODEL DOES THE HUB CURRENTLY RUN"}
+{"unit": "two", "pattern": "HOW MANY MODEL CALLS PER QUERY DOES MYA04 SOMETIMES MAKE"}
+{"unit": "two", "pattern": "HOW MANY CALLS DOES RELAY CAUSE PER QUERY"}
+{"unit": "vram-0-mb", "pattern": "WHAT SIMULATED VRAM FIGURE IS DISPLAYED"}
+{"unit": "vram-0-mb", "pattern": "WHAT VRAM VALUE DOES THE DEMO SHOW"}
+{"unit": "not-enrolled-yet", "pattern": "GITHUB SPONSORS ENROLLMENT STATUS"}
+{"unit": "not-enrolled-yet", "pattern": "WHAT IS GITHUB SPONSORS STATUS"}
+{"unit": "june-1994", "pattern": "WHEN DID ST LOUIS BBS PEAK"}
+{"unit": "june-1994", "pattern": "ST LOUIS BBS SCENE PEAK MONTH"}
+{"unit": "00-13", "pattern": "WHAT TIME WAS STORYBOOK DEPLOYED"}
+{"unit": "00-13", "pattern": "STORYBOOK DEPLOY TIME 2026 11 29"}
+{"unit": "00-16", "pattern": "WHEN DID JERO REMOVE STORYBOOK"}
+{"unit": "00-16", "pattern": "STORYBOOK REMOVAL TIME"}
+{"unit": "2026-11-28", "pattern": "WHEN WAS STORYBOOK BUILT"}
+{"unit": "2026-11-28", "pattern": "STORYBOOK BUILD AND VERIFY DATE"}
+{"unit": "https-ceti-darknet-ca-storybook", "pattern": "WHERE WAS STORYBOOK DEPLOYED"}
+{"unit": "https-ceti-darknet-ca-storybook", "pattern": "STORYBOOK DEPLOY URL"}
+{"unit": "no-live-url", "pattern": "STORYBOOK URL STATUS AFTER REMOVAL"}
+{"unit": "no-live-url", "pattern": "IS THERE A LIVE STORYBOOK URL"}
+{"unit": "config-json", "pattern": "WHICH FILE MODELS SWITCHER PERSISTS TO"}
+{"unit": "config-json", "pattern": "MODELS SWITCHER SETTINGS FILE"}
+{"unit": "get-and-post", "pattern": "HTTP METHODS FOR MODELS SWITCHER"}
+{"unit": "get-and-post", "pattern": "MODELS SWITCHER ACCEPTED METHODS"}
+{"unit": "0-75", "pattern": "DICE SCORE FOR DARKNET MATCH"}
+{"unit": "0-75", "pattern": "WHAT DICE SCORE MATCHED BITCOIN"}
+{"unit": "14-14", "pattern": "PROBE AREA TEST SUITE SCORE"}
+{"unit": "14-14", "pattern": "HOW DID PROBE AREA SCORE"}
+{"unit": "151-170", "pattern": "TOTAL SCORE FRESH RE RUN 2026 11 30"}
+{"unit": "151-170", "pattern": "HOW MANY OF 170 CHECKS PASSED"}
+{"unit": "151-170", "pattern": "FRESH RE RUN SCORE 151 170"}
+{"unit": "20-20", "pattern": "WHAT ARCHIVE SCORE FRESH RERUN"}
+{"unit": "20-20", "pattern": "ARCHIVE SCORE VALUE DEMO"}
+{"unit": "2026-11-30-14-39", "pattern": "WHEN JERO ORDER MYA04 SUITE"}
+{"unit": "2026-11-30-14-39", "pattern": "ORDER TIME MYA04 TEST SUITE"}
+{"unit": "2026-11-30-14-59", "pattern": "MYA04 SUITE COMPLETION TIME"}
+{"unit": "2026-11-30-14-59", "pattern": "WHEN FINISH MYA04 TEST SUITE"}
+{"unit": "21-21", "pattern": "FIT SCORE FRESH RERUN VALUE"}
+{"unit": "21-21", "pattern": "FIT COUNT RESTORED AFTER REGRESSION FIX"}
+{"unit": "22-22", "pattern": "VOICE SCORE FRESH RERUN"}
+{"unit": "22-22", "pattern": "VOICE GROUP SCORE VALUE"}
+{"unit": "26-26", "pattern": "WEBGPU GROUP SCORE RERUN"}
+{"unit": "26-26", "pattern": "WEBGPU SCORE VALUE DEMO"}
+{"unit": "27-27", "pattern": "SESSION SCORE FRESH RERUN"}
+{"unit": "27-27", "pattern": "SESSION SCORE VALUE PROJECT"}
+{"unit": "35-35", "pattern": "CODEEDIT SCORE FRESH RERUN"}
+{"unit": "35-35", "pattern": "CODEEDIT GROUP SCORE MYA04 SUITE"}
+{"unit": "amd-api-key", "pattern": "MISSING AMD VARIABLE BLOCKING JUDGING"}
+{"unit": "amd-api-key", "pattern": "AMD VARIABLE NAME MISSING"}
+{"unit": "amd-api-key-and-openrouter-api-key-not-set", "pattern": "WHY HANDLER PERSONA VISION BLOCKED"}
+{"unit": "amd-api-key-and-openrouter-api-key-not-set", "pattern": "CAUSE BLOCKED GROUPS API KEYS"}
+{"unit": "handler-persona-vision", "pattern": "WHICH GROUPS BLOCKED MISSING KEYS"}
+{"unit": "handler-persona-vision", "pattern": "BLOCKED TASK GROUPS RERUN"}
+{"unit": "openrouter-api-key", "pattern": "UNSET ENV VAR VISION JUDGING"}
+{"unit": "openrouter-api-key", "pattern": "ENVIRONMENT VARIABLE BLOCKING VISION"}
+{"unit": "alexander-abian", "pattern": "WHICH MATHEMATICIAN HAD BIZARRE USENET THEORIES"}
+{"unit": "alexander-abian", "pattern": "WHO WAS THE ECCENTRIC MATHEMATICIAN ON USENET"}
+{"unit": "robert-e-mcelwaine", "pattern": "WHICH FRINGE SCIENCE WRITER WAS A USENET PERSONALITY"}
+{"unit": "robert-e-mcelwaine", "pattern": "WHO WAS THE FRINGE SCIENCE WRITER IN USENET LORE"}
+{"unit": "binary-files", "pattern": "WHAT LARGE FILES DOMINATED LATE 1990S USENET TRAFFIC"}
+{"unit": "binary-files", "pattern": "WHAT TYPE OF FILES BECAME A BIG PART OF USENET TRAFFIC"}
+{"unit": "mya-02", "pattern": "WHAT VOICE BOX TYPE DO YOU ENTER IN NODE TAB JOBS UI"}
+{"unit": "mya-02", "pattern": "WHICH TYPE DO YOU ENTER FOR THE VOICE BOX IN NODE TAB JOBS UI"}
+{"unit": "mya-03", "pattern": "WHAT IS THE DEFAULT VOICE BOX TYPE IN NODE TAB JOBS UI"}
+{"unit": "mya-03", "pattern": "WHICH VOICE BOX TYPE IS DEFAULT FOR NODE TAB JOBS UI"}
+{"unit": "ibm-watson", "pattern": "WHAT SYSTEM BEAT THE TOP JEOPARDY CHAMPIONS IN 2011"}
+{"unit": "ibm-watson", "pattern": "WHICH SYSTEM WON AGAINST JEOPARDY CHAMPIONS ON TV"}
+{"unit": "natural-questions", "pattern": "WHAT KIND OF QUESTIONS DID IBM WATSON ANSWER"}
+{"unit": "natural-questions", "pattern": "WHAT QUESTIONS DID WATSON HANDLE FROM ITS TEXT STORE"}
+{"unit": "alternative-communication-channels-and-support-n", "pattern": "WHAT DID SABRINA ONLINE PROVIDE FOR THE FURRY FANDOM"}
+{"unit": "alternative-communication-channels-and-support-n", "pattern": "WHAT DID SABRINA ONLINE GIVE THE FURRY COMMUNITY"}
+{"unit": "furry-fandom", "pattern": "WHAT FANDOM DID SABRINA ONLINE CONTRIBUTE TO"}
+{"unit": "furry-fandom", "pattern": "WHICH FANDOM DID SABRINA ONLINE HELP BUILD"}
+{"unit": "participatory-culture-and-digital-communities", "pattern": "WHAT CONCEPTS DID THE SABRINA ONLINE COMMUNITY ESTABLISH"}
+{"unit": "participatory-culture-and-digital-communities", "pattern": "WHICH CONCEPTS DID THE SABRINA ONLINE WEBCOMIC COMMUNITY CREATE"}
+{"unit": "sabrina-emerge", "pattern": "WHEN DID EARLY ONLINE COMMUNITIES EMERGE"}
+{"unit": "sabrina-emerge", "pattern": "WHEN DID WEBCOMIC AND FURRY FANDOM SPACES APPEAR ONLINE"}
+{"unit": "sabrina-online", "pattern": "WHAT WAS SABRINA ONLINE IN FURRY FANDOM HISTORY"}
+{"unit": "sabrina-online", "pattern": "WHICH 1996 WEBCOMIC IS ONE OF THE EARLIEST ONLINE COMICS"}
+{"unit": "the-mid-1990s", "pattern": "WHEN DID SABRINA ONLINE FIRST APPEAR"}
+{"unit": "the-mid-1990s", "pattern": "WHAT PERIOD SAW SABRINA ONLINE EMERGE"}
+{"unit": "run-suite-py", "pattern": "WHAT IS THE RUN SCRIPT NAME"}
+{"unit": "run-suite-py", "pattern": "NAME THE MYA04 TEST SUITE RUN SCRIPT"}
+{"unit": "webgpu", "pattern": "WHICH TEST CATEGORY GOT 26 OUT OF 26"}
+{"unit": "webgpu", "pattern": "WHICH CATEGORY SCORED PERFECT ON FRESH RERUN"}
+{"unit": "workspace-mya04-test-suite", "pattern": "WHERE IS THE MYA04 TEST SUITE LOCATED"}
+{"unit": "workspace-mya04-test-suite", "pattern": "WHICH DIRECTORY HOLDS THE MYA04 TEST SUITE"}
+{"unit": "18-01-est", "pattern": "WHAT TIME DID TIER 5B FIX GO LIVE"}
+{"unit": "18-01-est", "pattern": "WHEN WENT LIVE THE THINKING OFF FIX"}
+{"unit": "jero-1751", "pattern": "WHO REPORTED THE DEMO REASONS EACH TIME"}
+{"unit": "jero-1751", "pattern": "WHO SAID AT 1751 THE DEMO REASONS"}
+{"unit": "ask-for-a-function-by-name", "pattern": "WHAT DOES TOOL CALLING LET A MODEL DO"}
+{"unit": "ask-for-a-function-by-name", "pattern": "HOW DOES A MODEL REQUEST A FUNCTION"}
+{"unit": "run-python-and-sign-receipts", "pattern": "WHAT ELSE DO CETI AGENTS DO WITH TOOL CALLING"}
+{"unit": "run-python-and-sign-receipts", "pattern": "CETI AGENTS USE TOOL CALLING TO DO WHAT"}
+{"unit": "1001-crew-and-the-judges", "pattern": "WHICH TWO GROUPS DEVELOPED TRACKER MUSIC"}
+{"unit": "1001-crew-and-the-judges", "pattern": "WHO ORIGINALLY DEVELOPED TRACKER MUSIC"}
+{"unit": "blog-rock", "pattern": "WHAT FORMAT EXAMPLE IS IN THE TRACKER INFLUENCE LIST"}
+{"unit": "blog-rock", "pattern": "WHICH MUSICAL FORMAT EXAMPLE APPEARS IN THE LIST"}
+{"unit": "bloghouse", "pattern": "WHICH BLOG ERA GENRE IS INFLUENCED BY TRACKER MUSIC"}
+{"unit": "bloghouse", "pattern": "WHAT GENRE DOES TRACKER MUSIC INFLUENCE"}
+{"unit": "openmpt", "pattern": "WHICH TRACKER FORMAT IS MENTIONED WITH S3M XM IT"}
+{"unit": "openmpt", "pattern": "WHAT TRACKER FORMAT ALONGSIDE S3M XM AND IT"}
+{"unit": "s3m", "pattern": "NAME A TRACKER MUSIC FORMAT THAT EVOLVED"}
+{"unit": "s3m", "pattern": "WHICH FORMAT EVOLVED FROM ORIGINAL TRACKER MUSIC"}

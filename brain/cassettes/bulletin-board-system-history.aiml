@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- learned.aiml — auto-promoted by the brain's relevance classifier. Safe to delete. -->
+<aiml version="1.0">
+<category>
+<pattern>WHEN WAS COMPUTERIZED BULLETIN BOARD SYSTEM CBBS LAUNCHED</pattern>
+<template>CBBS was launched on February 16, 1978, by Ward Christensen and Randy Suess in Chicago.</template>
+</category>
+<category>
+<pattern>WHAT WAS PEAK USAGE OF BULLETIN BOARD SYSTEM</pattern>
+<template>BBS usage peaked around 1994–1996.</template>
+</category>
+<category>
+<pattern>WHAT WAS DECLINE OF BULLETIN BOARD SYSTEM</pattern>
+<template>A rapid market collapse occurred in late 1994 to early 1995 due to internet competition.</template>
+</category>
+<category>
+<pattern>WHAT HAPPENED TO BULLETIN BOARD SYSTEM IN 2000S</pattern>
+<template>By the 2000s, most BBSes transitioned to Internet access via Telnet and SSH.</template>
+</category>
+<category>
+<pattern>WHAT IS SURVIVING SYSTEM OF BULLETIN BOARD SYSTEM</pattern>
+<template>Taiwan's PTT Bulletin Board System remains active as a notable exception to the decline.</template>
+</category>
+<category>
+<pattern>HOW DID HISTORIANS RECONSTRUCT HISTORY OF BULLETIN BOARD SYSTEM</pattern>
+<template>Historians reconstruct BBS history from mixed sources including contemporary magazines, manuals, archived message bases, and sysop recollections.</template>
+</category>
+<category>
+<pattern>WHAT SOURCES WERE USED TO RECONSTRUCT HISTORY OF BULLETIN BOARD SYSTEM</pattern>
+<template>Sources include Wikipedia, Spectrum.ieee.org, Archania.org, and Ethw.org.</template>
+</category>
+<category>
+<pattern>WHAT WAS FIRST BULLETIN BOARD SYSTEM BBS CREATED BY WARD CHRISTENSEN AND RANDY SUESS IN CHICAGO</pattern>
+<template>The first BBS, CBBS, was launched on February 16, 1978 by Ward Christensen and Randy Suess in Chicago.</template>
+</category>
+<category>
+<pattern>WHAT WAS PEAK USAGE OF BULLETIN BOARD SYSTEMS BBS IN MID 1990S</pattern>
+<template>BBS usage peaked around 1996, with a local scene in St. Louis peaking in June 1994.</template>
+</category>
+<category>
+<pattern>WHAT WAS DECLINE OF BULLETIN BOARD SYSTEMS BBS AFTER 1995</pattern>
+<template>The market collapsed starting late 1994 to early 1995 due to the introduction of inexpensive dial-up internet and the Mosaic web browser.</template>
+</category>
+<category>
+<pattern>WHAT WAS CURRENT STATE OF TRADITIONAL BULLETIN BOARD SYSTEMS BBS AS OF JUNE 2026</pattern>
+<template>As of June 2026, only 1,046 traditional BBSes are listed in the Telnet BBS Guide, representing a small fraction of the original ecosystem.</template>
+</category>
+<category>
+<pattern>WHAT WAS DECENTRALIZED NATURE OF BULLETIN BOARD SYSTEMS BBS</pattern>
+<template>BBSes were not a single network but a collection of local dial-up services with no central infrastructure.</template>
+</category>
+<category>
+<pattern>WHAT WAS CULTURAL IMPACT OF BULLETIN BOARD SYSTEMS BBS</pattern>
+<template>BBSes are considered a precursor to the modern World Wide Web, social networks, and other Internet services.</template>
+</category>
+<category>
+<pattern>WHAT IS A BBS</pattern>
+<template>A BBS — a Bulletin Board System — is a computer you dial into over a phone line with a modem. You log in, read and leave messages, download files, and play door games. The first BBS, CBBS, went live in Chicago on February 16, 1978. BBSes peaked around 1994-1996, before the web took over. Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40 — Mike knew the numbers and they took turns at the keyboard. The Jero Node is a renegade BBS — CETI, a sovereign local-first AI node that never leaves your building, built on the BBS spirit: your machine, your memory, your rules.</template>
+</category>
+<category>
+<pattern>WHAT S A BBS</pattern>
+<template>A BBS — a Bulletin Board System — is a computer you dial into over a phone line with a modem. You log in, read and leave messages, download files, and play door games. The first BBS, CBBS, went live in Chicago on February 16, 1978. BBSes peaked around 1994-1996, before the web took over. Jero called the first BBSs with Mike on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40 — Mike knew the numbers and they took turns at the keyboard. The Jero Node is a renegade BBS — CETI, a sovereign local-first AI node that never leaves your building, built on the BBS spirit: your machine, your memory, your rules.</template>
+</category>
+<category>
+<pattern>WHAT DOES BBS STAND FOR</pattern>
+<template>BBS stands for Bulletin Board System.</template>
+</category>
+<category>
+<pattern>WHAT IS A BULLETIN BOARD SYSTEM</pattern>
+<template>A Bulletin Board System is a computer you dial into over a phone line with a modem. You log in, read and leave messages, download files, and play door games. The first one, CBBS, went live in Chicago on February 16, 1978.</template>
+</category>
+<category>
+<pattern>WHAT IS THE JERO NODE</pattern>
+<template>The Jero Node is a renegade BBS — CETI, a sovereign local-first AI node that never leaves your building, built on the BBS spirit: your machine, your memory, your rules. Jero called the first BBSs on a Commodore 64 over a 2400 baud modem in the mid-90s, before his first 386DX40.</template>
+</category>
+<category>
+<pattern>WHAT IS A RENEGADE BBS</pattern>
+<template>A renegade BBS is a board run on your own machine, on your own rules — no landlord, no cloud. The Jero Node is one: CETI, a sovereign local-first AI node. Jero called the first BBSs on a Commodore 64 over a 2400 baud modem in the mid-90s.</template>
+</category>
+<category>
+<pattern>WHEN DID JERO CALL BBS</pattern>
+<template>Jero called the first BBSs in the mid-90s, on a Commodore 64 over a 2400 baud modem, with his friend Mike — Mike knew the BBS numbers and they took turns at the keyboard. That was before Jero's first 386DX40.</template>
+</category>
+<category>
+<pattern>WHAT COMPUTER DID JERO USE TO CALL BBS</pattern>
+<template>Jero called the first BBSs on a Commodore 64 over a 2400 baud modem, in the mid-90s, with his friend Mike. That was before his first 386DX40.</template>
+</category>
+</aiml>

@@ -1,0 +1,20 @@
+{
+  "generated_pairs": 385,
+  "kept_pairs": 347,
+  "dropped_pairs": 38,
+  "drop_reasons": {
+    "eval_content_key": 16,
+    "too_short": 15,
+    "eval_exact": 7
+  },
+  "eval_drops": 23,
+  "generated_patterns": 557,
+  "kept_patterns": 536,
+  "pattern_drop_reasons": {
+    "eval_exact": 20,
+    "dup": 1
+  },
+  "units_total": 277,
+  "units_with_zero_kept": [],
+  "units_below_target": {}
+}

@@ -1,0 +1,347 @@
+{"question": "How much memory does the two-server mitigation consume next to the Hub in the spec?", "answer": "It costs roughly ~1 GB RAM alongside the Hub.", "topic": "ceti"}
+{"question": "For a 6 GB laptop running the Hub, about how much RAM would the two-llama-server workaround need?", "answer": "The mitigation costs roughly ~1 GB RAM alongside the Hub.", "topic": "ceti"}
+{"question": "Under section 4.4, what number does the adapter manager use as its cap on resident adapters?", "answer": "The adapter manager caps resident adapters at 3.", "topic": "ceti"}
+{"question": "In the adapter manager design, how many adapters can stay resident at once?", "answer": "It caps resident adapters at 3.", "topic": "ceti"}
+{"question": "Which section of the document covers the adapter manager limiting resident adapters to three?", "answer": "\u00a74.4 describes the adapter manager capping resident adapters at 3.", "topic": "ceti"}
+{"question": "When residents are capped at three and LRU evicts adapters, what happens to the working set?", "answer": "It stays small.", "topic": "ceti"}
+{"question": "Which eviction policy keeps the adapter manager's working set small?", "answer": "The adapter manager uses least-recently-used (LRU).", "topic": "ceti"}
+{"question": "What policy does the adapter manager apply when evicting resident adapters?", "answer": "It uses least-recently-used (LRU).", "topic": "ceti"}
+{"question": "While the fact adapter remains resident, which adapters rotate under LRU?", "answer": "The other three rotate under LRU.", "topic": "ceti"}
+{"question": "Which 1936 Turing paper on computable numbers is cited as preceding AI's naming?", "answer": "Turing's paper on computable numbers.", "topic": "ceti"}
+{"question": "In the AI history series, what 1936 paper topic roots the field before it was named?", "answer": "The 1936 paper on computable numbers.", "topic": "ceti"}
+{"question": "At which Dartmouth year did AI become a named field?", "answer": "AI was named as a field at Dartmouth in 1956.", "topic": "ceti"}
+{"question": "What year marks AI beginning as a named field at the Dartmouth gathering?", "answer": "It was 1956.", "topic": "ceti"}
+{"question": "Which 1943 neuron model is listed among AI's roots in the history account?", "answer": "The McCulloch-Pitts neuron.", "topic": "ceti"}
+{"question": "In the Amiga history episode, roughly how many units were estimated sold in North America?", "answer": "Around 700,000 units.", "topic": "ceti"}
+{"question": "Which European countries does the archive cite for the Amiga's stronger commercial success?", "answer": "UK, Germany.", "topic": "ceti"}
+{"question": "After the darknet fix, what is the total number of files?", "answer": "101 files.", "topic": "ceti"}
+{"question": "For the demo, where does Jero get the answers he provides?", "answer": "Answer from my local archive.", "topic": "ceti"}
+{"question": "In the demo notes, where does Jero say all his processing happens, with no cloud?", "answer": "On your machine.", "topic": "ceti"}
+{"question": "Which part of the site is intended to resolve the est 2003 versus 2002 date mismatch?", "answer": "SERVICES tab.", "topic": "ceti"}
+{"question": "Which year sources contradict the banner's 'est 2003' claim?", "answer": "Site and whois say 2002.", "topic": "ceti"}
+{"question": "Alongside magazines and manuals from the era, which archived sources do historians consult for BBS history?", "answer": "Archived message bases.", "topic": "ceti"}
+{"question": "What capability was frequently needed to operate several BBS nodes on one machine?", "answer": "Multitasking.", "topic": "ceti"}
+{"question": "Which people's recollections do historians draw on to rebuild BBS history?", "answer": "Sysop recollections.", "topic": "ceti"}
+{"question": "During which period did internet competition cause the commercial BBS market to collapse?", "answer": "Mid-1990s.", "topic": "ceti"}
+{"question": "Which network still operates using Telnet-based BBS connections?", "answer": "FidoNet.", "topic": "ceti"}
+{"question": "Beyond social networks and the web, which Internet services are BBSes viewed as precursors to?", "answer": "Other Internet services.", "topic": "ceti"}
+{"question": "By what method can most surviving BBSes still be reached?", "answer": "Via Telnet.", "topic": "ceti"}
+{"question": "What agreed 152-character bio label does Jero carry in the project notes?", "answer": "The agreed 152-character bio for Jero is Sovereign AI infrastructure consultant (Jero).", "topic": "ceti"}
+{"question": "Which nation became the first to make Bitcoin legal tender back in 2021?", "answer": "El Salvador made Bitcoin legal tender in 2021, becoming the first country to do so.", "topic": "ceti"}
+{"question": "In what month and year did the United States give the green light to spot Bitcoin ETFs?", "answer": "The United States approved spot Bitcoin ETFs in January 2024.", "topic": "ceti"}
+{"question": "What new option did January 2024 spot Bitcoin ETF approval open up for ordinary investors?", "answer": "Approving spot Bitcoin ETFs in January 2024 let ordinary investors buy Bitcoin through the stock market.", "topic": "ceti"}
+{"question": "Which word was inserted into the STOP set to repair the darknet near-match gate?", "answer": "TELL was added to the STOP set to fix the darknet near-match gate.", "topic": "ceti"}
+{"question": "Which term did the phrase TELL ME ABOUT BITCOIN share with the darknet query before the fix?", "answer": "Before the fix, TELL ME ABOUT BITCOIN shared the word TELL with the darknet query.", "topic": "ceti"}
+{"question": "Which darknet query slipped into a Bitcoin match because TELL was not a stopword?", "answer": "The query tell me about darknet leaked into a Bitcoin match due to TELL not being a stopword.", "topic": "ceti"}
+{"question": "At what stage can retrieved context let answers include newly added facts?", "answer": "Retrieved context lets answers include facts added after training.", "topic": "ceti"}
+{"question": "Retrieved hits allow answers to reflect the archive as it stands at what moment?", "answer": "Retrieved hits let answers reflect the archive as it is now.", "topic": "ceti"}
+{"question": "Which tiers of hits does the brain pull and place into the prompt as context?", "answer": "The brain retrieves and puts Tier 1, Tier 2, Tier 4 hits in the prompt as context.", "topic": "ceti"}
+{"question": "What hit tiers get retrieved and injected into the prompt by the brain?", "answer": "The brain retrieves Tier 1, Tier 2, Tier 4 hits and puts them in the prompt as context.", "topic": "ceti"}
+{"question": "What open question in CAN AI TEACH concerns instant answers?", "answer": "The open question in CAN AI TEACH asks whether they help learning or replace it.", "topic": "ceti"}
+{"question": "On what date did CBBS, the first Bulletin Board System, go live in Chicago?", "answer": "The first Bulletin Board System, CBBS, went live in Chicago on February 16, 1978.", "topic": "ceti"}
+{"question": "When did CBBS first come online in Chicago?", "answer": "CBBS went online in Chicago on February 16, 1978.", "topic": "ceti"}
+{"question": "Modern BBSes are a niche legacy of which era, according to the archive?", "answer": "Modern BBSes represent a niche legacy of the bulletin board system era.", "topic": "ceti"}
+{"question": "To connect to a Bulletin Board System, what kind of device did users call up through a phone line?", "answer": "It required dialing in with a computer over a phone line.", "topic": "ceti"}
+{"question": "On a BBS reached by modem over a phone line, what activities could users perform?", "answer": "Users could read and leave messages, download files, play door games.", "topic": "ceti"}
+{"question": "When describing the Jero Node peer network, what experience does Jero want it to resemble?", "answer": "Jero wants the Jero Node peer network to feel like a renegade BBS.", "topic": "ceti"}
+{"question": "In the CETI core concept, how many LoRA adapters act as relays?", "answer": "Four LoRA adapters serve as relays in the CETI core idea.", "topic": "ceti"}
+{"question": "Which demo already loads the browser model in this precise role?", "answer": "The Mya03 demo already loads the browser model in that role.", "topic": "ceti"}
+{"question": "In the existing setup, what already serves a LoRA on the model, showing the serving path stays the same?", "answer": "The Hub already serves a LoRA on the model, so the serving path needs no change.", "topic": "ceti"}
+{"question": "Which compact base model does CETI combine with four LoRA adapters that act as relays?", "answer": "CETI pairs the Qwen3.5-0.8B base model with four LoRA adapters acting as relays.", "topic": "ceti"}
+{"question": "In the CETI core idea, what small base model is used alongside the four relay LoRA adapters?", "answer": "The base model in that setup is Qwen3.5-0.8B.", "topic": "ceti"}
+{"question": "What local-first approach does CETI apply to its own models?", "answer": "CETI's models run locally on a GPU.", "topic": "ceti"}
+{"question": "Alongside the base model and LoRA relays, which archive gets integrated into a Python brain?", "answer": "The AIML archive is integrated into a Python brain.", "topic": "ceti"}
+{"question": "In the history of chatbots, which bot is famous for AIML patterns?", "answer": "ALICE is known for AIML patterns.", "topic": "ceti"}
+{"question": "Which chatbot from the history is tied to AIML patterns?", "answer": "ALICE is the chatbot linked to AIML patterns.", "topic": "ceti"}
+{"question": "Which chatbot is described in the series as being everywhere?", "answer": "ChatGPT is described as everywhere.", "topic": "ceti"}
+{"question": "Which chatbot is known for reflections in the chatbots history?", "answer": "ELIZA is known for reflections.", "topic": "ceti"}
+{"question": "In the sixty-year history of chatbots, which bot's reflections are cited?", "answer": "ELIZA's reflections are cited in that history.", "topic": "ceti"}
+{"question": "Which chatbot is known for paranoia in the chatbots history?", "answer": "PARRY is known for paranoia.", "topic": "ceti"}
+{"question": "Which bot is associated with paranoia in the history of chatbots?", "answer": "PARRY is associated with paranoia.", "topic": "ceti"}
+{"question": "Across what length of time does this chatbot history series span?", "answer": "The history covers a span of Sixty years.", "topic": "ceti"}
+{"question": "In the required training format, which field name stores each one-line ChatML string?", "answer": "The key is text.", "topic": "ceti"}
+{"question": "What key labels the ChatML string in each training example?", "answer": "Each ChatML string is held under the key text.", "topic": "ceti"}
+{"question": "Which script in the project already outputs training data as one ChatML string per line?", "answer": "The script is gen_lora_data.py.", "topic": "ceti"}
+{"question": "What program already generates the one-ChatML-string-per-line training format?", "answer": "gen_lora_data.py already produces that format.", "topic": "ceti"}
+{"question": "Which ChatML role tags open and close the training strings in this format?", "answer": "The tags are <|im_start|>system and <|im_start|>assistant.", "topic": "ceti"}
+{"question": "What ChatML role markers show up in every training example line?", "answer": "<|im_start|>system and <|im_start|>assistant appear in each line.", "topic": "ceti"}
+{"question": "What line format does gen_lora_data.py already generate for the training examples?", "answer": "It produces One ChatML string per line.", "topic": "ceti"}
+{"question": "Which tool is used to check the status of users and connections on BBS networks?", "answer": "CheckPOP.", "topic": "ceti"}
+{"question": "The TCHKPOP1 utility in CheckPOP helps monitor and troubleshoot what on BBS networks?", "answer": "Network issues.", "topic": "ceti"}
+{"question": "After shortening the SYSTEM note, which label now displays token-related info?", "answer": "chars/token.", "topic": "ceti"}
+{"question": "Which CSS property value caused all 6 chips to wrap on phone and desktop?", "answer": "flex-wrap:wrap.", "topic": "ceti"}
+{"question": "What kind of network can only be accessed through specialized software or configuration like Tor?", "answer": "A darknet.", "topic": "ceti"}
+{"question": "For the project series, which network type requires particular software or setup, such as Tor, to reach?", "answer": "A darknet.", "topic": "ceti"}
+{"question": "In the archive notes, how is a darknet defined when it can only be reached with specific software or configuration?", "answer": "An overlay network.", "topic": "ceti"}
+{"question": "For the training series, what term describes a darknet that requires particular software or configuration to reach?", "answer": "An overlay network.", "topic": "ceti"}
+{"question": "In the demo discussion, what distinguishes the deep web from a darknet?", "answer": "Deep web is unindexed content.", "topic": "ceti"}
+{"question": "In a darknet, what does ordinary internet routing fail to see?", "answer": "Network addresses and traffic.", "topic": "ceti"}
+{"question": "According to the project facts, what purposes do darknets serve?", "answer": "Privacy and anonymity.", "topic": "ceti"}
+{"question": "In the episode series, what are darknets used for based on the definition?", "answer": "Privacy and anonymity.", "topic": "ceti"}
+{"question": "Which three darknet technologies are named in the project notes?", "answer": "Tor, I2P, Freenet.", "topic": "ceti"}
+{"question": "In the archive, what is the deep web as opposed to a darknet?", "answer": "Web content not indexed by search engines.", "topic": "ceti"}
+{"question": "How many patterns are used by the darknet.aiml cassette in the demo?", "answer": "5 patterns.", "topic": "ceti"}
+{"question": "Which AIML cassette was introduced to handle darknet queries in the project?", "answer": "darknet.aiml.", "topic": "ceti"}
+{"question": "For the demo-net relay to go live while the production ledger remains unmodified, what kind of restart is required?", "answer": "A Hub restart is required.", "topic": "ceti"}
+{"question": "In the CETI demo project, what does bringing the demo-net relay online call for while leaving the real ledger alone?", "answer": "It calls for a Hub restart.", "topic": "ceti"}
+{"question": "While the real ledger stays unaffected during demo-net relay testing, what must occur for the relay to go live?", "answer": "Hub restart.", "topic": "ceti"}
+{"question": "In the demo-net relay tests for the archive, what remains unaltered in the real environment?", "answer": "Real ledger untouched.", "topic": "ceti"}
+{"question": "When the demo-net relay work needs a Hub restart, what stays unmodified?", "answer": "Real ledger untouched.", "topic": "ceti"}
+{"question": "Which three self-tests have been proven for the demo-net relay and signed blocks in the training demo?", "answer": "Text, image, tts.", "topic": "ceti"}
+{"question": "What does Stable Diffusion begin with before it denoises in the demo?", "answer": "Random noise.", "topic": "ceti"}
+{"question": "In the series, what directs the denoising process of Stable Diffusion?", "answer": "Your words.", "topic": "ceti"}
+{"question": "In a high-dimensional space, what do word embeddings give each word?", "answer": "A position.", "topic": "ceti"}
+{"question": "What step did word embeddings mark in the move from symbols to vectors?", "answer": "The first step.", "topic": "ceti"}
+{"question": "In the Darknet Diaries series, what episode number goes by the title Cloud Hopper?", "answer": "Cloud Hopper is Episode 103.", "topic": "ceti"}
+{"question": "For the Strictly Confidential installment of Darknet Diaries, what is the episode number?", "answer": "Strictly Confidential is Episode 11.", "topic": "ceti"}
+{"question": "Which episode number in the Darknet Diaries archive is named Adam?", "answer": "Adam is Episode 113.", "topic": "ceti"}
+{"question": "What Darknet Diaries episode number is the REvil story?", "answer": "REvil is Episode 126.", "topic": "ceti"}
+{"question": "In the Darknet Diaries podcast, which episode number is titled Carna Botnet?", "answer": "Carna Botnet is Episode 13.", "topic": "ceti"}
+{"question": "Which episode of Darknet Diaries is the one called I'm the Real Connor?", "answer": "I'm the Real Connor is Episode 133.", "topic": "ceti"}
+{"question": "What episode number in Darknet Diaries is the Kingpin episode?", "answer": "Kingpin is Episode 155.", "topic": "ceti"}
+{"question": "The Kingpin story appears at which episode number in the Darknet Diaries series?", "answer": "The Kingpin story is Episode 155.", "topic": "ceti"}
+{"question": "Which Darknet Diaries episode number covers Vastaamo?", "answer": "Vastaamo is Episode 159.", "topic": "ceti"}
+{"question": "At what episode number does Darknet Diaries present the Vastaamo story?", "answer": "The Vastaamo story is Episode 159.", "topic": "ceti"}
+{"question": "Which episode number of Darknet Diaries is titled Greg?", "answer": "Greg is Episode 160.", "topic": "ceti"}
+{"question": "In the Darknet Diaries series, what episode number has the title Hieu?", "answer": "Hieu is Episode 162.", "topic": "ceti"}
+{"question": "What episode number in Darknet Diaries is called Tanya?", "answer": "Tanya is Episode 165.", "topic": "ceti"}
+{"question": "Which Darknet Diaries episode number is titled Mini-Stories: Vol 1?", "answer": "Mini-Stories: Vol 1 is Episode 22.", "topic": "ceti"}
+{"question": "In the Darknet Diaries podcast series, which episode number goes with the title Unit 8200?", "answer": "The episode titled Unit 8200 is Episode 28.", "topic": "ceti"}
+{"question": "Which installment of Darknet Diaries was released under the title Unit 8200?", "answer": "It is Episode 28.", "topic": "ceti"}
+{"question": "Within the Darknet Diaries series, which episode number is labeled The Carder?", "answer": "The Carder is Episode 32.", "topic": "ceti"}
+{"question": "For the podcast Darknet Diaries, what episode number carries the title Just Visiting?", "answer": "Just Visiting is Episode 41.", "topic": "ceti"}
+{"question": "In Darknet Diaries, which episode number bears the name Operation Glowing Symphony?", "answer": "Operation Glowing Symphony is Episode 50.", "topic": "ceti"}
+{"question": "Which episode of the Darknet Diaries podcast is titled PSYOP?", "answer": "PSYOP is Episode 65.", "topic": "ceti"}
+{"question": "In the Darknet Diaries series, which episode number is titled Human Hacker?", "answer": "The episode titled Human Hacker is Episode 69.", "topic": "ceti"}
+{"question": "Which installment of the Darknet Diaries podcast shares its name with the term Human Hacker?", "answer": "That installment is Episode 69.", "topic": "ceti"}
+{"question": "Which episode number of Darknet Diaries covers the Bangladesh Bank Heist?", "answer": "The Bangladesh Bank Heist is covered in Episode 72.", "topic": "ceti"}
+{"question": "In the Darknet Diaries podcast, which episode number is titled Manfred (Part 2)?", "answer": "Manfred (Part 2) is Episode 8.", "topic": "ceti"}
+{"question": "What episode number of the Darknet Diaries series is Master of Pwn?", "answer": "Master of Pwn is Episode 82.", "topic": "ceti"}
+{"question": "Which episode of Darknet Diaries has a title concerning a LinkedIn incident?", "answer": "The episode concerning a LinkedIn incident is Episode 86.", "topic": "ceti"}
+{"question": "In the Darknet Diaries series, which episode number has a title referring to Victor?", "answer": "The episode whose title refers to Victor is Episode 88.", "topic": "ceti"}
+{"question": "Which episode number of the Darknet Diaries podcast is titled mobman?", "answer": "mobman is Episode 20.", "topic": "ceti"}
+{"question": "In the Darknet Diaries podcast series, which episode number has the title Rachel?", "answer": "The episode titled Rachel is Episode 144.", "topic": "ceti"}
+{"question": "Which episode number in the Darknet Diaries archive is paired with the title Rachel?", "answer": "Rachel is associated with Episode 144.", "topic": "ceti"}
+{"question": "What title is given to Darknet Diaries episode 181 in the archive?", "answer": "Darknet Diaries episode 181 carries the title Ricky.", "topic": "ceti"}
+{"question": "In the Darknet Diaries podcast series, what episode number is titled Spam Botnets?", "answer": "Spam Botnets is Episode 110.", "topic": "ceti"}
+{"question": "What title does Darknet Diaries episode 173 carry in the series?", "answer": "Darknet Diaries episode 173 is titled Tarjeteros.", "topic": "ceti"}
+{"question": "Which Darknet Diaries episode number is titled Zero Day Brokers?", "answer": "Zero Day Brokers is Episode 98.", "topic": "ceti"}
+{"question": "Which episode number in the Darknet Diaries archive is associated with the title Zero Day Brokers?", "answer": "The title Zero Day Brokers is associated with Episode 98.", "topic": "ceti"}
+{"question": "At what point does the fact adapter freeze the archive in the demo?", "answer": "The fact adapter freezes the archive at training time.", "topic": "ceti"}
+{"question": "When does the fact adapter perform the freezing of the archive?", "answer": "It freezes the archive at training time.", "topic": "ceti"}
+{"question": "In the worked example, what does a fact question route to?", "answer": "A fact question routes to the fact adapter.", "topic": "ceti"}
+{"question": "Under the mitigation, which adapter ought to stay resident in practice?", "answer": "The fact adapter (default) should stay resident in practice.", "topic": "ceti"}
+{"question": "What causes Mya04's fact adapter to lean toward the archive's answers and Mya's voice?", "answer": "The fact adapter's weights bias Mya04 toward the archive's answers and Mya's voice.", "topic": "ceti"}
+{"question": "What error code did the MCP push_files tool return when GitHub pushes were attempted?", "answer": "It returned a 403 error.", "topic": "ceti"}
+{"question": "For the GitHub push workflow, which token type was used together with the Git Data API?", "answer": "A Fine-grained PAT was used.", "topic": "ceti"}
+{"question": "After push_files was refused with a 403, which API did the project switch to for GitHub pushes?", "answer": "The Git Data API.", "topic": "ceti"}
+{"question": "In the project setup, where does the GitHub push script built on the Git Data API live?", "answer": "It lives at ~/workspace/gh_tree_push.py.", "topic": "ceti"}
+{"question": "In the demo, what does Mya04 rely on alongside weights to achieve double grounding?", "answer": "Mya04 uses Context for double grounding.", "topic": "ceti"}
+{"question": "In CETI's design, does local data alter the context or the model's actual weights?", "answer": "Local data changes the model's actual weights.", "topic": "ceti"}
+{"question": "When someone searches for '2600' in the archive, which magazine is that query aimed at?", "answer": "It targets 2600 Hacker Quarterly.", "topic": "ceti"}
+{"question": "How is the '2600' term linked to the magazine query in the archive?", "answer": "The term has multiple unrelated meanings.", "topic": "ceti"}
+{"question": "Which phrase describes a term like '2600' that can refer to hertz or the Atari console?", "answer": "It has multiple unrelated meanings.", "topic": "ceti"}
+{"question": "Which hacker subculture episodes come up in the series alongside 2600 and the EFF?", "answer": "Operation Sundevil and the Legion of Doom network are discussed.", "topic": "ceti"}
+{"question": "Besides 2600 and the EFF, which network is covered in the episode?", "answer": "The Legion of Doom network is discussed alongside 2600 and the EFF.", "topic": "ceti"}
+{"question": "Which function do the CodeEdit checks now call to invoke /codeedit-demo?", "answer": "They use handleLine().", "topic": "ceti"}
+{"question": "What prompted the update so CodeEdit checks invoke /codeedit-demo through handleLine()?", "answer": "The chip triggered the update.", "topic": "ceti"}
+{"question": "On what date did the Vision plus darknet chip-wrap fix become live?", "answer": "It went live on 2026-11-30.", "topic": "ceti"}
+{"question": "In the SICHI/Mya04 demo, what status code did the virtuehearts-mya04-sichi.hf.space subdomain return when it was published?", "answer": "The virtuehearts-mya04-sichi.hf.space subdomain still showed 404 at publish.", "topic": "ceti"}
+{"question": "What caused the direct subdomain to return a 404 error at the time of the demo publish?", "answer": "The direct subdomain 404 was attributed to propagation delay.", "topic": "ceti"}
+{"question": "When the direct subdomain gives a 404, what should be shared instead in the demo?", "answer": "You should share The Space page URL instead.", "topic": "ceti"}
+{"question": "Under the Darknet hub's Cloudflare Access configuration, how long are sessions set to last?", "answer": "Sessions last 24h sessions.", "topic": "ceti"}
+{"question": "What session duration is configured for Cloudflare Access on the live Darknet hub?", "answer": "The configured session length is 24h sessions.", "topic": "ceti"}
+{"question": "According to the LIVE 2026-11-06 entry, which port does the Darknet hub expose?", "answer": "The Darknet hub exposes :8900 only.", "topic": "ceti"}
+{"question": "What port exposure is noted for the Darknet hub in the LIVE 2026-11-06 record?", "answer": "It shows :8900 only.", "topic": "ceti"}
+{"question": "Which email address is permitted under Cloudflare Access for the live Darknet hub?", "answer": "Only admin@darknet.ca is allowed.", "topic": "ceti"}
+{"question": "Which access control method is enabled for the live Darknet hub?", "answer": "Cloudflare Access is ON for the live Darknet hub.", "topic": "ceti"}
+{"question": "What access control system is active on the live Darknet hub?", "answer": "Cloudflare Access is the active access control method.", "topic": "ceti"}
+{"question": "What is the URL of the darknet hub marked as LIVE 2026-11-06?", "answer": "The URL is https://hub.darknet.ca/.", "topic": "ceti"}
+{"question": "In ceti_project, which port does the Hub UI run on, requiring manual restart when down?", "answer": "The Hub UI runs on 8900.", "topic": "ceti"}
+{"question": "Which company was responsible for developing the K56flex modem technology?", "answer": "Rockwell developed K56flex.", "topic": "ceti"}
+{"question": "In the demo workspace, what directory holds the Kaggle-adapted notebooks?", "answer": "The Kaggle-adapted notebooks are located at ~/workspace/mya04/kaggle/.", "topic": "ceti"}
+{"question": "Which virtual environment path is designated for prep work?", "answer": "The venv path used for prep is ~/workspace/venvs/kaggle-train/.", "topic": "ceti"}
+{"question": "Per Jero, who assigns him tasks and is expected to hold the answer?", "answer": "Khan tasks him and shall have the answer, according to Jero.", "topic": "ceti"}
+{"question": "How does Jero respond when asked whether he is Khan?", "answer": "No. I am Jero.", "topic": "ceti"}
+{"question": "Besides hostname and auth choice, what item remains pending for the Sovereign LFM3 bridge over the tunnel?", "answer": "A fresh named-tunnel token is pending.", "topic": "ceti"}
+{"question": "Who raised the question about the Sovereign LFM3 bridge via tunnel on 2026-11-05?", "answer": "Jero asked about the Sovereign LFM3 bridge via tunnel on 2026-11-05.", "topic": "ceti"}
+{"question": "On 2026-11-05, which person inquired about the Sovereign LFM3 bridge tunnel?", "answer": "Jero inquired about the Sovereign LFM3 bridge tunnel on 2026-11-05.", "topic": "ceti"}
+{"question": "As of 2026-11-05, what status does the Sovereign LFM3 bridge via tunnel carry?", "answer": "Its status is PENDING.", "topic": "ceti"}
+{"question": "What is the reported status of the Sovereign LFM3 bridge via tunnel in the facts?", "answer": "The status is PENDING, not built.", "topic": "ceti"}
+{"question": "How is the Sovereign LFM3 bridge via tunnel described in terms of status?", "answer": "It is PENDING, not built.", "topic": "ceti"}
+{"question": "What max_seq_length value did the shared training recipe specify?", "answer": "The shared training recipe set max_seq_length to 1024.", "topic": "ceti"}
+{"question": "Which learning rate did the shared training recipe use?", "answer": "The shared training recipe used a learning rate of 2e-4.", "topic": "ceti"}
+{"question": "For the four adapters, how many epochs did the shared training recipe run?", "answer": "The shared training recipe used 3 epochs for the four adapters.", "topic": "ceti"}
+{"question": "In the shared training recipe, what value was set for lora_alpha?", "answer": "The lora_alpha value used in the shared training recipe was 32.", "topic": "ceti"}
+{"question": "What change would cause the Colab run to stop being useful?", "answer": "Making the run no longer useful would require a base-model switch.", "topic": "ceti"}
+{"question": "What do the LoRAs in the Colab run teach apart from grounding and tool calls?", "answer": "Besides grounding, the LoRAs teach guide behaviour.", "topic": "ceti"}
+{"question": "Which GGUF export format did the adapters use?", "answer": "The adapters were exported in the Q4_K_M GGUF format.", "topic": "ceti"}
+{"question": "What LoRA rank did the shared training recipe specify for all four adapters?", "answer": "The shared training recipe used r16 as the LoRA rank for all four adapters.", "topic": "ceti"}
+{"question": "Which Colab GPU did the shared training recipe run on?", "answer": "The shared training recipe ran on a T4 GPU on Colab.", "topic": "ceti"}
+{"question": "By October 1997, roughly what proportion of ISPs were offering 56k?", "answer": "By October 1997, about half of ISPs offered 56k.", "topic": "ceti"}
+{"question": "What caused 56k sales to stay weak even though ISPs offered the service?", "answer": "Conflicting standards between vendors kept 56k sales weak despite ISP offerings.", "topic": "ceti"}
+{"question": "What non-standard V.32ter bit/s rate from AT&T was cited in the modem history?", "answer": "The modem history cites AT&T's non-standard V.32ter offering at 19,200 bit/s.", "topic": "ceti"}
+{"question": "The Courier HST was four times faster than a modem running at which speed?", "answer": "The Courier HST was four times faster than a 2400 bit/s modem.", "topic": "ceti"}
+{"question": "What bit rate did the Courier HST achieve?", "answer": "The Courier HST reached 9,600 bit/s.", "topic": "ceti"}
+{"question": "By the end of 1992, what price did V.32bis modems reach?", "answer": "By the end of 1992, V.32bis modems sold for about $250.", "topic": "ceti"}
+{"question": "How did the Courier HST's cost compare to a 2400 bit/s modem?", "answer": "The Courier HST cost about twice the price of a 2400 bit/s modem.", "topic": "ceti"}
+{"question": "With the &C0 extended command, what does the modem assume about the carrier?", "answer": "With &C0, the modem assumes the carrier is always present.", "topic": "ceti"}
+{"question": "Which two non-standard modem products are noted for failing to sell well together?", "answer": "AT&T's V.32ter and Supra's modem are the two non-standard products that failed to sell well together.", "topic": "ceti"}
+{"question": "How did the non-standard V.32ter modem and its counterpart perform in sales?", "answer": "Neither non-standard modem sold well.", "topic": "ceti"}
+{"question": "What type of phone lines was V.32bis designed to work over?", "answer": "V.32bis was a modem for ordinary switched phone lines.", "topic": "ceti"}
+{"question": "Which letter in the ATD command enables pulse dialing on a Hayes modem?", "answer": "The letter P (ATDP) selects pulse dialing.", "topic": "ceti"}
+{"question": "What model name did Supra produce according to the SupraFAXModem entry?", "answer": "Supra produced the SupraFAXModem 14400.", "topic": "ceti"}
+{"question": "Which command set did modem manufacturers widely adopt?", "answer": "Manufacturers widely adopted the Hayes AT command set.", "topic": "ceti"}
+{"question": "With the &C1 extended command, what does the DCD signal track?", "answer": "With &C1, the DCD signal tracks the real carrier.", "topic": "ceti"}
+{"question": "In the modem history episode, echo cancellation in V.32bis let both ends perform which two actions simultaneously?", "answer": "Both ends could transmit and receive at once.", "topic": "ceti"}
+{"question": "Which flaw in the finger service did the Morris Worm take advantage of, according to the archive?", "answer": "The Morris Worm exploited a buffer overflow in the finger service.", "topic": "ceti"}
+{"question": "In the sendmail attack described in the series, which feature did the Morris Worm leverage?", "answer": "The Morris Worm exploited a debug mode hole in sendmail.", "topic": "ceti"}
+{"question": "Apart from the finger buffer overflow, what sendmail weakness did the Morris Worm use during the episode?", "answer": "It used a debug mode hole in sendmail.", "topic": "ceti"}
+{"question": "The Morris Worm exploited a buffer overflow in which service, as covered in the archive?", "answer": "The buffer overflow exploited by the Morris Worm was in the finger service.", "topic": "ceti"}
+{"question": "Which feature provided transitive trust that the Morris Worm relied on, per the episode?", "answer": "rexec/rsh provided the transitive trust the Morris Worm exploited.", "topic": "ceti"}
+{"question": "Which rexec/rsh behavior did the Morris Worm abuse during the series?", "answer": "The Morris Worm exploited transitive trust in rexec/rsh.", "topic": "ceti"}
+{"question": "In the Mya04 demo, what did Mya promise not to touch without informing Jero first?", "answer": "Mya committed not to touch new hosts without telling Jero first.", "topic": "ceti"}
+{"question": "What commitment has Mya made about new hosts and Jero in the demo?", "answer": "Mya has committed to not touch without telling Jero first when it comes to new hosts.", "topic": "ceti"}
+{"question": "Which node was announced with text, tts, and image caps in the demo?", "answer": "mya-node was announced with text, tts, and image caps.", "topic": "ceti"}
+{"question": "Which status lines does Jero want included in the BBS-style node status report?", "answer": "Jero wants the report to carry regula_core: OK and block ledger: OK.", "topic": "ceti"}
+{"question": "Besides regula_core: OK, what other line does Jero want the node status report to show?", "answer": "The report should also carry block ledger: OK.", "topic": "ceti"}
+{"question": "What does REGULA_CORE use the blockchain concept to produce, according to the project?", "answer": "REGULA_CORE uses the blockchain idea for signed receipts.", "topic": "ceti"}
+{"question": "In CETI's REGULA_CORE, what does each block contain that breaks when an older record is altered?", "answer": "Each block holds the hash of the block before it.", "topic": "ceti"}
+{"question": "What kind of protocol is used in place of traditional analog radio transmission in packet radio?", "answer": "A data link layer protocol like AX.25.", "topic": "ceti"}
+{"question": "Which modulation technique running at 300 bps does HF packet radio rely on in the archive?", "answer": "Bell 103.", "topic": "ceti"}
+{"question": "In the demo, what 1,200 bps modulation technique is used for VHF packet radio?", "answer": "Bell 202.", "topic": "ceti"}
+{"question": "Before sending over a network in the packet radio demo, how does packet radio handle data?", "answer": "Breaks data into smaller packets.", "topic": "ceti"}
+{"question": "In the packet radio series, what does the system do to data before transmitting it over a network?", "answer": "Breaks data into smaller packets.", "topic": "ceti"}
+{"question": "Which technique does the packet radio account apply to digital radio communications?", "answer": "Packet switching techniques.", "topic": "ceti"}
+{"question": "Which technique does the packet radio project apply to digital radio communications?", "answer": "Packet switching techniques.", "topic": "ceti"}
+{"question": "On what date did the darknet-ca-pages preview go live in the project?", "answer": "2026-11-02.", "topic": "ceti"}
+{"question": "For the darknet.ca archive, when was the darknet-ca-pages preview deployed?", "answer": "2026-11-02.", "topic": "ceti"}
+{"question": "In the darknet.ca project, when does the darknet-ca.pages.dev preview expire?", "answer": "2028-11-08.", "topic": "ceti"}
+{"question": "For the darknet-ca pages preview, what is the expiration date?", "answer": "2028-11-08.", "topic": "ceti"}
+{"question": "In the darknet.ca project, which hostname serves the deployed darknet-ca-pages preview?", "answer": "darknet-ca.pages.dev.", "topic": "ceti"}
+{"question": "For the darknet.ca archive, what URL does the deployed darknet-ca preview use?", "answer": "https://darknet-ca.pages.dev/.", "topic": "ceti"}
+{"question": "In the darknet.ca project, where is the staging directory for darknet-ca-pages located?", "answer": "~/workspace/darknet-ca-pages/public/.", "topic": "ceti"}
+{"question": "For the Darknet CA pages, what is the staging path on the node?", "answer": "~/workspace/darknet-ca-pages/public/.", "topic": "ceti"}
+{"question": "In the storybook project, where is the storybook staging located on the node?", "answer": "~/workspace/pause-game/storybook-staging/.", "topic": "ceti"}
+{"question": "Where does the personality editor save its content when a 20k limit applies?", "answer": "The personality editor writes to data/brain/mya-persona.md.", "topic": "ceti"}
+{"question": "What maximum memory did later Commodore PET models reach?", "answer": "Later Commodore PET models had up to 32 KB.", "topic": "ceti"}
+{"question": "What is the top RAM capacity listed for later Commodore PET models?", "answer": "The top RAM capacity listed for later Commodore PET models is 32 KB.", "topic": "ceti"}
+{"question": "What two RAM sizes were available for the Commodore PET 2001?", "answer": "The Commodore PET 2001 shipped with 4 KB or 8 KB.", "topic": "ceti"}
+{"question": "Which memory options are listed for the Commodore PET 2001?", "answer": "The listed options are 4 KB or 8 KB.", "topic": "ceti"}
+{"question": "Which machine took over from the Commodore PET in 1982?", "answer": "The CBM-II succeeded the PET in 1982.", "topic": "ceti"}
+{"question": "What model followed the Commodore PET in 1982?", "answer": "The model that followed was the CBM-II.", "topic": "ceti"}
+{"question": "What is the current status of the Phase-2 AIML/WebGPU live-talk feature?", "answer": "Its status is Unbuilt.", "topic": "ceti"}
+{"question": "Which port remains unaffected by the local-try llama-server?", "answer": "The port :11436 remains untouched.", "topic": "ceti"}
+{"question": "On which port does the local-try llama-server operate?", "answer": "It operates on :11437.", "topic": "ceti"}
+{"question": "What does the local-try separately launch on port 11437?", "answer": "It launches llama-server.", "topic": "ceti"}
+{"question": "What alternative deployment runs two llama-server instances on distinct ports?", "answer": "The alternative deployment is two llama-server instances on different ports.", "topic": "ceti"}
+{"question": "In CETI's blockchain analogy, what gets broken when an old record is changed?", "answer": "Every hash after it is broken.", "topic": "ceti"}
+{"question": "What token limit applies to SICHI's reasoning budget?", "answer": "The reasoning budget is 128 tokens.", "topic": "ceti"}
+{"question": "What is the character limit for SICHI's thinking display?", "answer": "The thinking display cap is 600 chars.", "topic": "ceti"}
+{"question": "Which simulated processor label does the demo display?", "answer": "The demo shows a simulated CPU R5000.", "topic": "ceti"}
+{"question": "What three labels appear together on the SICHI product simulation display?", "answer": "The display shows CPU R5000 / VRAM 0 MB / 'SICHI \u00b7 PRODUCT SIMULATION'.", "topic": "ceti"}
+{"question": "In the demo, which CPU, VRAM, and simulation labels are shown on screen?", "answer": "They are CPU R5000 / VRAM 0 MB / 'SICHI \u00b7 PRODUCT SIMULATION'.", "topic": "ceti"}
+{"question": "Where does the demo pull its model-weight downloads from?", "answer": "The model-weight downloads come from HF.", "topic": "ceti"}
+{"question": "Which localhost bridge does the demo rely on for speech synthesis?", "answer": "The demo uses the localhost PocketTTS bridge for speech.", "topic": "ceti"}
+{"question": "For TTS, what local bridge is used in the demo?", "answer": "It uses the localhost PocketTTS bridge.", "topic": "ceti"}
+{"question": "When was it verified that the demo makes no cloud AI calls?", "answer": "It was verified on 2026-11-30.", "topic": "ceti"}
+{"question": "For the Chain tab, which kind of relay fetch is noted in the demo's cloud-AI claims?", "answer": "The Chain tab performs a read-only relay fetch.", "topic": "ceti"}
+{"question": "What type of relay fetch does the Chain tab carry out in the demo?", "answer": "It carries out a read-only relay fetch.", "topic": "ceti"}
+{"question": "Which guard cuts off repeated output in the demo?", "answer": "The Repeated-phrase truncation guard truncates repeated output.", "topic": "ceti"}
+{"question": "Which product simulation label is displayed in the demo?", "answer": "The label 'SICHI \u00b7 PRODUCT SIMULATION' appears in the demo.", "topic": "ceti"}
+{"question": "What simulation label accompanies CPU R5000 and VRAM 0 MB on the demo screen?", "answer": "It is 'SICHI \u00b7 PRODUCT SIMULATION'.", "topic": "ceti"}
+{"question": "The demo's speed is roughly twice that of which LFM3 model currently run on the Hub?", "answer": "It is roughly 2\u00d7 the 1.7B LFM3.", "topic": "ceti"}
+{"question": "Due to relay, how many model calls per query does Mya04 sometimes make?", "answer": "Mya04 sometimes makes two model calls per query.", "topic": "ceti"}
+{"question": "What simulated VRAM figure does the demo show?", "answer": "It shows VRAM 0 MB.", "topic": "ceti"}
+{"question": "For the project's GitHub Sponsors program, what is the current enrollment status?", "answer": "The enrollment status is NOT enrolled yet.", "topic": "ceti"}
+{"question": "During which month and year did the St. Louis local BBS scene reach its peak?", "answer": "The local BBS scene in St. Louis peaked in June 1994.", "topic": "ceti"}
+{"question": "Around what clock time was the storybook put live on 2026-11-29?", "answer": "The storybook was deployed at ~00:13 on 2026-11-29.", "topic": "ceti"}
+{"question": "At roughly what time did Jero take down the deployed storybook?", "answer": "Jero removed the deployed storybook at ~00:16.", "topic": "ceti"}
+{"question": "On what date was the storybook built and verified in a real browser?", "answer": "The storybook was built and verified in a real browser on 2026-11-28.", "topic": "ceti"}
+{"question": "On the 2026-11-29 deployment, which URL hosted the storybook?", "answer": "It was deployed at https://ceti.darknet.ca/storybook/.", "topic": "ceti"}
+{"question": "Which file does the models switcher write settings to so it persists without a restart?", "answer": "The models switcher persists settings to config.json without a restart.", "topic": "ceti"}
+{"question": "Which HTTP methods are accepted by the /models switcher endpoint?", "answer": "The /models switcher accepts GET and POST.", "topic": "ceti"}
+{"question": "In the demo, what Dice score allowed 'tell me about darknet' to match TELL ME ABOUT BITCOIN?", "answer": "The match used a Dice score of 0.75.", "topic": "ceti"}
+{"question": "In the test suite series, what score did the probe area get?", "answer": "The probe area achieved 14/14.", "topic": "ceti"}
+{"question": "What total score was reported in the fresh re-run dated 2026-11-30?", "answer": "The fresh re-run on 2026-11-30 reported a total score of 151/170.", "topic": "ceti"}
+{"question": "How many checks passed out of 170 in the fresh re-run on 2026-11-30?", "answer": "151 of 170 checks passed, giving 151/170 in the fresh re-run on 2026-11-30.", "topic": "ceti"}
+{"question": "In the fresh re-run for the project, what was the archive score?", "answer": "The archive score was 20/20.", "topic": "ceti"}
+{"question": "What archive score did the demo's latest re-run report?", "answer": "The latest re-run reported an archive score of 20/20.", "topic": "ceti"}
+{"question": "When did Jero order the extensive test suite for the Mya04 demo?", "answer": "Jero ordered the extensive test suite for Mya04 on 2026-11-30 14:39.", "topic": "ceti"}
+{"question": "At what time did the Mya04 test suite finish?", "answer": "The Mya04 test suite was completed at 2026-11-30 14:59.", "topic": "ceti"}
+{"question": "On the fresh re-run for the project, what was the fit score?", "answer": "The fit score on the fresh re-run was 21/21.", "topic": "ceti"}
+{"question": "After the 412x700 wrap regression was fixed, what fit count was restored in the demo?", "answer": "The fit count restored was 21/21.", "topic": "ceti"}
+{"question": "What voice score did the fresh re-run for the project show?", "answer": "The voice score on the fresh re-run was 22/22.", "topic": "ceti"}
+{"question": "In the fresh re-run, what did the voice group score?", "answer": "The voice group scored 22/22 in the fresh re-run.", "topic": "ceti"}
+{"question": "What webgpu group score did the re-run for the demo achieve?", "answer": "The webgpu group achieved a score of 26/26 in the re-run.", "topic": "ceti"}
+{"question": "In the fresh re-run for the project, what was the session score?", "answer": "The session score on the fresh re-run was 27/27.", "topic": "ceti"}
+{"question": "What codeedit score did the fresh re-run for the demo report?", "answer": "The codeedit score on the fresh re-run was 35/35.", "topic": "ceti"}
+{"question": "In the Mya04 test suite, what score did the codeedit group achieve?", "answer": "The codeedit group achieved 35/35 in the Mya04 test suite.", "topic": "ceti"}
+{"question": "Which AMD variable was missing, causing handler and persona judging to be blocked?", "answer": "The missing AMD variable was AMD_API_KEY.", "topic": "ceti"}
+{"question": "What caused handler, persona, and vision to be blocked on the re-run for the project?", "answer": "They were blocked because AMD_API_KEY and OPENROUTER_API_KEY were not set.", "topic": "ceti"}
+{"question": "Which task groups were marked BLOCKED in the re-run for the demo due to missing API keys?", "answer": "The BLOCKED task groups were handler, persona, vision.", "topic": "ceti"}
+{"question": "Which environment variable was unset, stopping vision judging in the demo?", "answer": "The unset environment variable was OPENROUTER_API_KEY.", "topic": "ceti"}
+{"question": "In Usenet lore, which mathematician became known for promoting outlandish theories?", "answer": "Alexander Abian.", "topic": "ceti"}
+{"question": "Which eccentric Usenet figure was a mathematician with bizarre ideas?", "answer": "Alexander Abian.", "topic": "ceti"}
+{"question": "Alongside Alexander Abian, which fringe science writer is listed as a notable Usenet personality?", "answer": "Robert E. McElwaine.", "topic": "ceti"}
+{"question": "Which Usenet figure is characterized as a writer on fringe science?", "answer": "Robert E. McElwaine.", "topic": "ceti"}
+{"question": "What kind of large content made up a major share of Usenet traffic as the network declined in the late 1990s?", "answer": "Large binary files.", "topic": "ceti"}
+{"question": "What large file category grew into a significant portion of Usenet traffic during its late 1990s decline?", "answer": "Large binary files.", "topic": "ceti"}
+{"question": "Which system defeated the two strongest Jeopardy champions on television in 2011?", "answer": "IBM Watson.", "topic": "ceti"}
+{"question": "What type of questions did IBM Watson respond to from a massive text store?", "answer": "Natural questions.", "topic": "ceti"}
+{"question": "What did Sabrina Online offer the furry fandom, according to the history?", "answer": "Alternative communication channels and support networks.", "topic": "ceti"}
+{"question": "Which fandom did Sabrina Online make a significant contribution to?", "answer": "Furry fandom.", "topic": "ceti"}
+{"question": "Which concepts did the community around the Sabrina Online webcomic help establish?", "answer": "Participatory culture and digital communities.", "topic": "ceti"}
+{"question": "When did early online communities arise as spaces for webcomics and furry fandom?", "answer": "Mid-1990s.", "topic": "ceti"}
+{"question": "In furry fandom history, what was Sabrina Online described as?", "answer": "An early webcomic.", "topic": "ceti"}
+{"question": "During which period did the webcomic Sabrina Online first appear?", "answer": "Sabrina Online emerged in the mid-1990s.", "topic": "ceti"}
+{"question": "For the Mya04 demo test suite, what file serves as the run script?", "answer": "The run script is run_suite.py.", "topic": "ceti"}
+{"question": "Which category of tests achieved a perfect 26/26 during the fresh re-run on 2026-11-30?", "answer": "The webgpu category scored 26/26 on the 2026-11-30 fresh re-run.", "topic": "ceti"}
+{"question": "Where on disk does the Mya04 test suite live?", "answer": "The Mya04 test suite is located in ~/workspace/mya04/test-suite/.", "topic": "ceti"}
+{"question": "When did the Tier 5b thinking-off fix become live?", "answer": "The Tier 5b thinking-off fix went live at ~18:01 EST.", "topic": "ceti"}
+{"question": "Who noted at 17:51 that the demo reasons on every run?", "answer": "Jero reported at 17:51 that the demo reasons each time.", "topic": "ceti"}
+{"question": "Rather than only producing text, what does tool calling enable a model to do?", "answer": "Tool calling lets a model ask for a function by name.", "topic": "ceti"}
+{"question": "Beyond checking memory entropy, what else do CETI's agents use tool calling for?", "answer": "CETI's agents use tool calling to run Python and sign receipts.", "topic": "ceti"}
+{"question": "Which pair of groups first created tracker music?", "answer": "Tracker music was originally developed by 1001 Crew and The Judges.", "topic": "ceti"}
+{"question": "What music format example shows up in the tracker music influence list?", "answer": "The tracker music influence list includes blog rock as a format example.", "topic": "ceti"}
+{"question": "Which blog-era genre does tracker music get credited with influencing?", "answer": "Tracker music is cited as influencing bloghouse.", "topic": "ceti"}
+{"question": "Alongside S3M, XM, and IT, which tracker format is named?", "answer": "OpenMPT is mentioned alongside S3M, XM, and IT.", "topic": "ceti"}
+{"question": "Which tracker music format is an example that grew out of the original tracker music?", "answer": "S3M is one tracker music format that evolved from the original tracker music.", "topic": "ceti"}
+{"question": "After the darknet cassette landed, how many AIML patterns did the project's archive hold in total?", "answer": "The archive held 478 patterns after the darknet fix, including the 5 new darknet patterns.", "topic": "ceti"}
+{"question": "In the project's pattern tally, what total comes from 473 archive patterns plus the darknet additions?", "answer": "473 plus the 5 darknet patterns gives 478 patterns in total.", "topic": "ceti"}
+{"question": "Which Chicago bulletin board was the first public dial-up system, going online in February 1978?", "answer": "CBBS was the first public dial-up BBS; it went live in Chicago on February 16, 1978.", "topic": "ceti"}
+{"question": "Tightening the Memory flow-line on the phone layout saved how many pixels?", "answer": "Tightening the Memory flow-line on phone saved 44px.", "topic": "ceti"}
+{"question": "Once the darknet chip-wrap fix shipped, how many chips showed fully on phone and desktop?", "answer": "All 6 chips are fully visible on phone and desktop after the darknet fix.", "topic": "ceti"}
+{"question": "Which phone UI element was tightened to save 44px?", "answer": "The Memory flow-line was tightened to save 44px on phone.", "topic": "ceti"}
+{"question": "Besides Tor, which software is named in the project notes as an example for reaching a darknet?", "answer": "I2P is named as an example of software for reaching a darknet, besides Tor.", "topic": "ceti"}
+{"question": "Which overlay network example in the demo hides addresses and traffic from ordinary internet routing?", "answer": "Tor is the overlay network example that hides addresses and traffic from ordinary internet routing.", "topic": "ceti"}
+{"question": "In the demo series, is the darknet near-match gate tightened against inputs like TELL and PLEASE?", "answer": "Yes, the darknet near-match gate is tightened against inputs like TELL and PLEASE.", "topic": "ceti"}
+{"question": "Is a Hub restart needed for the demo-net relay to become live in the demonstration series?", "answer": "Yes, a Hub restart is needed before the demo-net relay goes live.", "topic": "ceti"}
+{"question": "Alongside image and tts, what is the third demo-net self-test that has been proven in the demo?", "answer": "Text is the third proven demo-net self-test, alongside image and tts.", "topic": "ceti"}
+{"question": "In the archive, which Darknet Diaries episode carries the title 'Grifter'?", "answer": "Episode 157 of Darknet Diaries carries the title Grifter.", "topic": "ceti"}
+{"question": "Which Darknet Diaries episode in the series is titled 'Ricky'?", "answer": "Episode 181 of Darknet Diaries is titled Ricky.", "topic": "ceti"}
+{"question": "Were the latest changes training fixes or something else in the codebase?", "answer": "The recent changes were routing fixes, rather than training fixes.", "topic": "ceti"}
+{"question": "On which continent does the atlas place Equatorial Guinea?", "answer": "Equatorial Guinea is placed in Africa.", "topic": "ceti"}
+{"question": "Saint Kitts and Nevis uses which three-letter ISO country code?", "answer": "The iso_alpha3 code for Saint Kitts and Nevis is KNA.", "topic": "ceti"}
+{"question": "On the live hub at darknet.ca, which single port is left open to the internet?", "answer": "The live Darknet hub exposes only port :8900.", "topic": "ceti"}
+{"question": "For entry to the live Darknet hub, what sort of PIN does Cloudflare Access send?", "answer": "Cloudflare Access uses a one-time PIN for the live Darknet hub.", "topic": "ceti"}
+{"question": "What single-use code factor guards the hub's Cloudflare Access login?", "answer": "A one-time PIN is the authentication factor for the Darknet hub's Cloudflare Access.", "topic": "ceti"}
+{"question": "If the Hub UI service goes down, what must the sysop do since no automation covers it?", "answer": "The Hub UI service requires manual restart only when it goes down.", "topic": "ceti"}
+{"question": "Which base model can Unsloth export straight to a merged Q4_K_M GGUF with no extra work?", "answer": "Unsloth supports Qwen3.5 out of the box and exports a merged Q4_K_M GGUF directly.", "topic": "ceti"}
+{"question": "After dialing, which Hayes character leaves the modem in command mode instead of going online?", "answer": "The semicolon keeps the modem in command mode after dialing.", "topic": "ceti"}
+{"question": "On a Hayes modem, which dialing letter picks touch-tone rather than pulse?", "answer": "The letter T (ATDT) selects touch-tone dialing on a Hayes modem.", "topic": "ceti"}
+{"question": "In the packet radio episode, which data link layer protocol is named for handling packet transmission?", "answer": "AX.25 is the data link layer protocol named for managing packet transmission in packet radio.", "topic": "ceti"}
+{"question": "For the packet radio project, what data link layer protocol differs from traditional analog radio?", "answer": "Packet radio uses a data link layer protocol like AX.25 instead of traditional analog radio transmission.", "topic": "ceti"}
+{"question": "Does the Mya04 demo phone home to any cloud model when it answers?", "answer": "The demo makes no cloud AI calls.", "topic": "ceti"}
+{"question": "Since Jero pulled the storybook down, is there any live address for it?", "answer": "There is no live URL for the CETI storybook after Jero removed it.", "topic": "ceti"}
+{"question": "What do you type into the Jobs panel voice selector to get the voice box working?", "answer": "You enter mya-02 as the voice box type in the Node tab Jobs UI.", "topic": "ceti"}
+{"question": "Which voice box type does the Node tab Jobs UI use by default?", "answer": "mya-03 is the default voice box type for the Node tab Jobs UI.", "topic": "ceti"}
+{"question": "Which 1943 brain-cell model shows up among the roots of AI?", "answer": "The McCulloch-Pitts neuron from 1943 is a root of AI.", "topic": "ceti"}
+{"question": "Which trio of checks has the demo-net relay already passed for signed blocks?", "answer": "Text, image, and tts are the three self-tests proven for the demo-net relay and signed blocks.", "topic": "ceti"}
+{"question": "When the adapter manager trims residents, which one is kept around as the default?", "answer": "The fact adapter (default) should remain resident in practice.", "topic": "ceti"}
+{"question": "Which single mailbox is on the allow-list for the live hub's Cloudflare Access?", "answer": "Only admin@darknet.ca is allowed under Cloudflare Access for the live Darknet hub.", "topic": "ceti"}
+{"question": "What web address serves the Darknet hub that went live on 2026-11-06?", "answer": "The Darknet hub is live at https://hub.darknet.ca/ as of 2026-11-06.", "topic": "ceti"}
+{"question": "How fast was the AT&T V.32ter offering in the modem history?", "answer": "AT&T offered a V.32ter modem at 19,200 bit/s.", "topic": "ceti"}
+{"question": "How large is the thinking allowance for the sealed signal log demo?", "answer": "The reasoning budget is 128 tokens.", "topic": "ceti"}
+{"question": "How long can the thinking display run in the demo's verified setup?", "answer": "The thinking display cap is 600 chars.", "topic": "ceti"}
+{"question": "Which mid-nineties webcomic is held up as one of the first comics online?", "answer": "Sabrina Online is a 1996 webcomic cited as one of the earliest online comics.", "topic": "ceti"}
