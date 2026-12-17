@@ -86,10 +86,10 @@
 <fact subject="REGULA_CORE" predicate="uses blockchain idea for" object="signed receipts"/>
 <fact subject="SICHI" predicate="reasoning budget" object="128 tokens"/>
 <fact subject="SICHI" predicate="thinking display cap" object="600 chars"/>
-<fact subject="SICHI demo" predicate="labels" object="CPU R5000 / VRAM 0 MB / SICHI · PRODUCT SIMULATION"/>
+<fact subject="SICHI demo" predicate="labels" object="CPU R5000 / VRAM 0 MB / CETI · AGENT REFERENCE"/>
 <fact subject="SICHI demo" predicate="simulated CPU" object="CPU R5000"/>
 <fact subject="SICHI demo" predicate="simulated VRAM" object="VRAM 0 MB"/>
-<fact subject="SICHI demo" predicate="product simulation label" object="SICHI · PRODUCT SIMULATION"/>
+<fact subject="SICHI demo" predicate="agent reference label" object="CETI · AGENT REFERENCE"/>
 <fact subject="Mya04 demo" predicate="cloud AI calls" object="none"/>
 <fact subject="Mya04 demo" predicate="speech bridge" object="localhost PocketTTS bridge"/>
 <fact subject="Chain tab" predicate="relay fetch" object="read-only relay fetch"/>
@@ -981,8 +981,8 @@
 <template>Mya04 uses Context for double grounding.</template>
 </category>
 <category>
-<pattern>IN THE DEMO WHICH CPU VRAM AND SIMULATION LABELS ARE SHOWN ON SCREEN</pattern>
-<template>They are CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+<pattern>IN THE DEMO WHICH CPU VRAM AND AGENT REFERENCE LABELS ARE SHOWN ON SCREEN</pattern>
+<template>They are CPU R5000 / VRAM 0 MB / 'CETI · AGENT REFERENCE'.</template>
 </category>
 <category>
 <pattern>IN THE DEMO WORKSPACE WHAT DIRECTORY HOLDS THE KAGGLE ADAPTED NOTEBOOKS</pattern>
@@ -2154,7 +2154,7 @@
 </category>
 <category>
 <pattern>WHAT LABELS ARE ON THE SICHI DISPLAY</pattern>
-<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'CETI · AGENT REFERENCE'.</template>
 </category>
 <category>
 <pattern>WHAT LARGE FILE CATEGORY GREW INTO A SIGNIFICANT PORTION OF USENET TRAFFIC DURING ITS LATE 1990S DECLINE</pattern>
@@ -2373,8 +2373,8 @@
 <template>By the end of 1992, V.32bis modems sold for about $250.</template>
 </category>
 <category>
-<pattern>WHAT PRODUCT SIMULATION LABEL APPEARS</pattern>
-<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+<pattern>WHAT AGENT REFERENCE LABEL APPEARS</pattern>
+<template>The label 'CETI · AGENT REFERENCE' appears at the top of the demo.</template>
 </category>
 <category>
 <pattern>WHAT PROGRAM ALREADY GENERATES THE ONE CHATML STRING PER LINE TRAINING FORMAT</pattern>
@@ -2461,8 +2461,8 @@
 <template>It shows VRAM 0 MB.</template>
 </category>
 <category>
-<pattern>WHAT SIMULATION LABEL ACCOMPANIES CPU R5000 AND VRAM 0 MB ON THE DEMO SCREEN</pattern>
-<template>It is 'SICHI · PRODUCT SIMULATION'.</template>
+<pattern>WHAT LABEL ACCOMPANIES CPU R5000 AND VRAM 0 MB ON THE DEMO SCREEN</pattern>
+<template>It is 'CETI · AGENT REFERENCE'.</template>
 </category>
 <category>
 <pattern>WHAT SINGLE USE CODE FACTOR GUARDS THE HUB S CLOUDFLARE ACCESS LOGIN</pattern>
@@ -2521,8 +2521,8 @@
 <template>The term has multiple unrelated meanings.</template>
 </category>
 <category>
-<pattern>WHAT THREE LABELS APPEAR TOGETHER ON THE SICHI PRODUCT SIMULATION DISPLAY</pattern>
-<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+<pattern>WHAT THREE LABELS APPEAR TOGETHER ON THE CETI AGENT REFERENCE DISPLAY</pattern>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'CETI · AGENT REFERENCE'.</template>
 </category>
 <category>
 <pattern>WHAT TIME DID TIER 5B FIX GO LIVE</pattern>
@@ -3358,7 +3358,7 @@
 </category>
 <category>
 <pattern>WHICH LABEL GOES WITH CPU R5000 AND VRAM 0 MB</pattern>
-<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+<template>The label 'CETI · AGENT REFERENCE' appears at the top of the demo.</template>
 </category>
 <category>
 <pattern>WHICH LABEL SHOWS TOKEN RELATED INFO</pattern>
@@ -3501,8 +3501,8 @@
 <template>The port :11436 remains untouched.</template>
 </category>
 <category>
-<pattern>WHICH PRODUCT SIMULATION LABEL IS DISPLAYED IN THE DEMO</pattern>
-<template>The label 'SICHI · PRODUCT SIMULATION' appears in the demo.</template>
+<pattern>WHICH AGENT REFERENCE LABEL IS DISPLAYED IN THE DEMO</pattern>
+<template>The label 'CETI · AGENT REFERENCE' appears at the top of the demo.</template>
 </category>
 <category>
 <pattern>WHICH PROGRAM MONITORS BBS USERS AND CONNECTIONS</pattern>
@@ -3625,8 +3625,8 @@
 <template>Tor, I2P, Freenet.</template>
 </category>
 <category>
-<pattern>WHICH THREE LABELS APPEAR ON THE PRODUCT SIMULATION</pattern>
-<template>The display shows CPU R5000 / VRAM 0 MB / 'SICHI · PRODUCT SIMULATION'.</template>
+<pattern>WHICH THREE LABELS APPEAR ON THE AGENT REFERENCE DISPLAY</pattern>
+<template>The display shows CPU R5000 / VRAM 0 MB / 'CETI · AGENT REFERENCE'.</template>
 </category>
 <category>
 <pattern>WHICH THREE SELF TESTS ARE PROVEN FOR DEMONET RELAY</pattern>
