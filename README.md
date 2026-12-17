@@ -160,8 +160,9 @@ One substrate runs through the whole family: **regula_core** — a secp256k1 nod
 - **[Jero Terminal](https://github.com/virtuehearts/jero-terminal)** · [play it](https://ceti.darknet.ca/jero-terminal/) — a 14-day-locked terminal story where Mya guides Jero through five endings; every run seals on regula_core.
 - **[StoryBlocks](https://github.com/virtuehearts/StoryBlocks)** · [open it](https://ceti.darknet.ca/storyblocks/) — a self-hosted story engine that seals every story block on the same signed ledger, with a branch map of your choices.
 - **[ceti-homelab / plantlab](https://github.com/virtuehearts/ceti-homelab)** · [visit the greenhouse](https://ceti.darknet.ca/plantlab/) — Mission CETI: Keeping Jero's Plants Alive — a living greenhouse simulation with a visual-novel custodian and a proof-of-work page.
+- **HiveMind // SEAR** — the memory chamber: portable EMU capsules, a local model kept to typed slots, code reconstructed from approved templates and sealed on regula_core. Proven 2026-12-17: 96 checks, byte-identical reconstruction, zero generated source tokens. · [repo](https://github.com/virtuehearts/HiveMind)
 - **[Mya04](https://github.com/virtuehearts/Mya04)** (this repo) · [try the demo](https://ceti.darknet.ca/mya04/) — the SICHI browser agent: a 1,364-pattern AIML archive with local Qwen + LoRAs, running entirely in your browser.
-- **[Labs](https://labs.darknet.ca)** — the CETI family showcase: the four chambers, the artwork, and a live regula_core terminal demo.
+- **[Labs](https://labs.darknet.ca)** — the CETI family showcase: the six chambers, the artwork, and a live regula_core terminal demo.
 - **[Reiki](https://reiki.darknet.ca)** — a healing-room visual novel where Mya receives a five-chapter session, sealed on regula_core; the real Toronto practice is linked from its footer.
 - **[ceti.darknet.ca](https://ceti.darknet.ca)** · [ceti-node page](https://ceti.darknet.ca/ceti-node/) · [donate](https://ceti.darknet.ca/donate.html) — the hub for the whole family, and how to support it (money, hardware, compute, time).
 
